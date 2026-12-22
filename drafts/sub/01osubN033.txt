@@ -1,0 +1,38 @@
+@file sub/01osubN033
+# Office, then Nyan Q. He asks Miyako about her "cat dance"; she says she was only talking. Sonico is spellbound by the cats.
+0000 | Let's go to Miya-san's place today.
+0001 | Myako-san's! Does that mean we get to see the kitties!?
+0002 | Sonico-chan! Work, work. We're not going there to have fun, you know.
+0003 | Oh, th-that's right! I do know that, but I can't help it...
+0004 | Oh, welcome, you two.
+0005 | H-hello!
+0006 | Hello. Today, there's something I'd like you to teach us, Miya-san...
+0007 | Oh, what could it be? If it's something I can do, please ask me anything~.
+0008 | The thing is, I was really impressed by the cat dance you showed us the other day.
+0009 | So please, the secret of that choreography...!
+0010 | A dance?
+0011 | That's right. You know, the one where you went "meow-meow" at the cats...
+0012 | O-oh...
+0013 | Um, I don't remember doing any dance~.
+0014 | B-but, you see... Back then, it was as if you were having a conversation with the cats...
+0015 | Yes, I can have conversations with these little ones~.
+0016 | Whoa! She said it straight out!
+0017 | But dancing while having a conversation would be bad manners, wouldn't it?
+0018 | W-well, that's true, but...
+0019 | But if Miya-san herself doesn't think of that as a dance, there may be no point in talking any further.
+0020 | It can't be helped, Sonico-chan.
+0021 | ......
+0022 | Sonico-chan?
+0023 | ......
+0024 | Sonico-chan!!
+0025 | Y-yes! What is it!
+0026 | Ara ara, you've been spellbound watching these little ones this whole time~.
+0027 | Th-that's not true! The reason I'm here is, um, f-for work!
+0028 | That work is all finished now, you know?
+0029 | Oh, i-it's already finished! Auu...
+0030 | ...Umm.
+0031 | Shall we rest here for just a little while?
+0032 | B-but...!
+0033 | I can't leave you hanging when you're making a face like that, Sonico-chan.
+0034 | P-Producer... Thank you very much!
+0035 | Ara ara, ufufufu...

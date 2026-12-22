@@ -1,0 +1,32 @@
+@file sub/01osubN023
+# Office, then Chaotic Rush. Kurumi, serious: no one can predict success, but those who make it had encounters.
+0000 | Let's go and see a live house today.
+0001 | Does that mean... Chaotic Rush?
+0002 | Yeah, that's right. I think we can learn a lot from talking to Kamijou-san.
+0003 | Yes! I'm looking forward to it!
+0004 | Hello.
+0005 | Hello, Kamijou-san!
+0006 | Oh, it's you two. Ya came to look around today, right?
+0007 | Yes! And I was hoping you could tell us about all sorts of things, Kamijou-san!
+0008 | Huh? What good's askin' someone like me? I just own a tiny live house like this.
+0009 | But the President says you're someone we can trust.
+0010 | Hah, she's just runnin' her mouth.
+0011 | Even as she said that, Kamijou-san's tail... I mean, her bangs were bobbing up and down.
+0012 | It's true I've seen all kinds of newcomers here.
+0013 | Promisin' ones, ones with crazy technique, burstin' with passion, totally deluded, animals... All kinds.
+0014 | After that, some of 'em made it, and of course, some of 'em failed.
+0015 | Was there a type of person who tended to succeed?
+0016 | Ahh? You messin' with me? Ain't no such thing as some clear-cut method for makin' it.
+0017 | Th-that's true...
+0018 | Which artist ends up where? Stand on your head and ya still won't know. God only knows, I guess.
+0019 | God... knows...
+0020 | But well, if there's one thing the people who made it have in common, it's...
+0021 | That they met someone, maybe.
+0022 | Meeting someone... huh.
+0023 | I hope lots of good encounters are waiting for us, too.
+0024 | U-um...
+0025 | Hm? What is it?
+0026 | Um... I think that meeting you was a really, really good encounter, Producer!
+0027 | Thank you, Sonico-chan.
+0028 | I feel the same way.
+0029 | Yes!

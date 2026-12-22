@@ -1,0 +1,29 @@
+@file sub/01osubN022
+# Office, then Chaotic Rush. Sonico fears Kurumi dislikes her; Kurumi worries about her stomach instead.
+0000 | Let's go to Chaotic Rush today.
+0001 | Kamijou-san's place...
+0002 | Huh? You don't look too cheerful, Sonico-chan.
+0003 | N-no! It's just... how should I put it... ...Auu.
+0004 | You're not comfortable with her?
+0005 | ...I've been thinking that maybe Kamijou-san doesn't like me... so, um... yes...
+0006 | If I did something to make her dislike me, I'd like to apologize...
+0007 | I don't think that's the case at all...
+0008 | But it's also important to overcome that. Let's try talking with Kamijou-san, Sonico-chan.
+0009 | O-okay...!
+0010 | H-hello...
+0011 | Ahh? What's wrong with ya? You feelin' sick or somethin'?
+0012 | Got a bellyache? Eat somethin' bad?
+0013 | Huh, no, um, that's not it...
+0014 | Yeah? Ya didn't eat somethin' off the ground, did ya? Don't go gobblin' up just anything.
+0015 | U-um, I don't eat things off the ground...
+0016 | Want some medicine? Here, it works. Best thing there is for food poisonin'.
+0017 | I-I'm fine, really...!
+0018 | What? You sayin' ya can't accept my kindness?
+0019 | N-no, not at all...!
+0020 | If Kamijou-san carries that medicine around, could it be that she herself...?
+0021 | No, no, eating things off the ground? She's not an animal...
+0022 | ...It's possible.
+0023 | I've done something terrible to Kamijou-san...
+0024 | She was so worried about me because I didn't look well... ...Uuuuu~~!
+0025 | So, did you get over being uncomfortable with her?
+0026 | Yes! I'm all right now!

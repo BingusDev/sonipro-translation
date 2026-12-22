@@ -90,3 +90,4 @@ Newest at the bottom. Each entry is dated and notes who decided.
   - `darc.py build` used one alignment for the whole archive, which put textures off their 128-byte boundary. Now it aligns per file type; all 155 archives rebuild byte-identical.
   - Popups: `code_patch.py` makes a `code.ips` from `translation/ui/code_strings.txt` (English and offsets only). Text must fit the original slot; longer text will need pointer changes.
   - Button style is the user's choice: capitals (like the game's own English buttons), title case, or rounded.
+- **2026-12-22:** side stories batch 1 drafted and independently reviewed: chapters 1-2 (10 scripts, 340 boxes). Checker: 0 problems. 17,634/31,509 units done.

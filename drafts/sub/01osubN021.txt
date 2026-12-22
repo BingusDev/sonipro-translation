@@ -1,0 +1,28 @@
+@file sub/01osubN021
+# Office, then Chaotic Rush. Kurumi on having "an eye" for talent: you smell it. Both sniff; the Producer despairs.
+0000 | Let's go to Chaotic Rush.
+0001 | Chaotic Rush... That's Kamijou-san's place.
+0002 | Yeah. According to the President, she's got quite an eye for talent.
+0003 | There must be hints there about how to entertain fans at a live!
+0004 | G-got it! I'll try to find those hints!
+0005 | Hello.
+0006 | H-hello!
+0007 | Hm? Oh, it's you two. What d'ya want at this hour?
+0008 | U-um, I heard that you have quite an eye for talent, Kamijou-san!
+0009 | Huh? Me, an eye for talent? Quit screwin' around! You messin' with me?
+0009 ! 舐める = to make light of; also "to lick" (used as a joke elsewhere).
+0010 | Huh!? I-I'm sorry! N-no, um, I would never...!
+0011 | Listen, don't go tryin' to see it with your eyes.
+0012 | Ya smell it.
+0013 | ...Sm? Smell... it? Mmmm...?
+0014 | U-um...! ...Sniff, sniff... Sniff, sniff, sniff...
+0015 | ...You really are messin' with me, ain't ya?
+0016 | Whaaat!? N-no! I didn't mean to... Auu...
+0017 | Watch and learn. This is the real way to smell.
+0018 | Sniff, sniff. Sniff, sniff, sniff.
+0019 | O-oooh~! I-I see!
+0020 | Wh-what are those two doing...?
+0021 | Kamijou-san really is a dog, isn't she...
+0022 | Now I've got smelling down perfectly!
+0023 | Y-yeah. I just hope the day comes when this special training pays off...
+0024 | Yes! I'll do my very best!

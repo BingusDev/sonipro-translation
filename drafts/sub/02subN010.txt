@@ -1,0 +1,93 @@
+@file sub/02subN010
+# Day off: office, then the park by day and at dusk. He tricks her into resting: listen, and look at everyday things afresh.
+# At dusk a last cherry petal lands on her nose (touch event, 0070-0081). Quiet and warm; ends on a promise.
+0000 | Shall we take today off from work?
+0001 | Y-yes!
+0002 | Then I'll make the most of the day off and practice singing!
+0003 | No, it's a day off. Today, resting is your job.
+0004 | R-resting is... my job?
+0005 | Um, I-I want to get better, so that I cause you as little trouble as possible, Producer!
+0006 | So, what I mean is, I can't afford to be resting here yet... Um...
+0007 | Mmmm...
+0008 | It was true that Sonico-chan had renewed her resolve only the other day.
+0009 | Switching gears and taking a rest on her own might not come easily to her.
+0010 | This was where I had to show my skill as a producer.
+0011 | All right, let's do this. You're going to sing in front of complete strangers, Sonico-chan.
+0012 | Win everyone's hearts despite that away-game feeling. That's your mission today, Sonico-chan. Okay?
+0013 | A-away-game feeling... Th... that sounds hard...
+0014 | But if you're aiming for the top, you can't stay stuck at something like that.
+0015 | Oh! Y-yes... G-got it! Then I'll take on the challenge!
+0016 | Very good! Then let's head to the site right away.
+0017 | Yes! Oh, um...
+0018 | Um, this place that's full of that away-game feeling... where would that be...?
+0019 | Yeah, I'm glad you asked. It is, in a word... cherry blossom karaoke.
+0019 ! 花見カラオケ: singing karaoke at a cherry blossom viewing party in the park.
+0020 | I-I see! Just what I'd expect from you, Producer!
+0021 | Oh... huh...?
+0022 | That's right, the cherry blossoms have already... They've all fallen...
+0023 | H-hmm... What a shame. And here I thought I'd get to show my skill...
+0024 | Well, it can't be helped, and we've come all this way, so why don't we take a walk?
+0025 | A w-walk...? But what about singing practice...
+0026 | Try listening carefully.
+0027 | ...Huh?
+0028 | Just try it, come on. Listen carefully.
+0029 | O... okay!
+0030 | ......
+0031 | ......
+0032 | What can you hear?
+0033 | Um... the sound of... the wind. And then, the sound of the treetops swaying...
+0034 | What else?
+0035 | Oh, just now, a sparrow chirping in the distance!
+0036 | But that's not all, is it?
+0037 | The sound of your own breathing...
+0038 | ...Oh, y-yes.
+0039 | And then... you can hear the sound of your heart, too, right?
+0040 | Y-yes! When I pay attention to it... I can hear it.
+0041 | But that's a sound you couldn't hear until now, isn't it?
+0042 | Y... yes, I think so!
+0043 | It's the same as that.
+0044 | No need to think only of singing. Change your view a bit, and even ordinary days will hold something.
+0045 | Even on... ordinary days...?
+0046 | That's right. And all of that adding up is what gives your singing depth, Sonico-chan.
+0047 | So today, let's walk through the woods and take another look at an ordinary day off.
+0048 | G-got it, Producer! I'll give it a try!
+0049 | Yeah, that's the spirit, Sonico-chan!
+0050 | Good, good, that went well. Now Sonico-chan should be able to enjoy her day off without holding back...!
+0051 | Well, Sonico-chan? Did you make any new discoveries?
+0052 | Yes!
+0053 | Oh, that's a good answer. What did you discover?
+0054 | Um... I made so, so many discoveries, but what surprised me most would have to be the pigeons!
+0055 | The pigeons?
+0056 | Yes! Um, I was going to buy some feed at the stand to give to the pigeons...
+0057 | And right then, the look in their eyes changed... I had no feed yet, but they gathered around at a distance!
+0058 | I never imagined that they were watching what we do so closely!
+0059 | Hahaha, come to think of it, you spilled the feed and got covered in pigeons.
+0060 | Wh-when you bring that up... Auu...
+0061 | Sorry, sorry.
+0062 | Oh, but to think I could make so many discoveries just by listening... Wah!
+0063 | The moment Sonico-chan closed her eyes, an especially strong wind blew.
+0064 | What it sent fluttering through the air was a single cherry petal, when I'd thought they had all fallen.
+0065 | Pwah!
+0066 | As if drawn by a magnet, it stuck right to the tip of Sonico-chan's ＜３＞nose＜３＞.
+0067 | Hold still, I'll get it for you.
+0068 | Whaaat, um, but I can do it myself...
+0069 | It's fine, come on. Hold still.
+0070 | Nose
+0071 | Naughty spot
+0071 ! Ｈポイント. Label for a touch area; it may not be shown on screen.
+0072 | Elsewhere
+0073 | Mm!
+0074 | There, I got it, Sonico-chan.
+0075 | Oh... Th-thank you very much, for everything...
+0076 | Hyauu!?
+0077 | Sorry, my hand slipped!
+0078 | Auu... I-I'm sorry. I-I was just startled...
+0079 | Wawa, there was one there, too!
+0080 | Yeah. Now I've got them all.
+0081 | Th-thank you very much!
+0082 | So there were still some cherry petals left.
+0083 | Yes... there were.
+0084 | Even where we didn't notice, they were blooming and doing their best the whole time...
+0085 | Yeah. No one has found you yet, either, Sonico-chan, but...
+0086 | Someday, let's make a great big flower bloom that everyone can see.
+0087 | Yes! I'll do my very best!

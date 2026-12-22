@@ -1,0 +1,20 @@
+@file sub/01osubN012
+# Office, then JET RECORDS. "Field research" turns into plain shopping.
+0000 | Let's go to JET RECORDS today.
+0001 | Yes! I'm looking forward to seeing Komatsuri-san again!
+0002 | We're not going there to have fun. This is strictly field research, okay?
+0003 | Y-yes! Field research... Got it!
+0004 | Welcome!
+0005 | Hello, Komatsuri-san!
+0006 | What can I do for you today!? I am JET RECORDS' living encyclopedia! I'll find any CD in a flash...
+0007 | Oh, no! Today, um, we didn't come to shop...
+0008 | Th-then could it be--!
+0009 | Just window-shopping!?
+0010 | N-no! Um, I didn't mean it that way...!
+0011 | Then you're buying! There's a new release I really, really, REALLY want you to listen to, Sonico-san!!
+0012 | Huh? Oh, yes! If it's your recommendation, Komatsuri-san--!
+0013 | Fufu... I'm so happy I got to discover so much wonderful music!
+0014 | Hey, Sonico-chan? This isn't field research anymore, it's just shopping.
+0015 | ...Huh, wah! Um, I mean...! I-I'm sorry!
+0016 | I was so happy that I got carried away...
+0017 | Well, it's important not to forget that kind of feeling, too, so it's fine.

@@ -1,0 +1,34 @@
+@file sub/01osubN031
+# Office, then Nyan Q. Miyako insists that she talks with the cats, repeating herself word for word until he gives in. The music stops at 0020.
+0000 | Let's go to Nyan Q today.
+0001 | O-oh my!
+0002 | That means we get to see those kitties again!
+0003 | Are you looking forward to it?
+0004 | Yes!
+0005 | Yeah, it's important to recharge once in a while, too.
+0006 | Oh, Sonico-san. Welcome~.
+0007 | Hello, Myako-san!
+0008 | And hello to all the kitties, too♪
+0009 | Ara ara. They're all so happy. Now make suuure you greet her properly.
+0010 | Meow, meow, me-me-meow!!
+0011 | Wawawa, they all lined up in a row!
+0012 | Producer! That's amazing!
+0013 | Yeah, it really is. It's as if their hearts are truly connected.
+0014 | Ara ara, I can't let that one pass~.
+0015 | You make it sound as if I can't talk with these little ones~.
+0016 | Huh? But there's no way a human and a cat can talk...
+0017 | Ara ara, I can't let that one pass~.
+0018 | You make it sound as if I can't talk with these little ones~.
+0019 | Huh? Miya-san? Are you seri--!
+0020 | Ara ara, I can't let that one pass~.
+0021 | You make it sound as if I can't talk with these little ones~.
+0022 | Producer!
+0023 | Y-yes. U-um... well...
+0024 | I'm sorry.
+0025 | Ara ara, there's nothing at all to apologize for.
+0026 | Ufufufufu...
+0027 | Wh-what was that...
+0028 | I feel like I was just taught what "when in Rome, do as the Romans do" means...
+0029 | What do you mean by that...?
+0030 | N-no, it's nothing. More importantly, Sonico-chan, I'm glad you got to play with the cats so much today.
+0031 | Oh, yes! I had such a fun time! Thank you very much!

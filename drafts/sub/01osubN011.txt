@@ -1,0 +1,33 @@
+@file sub/01osubN011
+# Office, then JET RECORDS. Hibiki assumes they've come with huge news, then tries to atone by hara-kiri with a broom.
+0000 | Let's go to JET RECORDS today.
+0001 | JET RECORDS... That's Komatsuri-san's store!
+0002 | Yeah. It's important to see for ourselves what kind of music is popular right now.
+0003 | W-well, well, if it isn't Sonico-san!! Welcome, welcome!!
+0004 | H-hello, Komatsuri-san.
+0005 | T-to think that Sonico-san would come all this way to report to me in person!!
+0006 | R-report...?
+0007 | So which report is it!?
+0008 | Your first appearance on national TV!? A big tie-in for your new song!?
+0009 | Playing Bay Fest this summer, um, and then...! Ah! Don't tell me, the Red & White Song Brag-Off!?
+0009 ! 紅白歌自慢: a play on the New Year's Eve show Kohaku Uta Gassen (Red & White Song Battle) and the amateur contest Nodo Jiman (literally "throat pride").
+0010 | U-um... I'm terribly sorry, but...
+0011 | It's none of those... or rather, um, I have nothing special to report...
+0012 | O-oh no!! C-could it be that I've jumped to conclusions yet again!?
+0013 | I am so terribly sorry!! I bow before you! Please, please forgive me!
+0014 | I-is that not enough!? It isn't, is it! Very well! I'll grovel... no! I shall cut open my belly in apology!!
+0015 | Wawawawawa! P-please wait! Um, there's no need for you to apologize...! I mean... whaaaat!?
+0016 | P-Producer! W-we're... we're in the palace!
+0016 ! でんちゅうです: 殿中でござる, the famous line from Chushingura, shouted to stop a lord who drew his sword inside the shogun's palace.
+0017 | Calm down, Sonico-chan. That's a strange comparison.
+0018 | Besides, what Komatsuri-san is holding is a broom. You can't cut your belly open with that.
+0019 | Even with a bamboo sword! As long as I have the spirit! Hiyah!
+0020 | So, um, please... please stooop~!
+0021 | I... I'm sorry! Ever since I was little, my report cards have always said I'm a restless child!
+0022 | Well, I think I can see why. So you've been this way since you were a kid.
+0023 | Yes! They do say the child is father to the man!
+0024 | B-but when I watch you, Komatsuri-san, I feel like I'm getting more energetic, too.
+0025 | Yes! I'm so glad to hear you say that! That is why I believe this job is my true calling!
+0026 | You may be right about that...
+0027 | Well, we only came to check on the trends, but somehow we got a dose of energy, too.
+0028 | Yes! Komatsuri-san is amazing!
