@@ -1,0 +1,371 @@
+"""SoniPro story-script tool: extract units with context, insert English, check fit.
+
+  python tools/scripts.py extract  work/extracted/romfs  work/scenes  translation
+  python tools/scripts.py roundtrip work/extracted/romfs            (must be byte-identical)
+  python tools/scripts.py build    work/extracted/romfs  translation  build/patch
+  python tools/scripts.py check    work/extracted/romfs  translation  [--show N]
+
+Script syntax (see notes/findings.md):
+  ￥Key[（地の文）][＠Display]   starts a text box; text lines follow, tab-indented
+  ・N（note）                    choice option; its text is the next tab-indented line(s)
+  __cmd:args;                    stage direction    【背景：…】 background    ［ＥＮＤ］ end
+  // comment     /* block */     ＜n＞…＜n＞ colour tags (1 red, 2 blue, 3 green)
+
+Rules measured in-game (2026-12-22):
+  * the number of ￥ boxes per file must not change (adding boxes -> Script Error)
+  * lines per box may change; 3 lines fill the box
+  * usable line width ~232 font px; advance = CWDH charWidth + 2
+  * half-width ',' renders blank -> substituted at build time (COMMA_SUB)
+
+Repo files (translation/<dir>/<file>.json) hold only ids, a hash of the Japanese
+unit, and English. Japanese text and scene sheets stay in work/ (git-ignored).
+"""
+import hashlib
+import json
+import os
+import re
+import sys
+
+sys.stdout.reconfigure(encoding="utf-8")
+
+SCRIPT_DIRS = ["script/main", "script/sub", "script/system", "script/99other"]
+MAX_WIDTH = 232
+MAX_LINES = 3
+COMMA_SUB = ","  # placeholder until the font gets a visible comma glyph
+TAG_RE = re.compile("＜[０-９]＞")
+
+# ---------------------------------------------------------------- parsing
+
+
+def read_lines(path):
+    """Lines without terminators; read_eols() gives the matching terminators."""
+    return read_lines_eols(path)[0]
+
+
+def read_lines_eols(path):
+    text = open(path, "rb").read().decode("cp932")
+    parts = re.split(r"(\r\n|\n)", text)  # some files mix CRLF and LF
+    lines = parts[0::2]
+    eols = parts[1::2] + [""]
+    return lines, eols
+
+
+SPECIAL = ("￥", "・", "＠", "__", "【", "［", "//", "/*", "*/")
+
+
+CMD_PARAM = re.compile(r"^[a-z_]+\[")
+
+
+def is_text(line):
+    """Displayed text line: usually tab-indented, but a few originals omit the tab.
+    Excludes indented commands/comments and continuation lines of multi-line commands."""
+    body = line.lstrip(" \t\u3000")
+    if not body:
+        return False
+    if body.startswith(SPECIAL) or CMD_PARAM.match(body) or body.startswith(";"):
+        return False
+    return True
+
+
+def parse(lines):
+    """Return list of units. Each unit: dict(kind, start, end, speaker, ctx, branch, ja)."""
+    units = []
+    in_block = False
+    pending = None  # ('box', speaker) or ('choice', label)
+    ctx = []
+    branch = ""
+    i = 0
+    n = len(lines)
+    while i < n:
+        line = lines[i]
+        if in_block:
+            if line.strip().startswith("*/"):
+                in_block = False
+            i += 1
+            continue
+        if line.startswith("/*"):
+            in_block = "*/" not in line[2:]
+            i += 1
+            continue
+        if line.startswith("//") or not line.strip():
+            i += 1
+            continue
+        if line.startswith("￥"):
+            pending = ("box", line[1:])
+            i += 1
+            continue
+        if line.startswith("・"):
+            pending = ("choice", line[1:])
+            i += 1
+            continue
+        if line.startswith("＠"):
+            label = line[1:].strip()
+            if label != "選択肢":
+                branch = label
+            pending = None
+            i += 1
+            continue
+        if line.startswith("__") or line.startswith("【") or line.startswith("［"):
+            ctx.append(line.strip())
+            if line.startswith("［ＥＮＤ"):
+                branch = ""
+            i += 1
+            continue
+        if is_text(line):
+            j = i
+            while j < n and is_text(lines[j]):
+                j += 1
+            kind, head = pending if pending else ("other", "")
+            units.append(dict(kind=kind, start=i, end=j, head=head, ctx=ctx[-12:], branch=branch,
+                              ja=[l.lstrip("\t") for l in lines[i:j]]))
+            ctx = []
+            if kind == "box":
+                pending = None
+            i = j
+            continue
+        # indented command or other
+        ctx.append(line.strip())
+        i += 1
+    return units
+
+
+def split_speaker(head):
+    """'天城　桜＠？？？' -> (key, narration, display)"""
+    key, _, display = head.partition("＠")
+    narration = "（地の文）" in key
+    key = key.replace("（地の文）", "").strip()
+    return key, narration, display
+
+
+def unit_hash(u):
+    return hashlib.sha1("\n".join(u["ja"]).encode("utf-8")).hexdigest()[:12]
+
+
+def iter_scripts(romfs):
+    for d in SCRIPT_DIRS:
+        base = os.path.join(romfs, d)
+        for fn in sorted(os.listdir(base)):
+            if fn.endswith(".txt"):
+                yield d.split("/", 1)[1], fn, os.path.join(base, fn)
+
+
+# ---------------------------------------------------------------- font metrics
+
+
+_WIDTHS = None
+
+
+def widths():
+    global _WIDTHS
+    if _WIDTHS is None:
+        sys.path.insert(0, os.path.dirname(__file__))
+        from bcfnt_info import parse as fparse
+
+        root = os.path.join(os.path.dirname(__file__), "..", "work", "extracted", "romfs", "font")
+        info, mp, wd = fparse(open(os.path.join(root, "font01_Shift_JIS.bcfnt"), "rb").read())
+        _WIDTHS = (mp, wd)
+    return _WIDTHS
+
+
+def text_width(s):
+    """Width in font px of one displayed line (tags removed)."""
+    mp, wd = widths()
+    s = TAG_RE.sub("", s)
+    w = 0
+    for ch in s:
+        try:
+            b = ch.encode("cp932")
+        except UnicodeEncodeError:
+            b = b"?"
+        code = b[0] if len(b) == 1 else (b[0] << 8) | b[1]
+        g = mp.get(code)
+        cw = wd[g][2] if g is not None and g in wd else 9
+        w += cw + 2
+    return w
+
+
+# ---------------------------------------------------------------- English handling
+
+ASCII_MAP = {
+    "\u2019": "'", "\u2018": "'", "\u201c": '"', "\u201d": '"', "\u2014": "--", "\u2013": "-",
+    "\u2026": "...", "\u00e9": "e", "\u00e8": "e", "\u00e0": "a", "\u00a0": " ",
+}
+
+
+def normalise(s):
+    for k, v in ASCII_MAP.items():
+        s = s.replace(k, v)
+    return s
+
+
+def wrap(text, max_width=MAX_WIDTH):
+    """Greedy word wrap honouring explicit newlines. Returns list of lines."""
+    out = []
+    for para in text.split("\n"):
+        words = para.split(" ")
+        line = ""
+        for w in words:
+            cand = w if not line else line + " " + w
+            if text_width(cand) <= max_width or not line:
+                line = cand
+            else:
+                out.append(line)
+                line = w
+        out.append(line)
+    return out
+
+
+def en_to_lines(en):
+    lines = wrap(normalise(en))
+    return [l.replace(",", COMMA_SUB) for l in lines]
+
+
+# ---------------------------------------------------------------- commands
+
+
+def cmd_extract(romfs, scenes_out, trans_out):
+    total = 0
+    for d, fn, path in iter_scripts(romfs):
+        lines = read_lines(path)
+        units = parse(lines)
+        stem = fn[:-4]
+        sheet = []
+        tmpl = {"file": f"{d}/{fn}", "units": []}
+        for k, u in enumerate(units):
+            uid = f"{stem}#{k:04d}"
+            key, narr, disp = split_speaker(u["head"]) if u["kind"] == "box" else ("", False, "")
+            rec = dict(id=uid, kind=u["kind"], speaker=key, narration=narr, display=disp,
+                       choice=u["head"] if u["kind"] == "choice" else "", branch=u["branch"],
+                       ctx=u["ctx"], ja=u["ja"], hash=unit_hash(u))
+            sheet.append(rec)
+            tmpl["units"].append(dict(id=uid, hash=rec["hash"], en=""))
+        total += len(units)
+        os.makedirs(os.path.join(scenes_out, d), exist_ok=True)
+        json.dump({"file": f"{d}/{fn}", "units": sheet},
+                  open(os.path.join(scenes_out, d, stem + ".json"), "w", encoding="utf-8"),
+                  ensure_ascii=False, indent=1)
+        tp = os.path.join(trans_out, d, stem + ".json")
+        if not os.path.exists(tp):  # never overwrite work in progress
+            os.makedirs(os.path.dirname(tp), exist_ok=True)
+            json.dump(tmpl, open(tp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print("units extracted:", total)
+
+
+def rebuild(path, en_by_id=None):
+    """Return new file bytes. en_by_id: {uid: english} (missing/empty -> keep Japanese)."""
+    lines, eols = read_lines_eols(path)
+    units = parse(lines)
+    stem = os.path.basename(path)[:-4]
+    out = []
+    pos = 0
+    for k, u in enumerate(units):
+        uid = f"{stem}#{k:04d}"
+        out.extend(a + b for a, b in zip(lines[pos:u["start"]], eols[pos:u["start"]]))
+        en = (en_by_id or {}).get(uid)
+        if en:
+            eol = eols[u["start"]] or "\r\n"
+            new = en_to_lines(en)
+            for m, l in enumerate(new):
+                last = m == len(new) - 1
+                out.append("\t" + l + (eols[u["end"] - 1] if last else eol))
+        else:
+            out.extend(a + b for a, b in zip(lines[u["start"]:u["end"]], eols[u["start"]:u["end"]]))
+        pos = u["end"]
+    out.extend(a + b for a, b in zip(lines[pos:], eols[pos:]))
+    return "".join(out).encode("cp932")
+
+
+def cmd_roundtrip(romfs):
+    bad = 0
+    n = 0
+    for d, fn, path in iter_scripts(romfs):
+        n += 1
+        if rebuild(path) != open(path, "rb").read():
+            bad += 1
+            print("MISMATCH", d, fn)
+    print(f"round-trip: {n - bad}/{n} files byte-identical")
+    return bad == 0
+
+
+def load_translation(trans_dir, d, stem):
+    p = os.path.join(trans_dir, d, stem + ".json")
+    if not os.path.exists(p):
+        return {}, {}
+    t = json.load(open(p, encoding="utf-8"))
+    return {u["id"]: u.get("en", "") for u in t["units"]}, {u["id"]: u["hash"] for u in t["units"]}
+
+
+def check_file(path, en, hashes):
+    """Yield (uid, problem) for one script."""
+    lines = read_lines(path)
+    units = parse(lines)
+    stem = os.path.basename(path)[:-4]
+    for k, u in enumerate(units):
+        uid = f"{stem}#{k:04d}"
+        if uid in hashes and hashes[uid] != unit_hash(u):
+            yield uid, "hash mismatch: source changed or units shifted"
+        e = en.get(uid)
+        if not e:
+            continue
+        try:
+            normalise(e).encode("cp932")
+        except UnicodeEncodeError as x:
+            yield uid, f"character not encodable: {x.object[x.start:x.end]!r}"
+        ls = en_to_lines(e)
+        limit = MAX_LINES if u["kind"] == "box" else 1
+        if len(ls) > limit:
+            yield uid, f"{len(ls)} lines (max {limit})"
+        for l in ls:
+            w = text_width(l)
+            if w > MAX_WIDTH:
+                yield uid, f"line {w}px > {MAX_WIDTH}: {l!r}"
+        for bad in ('"', "(", ")", ";", "&", "%", "~", "|"):
+            if bad in e:
+                yield uid, f"untested character {bad!r}"
+        if re.search(r" ＜[０-９]＞|＜[０-９]＞ ", e):
+            yield uid, "half-width space next to a colour tag is dropped in-game"
+    # structural: box count can't change by construction (one unit -> one block)
+
+
+def cmd_check(romfs, trans_dir, show=50):
+    problems = 0
+    done = total = 0
+    for d, fn, path in iter_scripts(romfs):
+        en, hashes = load_translation(trans_dir, d, fn[:-4])
+        total += len(parse(read_lines(path)))
+        done += sum(1 for v in en.values() if v)
+        for uid, msg in check_file(path, en, hashes):
+            problems += 1
+            if problems <= show:
+                print(f"{d}/{uid}: {msg}")
+    print(f"translated units: {done}/{total}; problems: {problems}")
+    return problems == 0
+
+
+def cmd_build(romfs, trans_dir, out):
+    tid = "00040000000FA600"
+    n = 0
+    for d, fn, path in iter_scripts(romfs):
+        en, _ = load_translation(trans_dir, d, fn[:-4])
+        if not any(en.values()):
+            continue
+        data = rebuild(path, en)
+        for base in (f"azahar/{tid}/romfs", f"luma/titles/{tid}/romfs"):
+            p = os.path.join(out, base, "script", d, fn)
+            os.makedirs(os.path.dirname(p), exist_ok=True)
+            open(p, "wb").write(data)
+        n += 1
+    print("scripts written:", n)
+
+
+if __name__ == "__main__":
+    c = sys.argv[1]
+    if c == "extract":
+        cmd_extract(*sys.argv[2:5])
+    elif c == "roundtrip":
+        sys.exit(0 if cmd_roundtrip(sys.argv[2]) else 1)
+    elif c == "check":
+        show = int(sys.argv[sys.argv.index("--show") + 1]) if "--show" in sys.argv else 50
+        sys.exit(0 if cmd_check(sys.argv[2], sys.argv[3], show) else 1)
+    elif c == "build":
+        cmd_build(*sys.argv[2:5])

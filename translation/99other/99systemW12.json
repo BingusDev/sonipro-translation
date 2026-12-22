@@ -1,0 +1,35 @@
+{
+ "file": "99other/99systemW12.txt",
+ "units": [
+  {
+   "id": "99systemW12#0000",
+   "hash": "ff8cc2b88237",
+   "en": ""
+  },
+  {
+   "id": "99systemW12#0001",
+   "hash": "15a1976f206c",
+   "en": ""
+  },
+  {
+   "id": "99systemW12#0002",
+   "hash": "120dde7b605a",
+   "en": ""
+  },
+  {
+   "id": "99systemW12#0003",
+   "hash": "d1770f434b70",
+   "en": ""
+  },
+  {
+   "id": "99systemW12#0004",
+   "hash": "2a2e11e6c5a8",
+   "en": ""
+  },
+  {
+   "id": "99systemW12#0005",
+   "hash": "a8da4d5cfe6c",
+   "en": ""
+  }
+ ]
+}

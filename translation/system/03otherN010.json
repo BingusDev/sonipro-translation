@@ -1,0 +1,40 @@
+{
+ "file": "system/03otherN010.txt",
+ "units": [
+  {
+   "id": "03otherN010#0000",
+   "hash": "ab5e41922b31",
+   "en": ""
+  },
+  {
+   "id": "03otherN010#0001",
+   "hash": "1370ee6404b1",
+   "en": ""
+  },
+  {
+   "id": "03otherN010#0002",
+   "hash": "93308fd6f40e",
+   "en": ""
+  },
+  {
+   "id": "03otherN010#0003",
+   "hash": "308f033efd3d",
+   "en": ""
+  },
+  {
+   "id": "03otherN010#0004",
+   "hash": "9e9434a20002",
+   "en": ""
+  },
+  {
+   "id": "03otherN010#0005",
+   "hash": "1c487dce5d79",
+   "en": ""
+  },
+  {
+   "id": "03otherN010#0006",
+   "hash": "028ba550726b",
+   "en": ""
+  }
+ ]
+}

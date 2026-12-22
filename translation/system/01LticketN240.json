@@ -1,0 +1,80 @@
+{
+ "file": "system/01LticketN240.txt",
+ "units": [
+  {
+   "id": "01LticketN240#0000",
+   "hash": "5f07196e12dd",
+   "en": ""
+  },
+  {
+   "id": "01LticketN240#0001",
+   "hash": "96e7d3ec9bfc",
+   "en": ""
+  },
+  {
+   "id": "01LticketN240#0002",
+   "hash": "950f38d8cb6f",
+   "en": ""
+  },
+  {
+   "id": "01LticketN240#0003",
+   "hash": "b7704ccb091d",
+   "en": ""
+  },
+  {
+   "id": "01LticketN240#0004",
+   "hash": "1c3bcf2da1f8",
+   "en": ""
+  },
+  {
+   "id": "01LticketN240#0005",
+   "hash": "7b5427392ff5",
+   "en": ""
+  },
+  {
+   "id": "01LticketN240#0006",
+   "hash": "279b536d9cf4",
+   "en": ""
+  },
+  {
+   "id": "01LticketN240#0007",
+   "hash": "bb1556a4d200",
+   "en": ""
+  },
+  {
+   "id": "01LticketN240#0008",
+   "hash": "bbb7e1314c3b",
+   "en": ""
+  },
+  {
+   "id": "01LticketN240#0009",
+   "hash": "b1c904a262d1",
+   "en": ""
+  },
+  {
+   "id": "01LticketN240#0010",
+   "hash": "4cfbac065236",
+   "en": ""
+  },
+  {
+   "id": "01LticketN240#0011",
+   "hash": "52ff121be5e1",
+   "en": ""
+  },
+  {
+   "id": "01LticketN240#0012",
+   "hash": "12e45d000091",
+   "en": ""
+  },
+  {
+   "id": "01LticketN240#0013",
+   "hash": "7dbca8c7e9da",
+   "en": ""
+  },
+  {
+   "id": "01LticketN240#0014",
+   "hash": "6facccb05844",
+   "en": ""
+  }
+ ]
+}

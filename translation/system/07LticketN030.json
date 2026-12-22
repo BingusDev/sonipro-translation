@@ -1,0 +1,35 @@
+{
+ "file": "system/07LticketN030.txt",
+ "units": [
+  {
+   "id": "07LticketN030#0000",
+   "hash": "729dd482a2e8",
+   "en": ""
+  },
+  {
+   "id": "07LticketN030#0001",
+   "hash": "8dea55e70ac0",
+   "en": ""
+  },
+  {
+   "id": "07LticketN030#0002",
+   "hash": "0cc377a3679f",
+   "en": ""
+  },
+  {
+   "id": "07LticketN030#0003",
+   "hash": "cffadce4a50a",
+   "en": ""
+  },
+  {
+   "id": "07LticketN030#0004",
+   "hash": "31399760a195",
+   "en": ""
+  },
+  {
+   "id": "07LticketN030#0005",
+   "hash": "708ff152401b",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "file": "system/01LticketN220.txt",
+ "units": [
+  {
+   "id": "01LticketN220#0000",
+   "hash": "3cd1bb53f495",
+   "en": ""
+  },
+  {
+   "id": "01LticketN220#0001",
+   "hash": "e2e420dde537",
+   "en": ""
+  },
+  {
+   "id": "01LticketN220#0002",
+   "hash": "546359106074",
+   "en": ""
+  },
+  {
+   "id": "01LticketN220#0003",
+   "hash": "b641b55d02cf",
+   "en": ""
+  },
+  {
+   "id": "01LticketN220#0004",
+   "hash": "e5fb6e5f7a43",
+   "en": ""
+  },
+  {
+   "id": "01LticketN220#0005",
+   "hash": "b93f7e1fc53d",
+   "en": ""
+  },
+  {
+   "id": "01LticketN220#0006",
+   "hash": "89c23e25fd3d",
+   "en": ""
+  }
+ ]
+}

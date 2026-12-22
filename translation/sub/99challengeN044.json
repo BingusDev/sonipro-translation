@@ -1,0 +1,295 @@
+{
+ "file": "sub/99challengeN044.txt",
+ "units": [
+  {
+   "id": "99challengeN044#0000",
+   "hash": "798b651f1919",
+   "en": ""
+  },
+  {
+   "id": "99challengeN044#0001",
+   "hash": "b4b1a31c0c15",
+   "en": ""
+  },
+  {
+   "id": "99challengeN044#0002",
+   "hash": "a05cd76ca3a6",
+   "en": ""
+  },
+  {
+   "id": "99challengeN044#0003",
+   "hash": "444c11c0159e",
+   "en": ""
+  },
+  {
+   "id": "99challengeN044#0004",
+   "hash": "131033db5ede",
+   "en": ""
+  },
+  {
+   "id": "99challengeN044#0005",
+   "hash": "3ed13e605470",
+   "en": ""
+  },
+  {
+   "id": "99challengeN044#0006",
+   "hash": "12d93a1ee4d4",
+   "en": ""
+  },
+  {
+   "id": "99challengeN044#0007",
+   "hash": "49a2f8d1fbc4",
+   "en": ""
+  },
+  {
+   "id": "99challengeN044#0008",
+   "hash": "3d61d2a00979",
+   "en": ""
+  },
+  {
+   "id": "99challengeN044#0009",
+   "hash": "99aadcfd1b62",
+   "en": ""
+  },
+  {
+   "id": "99challengeN044#0010",
+   "hash": "d79e3f575b9a",
+   "en": ""
+  },
+  {
+   "id": "99challengeN044#0011",
+   "hash": "4ec1fadaa0b4",
+   "en": ""
+  },
+  {
+   "id": "99challengeN044#0012",
+   "hash": "62455043104c",
+   "en": ""
+  },
+  {
+   "id": "99challengeN044#0013",
+   "hash": "270a16cc70eb",
+   "en": ""
+  },
+  {
+   "id": "99challengeN044#0014",
+   "hash": "7011394a4240",
+   "en": ""
+  },
+  {
+   "id": "99challengeN044#0015",
+   "hash": "5b81428b0de1",
+   "en": ""
+  },
+  {
+   "id": "99challengeN044#0016",
+   "hash": "c990a8f2082b",
+   "en": ""
+  },
+  {
+   "id": "99challengeN044#0017",
+   "hash": "79dd78ff189e",
+   "en": ""
+  },
+  {
+   "id": "99challengeN044#0018",
+   "hash": "37892a681bbf",
+   "en": ""
+  },
+  {
+   "id": "99challengeN044#0019",
+   "hash": "281cacb1e988",
+   "en": ""
+  },
+  {
+   "id": "99challengeN044#0020",
+   "hash": "ccccdf1e5c55",
+   "en": ""
+  },
+  {
+   "id": "99challengeN044#0021",
+   "hash": "59b76b9e0666",
+   "en": ""
+  },
+  {
+   "id": "99challengeN044#0022",
+   "hash": "1c5a5b06f415",
+   "en": ""
+  },
+  {
+   "id": "99challengeN044#0023",
+   "hash": "042561a99ef9",
+   "en": ""
+  },
+  {
+   "id": "99challengeN044#0024",
+   "hash": "8861e8aab0ef",
+   "en": ""
+  },
+  {
+   "id": "99challengeN044#0025",
+   "hash": "e9fa6a46ef6e",
+   "en": ""
+  },
+  {
+   "id": "99challengeN044#0026",
+   "hash": "5cef3d0874cc",
+   "en": ""
+  },
+  {
+   "id": "99challengeN044#0027",
+   "hash": "79ae85c51b35",
+   "en": ""
+  },
+  {
+   "id": "99challengeN044#0028",
+   "hash": "e6eb25d6a477",
+   "en": ""
+  },
+  {
+   "id": "99challengeN044#0029",
+   "hash": "74d91a87d304",
+   "en": ""
+  },
+  {
+   "id": "99challengeN044#0030",
+   "hash": "2644e4f34ff7",
+   "en": ""
+  },
+  {
+   "id": "99challengeN044#0031",
+   "hash": "b0da5e61aa74",
+   "en": ""
+  },
+  {
+   "id": "99challengeN044#0032",
+   "hash": "b55f037ec2e9",
+   "en": ""
+  },
+  {
+   "id": "99challengeN044#0033",
+   "hash": "24479ab86667",
+   "en": ""
+  },
+  {
+   "id": "99challengeN044#0034",
+   "hash": "5931e0de9031",
+   "en": ""
+  },
+  {
+   "id": "99challengeN044#0035",
+   "hash": "b1b657bcb321",
+   "en": ""
+  },
+  {
+   "id": "99challengeN044#0036",
+   "hash": "3ce408f50270",
+   "en": ""
+  },
+  {
+   "id": "99challengeN044#0037",
+   "hash": "79d441128443",
+   "en": ""
+  },
+  {
+   "id": "99challengeN044#0038",
+   "hash": "cbf50f3bceca",
+   "en": ""
+  },
+  {
+   "id": "99challengeN044#0039",
+   "hash": "4bd744b0e208",
+   "en": ""
+  },
+  {
+   "id": "99challengeN044#0040",
+   "hash": "66925612d77f",
+   "en": ""
+  },
+  {
+   "id": "99challengeN044#0041",
+   "hash": "26076c1cbd80",
+   "en": ""
+  },
+  {
+   "id": "99challengeN044#0042",
+   "hash": "f003706cb764",
+   "en": ""
+  },
+  {
+   "id": "99challengeN044#0043",
+   "hash": "6b849613c67c",
+   "en": ""
+  },
+  {
+   "id": "99challengeN044#0044",
+   "hash": "c27271c793bb",
+   "en": ""
+  },
+  {
+   "id": "99challengeN044#0045",
+   "hash": "0135c57951f5",
+   "en": ""
+  },
+  {
+   "id": "99challengeN044#0046",
+   "hash": "ad53d4e5fef5",
+   "en": ""
+  },
+  {
+   "id": "99challengeN044#0047",
+   "hash": "ca41230b775c",
+   "en": ""
+  },
+  {
+   "id": "99challengeN044#0048",
+   "hash": "f33767c1e258",
+   "en": ""
+  },
+  {
+   "id": "99challengeN044#0049",
+   "hash": "3059e366e25b",
+   "en": ""
+  },
+  {
+   "id": "99challengeN044#0050",
+   "hash": "bc0079dd46ab",
+   "en": ""
+  },
+  {
+   "id": "99challengeN044#0051",
+   "hash": "337075460c27",
+   "en": ""
+  },
+  {
+   "id": "99challengeN044#0052",
+   "hash": "07f23350be4c",
+   "en": ""
+  },
+  {
+   "id": "99challengeN044#0053",
+   "hash": "d9dd2e5197bb",
+   "en": ""
+  },
+  {
+   "id": "99challengeN044#0054",
+   "hash": "169b79cad184",
+   "en": ""
+  },
+  {
+   "id": "99challengeN044#0055",
+   "hash": "f313651789f0",
+   "en": ""
+  },
+  {
+   "id": "99challengeN044#0056",
+   "hash": "ab71fe2739dd",
+   "en": ""
+  },
+  {
+   "id": "99challengeN044#0057",
+   "hash": "f2bf17c1f3b5",
+   "en": ""
+  }
+ ]
+}

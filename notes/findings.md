@@ -1,0 +1,174 @@
+# SoniPro — technical findings
+
+Feasibility check, 2026-12-22. Source: your own decrypted dump `Soni Pro.3ds`, never committed.
+
+## The dump
+
+| Item | Value |
+|---|---|
+| Product code | CTR-P-BS2J |
+| Title ID | 00040000000FA600 |
+| Dump | 2 GiB untrimmed NCSD; partition 0 has the NoCrypto flag set (already decrypted) |
+| RomFS | 19,008 files, 1.54 GB |
+| ExeFS code.bin | compressed with BLZ; 2.6 MB once decompressed |
+
+- Copyright on the title screen reads "©Nitroplus ©Nitroplus/Imageepoch/GSC".
+- 4Gamer and the Super Sonico wiki list Tamsoft as co-developer alongside Imageepoch. The formats below look like an in-house engine on top of Nintendo's NW4C formats (darc, CLYT, CLIM, CFNT, CGFX).
+
+## Text containers
+
+### Story scripts
+- **Location:** `romfs/script/{main,sub,system,99other}/*.txt`
+- **Format:** plain Shift-JIS (cp932) text with CRLF line endings.
+- **Size:** 838 files. Translatable text is about 780k Japanese characters across about 51,700 text lines and 32,000 text boxes.
+
+| Folder | Files | Boxes | JP chars |
+|---|---:|---:|---:|
+| main (story) | 148 | 14,305 | 313k |
+| sub (side events) | 294 | 13,926 | 373k |
+| system (tutorial / system talk) | 341 | 3,585 | 89k |
+| 99other | 55 | 185 | 6.5k |
+
+**Script syntax:**
+- `￥Speaker` starts a text box. Text lines follow, indented with a tab.
+  - `￥○○○○○○` is the protagonist; the game swaps in the player's name.
+  - `（地の文）` marks narration.
+  - `￥Name＠Display` overrides the displayed name, e.g. `＠？？？？？？`.
+- `__cmd:key[val],...` lines are stage directions:
+  - `__voice:cue[...]` voice cue (20k of them)
+  - `__face*` / `__motion*` expression and pose, e.g. `face[怒]` = angry, `face[困る]` = troubled. **Use these as tone context when translating.**
+  - also `__se`, `__bgm`, `__screen*`, `__eventcg`, `__game_song` and others.
+- `【背景：…】` sets the background (internal name, not shown). `［ＥＮＤ］` ends the script.
+- Choices:
+  - `＠選択肢` opens a choice.
+  - `・１（effect）` lines give each option, with the option text on the next tab-indented line.
+  - `＠１` / `＠２` mark the branch labels.
+  - The text in （…） is a dev note on the effect (good/bad, trust up/down); it is not displayed.
+- Inline tags `＜１＞ ＜２＞ ＜３＞` wrap keywords, probably for colour.
+- A comment ruler `//	０１２…０１` marks **22 full-width characters per line**. Boxes hold up to 3 lines.
+- The 2015 GBAtemp demo reported that text overflowing the box makes the game throw an error naming the file. **The real width limit for ASCII text is not measured yet.**
+
+### Other text in RomFS
+
+| What | Where | Format | Size |
+|---|---|---|---|
+| Challenge descriptions | `challenge/*.txt` (76 files) | Shift-JIS text, hard-wrapped at 21 full-width chars | ~360 lines |
+| Phone mails | `mail/*.txt` (113 files), `mail/mail.csv`, `mail/mail_data.bin` | Text body; title in a header comment and/or the bin | ~500 lines |
+| Costume / accessory names and descriptions | `textbin/*text.bin` (9 files) | u32 count + fixed-size Shift-JIS records (name field, then description with `\n`) | ~700 strings |
+| Staff credits | `textbin/staffname.bin` | Fixed 0x50-byte Shift-JIS records | 265 strings |
+| Item / parameter tables | `script/param.cat`, `script/rule.csv`, `script/flow.tbl` | Custom binary/CSV, Shift-JIS strings | ~550 strings |
+| Song lyrics | `lyrics/cdNN_lyrics.bin` (24 songs) | 16-byte header (u32 count) + 48-byte records: u16 timestamp + 46-byte Shift-JIS line | 734 lines |
+| Hard-coded strings | `exefs/code.bin` .rodata/.data | NUL-terminated Shift-JIS | ~2,200 strings, ~10k JP chars (tutorial pages, menu prompts, skill names, system messages) |
+
+### Rough size in English
+About 800k Japanese characters in total. That is roughly 350–450k English words, several long novels' worth. Main story alone is about 150k words.
+
+## Fonts
+- `font/font01_Shift_JIS.bcfnt` and `fontW13H16_Shift_JIS.bcfnt`:
+  - 12×13 cells, 7,111 glyphs.
+  - **All 95 ASCII characters are present with proportional widths** (i=1px, m=8px, W=10px plus spacing).
+- `font01_Unicode.bcfnt` is the same design with Unicode mapping (9,804 glyphs).
+- `font.bcfna` and `emoji.bcfna` are a CFNA "archived font" (GLGR blocks), not parsed yet.
+- **Still to confirm:** whether the text box renderer uses those proportional widths for half-width characters, or a fixed cell.
+
+## Images and UI
+- **Archives:** 155 darc `.arc` files, holding 337 BCLYT layouts, 1,305 BCLAN animations and 1,090 BCLIM textures (710 unique).
+- **Decoding:** all decode with `tools/bclim.py`, which supports ETC1/ETC1A4/RGBA/LA and other formats.
+- **Baked Japanese text**, a rough visual estimate of 100–150 unique textures:
+  - menu buttons (イベント出演, グラビアライブ, 週前半/週後半)
+  - chapter titles (calendar_month images)
+  - the result screen (行動結果, ミューズゴールド), the shop (ダイレクト, 食べ物, 装飾品)
+  - the profile and status headers (すーぱーそに子)
+  - many labels are already English (YES/NO, GOOD/BAD, STATUS, MUSE SHOP).
+- **Logo:** the ソニプロ logo already carries "SUPER SONICO IN PRODUCTION" in English.
+- **Still to check:** BCLYT text panes (`txt1`) may hold a few more strings.
+- **3D models and CGFX:** `model/`, `bg/` (CGFX `.bctex`, `.bcmdl`). Not checked for text yet; posters and signs in 3D backgrounds may have Japanese.
+
+## Audio, video and lyrics
+- **Voice:** 16,230 voice clips (BCSTM).
+  - All but 155 are triggered from a script line that also shows a text box, so story scenes do not need a separate subtitle system.
+  - The 155 unscripted clips (mostly `vs…`) are probably code-triggered reactions or unused. Still to check.
+  - The protagonist is unvoiced.
+  - About 64% of boxes are voiced.
+- **Songs:** 24 songs (`CDnn_*.bcstm`), plus inst/sample variants.
+  - Lyrics display in-game as timed text from `lyrics/*.bin`, so they can be translated without touching video.
+  - Each line is capped at 46 bytes, which means up to 45 ASCII characters.
+  - Some lines are already English in full-width letters (ＲＯＣＫ'n ＲＯＬＬ ＳＴＡＲ！).
+- **Video:** one Mobiclip video, `movie/op.moflex` (400×240, 84 s, 29.97 fps, opening song "Startup").
+  - ffmpeg decodes it.
+  - It has no burned-in Japanese text apart from the ソニプロ logo, which already has an English subtitle line.
+  - **No re-encode needed.** Adding karaoke subtitles would need a Mobiclip encoder, which has no open-source option; treat that as optional.
+- **Live shows** are real-time 3D (`live/*.bin` charts, `mot/`, `lipsync/`), not FMV.
+
+## Patching and delivery
+- **Azahar:** `%APPDATA%\Azahar\load\mods\00040000000FA600\romfs\...` (LayeredFS). `exefs/code.ips` or `.bps` handle code patches.
+- **Luma3DS:** `SD:/luma/titles/00040000000FA600/romfs/...`, with `code.ips`/`code.bps` beside it. Needs "Enable game patching" turned on.
+- The same folder tree works for both, so no RomFS or CIA rebuild is needed.
+- Not yet checked: whether a game update exists. Partition 7 of the dump is the system update data only.
+- `.ps1` scripts are blocked by this PC's execution policy. Install with direct `Copy-Item` commands.
+
+## Prior work
+See `notes/prior-work.md`.
+
+## Story text box rules (measured in Azahar, 2026-12-22)
+**Rules for the translation:**
+1. **Keep the number of text boxes (`￥` blocks) in every script exactly the same.** Adding boxes gives "Script Error  main/<file>.txt" when the scene loads (probes v1–v4).
+   - Removing boxes is untested.
+2. **The number of lines inside a box can change.** 1→3, 2→1 and 1→2 all work (probe v6). Three lines fill the box.
+3. **The file size can grow.** A file about 1 KB larger than the original loads fine (probes v5/v6).
+4. **Line width:** each character advances (CWDH charWidth + 2) font px, and the game draws the font at about 1.4×.
+   - **The usable width is about 233 font px:** a 230 px line fits, 233 fits, 236 touches the edge, and 242 overflows.
+   - In practice that is about 38–40 average English characters.
+   - Overflowing text draws past the box. It does not crash the game.
+   - The fit checker should allow **232 px**.
+5. **Characters:**
+   - These render fine: letters, digits, `. ' : ! ? -`, space, and full-width Ａ–Ｚ (same glyphs with wider spacing).
+   - **The half-width comma `,` renders as blank space.** It needs a font fix or a substitute glyph.
+   - Untested: `"`, `( )`, `;`, `&`, `%`, `~`, `|`.
+6. **Colour tags:** `＜１＞…＜１＞` red, `＜２＞` blue, `＜３＞` green.
+   - **Half-width spaces next to a tag are dropped** ("Tags ＜１＞one＜１＞ ＜２＞two…" renders as "Tagsonetwo…").
+   - Still to test: a full-width space, or a space inside the tag.
+7. **Nameplate:** `￥○○○○○○＠Producer` still showed the player's name.
+   - The `＠` override does not apply to the protagonist, or ASCII is ignored there.
+   - Still to test on another character.
+8. **Player name:**
+   - Name entry uses the system keyboard (Azahar shows a dialog, "up to 6 characters").
+   - Latin input works in Azahar, and "[Test]で決定…" displays fine.
+   - Not yet checked on real hardware.
+
+**Testing notes:**
+- After every crashed or killed session, Azahar's OpenGL shader cache for this title can make the emulator crash about 0.5 s into boot.
+  - Fix: move `shaders/opengl/{precompiled/separable,transferable}/00040000000FA600.bin` aside. Backups are in `work/shader_backup/`.
+- Save states are unreliable here: loading one hung the game at 0 FPS. Use Emulation → Restart, then Continue → save slot 6, which goes straight into the prologue.
+- Emulator keys: A = `a`, d-pad left/right = `f`/`h`. Game screenshots are in `notes/screens/` (git-ignored if they show game art).
+
+**Probe history:** `tools/make_probe_build.py` holds the current probe (v6).
+- v1–v4 inserted new boxes and all failed.
+- v5 kept the structure and was larger than the original: it loaded.
+- v6 changed line counts and tested characters: it loaded.
+
+## Script units (tools/scripts.py, 2026-12-22)
+- **Units:** 838 scripts parse into **31,509 units**: 30,666 text boxes (one per `￥`) and 843 choice options.
+  - Round-trip rebuild is byte-identical for all 838 files.
+- **Parser quirks:**
+  - A few original text lines have no leading tab.
+  - Some files mix CRLF and LF line endings.
+  - Multi-line `__cos:` commands continue on lines like `acce_a[...]`.
+  - `/* */` blocks hold disabled dialogue, which is not translated.
+- **Builder:**
+  - Word-wraps English to 232 px using the font's widths.
+  - Writes one box per original box, so the box count can't change.
+  - Normalises curly quotes, dashes and ellipses to ASCII.
+  - The comma is currently written as-is. It shows blank in-game until the font fix.
+- **Checker flags:**
+  - more than 3 lines
+  - lines over 232 px
+  - characters that won't encode
+  - untested characters (`" ( ) ; & % ~ |`)
+  - a half-width space next to a colour tag
+  - a hash mismatch, meaning the Japanese source changed or unit IDs shifted
+- **Sonico's in-game profile** (strings in code.bin) gives official facts:
+  - age 18, birthday 14 October, 158 cm, blood type A, from Kichijoji
+  - marine-biology college student, guitar and vocals in First Astronomical Velocity
+  - her family runs the izakaya 「つぇっぺりん」
+  - her cats are シュー, ちゃー, なると and あじたま

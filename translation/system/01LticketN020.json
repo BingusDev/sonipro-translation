@@ -1,0 +1,50 @@
+{
+ "file": "system/01LticketN020.txt",
+ "units": [
+  {
+   "id": "01LticketN020#0000",
+   "hash": "a82fab57fff1",
+   "en": ""
+  },
+  {
+   "id": "01LticketN020#0001",
+   "hash": "6d98ceb9eaba",
+   "en": ""
+  },
+  {
+   "id": "01LticketN020#0002",
+   "hash": "2df5e1ba01e4",
+   "en": ""
+  },
+  {
+   "id": "01LticketN020#0003",
+   "hash": "58aa4f572a01",
+   "en": ""
+  },
+  {
+   "id": "01LticketN020#0004",
+   "hash": "08e82f58efa3",
+   "en": ""
+  },
+  {
+   "id": "01LticketN020#0005",
+   "hash": "0cdb30265c0d",
+   "en": ""
+  },
+  {
+   "id": "01LticketN020#0006",
+   "hash": "6f5107c4b6fd",
+   "en": ""
+  },
+  {
+   "id": "01LticketN020#0007",
+   "hash": "05cfae9705e6",
+   "en": ""
+  },
+  {
+   "id": "01LticketN020#0008",
+   "hash": "5e52d28cb381",
+   "en": ""
+  }
+ ]
+}

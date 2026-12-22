@@ -1,0 +1,12 @@
+# Never commit or share game data
+*.3ds
+*.cia
+*.cxi
+*.app
+work/
+build/
+*.bin
+*.bcfnt
+*.arc
+__pycache__/
+notes/screens/
