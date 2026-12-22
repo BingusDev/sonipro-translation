@@ -1,0 +1,7 @@
+@file system/10llessonB050
+# Office, day. Black route, live practice went well. Barking, but the tail droops.
+0000 | How did I do, Kamijou-san!
+0001 | So-so, I guess. You're barkin' for show, but it's like your tail's droopin'.
+0002 | Dress up the outside all ya want, the crowd'll see right through ya. Watch out for that.
+0003 | Oh... yes! I'll be careful!
+0004 | But it doesn't feel bad at all. At this rate, I think we can look forward to the next live.

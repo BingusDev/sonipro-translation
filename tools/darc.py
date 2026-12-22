@@ -60,17 +60,21 @@ def build(srcdir, out, like):
     ents = parse(orig)
     table = bytearray(orig[tbl_off : tbl_off + tbl_len])
     file_ents = [(i, e) for i, e in enumerate(ents) if e[0] == "f"]
-    # keep original alignment guess: largest power of two dividing every original offset (cap 0x80)
-    align = 0x80
-    while align > 4 and any(e[2] % align for _, e in file_ents):
-        align //= 2
-    body = bytearray()
+    # Alignment is per file: textures need 0x80, layouts usually less. Unchanged archives must
+    # come back byte-identical, so each file keeps the original gap rule for its type.
+    def align_of(ext):
+        al = 0x80
+        while al > 4 and any(e[2] % al for _, e in file_ents if os.path.splitext(e[1])[1] == ext):
+            al //= 2
+        return al
+
+    aligns = {x: align_of(x) for x in {os.path.splitext(e[1])[1] for _, e in file_ents}}
     cur = data_off
     blobs = []
     for i, (_, full, off, size) in file_ents:
         p = os.path.join(srcdir, full.lstrip("/").replace("/", os.sep))
         blob = open(p, "rb").read() if os.path.exists(p) else orig[off : off + size]
-        pad = (-cur) % align
+        pad = (-cur) % aligns[os.path.splitext(full)[1]]
         cur += pad
         blobs.append((i, cur, blob, pad))
         cur += len(blob)

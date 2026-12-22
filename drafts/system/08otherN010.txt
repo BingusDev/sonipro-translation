@@ -1,0 +1,15 @@
+@file system/08otherN010
+# Sonico's July greeting to the fans. Bright, focused on Bay Fest; her Tanabata wish.
+0000 | It's July now. Is everyone doing well? I'm Super Sonico.
+0001 | It looks like the rainy season will soon be over, too...!
+0002 | Summer is finally on its way!
+0003 | Are you all ready to go to the beach...?
+0004 | I wish I could go to the beach, too... But there's no time to be saying that!
+0005 | I have to polish the new me!
+0006 | Oh... and July means Tanabata!
+0007 | What kind of wish will you all write on your paper strips?
+0008 | Mine is, of course... "Bay Fest together"!
+0009 | I'll wish as hard as I can... for the day I can sing and dance in front of everyone at the venue!
+0010 | May this wish reach all the way to the other side of space...!
+0011 | Okay~, and to make that happen, I'm going to do my best at work~!
+0012 | That's all from me, Super Sonico♪

@@ -1,0 +1,10 @@
+@file system/10llessonP050
+# Office, day. Pink route, live practice went well. As big as a blue whale; Sonico knows her whales.
+0000 | How was that! Was I big!
+0001 | Mmm, very good! That's BIG!
+0002 | You were about as big as a blue whale!
+0003 | O-oh my! You mean the blue whale, which can reach 30 meters in length...?
+0004 | Th-that's so, so big!
+0005 | However, not yet! To burst out into space, you're still nowhere near big enough!
+0006 | Just as Komatsuri-san says, let's aim even higher and do our best, Sonico-chan.
+0007 | Y-yes! I'll do my very best to grow bigger and bigger!

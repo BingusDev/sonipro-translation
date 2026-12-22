@@ -1,0 +1,4 @@
+# Text inside code.bin: 0xOFFSET SLOT | English (see tools/code_patch.py). English only; no game text here.
+# Proof of concept: help line for Continue, and the message after loading a save.
+0x247793 26 | Load your save data.
+0x244cc5 36 | Your save data has been loaded.

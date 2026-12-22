@@ -1,0 +1,10 @@
+@file system/10glessonB050
+# Office, day. Black route, gravure lesson went well. Kurumi's idea of practice: making fans run errands.
+0000 | How was that!
+0001 | Well, you're startin' to look the part.
+0002 | Your glare ain't bad, either. Now ya just gotta put it into practice.
+0003 | Yes! Into practice! What should I do first!
+0004 | Yeah, let's see. Charm your fans, and get 'em to run out and buy ya sweet bean buns.
+0004 ! アンパンを買いにパシらせる: a delinquent cliche, sending an underling out for bread.
+0005 | Got it! I'll get all my fans to buy sweet bean buns for me...!
+0006 | Sonico-chan, you don't have to put that into practice...

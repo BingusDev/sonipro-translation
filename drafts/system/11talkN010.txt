@@ -1,0 +1,20 @@
+@file system/11talkN010
+# Office, day. Mid-August, just before Bay Fest. She shyly asks him to go somewhere with her afterward. Warm, quiet.
+0000 | Tokyo's been pretty empty lately.
+0001 | Is it because of the Obon holidays...?
+0002 | Yeah, probably.
+0003 | Aren't you going to take any Obon holidays... Producer?
+0004 | No, I can't very well take time off while you're working so hard, Sonico-chan!
+0005 | Oh... thank you very much!
+0006 | Um... but if it ever becomes too much for you, please don't hesitate to say so, okay?
+0007 | Haha, I'm fine, Sonico-chan. My parents live a day trip away, and I've been going back now and then.
+0008 | Wawa, is that so!
+0009 | But well, until Bay Fest is over, I'm going to focus on my work!
+0010 | Yes... Producer! But... Bay Fest is almost here, isn't it.
+0011 | Yeah...
+0012 | ......
+0013 | Um, when Bay Fest is over...
+0014 | Hm...?
+0015 | When Bay Fest is over... won't you go somewhere with me, to take it easy and have fun!?
+0016 | ...Yeah, sounds good. Let's go. Anywhere you like is fine, Sonico-chan.
+0017 | ...Ehehe, thank you very much! Producer...

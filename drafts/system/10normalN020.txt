@@ -1,0 +1,5 @@
+@file system/10normalN020
+# Office, morning greeting (variant). She'll follow him all the way.
+0000 | Oh... Producer! Good morning!
+0001 | Um, I... I'm going to follow you all the way, Producer!
+0002 | I want to do everything I can before Bay Fest! Please, I'm counting on you!

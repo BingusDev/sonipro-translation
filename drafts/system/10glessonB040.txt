@@ -1,0 +1,16 @@
+@file system/10glessonB040
+# Office, day. Black route, gravure lesson went very well. Kurumi hurries out, knees shaking; he covers for her. Callback to 07glessonB040.
+0000 | Haah... Yeah! All right!
+0001 | Y-yeah... n-not bad... not bad at all...
+0002 | Ehehe! Thank you very much! ...H-huh? Kamijou-san?
+0003 | Kamijou-san... Your knees are kind of shaking...
+0004 | S-sorry. I'm just... gonna step out... for a bit.
+0005 | Huh? Kamijou-san?
+0006 | Huh... The restroom is over that way...
+0007 | Maybe it's because the photos came out so well...
+0008 | She was so happy, she... leaked?
+0008 ! 漏れちゃった: wet herself. Same joke as 07glessonB040; again he passes it off as tears.
+0009 | L-leaked... Um, did something happen to Kamijou-san...?
+0010 | N-no! It's nothing!
+0011 | I bet she went off to cry! ...Let's just leave it at that.
+0012 | Mmm~...?

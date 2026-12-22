@@ -1,0 +1,17 @@
+@file system/08talkN010
+# Office, day. Small talk: old names for the months, then Tanabata wishes. He cuts off hers without noticing.
+0000 | It's July already...
+0001 | Hmm, so that means half the year is already gone...
+0002 | Producer, do you know what July is called in the old calendar?
+0003 | The old calendar... Um, you mean names for the months like "Yayoi" and "Kannazuki," right?
+0004 | July is... um... Hazuki?
+0005 | Oh, too bad... So close! "Hazuki" is August. July is "Fumizuki"!
+0006 | Oh, right! Hmm, but why does July have "fumi" in it? Is there some writing you do then?
+0006 ! 文 (fumi) = writing, letters. 文月 is the traditional name of the 7th month.
+0007 | Writing... U-um, for example... maybe the paper strips for Tanabata?
+0008 | Oh... That's right, Tanabata is coming up soon, too.
+0009 | Yes, I hope it's clear again this year!
+0010 | What I'll wish for is... your success at Bay Fest, I guess, Sonico-chan?
+0011 | Then I'll wish for P--
+0012 | Oh, don't wish for me. Wish for your own success, okay, Sonico-chan?
+0013 | ...P-Producer, you're being mean.

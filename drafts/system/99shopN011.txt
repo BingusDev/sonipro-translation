@@ -1,0 +1,5 @@
+@file system/99shopN011
+# In town, day. Narration: the Muse's shop won't open to him in this mood.
+0000 | I set out for Muse's shop, just like always, but...
+0001 | The ticket that always led me there didn't glow for me today.
+0002 | As if to say that, feeling the way I did, I had no right to see Muse.

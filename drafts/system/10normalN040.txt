@@ -1,0 +1,5 @@
+@file system/10normalN040
+# Office, morning greeting (variant). Lost in thought about beating Bellstar.
+0000 | I'll beat... Bellstar-san...
+0001 | Oh... Producer...! Good morning!
+0002 | Y-yes! I'm okay! I'll do my very best today, too!

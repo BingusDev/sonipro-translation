@@ -18,7 +18,7 @@ This repository holds tools, notes and our English text only. **It contains no g
 
 ## Status (2026-12-22)
 - **Main story:** 13,537/13,537 boxes translated and reviewed, covering the common route plus the Pink, White and Black routes.
-- **System scripts:** 3,141 of 3,757 boxes translated and reviewed (all of `99other`, the chapter 1-7 scripts).
+- **System scripts:** 3,757/3,757 boxes translated and reviewed.
 - **Not started:**
   - side stories (`script/sub`, about 13,900 boxes)
   - mail and challenge text
@@ -37,6 +37,8 @@ This repository holds tools, notes and our English text only. **It contains no g
 | `apply_fixes.py` | Applies reviewer fixes (`file unit \| text`) to drafts and reloads them |
 | `sheet.py`, `fill.py` | Scene sheets for drafting and review; load drafts into `translation/` |
 | `darc.py`, `bclim.py`, `bcfnt_info.py` | Archive, texture and font helpers |
+| `bclim_encode.py`, `button_label.py` | Write edited textures back; redraw menu button labels |
+| `code_patch.py` | Builds `code.ips` from the English code.bin strings in `translation/ui/` |
 | `text_stats.py` | Text volume statistics |
 | `make_test_build.py`, `make_probe_build.py` | In-game test and probe builds |
 

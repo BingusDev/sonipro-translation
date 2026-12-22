@@ -1,0 +1,5 @@
+@file system/10normalN010
+# Office, morning greeting (August). Almost there.
+0000 | Good morning, Producer!
+0001 | Um, just a little more, and I think I can really become the new me!
+0002 | For the Bay Fest stage... what else can I do!

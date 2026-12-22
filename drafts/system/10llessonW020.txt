@@ -1,0 +1,13 @@
+@file system/10llessonW020
+# Office, day. White route, start of live practice with Miyako. Singing "in hiragana".
+# In the Japanese, Miyako's lines (0001, 0003) and Sonico's last line (0008) are written without any kanji. Lowercase stands in for that softer look.
+0000 | Sonico-chan, let's do live practice today.
+0001 | today, to show off your cuteness, let's practice singing in hiragana~.
+0001 ! Written only in hiragana in Japanese; lowercase marks it here and in 10llessonW040/W060.
+0002 | H-hiragana...? What do you mean...?
+0003 | when lyrics sound like hiragana, they sound cute to all the fans~.
+0004 | I-it's true, it feels like Myako-san is talking in hiragana right now...! A-amazing... It's a mystery!
+0005 | But will that technique really be of any use, I wonder?
+0006 | W-well... then today's lesson will go something like this.
+0007 | Yes, got it! Then, without further ado~...
+0008 | um, i'd like to try my best, to sing my song, without using, any kanji!

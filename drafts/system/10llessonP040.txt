@@ -1,0 +1,11 @@
+@file system/10llessonP040
+# Office, day. Pink route, live practice went very well. Hibiki sees the spotlight and the crowd.
+0000 | Not yet, it's not time for "thank you for today" yet~!
+0001 | I see it! I can see it!
+0002 | Dazzling spotlights light up Sonico-san as she leaps out!
+0003 | The packed audience is about to burst with anticipation for Sonico-san's stage!
+0004 | "Our era has only just begun..." That message fires from Sonico-san's mouth like a machine gun!
+0005 | Our era has only just beguuun~!
+0006 | Mmm~... But what does that mean?
+0007 | I think it means that's how deeply you moved Komatsuri-san...
+0008 | Oooh~! I see~!

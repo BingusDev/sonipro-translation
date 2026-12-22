@@ -1,0 +1,5 @@
+@file system/10normalN110
+# Office, evening goodbye (August). The final spurt.
+0000 | It's the home stretch, Producer!
+0001 | ...All riiight!
+0002 | Thank you for today! See you tomorrow!

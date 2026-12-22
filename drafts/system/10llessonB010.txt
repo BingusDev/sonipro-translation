@@ -1,0 +1,10 @@
+@file system/10llessonB010
+# Office, day. Black route (August), start of live practice with Kurumi. Sonico carries herself boldly now.
+0000 | Sonico-chan, today is live practice.
+0001 | Yes, Kamijou-san! I look forward to working with you!
+0002 | Yeah, you're gettin' pretty bold.
+0003 | Yes! So I can go all out on stage, I'll keep the other me in mind and practice as boldly as I can!
+0004 | Yeah, that's the spirit.
+0005 | Now then, today's assignment is...
+0006 | Leave it to me!
+0007 | Well then... here I go! Live practice, staaart!

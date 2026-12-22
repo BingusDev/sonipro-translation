@@ -1,0 +1,14 @@
+@file system/09talkN010
+# Office, day. Small talk: mountains or the sea. Marine Day and Marine Month.
+0000 | Ahh, it's gotten really hot, hasn't it... Ahh... I'd love to go cool off in the mountains...
+0001 | Wawa, not the sea, but the mountains...?
+0002 | Oh, right. Going to the sea is an option, too.
+0003 | But my parents' home is out toward the mountains. I guess I like the mountains better than the sea.
+0004 | And you, Sonico-chan...? Well, no need to ask.
+0005 | Oh... yes! I like both the sea and the mountains, but... I'd have to say the sea!
+0006 | ...And right now, there's Bay Fest, too!
+0007 | Come to think of it, there's "Marine Day," too. The third Monday... I think?
+0008 | No, that's not all there is~!
+0009 | July is "Marine Month," and I hear all kinds of events are held in different places!
+0010 | Ahaha, that's Sonico-chan for you. You know a lot about the sea.
+0011 | Ehehe...

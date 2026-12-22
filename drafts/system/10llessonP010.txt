@@ -1,0 +1,14 @@
+@file system/10llessonP010
+# Office, day. Pink route (August), start of live practice with Hibiki. Everything big... the chest, too?
+0000 | Sonico-chan, today is live practice.
+0001 | Yes! I look forward to working with you, Komatsuri-san!
+0002 | All right! You're getting some real volume now!
+0003 | I thought I'd picture myself at the real show, even in practice!
+0004 | Voice! And heart! And body! And chest! Let's go BIG!
+0005 | Yes!
+0006 | ......
+0007 | ...M-my chest, too...?
+0008 | Hahaha... You don't need to worry about that part.
+0009 | Now then, today's assignment is...
+0010 | Yes! Got it! I'll make it large and BIG~!
+0011 | Voice! And heart! And body! And chest! Uuuu~! Hiyaaaah~!

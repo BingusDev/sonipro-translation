@@ -84,3 +84,9 @@ Newest at the bottom. Each entry is dated and notes who decided.
 - **2026-12-22:** system batch 6 drafted and independently reviewed: the chapter 7 sweets and Muse Tickets (56 scripts). All chapter 1-7 system scripts are done.
   - 686 boxes. Checker: 0 problems. 16,678/31,509 units done.
   - First inventory of menu, button and popup text: notes/ui_inventory.md.
+- **2026-12-22:** system batch 7 drafted and independently reviewed: chapters 8-11 and the last shop scene (68 scripts, 616 boxes). **All system scripts are done.** Checker: 0 problems. 17,294/31,509 units done.
+- **2026-12-22, proof of concept for buttons and popups (built and checked on files, not yet seen in-game):**
+  - Buttons: `bclim_encode.py` re-encodes only the changed blocks; `button_label.py` redraws the label. The four title-screen buttons are done as a sample.
+  - `darc.py build` used one alignment for the whole archive, which put textures off their 128-byte boundary. Now it aligns per file type; all 155 archives rebuild byte-identical.
+  - Popups: `code_patch.py` makes a `code.ips` from `translation/ui/code_strings.txt` (English and offsets only). Text must fit the original slot; longer text will need pointer changes.
+  - Button style is the user's choice: capitals (like the game's own English buttons), title case, or rounded.

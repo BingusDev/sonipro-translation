@@ -1,0 +1,15 @@
+@file system/09talkN020
+# Office, day. Small talk: summer vacation. She pouts, he backpedals, and they dream of a southern island.
+0000 | On the train this morning, I got wedged between grade-school girls talking so loudly. It wore me out.
+0001 | P-Producer...? Y-your face is going kind of soft~!
+0002 | Huh? N-no, it's not!
+0003 | Mm~?
+0004 | B-but I thought it was unusual, and then I realized some places are already on summer vacation.
+0005 | Oh, yes! My university has gone on break, too!
+0006 | Ahh, I wish I had a summer vacation, too...
+0007 | P-Producer... Um, does that mean...
+0008 | Oh, that's not it! I'm really happy that I get to work with you, Sonico-chan!
+0009 | Ah, au...
+0010 | But... sometimes I do feel like relaxing at a resort on a southern island.
+0011 | That's true... A resort on a southern island...
+0012 | I'd like to go someday... Producer.

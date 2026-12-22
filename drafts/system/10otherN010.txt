@@ -1,0 +1,16 @@
+@file system/10otherN010
+# Sonico's August greeting to the fans. She's in Bay Fest! Full of summer cheer.
+0000 | The fateful month of August has arrived! I'm Super Sonico!
+0001 | It's a hot, hot summer, but I hope the heat isn't wearing you all out!
+0002 | Have you been eating properly? Let's build up our strength and get through this summer!
+0003 | Now, August is finally here, the season of the big showdown!
+0004 | Thanks to your waaarm support... At last! I get to perform at Bay Fest~!
+0005 | To everyone who cheered me on, thank you so, so much!
+0006 | So that I can properly show you the reborn me, I'll endure even this heat, endure, endure!
+0007 | My days are full of assignments, and it's tough, but I'm enjoying every bit of it~!
+0008 | Oh... but since it's summer, everyone, why not finish your homework early...
+0009 | And then radio exercises, summer festivals, trips, events, games you've been saving... Enjoy it to the fullest!
+0010 | So, everyone, please make it a fun August to remember!
+0011 | I'll spend August going all out, too!
+0012 | That's all from me, Super Sonico♪
+0013 | Well then... bye-byeee!

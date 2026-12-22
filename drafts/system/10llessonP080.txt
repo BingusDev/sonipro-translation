@@ -1,0 +1,11 @@
+@file system/10llessonP080
+# Office, day. Pink route, live practice fell short. Hibiki collapses at the imagined failure and offers to cut her belly open.
+0000 | K-Komatsuri-san...! A-are you okay!
+0001 | Ahh... The encore... from the audience... I can't hear it...!
+0002 | Sonico-san... Regrettably, this live has ended in failure.
+0003 | I-I'm sorry...! Because I'm so hopeless, I've caused everyone trouble...!
+0004 | No! Your failure is my responsibility, Sonico-san! I shall cut open my belly in apology!
+0005 | Komatsuri-san, it's only imaginary! We just have to make sure this doesn't happen at the real show!
+0006 | ...Well, if anything, I'm glad this was practice. Right, Sonico-chan?
+0007 | Auu... y-yes...
+0008 | ...Mm~! So that I absolutely never fail at the real show, I'll do my best with even more energy!

@@ -1,0 +1,13 @@
+@file system/08talkN020
+# Office, day. Small talk: he mistook ground-cherry plants from the Asakusa fair for tomatoes.
+0000 | Come to think of it, I saw something strange recently.
+0001 | Something strange...?
+0002 | Yeah. I was around Asakusa for work, and the people getting on the train were all carrying tomatoes.
+0003 | You don't see people like that very often, so it surprised me.
+0004 | Producer? Um, could those have been... hozuki, maybe?
+0004 ! ほおずき: Chinese lantern plant / ground cherry, with red-orange fruit. Its fair is held at Senso-ji in early July.
+0005 | Hozuki?
+0006 | Yes. I heard the Hozuki Fair is held at Senso-ji around this time of year!
+0007 | O-oh, I see. I was completely sure they were tomatoes...
+0008 | ...Could it be that you're not very good with plants?
+0009 | Ahahahaha... You might be right about that.

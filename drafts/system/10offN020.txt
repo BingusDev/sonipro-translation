@@ -1,0 +1,14 @@
+@file system/10offN020
+# Office, day. Day off (variant). She's in a hurry; he tells her to take a step back.
+0000 | Shall we make today a day off?
+0001 | Um, just a little more... I just need a little more!
+0002 | I feel like I can get a firmer grip on the new me!
+0003 | With just a bit more practice...!
+0004 | Now, now, calm down, Sonico-chan. You can't focus on practice if you're in such a hurry, right?
+0005 | Oh... I-I'm sorry... Um, I'm just getting impatient... but...
+0006 | Hahaha, no rush, no rush. Sometimes you need to step back and check it's really the right goal.
+0007 | Step back... Mmmm... When it's about myself, that's pretty hard...
+0008 | G-got it... I'll try to take a proper look at myself again!
+0009 | Uuu, I'm sorry... for taking a day off at a time like this...
+0010 | No, I don't mind at all. Get plenty of rest, okay?
+0011 | Yes!

@@ -1,0 +1,9 @@
+@file system/10llessonW080
+# Office, day. White route, live practice fell short. She overdid it and speaks "in katakana" (all capitals): stiff and robotic.
+0000 | HOW DID I DO!?
+0000 ! Written only in katakana in Japanese, which looks stiff and robotic. Capitals mark it.
+0001 | I HEARD IT SOUNDS CUTE IF I DO NOT TALK IN KANJI, SO I TRIED MY BEST!
+0002 | Sonico-san, that's not hiragana, that's katakana~.
+0003 | HUH, WHAAAT!?
+0004 | But this might be fun in its own way...!
+0005 | P-PRODUCERRR...!

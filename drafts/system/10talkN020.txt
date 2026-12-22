@@ -1,0 +1,12 @@
+@file system/10talkN020
+# Office, day. Small talk: high school baseball, brass bands, and Sonico's songs as cheering music.
+0000 | Come to think of it, high school baseball is in full swing right now. Do you watch it, Sonico-chan?
+0001 | Yes. I don't know the rules of baseball very well, but sometimes...
+0002 | Um, when I see everyone giving it their all in high school baseball!
+0003 | Somehow, it fills me with powerrr~!
+0004 | I see... It's true, it makes you think we have to throw ourselves into something, too!
+0005 | Yes! And the cheers all around the stadium... and the brass bands playing get me so excited!
+0006 | Oh, that's true. They play all sorts of songs, popular ones included.
+0007 | Maybe someday they'll play your songs, too, Sonico-chan.
+0008 | Wawa! If people cheered with my songs, I'd be so, so happy~!
+0009 | I have to do my best to make it come true!

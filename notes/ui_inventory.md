@@ -2,7 +2,7 @@
 Made on 2026-12-22 from the extracted files (contact sheets of all 547 unique menu textures, `code.bin` string dump). **Not yet checked against the running game**; the in-game pass will add screenshots and correct this list. English descriptions only.
 
 ## 1. Textures (`ui/*.arc`, `ui_menu/**/*.arc`)
-Nearly all are ETC1A4 (small, lossy); a few are ETC1. Everything decodes with `tools/bclim.py`. There is no encoder yet.
+Nearly all are ETC1A4 (small, lossy); a few are ETC1. Everything decodes with `tools/bclim.py`. `tools/bclim_encode.py` writes them back.
 
 ### Menu buttons (86 tiles, 128x64, one word each)
 All in `ui_menu/panel/*.arc`, teal tile with an icon and a label. About 70 have Japanese labels; the rest are already English (STATUS, TITLE, GRAVURE, LIVE...).

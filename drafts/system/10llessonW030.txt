@@ -1,0 +1,13 @@
+@file system/10llessonW030
+# Office, day. White route, live practice went very well. The Producer's brain has melted and his face shows it.
+0000 | Um... did you... watch me?
+0001 | Y-yeah...
+0002 | Yes~, good work today~. Sonico-san, your singing voice was wonderful~.
+0003 | Brains all melty~, and look~. Even Producer's face has gone all melty like this~.
+0004 | Wawa, i-it's true! Something terrible has happened to your face, Producer!
+0005 | Producer, did you look only at me...?
+0006 | Ahaha... yeah. I was looking only at you the whole time, Sonico-chan, and now my head's all melty.
+0007 | Well, when your head goes melty, your face breaks into a grin, too.
+0008 | P-Producer...
+0009 | Now, let's keep this up and melt the whole world!
+0010 | Yes! Next, I'll do my best to make everyone all melty~!

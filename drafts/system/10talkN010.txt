@@ -1,0 +1,14 @@
+@file system/10talkN010
+# Office, day. Small talk: cicadas, the fleeting summer, and chilled ramen.
+0000 | Still, it's August already, huh. The seasons go by in the blink of an eye.
+0001 | Oh... yes, they do. The cicadas are singing away, too, "meen, meen"!
+0002 | But their lives are short and fleeting...
+0003 | C... cicadas...
+0004 | Now only comes once, so before summer gets away, we have to do what we can do now!
+0005 | What we can only do now...? Um... like what, for example?
+0006 | Like... um... I know! Chilled ramen! At this rate, before we know it, it'll be "Chilled ramen: season over"!
+0006 ! 冷やし中華: a summer-only dish. Ramen shops post signs when it starts and ends.
+0007 | Have you had any yet, Sonico-chan?
+0008 | Oh... now that you mention it... not yet.
+0009 | Uuu... When I go into a ramen shop, I always end up ordering chashu ramen...
+0010 | Th... that's just like you, Sonico-chan...

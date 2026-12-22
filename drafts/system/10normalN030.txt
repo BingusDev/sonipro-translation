@@ -1,0 +1,5 @@
+@file system/10normalN030
+# Office, morning greeting (variant). Grateful; to the very end.
+0000 | Good morning! I look forward to working with you today, too!
+0001 | Ehehe... It's thanks to you that I made it this far, Producer.
+0002 | Producer. I'm counting on you, to the very end!

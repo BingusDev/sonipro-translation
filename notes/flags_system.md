@@ -120,3 +120,16 @@ Collected from drafting and review. ✅ marks items you have decided.
 **Continuity**
 - The six sweets versions share one text; only the sweet and the spot differ.
 - Repeated ticket lines follow the chapter 1 tickets.
+
+## Batch 7: chapters 8-11 and the last shop scene (68 scripts, 616 boxes)
+**To decide**
+- Nothing open.
+
+**Uncertain readings**
+- **10glessonB070#0004, "die a dog's death":** the Japanese means dying for nothing. Kept literal, it suits Kurumi.
+- **10glessonP080#0004, "bombshell body":** the same phrase comes up in sub/07osubP023; keep them matched.
+- **10glessonB050#0004, "sweet bean buns":** anpan. The point is the delinquent cliche of sending someone out for bread.
+
+**Devices**
+- 10llessonW020, W040, W060: lines without kanji are lowercase. 10llessonW080: katakana lines are ALL CAPS. The tongue twisters in W040 stay in romaji.
+- "Producer" also for Hibiki and Miyako (never "Producer-san").

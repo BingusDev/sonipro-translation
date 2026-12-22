@@ -1,0 +1,12 @@
+@file system/10llessonB080
+# Office, day. Black route, live practice fell short. She holds back tears; Kurumi is gruff but on her side. Serious.
+0000 | Th-thank you for today...
+0001 | Hey, Sonico? Are ya cryin'?
+0002 | N-no, I'm not... mm... ...I'm okay!
+0003 | ...Attagirl.
+0004 | It's just... I realized this is still all I can do...
+0005 | ...And I started to feel... a little... pathetic...
+0006 | Hah, quit mopin'. If you're gonna cry, go to the john and howl your eyes out.
+0007 | Tomorrow we start fresh.
+0008 | Yeah. It's just as Kamijou-san says. The real challenge is still ahead, Sonico-chan.
+0009 | Y... yes! I'm never, ever going to give up!

@@ -1,0 +1,5 @@
+@file system/10normalN120
+# Office, evening goodbye (variant). What is she missing, compared to Bellstar?
+0000 | The something that I'm missing... Like Bellstar-san has... What could it be...
+0001 | Oh... thank you very much for your guidance today, too!
+0002 | ...Producer, please don't push yourself too hard. Well then, thank you for today!

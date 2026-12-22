@@ -1,0 +1,10 @@
+@file system/10offN010
+# Office, day. Day off (August). Being at 100 percent for the fans is part of the job.
+0000 | Let's take today off.
+0001 | A d-day off...!? B-but... there's no time left to rest...!
+0002 | What would you do if you pushed yourself like that and got hurt?
+0003 | Oh... hurt...
+0004 | That's right. Appearing before your fans at 100 percent is part of your job, too, Sonico-chan.
+0005 | ...Me, at 100 percent...
+0006 | ...Yes, got it!
+0007 | So that I can do a live in top condition when I see everyone, I'll rest with everything I've got today!

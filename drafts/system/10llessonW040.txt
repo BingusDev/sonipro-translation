@@ -1,0 +1,16 @@
+@file system/10llessonW040
+# Office, day. White route, live practice went very well. Sonico speaks "in hiragana" (lowercase); Miyako tests her with tongue twisters.
+0000 | i'm finished, producerrr~.
+0001 | i did my best, not to talk, in kanji~.
+0002 | um, was i able to do it, cutely?
+0003 | Repeat after me. "Namamugi Namagome Namatamago."
+0003 ! Tongue twisters: "raw wheat, raw rice, raw eggs"; "Both plums and peaches are kinds of peach"; and "Let's take off our shoes here", which without kanji can also be heard as "Let's take off our kimonos here". Miyako's are written with kanji (capitals), Sonico's without.
+0004 | "namamugi namagome namatamago."
+0005 | "Sumomo mo Momo mo Momo no uchi."
+0006 | "sumomo mo momo mo momo no uchi."
+0007 | "Koko de Hakimono o Nugimashou."
+0008 | "koko de hakimono o nugimashou."
+0009 | Clap clap clap~, well done~. That was perfect~.
+0010 | th-thank you very much! i've come this far thanks to your guidance and encouragement, myako-san~!
+0011 | i'm sure i'll still cause you all kinds of trouble, but i look forward to working with you~.
+0012 | S-Sonico-chan? You can go back to talking normally now...

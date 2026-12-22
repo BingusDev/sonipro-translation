@@ -1,0 +1,8 @@
+@file system/10llessonP060
+# Office, day. Pink route, live practice went fairly well. Imaginary fans are fainting; Sonico sees them, too.
+0000 | Thank you for today, Komatsuri-san!
+0001 | Yes! Good work today! That was quite a wonderful stage!
+0002 | I could just see the Bay Fest venue going wild! In all the frenzy, some people even fainted!
+0003 | P-people are fainting...!? ...W-wawa, I-I see them...! I can see them, too! Dropping one after another...!
+0004 | Awawa, wh-what should we do, P-Producer!
+0005 | No! It's only your imagination, so it's okay, Sonico-chan...!

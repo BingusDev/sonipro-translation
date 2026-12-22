@@ -1,0 +1,14 @@
+@file system/10glessonW060
+# Office, day. White route, gravure lesson went fairly well. A strawberry tart as a reward.
+0000 | I'm finished~!
+0001 | Yes, well done. That was quite good~.
+0002 | If you were a sweet, you'd taste like this strawberry tart~.
+0003 | A strawberry tart! A little sweet and sour, and that crisp texture when you bite in is irresistible...!
+0004 | Please have it as a reward~.
+0005 | Wawa, i-is it really all right...!?
+0006 | Of course~. I made it just for you, Sonico-san~.
+0007 | Oh... thank you very much! Th-then I'll gladly take you up on your kindness!
+0008 | Thank you for the food... Nom!
+0009 | Mmmmm~! It's delicious~!
+0010 | Ufufufu... I'm glad you like it~.
+0011 | Hmm, now I kind of want to take photos of Sonico-chan's smile while she eats sweets, too...
