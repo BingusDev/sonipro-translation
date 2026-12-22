@@ -1,0 +1,163 @@
+@file main/03mainN060
+# Week 3, night, in front of the station after the headline live, then the cat cafe Nyan Q.
+# To cheer Sonico up, the Producer takes her to Nyan Q as promised in 03mainN010. Choice 0017-0018
+#   (Gravure/Live): he praises her dancing (and gets caught staring at her bouncing chest) or her voice.
+# At Nyan Q, Miyako (Myako-san; drawn-out "~", "Ara ara", "Ufufu") takes their order while Sonico
+#   coos over the cats. The cat Regulus (plate "???" until named) dives into Sonico's clothes.
+# Choice 0075-0076 (trust): he pulls the cat out himself without looking or touching, or calls for
+#   help and Myako-san does it. Regulus loves women's chests (胸元 = "chest"). It happens again at 0139.
+# Sonico calls cats "kitties" (にゃんこさん); the cats say "Meow~".
+0000 | Oh, right. The live just ended, but... want to go to Nyan Q?
+0001 | Huh, really!?
+0002 | Yeah. You worked hard at the live, after all.
+0003 | Or if you're tired, should we skip it?
+0004 | No, no, I'm not tired at all!
+0005 | Besides, playing with kitties is so soothing!
+0006 | Really?
+0007 | Yes! There's always room for kitties!
+0007 ! にゃんこさんは別腹: "kitties go in a separate stomach", from the saying that dessert goes in a separate stomach.
+0008 | I-is that so.
+0009 | Yes!
+0010 | Since she'd been a little down after the live, I'd invited her to the cat cafe, but...
+0011 | She seemed happier about it than I'd expected, and I was a little relieved.
+0012 | Oh, and about the live: you may feel you've got far to go, Sonico-chan, but I think you're growing.
+0013 | D-do you think so?
+0014 | Yeah. Your producer says so, so it must be true.
+0015 | Uuu... I'm sorry, I can't really tell for myself...
+0016 | Producer, if it's all right with you, could you please tell me how I've grown?
+0017 | Great dancing!
+0018 | Voice carries!
+0019 | Your dancing was super great.
+0020 | Really!
+0021 | Yeah, but...
+0022 | Y-yes.
+0023 | It's about your body, so maybe I shouldn't say it, but... it really is amazing.
+0024 | Amazing...?
+0025 | Yeah, um...
+0026 | Producer?
+0027 | Where are you looking... Wawa!
+0028 | Auuuu... um...
+0029 | Sorry, sorry. It's just, I was thinking how amazing it really is...
+0030 | Wh-what am I supposed to say to that...
+0031 | ...Yeah, fair enough.
+0032 | Anyway, your dancing was really great.
+0033 | Th-thank you very much...?
+0034 | Your singing voice carries better than before.
+0035 | It does!? I'm really happy to hear that, but...
+0036 | You seemed less nervous than last time, too.
+0037 | B-but I got super nervous... especially at the beginning...
+0038 | But I think the second half was spot-on.
+0039 | Ah... Okay, thank you so much!
+0040 | Well then, shall we head to Nyan Q?
+0041 | Okay! I can't wait!
+0042 | Good evening!
+0043 | Welcome~.
+0044 | Meow meow♪
+0045 | Wait, Sonico-chan! You're already playing with the cats?
+0046 | S-sorry for all the commotion...
+0047 | Oh, no, no~ Not at all~.
+0048 | Kitty♪ Kitty♪
+0049 | Ehehe~, I'm gonna rub your tummy~!
+0050 | My little one has taken right to her~.
+0051 | Well, if that's okay...
+0052 | Oh, what would you like to order~?
+0053 | Um, a hot coffee, and... Sonico-chan, what'll you have?
+0054 | Fufu, here, here~♪
+0055 | ...And could I get a milk tea, please?
+0056 | Su~re, please wait just a moment~.
+0057 | ...Huh? Wawa! I-I'm sorry...! I got carried away again...!
+0058 | No, no. I'm just glad you're enjoying yourself.
+0059 | I went ahead and ordered you a milk tea. Is that okay?
+0060 | Yes! Thank you for ordering for me!
+0061 | Wait, ah! Over there, there's even a teeny kitty!
+0062 | I want to hold it...!
+0063 | Sonico-chan kept looking all around, talking to me excitedly.
+0064 | You really love cats, don't you, Sonico-chan.
+0065 | Ah! I did it again... I-I'm sorry! I just...
+0066 | So where's this kitten--
+0067 | Whoa!
+0068 | Just then, something suddenly shot past right in front of me.
+0069 | Gyaaaah!!
+0070 | S-Sonico-chan!?
+0071 | S-something got inside my clothes!!
+0072 | Hyaah! ...Th-that tickles!
+0073 | Hyo, hyoeee~!
+0074 | Wh-what do I do...
+0075 | I'll help her
+0076 | Call for help
+0077 | Rather than call for help, it's faster to save her myself!
+0078 | S-Sonico-chan, hold still!
+0079 | Uu, o-okaaay...!
+0080 | Careful not to look at Sonico-chan's body, I slipped my hand into her clothes.
+0081 | And without touching Sonico-chan, I managed to pull out the large object.
+0082 | Meow~.
+0083 | Wait, a cat!?
+0084 | Phew~... I-it was a kitty...
+0085 | Um... thank you so much, Producer.
+0086 | That really startled me...
+0087 | Ah, hey, Regulus~. Doing that again...
+0088 | Just then, Myako-san came back with our order.
+0089 | I'm so sorry~. This one seems to love being inside women's clothes, and sneaks in whenever it can~.
+0090 | I-is that so...
+0091 | Is it just me, or does that "women's clothes" part suggest this cat knows exactly what it's doing?
+0092 | E-excuse me! Could someone please lend a hand!?
+0093 | I blurted it out without thinking.
+0094 | Something seems to have gotten inside her clothes...!
+0095 | Oh, not again~... Excuse me just a moment~.
+0096 | O-okaaay~~...
+0097 | Without a moment's hesitation, Myako-san stuck her hand into Sonico-chan's clothes.
+0098 | What came out of her clothes was...
+0099 | Meow~.
+0100 | ...A cat?
+0101 | Regulus, just as I thought~.
+0102 | I'm so sorry~. This one loves women's chests, and dives in any chance it gets~.
+0103 | I-is that so...
+0104 | Well, I can understand wanting to dive in there... but it sure seems like that cat does it on purpose.
+0105 | Are you all right~?
+0106 | Y-yes, I'm fine! I just didn't realize it was a kitty, so it startled me...
+0107 | I'm so sorry~. Come on, Regulus, you apologize too~.
+0108 | Meow~.
+0109 | Wawa! What a cute kitty!
+0110 | Regulus... that's the name of a constellation, isn't it?
+0110 ! 星座: Regulus is really a star (in Leo); Sonico's slight mix-up is kept, since she admits she's fuzzy on it.
+0111 | Ufufu, that's right~.
+0112 | A constellation?
+0113 | Yes. I don't remember the details, but I'm pretty sure it is.
+0114 | Oh, I see.
+0115 | ...Such a classy name, and yet it loves women's chests. Somehow those don't quite match...
+0116 | U-um... may I pet it?
+0117 | Oh, sure~. Go ahead~.
+0118 | All of Regulus's earlier gusto was gone. It sat meekly in Myako-san's arms.
+0119 | Ehehe~...♪
+0120 | Kitty, kitty, Regulus the kitty♪
+0121 | Ara ara~.
+0122 | Isn't that nice~? Sonico-san sang you a song~.
+0123 | Meow~.
+0124 | Ah! I-I did it again...
+0125 | Wawa, so many kitties...!
+0126 | Looks like the other little ones want to play with Sonico-san too~.
+0127 | O-oh my!
+0128 | Th-then, if you'll excuse me...
+0129 | With that, Sonico-chan started playing with the cats.
+0130 | Ara ara~, Sonico-san is so popular~.
+0131 | She is. I bet the cats can sense Sonico-chan's heart.
+0132 | Ufufu~, I'm sure they can~.
+0133 | Ara ara~, Regulus, do you want to play too?
+0134 | Meow~~.
+0135 | All right, all right~, off you go, then~.
+0136 | Meow~!
+0137 | Off bounded Regulus, full of energy.
+0138 | Wait, hold on! That one's--
+0139 | Gyaaaah!! It's in my clothes agaaain...!
+0140 | Ara ara~.
+0141 | For a while after that, Sonico-chan enjoyed the cat cafe to the fullest.
+0142 | Well then, we'd better be heading home.
+0143 | Okay~. Please come again~.
+0144 | I had so much fun playing with all the kitties!
+0145 | Please come play with my little ones again~.
+0146 | Okay! I'll definitely come back!
+0147 | You too, Regulus. Let's meet again♪
+0148 | Mew!
+0149 | And so we headed home.
+0150 | I was glad Sonico-chan seemed satisfied.
+0151 | With this, I felt like I could work hard again starting tomorrow.

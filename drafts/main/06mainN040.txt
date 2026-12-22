@@ -1,0 +1,72 @@
+@file main/06mainN040
+# The empty office; the deadline creeps closer and the Producer keeps sighing. Sonico arrives with "someone
+#   who wants to meet you": Hibiki, Kurumi and Myako-san, whom she asked for help cheering him up.
+# Hibiki rants in rock-lyric references (0028-0029; "a nation controlled by the media" echoes Green Day's
+#   "American Idiot"); Kurumi deadpans that nobody normal would get them.
+# Kurumi blurts that Sonico said he was moping "like a scolded dog" (Sonico had made her promise not to tell).
+# Ends with Sonico admitting she gathered everyone because they were all worried. Warm, comic.
+0000 | With no direction settled at all, only the deadline crept closer, minute by minute.
+0001 | ...Haah.
+0002 | Alone in the office, I let out a sigh.
+0003 | What should I do?
+0004 | No matter how hard I thought, I couldn't find an answer.
+0005 | Getting annoyed at the muggy air wasn't going to make things any better, either.
+0006 | ...Haah.
+0007 | And there went another sigh.
+0008 | Geez, if Sonico-chan saw me like this...
+0009 | Good afternoon~!
+0010 | No sooner had I thought it than Sonico-chan showed up.
+0011 | That was close. I almost made her worry for nothing again.
+0012 | Hi there, Sonico-chan.
+0013 | Good afternoon, Producer!
+0014 | Um, so! Um, right, that's it! Actually, there's someone who'd like to meet you, Producer...
+0015 | Me?
+0016 | Yes! You, Producer!
+0017 | Someone who wanted to meet me, through Sonico-chan.
+0018 | ...I couldn't think of anyone at all.
+0019 | Um, sure, that's fine... When?
+0020 | Well, um... Actually, they're already here!
+0021 | Huh?
+0022 | Hellooooooo!!
+0023 | Komatsuri-san?
+0024 | Why, hello there!! Thank you for your continued patronage!!
+0025 | Wait, why are you here, Komatsuri-san...?
+0026 | Sonico-san told me all about it!!
+0027 | Apparently you're feeling down!!
+0028 | No good!! I brought my top CDs! Listen, get pumped, then hijack the radio and blockade the streets!!
+0029 | Let's ditch this nation controlled by the media and go full idiot!! We'll knock 'em dead and shake 'em up!!
+0029 ! 0028-0029: Hibiki strings together rock-lyric references; Kurumi (0032) says nobody would get them. "A nation controlled by the media" + "idiot" echoes Green Day's "American Idiot"; the others are left as generic punk slogans.
+0030 | This isn't really about "energy" anymore, is it?
+0031 | Oops, my apologies! I couldn't help myself and got carried away!!
+0032 | ...Throw every reference in the book at him like that, and nobody normal's gonna get 'em.
+0033 | Huh, Kamijou-san!?
+0034 | Yo.
+0035 | That's where the spirit comes in!!
+0036 | ...Not happenin'.
+0037 | Anyway, that's the deal. Sonico told me too.
+0038 | Said you were moping like a dog that just got scolded, and asked me to cheer you up.
+0039 | Waaaah, waaah!!
+0040 | You promised you wouldn't tell him that~!?
+0041 | Huh? Did I?
+0042 | Eh, whatever. I just came to see that face of yours, like a dog that got a bucket of water dumped on it.
+0043 | ...And did you get to see it?
+0044 | Yeah. You look awful.
+0045 | ...Sorry.
+0046 | Now, now, it's mean to say things like that~.
+0047 | Myako-san!?
+0048 | Hello~.
+0049 | Ah, hello... wait, no!
+0050 | Uh, no, sorry. Honestly, I'm pretty confused right now.
+0051 | I'm sorry for dropping by so suddenly~.
+0052 | That's perfectly fine, but... Do you all know each other?
+0053 | No~, we were only just introduced~.
+0054 | I looked at Komatsuri-san and Kamijou-san, and they nodded.
+0055 | Which means...
+0056 | ...Sonico-chan?
+0057 | Um, well, this is, um...
+0058 | Kamijou-san said so just now, but... did you do this for me?
+0059 | N-no, um...
+0060 | Ever since then... you haven't been yourself, Producer... I wanted to cheer you up, but didn't know how...
+0061 | So I asked everyone for advice, and... um...
+0062 | ...And everyone came.
+0063 | Yes... I-I'm sorry. Um... everyone said they were worried about you too, Producer...

@@ -48,7 +48,7 @@ Decisions are logged in `notes/decisions.md`. To change a term, edit it here and
 | 小祭 響 | **Hibiki Komatsuri** | official (SoniAni English cast) | 978 | Clerk at JET RECORDS. Hyper-enthusiastic; ends almost every line with ッ！ Polite but loud. Calls Sonico "Sonico-san". Also appears as 店員 ("Clerk") before her introduction. |
 | 宮 美也子 | **Miyako Miya** | fan | 920 | Owner of the cat café Nyan Q. Slow and dreamy, drags out sentence endings (～), ladylike (あらあら～, うふふ). Calls Sonico "Sonico-san". Others call her "Myako" (みゃーこ). |
 | 星影ベルスタ | **Bellstar Hoshikage** | fan (Siliconera 2014 once wrote "Starlight Bellstar") | 268 | Rival idol. Theatrical and princely ("――キミ次第だ", "狂恋への階段"). Calls you "Producer-kun" or "you" (キミ), and calls Sonico "Sonico". |
-| ジョージ | **George** | fan | 93 | Bellstar's taciturn associate; speaks in clipped fragments (……おい。). Calls Kurumi "Kurumi". |
+| ジョージ | **George** | fan | 93 | Owner of the live house **4649** (a pun on yoroshiku; a "gateway to success for newcomers"). Taciturn; speaks in clipped fragments (……おい。). The Producer calls him "George-san". Calls Kurumi "Kurumi". |
 | ミューズ | **Muse** | fan | 136 | Goddess of music. Gentle and formal, a little naïve. Competes for "Muse Gold" with her sister Mel. |
 | メル (mentioned) | **Mel** | default (no objection) | — | Muse's sister and rival muse. |
 | 富士見 鈴 | **Suzu Fujimi** | official | 64 | Bassist in Sonico's band. Hot-headed, threatens drop-kicks. Calls Sonico **"Nico-chan"** and Fuuri "Fuuri-chan". |

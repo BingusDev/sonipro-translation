@@ -1,0 +1,137 @@
+@file main/05mainN070
+# Chapter 5, the office, days after the Bay Fest audition. No results yet; Sonico is antsy.
+# The President exposes the Producer as just as antsy, then pitches "Bandoneon Girl": playing
+#   the bandoneon topless, bare boobs peeking through the bellows. He vetoes it.
+# While Sonico makes drinks, the President turns serious: she watched the audition, and asks
+#   whether he has really explored every way of presenting Sonico. He isn't sure; results will tell.
+# Sonico returns; the President is back to jokes, fakes a sulk, and storms back in for an "encore".
+# Choice 0101-0103 (White/Pink/Black): whom should Sonico model herself on? Miyako / Hibiki / Kurumi.
+# Ends with the Producer uneasy about the President's words.
+0000 | With the Bay Fest audition over, our everyday routine came back like always.
+0001 | However...
+0002 | Good work today, Producer!
+0003 | Good work, Sonico-chan. You're full of energy again today.
+0004 | Yes! Um, are the audition results...?
+0005 | Looks like they haven't come yet.
+0006 | O-oh, I see...
+0007 | You don't have to rush. The news will come for sure, so let's just sit tight and wait calmly.
+0008 | Uuu... You're amazing, Producer...
+0009 | I just can't stop worrying about it...
+0010 | I don't think I could ever sit tight and wait calmly...
+0011 | Haha, I guess that's the difference experience makes.
+0012 | Uuu... I'll work hard so I can be like that too!
+0013 | Relax, Sonico-chan. That guy's acting all high and mighty, but he did the exact same things you did.
+0014 | R-really!?
+0015 | He came in, checked everything from his desk to the mailbox, then sat down with a big sigh.
+0016 | ...You were watching?
+0017 | Of course. Honestly, you two are both so restless.
+0018 | ...Sorry.
+0019 | I-I'm sorry...
+0020 | If you've got time to mope, distract yourselves with one of my projects.
+0021 | ...What are you trying to make us do?
+0022 | Huh? Isn't this where you're so sorry that you just nod along?
+0023 | I'm not that stupid.
+0024 | What's with you...? And here I came up with a good idea that could lead her to a whole new passion.
+0025 | Next up is Bandoneon Girl.
+0026 | ...What's that?
+0027 | It's an instrument you play with a motion like this.
+0028 | Oh, an accordion!
+0029 | Well, close enough. And she plays it stark naked.
+0030 | ...Eeeeeeh!?
+0031 | Oh, my mistake. She can keep her bottoms on. Not her top, though.
+0032 | Eh, b-but that's...
+0033 | Bare boobs peeking through the gap in an instrument that goes back and forth...
+0034 | It's a guaranteed hit!
+0035 | B-but even if you put it that way... Wh-what about a swimsuit? Would a swimsuit be no good...?
+0036 | Then there'd be no thrill of maybe catching a peek through the gap!
+0037 | Hau!... B-but I can't play that instrument, so...
+0038 | Then it's training for you. Go hole up in the mountains!
+0038 ! 山籠り: the classic martial-arts trope of secluding yourself in the mountains to train.
+0039 | Okay, that's enough.
+0040 | Don't worry, Sonico-chan. I won't let you do anything like that.
+0041 | P-Producer...
+0042 | ...Tch.
+0043 | You can click your tongue all you want. No means no.
+0044 | I-I'll go make us some drinks!
+0045 | Maybe she was embarrassed. With just that, Sonico-chan headed off to the kitchenette.
+0046 | Honestly... Please don't say such weird things.
+0047 | It's not weird. It's the goodest, baddest idea ever.
+0048 | Which is it...? From where I'm standing, it's nothing but bad.
+0049 | Well, whatever.
+0050 | By the way, I watched the audition too.
+0051 | You did? You could have said hello, then.
+0052 | Well, a few things were bothering me.
+0053 | Bothering you?
+0054 | Yep. I think you'd better think about this a bit more seriously.
+0055 | ...What's this, all of a sudden?
+0056 | It's not sudden or anything. I've been telling you for a while.
+0057 | How you present Sonico-chan.
+0058 | Like I said, that's...
+0059 | Can you say you've thought about it seriously and explored every possibility?
+0060 | .........
+0061 | Are you certain the direction you've chosen is definitely the right one?
+0062 | ...I'm not certain. But I think the results will tell.
+0063 | Hmmm...
+0064 | What is it? Is there something else you want to say?
+0065 | No? Well, I've said what I wanted to say.
+0066 | ...Why would the President bring this up now, of all times?
+0067 | Maybe she'd seen something in the live... that made her think.
+0068 | But if so, she could have just told me then and there.
+0069 | Sorry to keep you waiting~!
+0070 | Huh? Wh-what's wrong?
+0071 | ...Oh, it's nothing.
+0072 | Yes. I was just finishing telling him all about the charms of the bandoneon.
+0073 | How you can dance a passionate tango with it!
+0074 | Eeeeeeeeeh!?
+0075 | We didn't talk about anything like that, so don't worry.
+0076 | Once Sonico-chan came back, so did the usual President-style remarks.
+0077 | Tch... Just you wait! Next time I'll cook up a gimmick so good it'll impress you both despite yourselves!
+0078 | Instead of gimmicks, could you bring us some work...?
+0079 | Ugh, what a buzzkill... Such a buzzkill...
+0080 | Only ever saying realistic stuff. Such a buzzkill.
+0081 | Haaah~... Fine, whatever~... I'm leaving now~.
+0082 | The President made a show of slumping her shoulders and left the room.
+0083 | I kind of feel sorry for the President...
+0084 | Can't be helped. Besides, she was just acting depressed.
+0085 | R-really?
+0086 | Yeah, I'm sure of it.
+0087 | B-but...
+0088 | Yeahhh! Sounds like you want an encore, so I'm baaack!!
+0089 | ...See?
+0090 | After that the President talked nonstop for about 30 minutes, and finally left just as we'd had enough.
+0091 | The President has sooo much energy~...
+0092 | Momentum is the one thing she's got plenty of...
+0093 | I-I have to work hard too!
+0094 | You don't need to take her as an example, okay?
+0095 | R-really...?
+0096 | ...Oh, then, just for example...
+0097 | Hm?
+0098 | For example, if I were to take someone as a model, who do you think it should be, Producer?
+0099 | Who?
+0100 | Y-yes!
+0101 | Miyako
+0102 | Hibiki
+0103 | Kurumi
+0101 ! Choices show the full names (宮美也子 / 小祭響 / 上条胡桃); "Hibiki Komatsuri" is over 15 chars, so given names only.
+0104 | Myako-san from Nyan Q, maybe?
+0105 | Oh, the owner of the kitty cafe!
+0106 | Yeah. Something like her would be nice.
+0107 | I see~!
+0108 | Komatsuri-san from JET RECORDS, maybe.
+0109 | The clerk at the record shop!
+0110 | Yeah, I think that energetic vibe of hers would be good.
+0111 | That's right, she was so energetic and full of drive!
+0112 | I thought energy might suit you, Sonico-chan.
+0113 | Kamijou-san from Chaotic Rush, maybe.
+0114 | The owner of the rock bar!
+0115 | Yeah. I thought that sort of slightly aggressive edge might be good.
+0116 | Ag-gres-sive... Mmm, that sounds hard, but I'll do my best!
+0117 | Well, that's just if I had to pick someone, so don't worry about it too much.
+0118 | Okay, let's get some practice in.
+0119 | Okay!
+0120 | Still, what the President said...
+0121 | It seemed like her usual self, but... was it just my imagination that something felt off?
+0122 | Felt off, or rather...
+0123 | ...No, let's not. We haven't even gotten the audition results back yet.
+0124 | Sonico-chan and I are both working hard. Overthinking things won't do any good.
+0125 | Anyway, for now, I'll focus on work. Let's do our best today too.

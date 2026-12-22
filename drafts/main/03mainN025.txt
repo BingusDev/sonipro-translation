@@ -1,0 +1,72 @@
+@file main/03mainN025
+# Week 3, the lesson studio, a few days before the Chaotic Rush live. The new song is nearly ready.
+# The Producer brings three canned drinks for a break and picks one for himself (choice 0009-0011, trust):
+#   oshiruko (hot sweet red-bean soup, no change: he scalds himself and gets handed the sports drink),
+#   hot coffee (trust up: she keeps the cold sports drink), sports drink (trust down: both drinks left
+#   for her are hot, and she bravely takes the oshiruko).
+# Choice 0042-0043 (Live/Gravure): he praises her voice or her movement. Ends with his quiet vow
+#   not to get careless before the live.
+0000 | Sonico-chan, is the new song coming along okay?
+0001 | Yes! I think it'll be ready in time for the show!
+0002 | Glad to hear it. I brought some drinks, so let's take a little break.
+0003 | Wawa, thank you so much!
+0004 | There's only one of each, but there are three kinds. Which one do you want?
+0005 | Oh, no, no, please go ahead and choose first, Producer!
+0006 | You sure? Well then...
+0007 | I'll just pick one quickly, then hand Sonico-chan hers.
+0008 | Sonico-chan's just finished her lesson, so she must be thirsty. She should get the cold one, so for me...
+0009 | Oshiruko
+0010 | Hot coffee
+0011 | Sports drink
+0012 | I think I'll have the oshiruko.
+0013 | Wawa, you even brought hot red-bean oshiruko!
+0014 | I figured you might want something sweet when you're tired.
+0015 | That's true, I was just thinking something sweet sounded nice too!
+0016 | Oh? Then do you want the oshiruko?
+0017 | Oh, no, no, don't mind me! Go ahead, drink up!
+0018 | O-okay, then I'll take you up on that...
+0019 | Yowch, hot!?
+0020 | Wawa, are you okay, Producer!?
+0021 | Ah! If you'd like, please drink this sports drink!
+0022 | Th-thanks, Sonico-chan...
+0023 | Oh no, I ended up getting handed the sports drink after all...
+0024 | Then I'll go with the coffee.
+0025 | Do you like coffee, Producer?
+0026 | Well, pretty much. How about you, Sonico-chan?
+0027 | Th-this is embarrassing to admit, but unless I put in lots of sugar and milk, it's too bitter for me to drink...
+0028 | I see. The bitterness is the good part, though.
+0029 | It's a grown-up taste, isn't it!
+0030 | Ahaha, maybe so. Here, Sonico-chan, go ahead and have whichever one you like.
+0031 | Ah, okay! Then, may I please have the sports drink?
+0032 | Help yourself.
+0033 | Okay! Thank you so much, Producer!
+0034 | All right, the sports drink is mine.
+0035 | Okay! Then I'll have... ah...
+0036 | ......
+0037 | Auu... They're both hot drinks...
+0038 | U-um, th-then, I'll have the oshiruko!
+0039 | I knew this would happen, and I did it anyway. I felt bad...
+0040 | Oh, right. Actually, there's something I've noticed lately.
+0041 | Y-yes, what is it?
+0042 | Voice in shape
+0043 | Moving better
+0044 | Your voice seems to be in good shape lately.
+0045 | Wawa, really?
+0046 | Yeah. Maybe the lessons are starting to pay off.
+0047 | I'm so happy to hear you say that!
+0048 | From here on, I want to be able to sing out even more!
+0049 | Good, good. Keep at it.
+0050 | You've been moving a lot better lately.
+0051 | Do you mean my dancing?
+0052 | Yeah, yeah. How do I put it... You can move a lot better than before, right?
+0053 | Really!? Then I'm so happy!
+0054 | Yeah. Keep this up and you might even pull off some acrobatic moves.
+0055 | I-I'm not sure I can go that far...
+0056 | It's all about guts, Sonico-chan!
+0057 | Y-yes! Understood!
+0058 | All right, keep up the good work.
+0059 | Okay! I'll give it my all!
+0060 | Good, good. At this rate, she should go into the live in great shape.
+0061 | Still, I couldn't let my guard down.
+0062 | From here on, we had to keep building carefully, one step at a time.
+0063 | I didn't say it out loud, but I made that vow in my heart.

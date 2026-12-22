@@ -1,0 +1,105 @@
+@file main/06mainN090
+# The beach at sunset, after the Producer has told Sonico his new plan. They stroll; the sea breeze clears his gloom.
+# Sonico is good at ＜１＞swimming＜１＞ and trains so she can swim with whales someday (she studies marine biology).
+#   Choice 0024-0025: does he like whales (Trust up) or not really (she offers to "explain whales").
+#   She then gushes about blue whales unstoppably (blue in English, shiro "white" in the Japanese name
+#   shironagasu kujira) until he gently stops her before humpbacks.
+# The song's lyrics mention stars, so a night show might suit it, though the lonely dusk fits a ballad too.
+# Choice 0073-0074 (Live/Gravure): praise her singing or her dancing. Ends resolving to start over.
+0000 | Once Sonico-chan and I finished talking, we naturally ended up taking a walk along the beach together.
+0001 | The breeze feels so nice...
+0002 | Yeah, it does.
+0003 | With the heat from the live still in me, it's just right, I mean...
+0004 | Just as Sonico-chan said, the sea breeze was blowing pleasantly.
+0005 | It was as if the wind brushing past me was blowing away all the gloom I'd felt until now.
+0006 | It's been muggy for ages, but today was sunny, after all.
+0007 | Yes!
+0008 | Nnnn~!! This feels so good~♪
+0009 | ...Ah, wawa, I-I'm sorry! Doing that in front of you, Producer...
+0010 | Ahaha, it's fine, don't worry about it. That's just so Sonico-chan.
+0011 | Auuu...
+0012 | Maybe it would've felt even better to go in the water.
+0013 | Ah, yes!
+0014 | I'm good at ＜１＞swimming＜１＞, so I really wanted to swim!
+0015 | Oh, really?
+0016 | Yes! I'm working hard so I can swim with whales someday!
+0017 | So I'm good at swimming!
+0018 | O-oh, I see.
+0019 | Swimming with whales... that's quite a reason...
+0020 | But I had a feeling Sonico-chan might really make it come true someday.
+0021 | Since you want to swim with them, I guess you must really like whales and things?
+0022 | Yes! I love ＜１＞whales＜１＞ and ＜１＞dolphins＜１＞ so much!
+0023 | Don't you like them, Producer?
+0024 | I like them
+0025 | Not really
+0026 | I like them, I guess.
+0027 | Watching them is kind of soothing.
+0028 | I know, right! You'd love to ride on a whale's back, wouldn't you!
+0029 | W-well, I wouldn't go that far...
+0030 | Sonico-chan had perked right up, but I couldn't bring myself to say I didn't like them as much as she did.
+0031 | Not really, I guess.
+0032 | Oh my! But they're so cute!
+0033 | I do think they're cute, but I wouldn't say I like them.
+0034 | I see...
+0035 | But maybe I'm judging without trying. I don't know them well, so I neither like nor dislike them.
+0036 | Th-then I'll explain all about whales for you!
+0037 | It was rare to see Sonico-chan take the lead like this.
+0038 | Maybe I'll listen to Sonico-chan's explanation for a bit.
+0039 | You know the blue whale, right? We call it "shironagasu kujira" in Japanese.
+0039 ! The joke (0041) is that the English name says "blue" while the Japanese name shironagasu kujira contains shiro, "white". The Japanese name is given here so 0041 works.
+0040 | It's the biggest whale alive today!
+0041 | Isn't it funny how the English name has "blue" in it, but the Japanese one has "shiro," white?
+0042 | From far off in the water, they look kind of bluish, so I bet that's where the "blue" came from!
+0043 | They're also famous for their super loud calls!
+0044 | S-Sonico-chan?
+0045 | They have several kinds of calls, and they say they use them to keep in touch with each other...
+0046 | Isn't it amazing that creatures so big really communicate with each other like that!
+0047 | Sonico-chan kept talking at an incredible pace.
+0048 | She was so unlike her usual self that I couldn't hide my surprise.
+0049 | What do you think! Did I get across how wonderful whales are?
+0050 | Y-yeah. You got it across just fine.
+0051 | Next, about humpback whales...
+0052 | S-Sonico-chan. Th-that's plenty for now.
+0053 | Mmmm~... There's still so much more I want to tell you, though...
+0054 | Well, um, let's save that for another time.
+0055 | Okay! I'd love to!
+0056 | I was glad to see a new side of Sonico-chan, but it was so different that that was all I could say.
+0057 | Next time I'll be better prepared to listen...
+0058 | At this rate, we'd end up back on whales, so I decided to change the subject.
+0059 | Come to think of it, maybe today's stage would've been even better at night.
+0060 | At night?
+0061 | Yeah. The lyrics had the word "stars" in them and all.
+0062 | I see~, that's true!
+0063 | Oh, but I also like the slightly lonely feeling of the dusk...
+0064 | It's a ballad, after all. I get that, too.
+0065 | So I guess it's hard to pick one over the other.
+0066 | Wawa, it's true, if I could only pick one... mmmm... that's a toughie...
+0067 | Oh, that's right. There's something I wanted to ask you!
+0068 | Hm?
+0069 | Um, I know I still need a lot more practice, but...
+0070 | Um, if there was anything that was good, I was hoping you could tell me.
+0071 | Come to think of it, I hadn't told her anything like that yet.
+0072 | What had been good?
+0073 | Lovely singing
+0074 | Great dancing
+0075 | Your singing voice was lovely.
+0076 | It suited the acoustic sound really well, just right for a ballad.
+0077 | Really!? I'm so glad...
+0078 | I'm embarrassed to say it, but, um, I hadn't practised it very much yet...
+0079 | I'd never have guessed, from how well it came out.
+0080 | Thank you so much!
+0081 | Um, I'm feeling a tiny bit more confident now!
+0082 | Your dancing was really good.
+0083 | Your movements were slow, but they still had real contrast, you know?
+0084 | R-really?
+0085 | I was told to watch out for that, so I was careful, but I was worried whether I was doing it right...
+0086 | Then I'd say you nailed it.
+0087 | Th-thank you so much!
+0088 | Well, it's getting to be about time. Let's head home too.
+0089 | Okay!
+0090 | With our plans settled, I felt our path was finally becoming clear.
+0091 | Let's start over again, from here.
+0092 | That's what I thought as I gazed at the horizon beyond the sea.
+0093 | When I looked at Sonico-chan beside me, she was gazing out at the sea too.
+0094 | I'm sure Sonico-chan felt the same way.
+0095 | ...Let's do our best again, starting tomorrow.

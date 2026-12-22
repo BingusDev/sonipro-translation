@@ -1,0 +1,85 @@
+@file main/04mainN015
+# Week 4, the photo studio. Flyer shoot for the new, bigger live house.
+# The owner asked for something "＜３＞Pop＜３＞" and "＜３＞happening＜３＞" (イケてる, slightly dated slang for
+#   cool/hot); the Producer privately takes it to mean "＜３＞Sexy＜３＞" (gravure theme, green tag).
+# Choice 0015-0016 (Live/Gravure): think like a singer (he pictures Saturday Night Fever; not rock)
+#   / play up her body. Sonico asks for one more shot; choice 0040-0042 (White/Pink/Black):
+#   cute twirl / energetic jump / cool rock scream. Upbeat, ends with the shoot a success.
+0000 | Ah, Producer! Good morning!
+0001 | Yeah, good morning, Sonico-chan.
+0002 | I look forward to working with you again today!
+0003 | Yeah, you're plenty fired up today too.
+0004 | Yes! Today's the shoot for the new live house's flyer, right?
+0005 | Yeah. Let's work hard so we get good photos this time too.
+0006 | Okay!
+0007 | The owner did give us some instructions, actually.
+0008 | Ah, okay.
+0009 | Apparently they want something "＜３＞Pop＜３＞" and "＜３＞happening＜３＞".
+0009 ! イケてる: dated-ish slang for "cool/hot". "Happening" keeps the slightly old-fashioned feel (cf. the Saturday Night Fever line at 0021).
+0010 | H-happening...?
+0011 | Yeah, a "happening" look.
+0012 | They probably mean "＜３＞Sexy＜３＞," but to get that across to Sonico-chan better...
+0013 | Mmmm... Even if you say that, I don't know what I should do...
+0014 | Hmm, let's see.
+0015 | Think "singer"
+0016 | Emphasize body
+0017 | Keep in mind that you're a singer.
+0018 | A singer?
+0019 | Yeah, a happening sort of... picturing rock would be good.
+0020 | Rock... right! That I sort of get!
+0021 | Oh, really? I'm picturing something like Saturday Night Fever, though...
+0021 ! The joke: he says rock but pictures a disco movie. Kept as is.
+0022 | I-I think it'll probably be fine!
+0023 | Something that emphasizes your body, I guess.
+0024 | U-understood!
+0025 | I mean, when people say "happening," I think that's what they mean.
+0026 | I-is that so?
+0027 | Yeah, I'm pretty sure.
+0028 | Understood! I'll give it a try!
+0029 | Okay, let's get started for now. Something "＜３＞Pop＜３＞" and "＜３＞happening＜３＞."
+0030 | Okay! I look forward to working with you!
+0031 | Okay, let's call it there.
+0032 | U-um!
+0033 | Hm?
+0034 | Um, would it be all right if we took just one more?
+0035 | Well, actually, I haven't managed to get one that feels like "This is it!" yet...
+0036 | Sure, if you say so, Sonico-chan, let's take just one more.
+0037 | Yes! Thank you very much!
+0038 | It seemed Sonico-chan was still unsure of herself, and hadn't gotten the shot she wanted.
+0039 | Maybe I should give her a little more direction here.
+0040 | Show cuteness
+0041 | Show energy
+0042 | Show coolness
+0043 | Okay, for the last one let's show how cute you are.
+0044 | How cute I am...
+0045 | Imagine your skirt swirling out softly as you twirl.
+0046 | Softly... Ah, sort of like a princess, maybe?
+0047 | That's it. Like you're spinning around on the spot with a smile.
+0048 | Um...
+0049 | Ehehehehe♪
+0050 | Oh, that was really good.
+0051 | Really!?
+0052 | Okay, let's go with that feel for the real thing.
+0053 | Understood!
+0054 | Let's show how energetic you are.
+0055 | Like you're jumping, you know?
+0056 | Um...
+0057 | Hiyaaah!
+0058 | L-like this?
+0059 | Yeah, that's good. But be careful not to hurt yourself.
+0060 | Y-yes!
+0061 | Let's try showing how cool you are.
+0062 | Cool... Do you mean something rock-ish?
+0063 | Yeah, I think that's right.
+0064 | Like you're gripping the mic and shouting.
+0065 | Gripping the mic...
+0066 | Here we gooooooo!!
+0067 | ...Haaah... H-how was that?
+0068 | Yeah, that was really great. Let's go with that.
+0069 | Y-yes!
+0070 | Okay, how did it go, Sonico-chan?
+0071 | Great! I think it was perfect!
+0072 | Um, thank you very much for the advice!
+0073 | Sure.
+0074 | Now the photos are perfect too. Let's keep this up for the live as well.
+0075 | Okay!

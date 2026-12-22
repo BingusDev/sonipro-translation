@@ -1,0 +1,84 @@
+@file main/05mainN090
+# Chapter 5, the office. The Bay Fest audition results arrive; the President has called everyone in.
+# Present: the President, Kitamura (still in his hannya mask), Sonico, the Producer.
+# Sonico hasn't dared open the envelope and asks the Producer to. The letter (blank nameplate,
+#   0029-0032) is a polite form rejection; the big word is "Not Selected" (落選).
+# Sonico forces a cheerful face and runs off to make tea. The President shrugs it off; Kitamura,
+#   unreadable behind his mask, says he did his best. Sonico comes back with puffy eyes.
+# Mood: crushing. The Producer hides the gift he bought in 05mainN080, shaking with frustration.
+0000 | The President called, and I rushed to the office.
+0001 | G-good morning!
+0002 | My, impressive. It hasn't even been 20 minutes since I called, you know?
+0003 | W-well, the audition results came, right!?
+0004 | Yes, they did.
+0005 | Oh, Kitamura-san, you're here too?
+0006 | I received word, so I came.
+0007 | Yep yep, I called him.
+0008 | Producer!
+0009 | You're already here too, Sonico-chan.
+0010 | Yes!
+0011 | S-so, the results...
+0012 | Th-they're right here...
+0013 | Sonico-chan timidly took out an envelope.
+0014 | You haven't opened it yet?
+0015 | N-no... Um, I thought it'd be better if you were here, Producer...
+0016 | A-and also, um, I was scared to open it myself...
+0017 | So, um, would it be all right if you opened it for me, Producer...?
+0018 | Y-yeah...
+0019 | I took the envelope from Sonico-chan.
+0020 | My fate and Sonico-chan's hung on this envelope, which weighed less than 15 grams.
+0021 | I swallowed hard in spite of myself.
+0022 | ...May I open it?
+0023 | Yes. Go ahead.
+0024 | I carefully tore open the envelope and took out the paper inside.
+0025 | I could tell everyone was watching with bated breath.
+0026 | My own heartbeat sounded strangely loud.
+0027 | We've worked so hard to get here. I'm sure we passed.
+0028 | I steeled myself, let out a deep breath, and read the paper that had been inside.
+0029 | Thank you very much for entering the "Tokyo Bay Festival."
+0030 | This time, we received applications from far more people than we have places for.
+0031 | As a result, we are unable to answer the hopes of every one of you, for which we deeply apologise.
+0032 | After rigorous screening, the result is--
+0033 | I couldn't read any further.
+0034 | Because the big words "Not Selected" leapt out at me.
+0034 ! 落選 = "not selected / rejected" (in an audition or election). Printed big on the letter.
+0035 | "Rigorous," my foot.
+0036 | Did they even really watch?
+0037 | Sonico-chan had worked so hard, and yet...
+0038 | That's right. Sonico-chan worked so hard.
+0039 | So why?
+0040 | U-um, Producer...?
+0041 | ...Ah.
+0042 | Before I knew it, I'd crumpled the paper in my fist.
+0043 | How am I supposed to tell her this?
+0044 | Right. I just need to say it lightly.
+0045 | If I do that, then surely...
+0046 | .........
+0047 | But with Sonico-chan's eyes on me like this, there was no way I could say it lightly.
+0048 | W-well...
+0049 | ...Ah.
+0050 | S-so I wasn't selected after all?
+0051 | .........
+0052 | I-I'm sorry! If I'd worked harder, maybe I would have passed...
+0053 | B-but, but, there's still lots more ahead of us!
+0054 | S-so, um, let's cheer up, Producer!
+0055 | ...I'm sorry.
+0056 | Sonico-chan said it as if it didn't bother her... but it was obvious she was forcing herself.
+0057 | Even so, all I could do was go along with what she said.
+0058 | How pathetic of me.
+0059 | U-um, I... I'll go make some tea!
+0060 | With that, Sonico-chan hurried off.
+0061 | Well, these things happen.
+0062 | It's not like this is the first time you've seen those words, either.
+0063 | That's... true, but...
+0064 | Um, I'm sorry, Kitamura-san. It's because I wasn't good enough that things turned out like this...
+0065 | No... You, well... You did your best, in your own way.
+0066 | ...I'm sorry.
+0067 | Kitamura-san's face was hidden behind his mask, so I couldn't read it.
+0068 | Even so, his disappointment came through in every word.
+0069 | ...There will be other chances. Please keep at it.
+0070 | Okay...
+0071 | Nodding was all I could manage.
+0072 | Later, when Sonico-chan came back with the tea, her eyelids were slightly swollen.
+0073 | It's all my fault.
+0074 | Keeping the gift I'd prepared hidden away, I sat there the whole time, trembling with frustration.

@@ -1,0 +1,182 @@
+@file main/04mainN030
+# Week 4, show day at the big live house "4649" (a numeric pun read "yoroshiku", i.e. "nice to meet
+#   you / looking forward to working with you"; its owner George keeps saying exactly that).
+# George (plate ??? until he names himself) is the owner: sunglasses, huge intimidating presence,
+#   clipped fragments. He liked the flyer photo. Choice 0044-0045 (trust): Producer talks / lets
+#   Sonico keep the conversation going (she flounders with weather small talk).
+# The other performer is Bellstar. She is cool and curt with Sonico, only tells the Producer to calm
+#   her nerves because she doesn't want to see an awful stage. Sonico is hurt ("still so far away").
+# Choices 0107-0108 (trust), 0124-0126 (White/Pink/Black). George: Bellstar acts like that toward
+#   rivals; Sonico has been acknowledged. The Producer realises they had it wrong. Crunch time.
+0000 | So this is 4649...
+0000 ! 4649 reads "yo-ro-shi-ku" (nice to meet you / let's get along). Kept as the name; George's "...Yoroshiku" lines echo it but can't be shown in English.
+0001 | Wh-what a big live house...
+0002 | Y-yeah...
+0003 | I couldn't hide my surprise at how much bigger it was than I'd imagined.
+0004 | Wh-what if she fails...
+0005 | I almost started thinking that, and hastily shook my head to drive the thought away.
+0006 | Waah~! So today I'll be standing on this stage!
+0007 | Y-yeah. Actually, Sonico-chan, you don't seem nervous at all.
+0008 | No, actually I'm very thoroughly nervous!
+0009 | Huh, you are?
+0010 | But, um, I'm so nervous it's gone all the way past it, so... I feel kind of floaty!
+0011 | Oh, and also, also! I'm really happy I get to stand on such a big stage, so...
+0012 | Apparently she had so many feelings at once that she couldn't express them well.
+0013 | I'm not sure that's a good thing, but it's better than being too nervous, maybe?
+0014 | O-okay! Let's do our best today like always, Sonico-chan!
+0015 | Yes! I'll give it everything I've got again today!
+0016 | ...Hey.
+0017 | Huh?
+0018 | I turned toward the voice, and there stood--
+0019 | --a man giving off a clearly extraordinary air of intimidation.
+0020 | Um, uh, were we being too loud, maybe?
+0021 | .........
+0022 | The man said nothing.
+0023 | Because of his sunglasses, I couldn't tell where he was looking.
+0024 | But the eyes behind those sunglasses seemed to glint, as if sizing up Sonico-chan and me.
+0025 | U-um...
+0026 | Unable to bear the silence, I was just about to speak to him again, when...
+0027 | ...Owner of this place. 4649. ＜２＞George＜２＞.
+0028 | Y-you're the owner! Pardon me...
+0029 | Awawa, u-um, I'm, my name is Super Sonico!
+0030 | I look forward to working with you today!
+0031 | ...Likewise.
+0031 ! よろしく: the venue's name (4649 = yoroshiku). Pun can't carry; see 0000.
+0032 | Seeing George-san speak so few words, I could feel loud and clear that he was no ordinary man.
+0033 | With him standing silently right in front of us, the pressure was something else.
+0034 | The flyer photo...
+0035 | Was good...
+0036 | Ah, yes! Thank you very much for letting us do that as well.
+0037 | Thank you very much!
+0038 | .........
+0039 | U-um...
+0040 | .........
+0041 | If he complimented the flyer, I don't think he's in a bad mood... probably.
+0042 | But for some reason, George-san had fallen silent.
+0043 | Wh-what should I do? Should I say something?
+0044 | Talk to him
+0045 | Let Sonico talk
+0046 | R-right. Are the other performers here already? Um, I'd like to say hello if we can...
+0047 | As usual, the President hadn't told us any details, so we'd come today knowing nothing.
+0048 | Over there...
+0049 | Th-thank you. Well then, we look forward to working with you today.
+0050 | Likewise...
+0051 | Sonico-chan.
+0052 | Y-yes!
+0053 | Could you keep the conversation going for a bit?
+0054 | R-r-right, understood! Leave it to me!
+0055 | U-um... It's such an auspicious day, perfect weather for a live~! So, um, that's great!
+0056 | .........
+0057 | ...Um.
+0058 | .........
+0059 | Ah, uu...
+0060 | Sonico-chan, hang in there!
+0061 | Ah, th-that's right! Are the performers for today here already!?
+0062 | Um, if possible, I'd like to say hello...
+0063 | Over there...
+0064 | Th-thank you very much! Um, well then, I look forward to working with you today!
+0065 | Likewise...
+0066 | Leaving George-san, I looked over toward the other performers, meaning to say hello.
+0067 | ...Huh?
+0068 | There I spotted a face I knew.
+0069 | Th-that's... Bellstar-san!?
+0070 | It seemed Sonico-chan had noticed too.
+0071 | Wait, is the other performer Bellstar Hoshikage?
+0072 | Just then, I remembered how the President had acted when she told us about this live house.
+0073 | ...When I brought up Bellstar Hoshikage, the President had a look. Did she know about this?
+0074 | Wh-what should we do, Producer?
+0075 | What else can we do... L-let's just go say hello for now.
+0076 | O-okaaay...
+0077 | U-um, we look forward to working with you today.
+0078 | ...Oh? Sonico, and Producer-kun from the other day.
+0079 | ...You remember us?
+0080 | But of course.
+0081 | Um, ah-ah-ah-um, t-t-today, I l-l-look forward to wowking with you!
+0082 | ...Likewise.
+0083 | Sonico-chan was incredibly nervous, maybe too nervous. Bellstar Hoshikage, by contrast, was calm.
+0084 | Um, well, uh...!
+0085 | I-I never thought I'd get to stand on the same stage as you again...!
+0086 | A-and today of all days, um... I-I was so surprised!
+0087 | ...Producer-kun.
+0088 | But Bellstar Hoshikage ignored Sonico-chan's words and turned to me instead.
+0089 | What is it?
+0090 | Do take care to calm her nerves properly.
+0091 | I have no wish to watch a dreadful stage, after all.
+0092 | Huh... ah...
+0093 | She'll be fine. She seems nervous, but she changes once she's on stage.
+0094 | If that is so, very well.
+0095 | U-um...!
+0096 | Well then, I trust today will go well.
+0097 | O-okay...
+0098 | Without a word to Sonico-chan, Bellstar Hoshikage ended the talk and withdrew to the dressing room.
+0099 | I couldn't hide my confusion at how different she was from last time.
+0100 | Well, it's not as if we'd had any real connection in the first place...
+0101 | ...Hau.
+0102 | What's wrong, Sonico-chan?
+0103 | N-no... It's just, I feel like I barely got to talk with her...
+0104 | Well, you know, it's right before the show. Can't be helped, I think.
+0105 | Th-that may be, but... it feels like she isn't taking me seriously... Uuu...
+0106 | I guess it means... I'm still so far away.
+0107 | Surely not!
+0108 | Maybe, for now
+0109 | I'm sure that's not it.
+0110 | Do you think so...?
+0111 | Don't let it get to you. Right now, focus on the show.
+0112 | O-okay...
+0113 | Maybe you still are, for now.
+0114 | I knew it...
+0115 | But that's only "for now." Let's get closer from here on.
+0116 | O-okay...
+0117 | But I finally got to stand on the same stage as her...
+0118 | It seemed Sonico-chan was more conscious of Bellstar Hoshikage than I'd realized.
+0119 | But I couldn't send her on stage while she was still feeling down.
+0120 | I had to cheer her up somehow.
+0121 | For now, I'd better go over the direction for today's live with her once more.
+0122 | Okay, Sonico-chan. Let's go over the direction for today's live.
+0123 | O-okay.
+0124 | Aim for cute
+0125 | Aim for energy
+0126 | Aim for power
+0127 | Let's work on putting your cuteness front and center.
+0128 | O-okay!
+0129 | Show them something Bellstar Hoshikage doesn't have, and knock their socks off.
+0130 | Something she... doesn't have...
+0131 | Yeah. Make the most of what's great about you, Sonico-chan.
+0132 | U-understood!
+0133 | Let's work on putting your energy out front.
+0134 | Okay!
+0135 | If you show them what makes you you, Sonico-chan, I'm sure even Bellstar Hoshikage will be convinced.
+0136 | ...Understood! I'll give it a try!
+0137 | Let's show them how powerful you are.
+0138 | Powerful, right!
+0139 | Yeah. Let's show them you're even stronger than Bellstar.
+0140 | I-I'll do my best!
+0141 | Everyone has to pass through this gateway, apparently. Let's give it our all.
+0142 | Y-yes! That's right!
+0143 | Come on, you need to get ready too, Sonico-chan.
+0144 | Ah... um, I'll give it my all again today, so...!
+0145 | Okay. Oh, but take care of your throat.
+0146 | Yes! Well then, I'm off!
+0147 | ...I feel like I couldn't say much to encourage her, but judging by that, she'll be okay.
+0148 | Still, who'd have thought Bellstar Hoshikage was today's other performer...
+0149 | And was it just because it was still before the show that she seemed so totally different from before?
+0150 | .........
+0151 | How long had he been there? Before I knew it, George-san was standing beside me.
+0152 | He's a quiet man, but standing next to him naturally put me on edge.
+0153 | She's been acknowledged...
+0154 | Huh?
+0155 | ...Sonico. Bellstar acknowledges her.
+0156 | Is... that so?
+0157 | .........
+0158 | George-san nodded quietly at my words.
+0159 | But... she reacted totally differently from before... Like she was brushing her off even more than last time.
+0160 | That's how Bellstar acts... toward rivals.
+0161 | Huh? Really?
+0162 | Yeah...
+0163 | So that means Bellstar Hoshikage really sees Sonico-chan as a rival?
+0164 | ...Well, I'll be.
+0165 | Sonico-chan, looks like we had it all wrong.
+0166 | ...It's starting.
+0167 | Ah, r-right...
+0168 | Anyway, let's focus on the live for now. Isn't that what I told Sonico-chan?
+0169 | Go for it, Sonico-chan. Looks like this is the moment of truth.

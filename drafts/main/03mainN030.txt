@@ -1,0 +1,128 @@
+@file main/03mainN030
+# Week 3, Chaotic Rush ("small venue" background), show day of Sonico's headline live.
+# Sonico is a nervous wreck. She lists the other acts (a shrine maiden, a gas mask, a heavy stretcher,
+#   a "man"), and the Producer answers each with the same deadpan "Yeah, there was" plus a silly guess.
+# Kurumi arrives, tail already wagging. Her "wonderful" (ワンダフル) makes Sonico echo "wan?" (woof):
+#   rendered as "howlin'" / "Awoo?" (see note at 0025). Sonico says she'll try to be like Bellstar.
+# Choices: 0045-0047 the stage concept (White/Pink/Black); 0070-0071 water/outfit (Live/Gravure).
+# The Producer, rattled himself, asks Sonico to hold his hand to stop it shaking. They watch the
+#   other acts, and he sends her off: "I believe in you."
+0000 | Today's finally the day... How are you feeling, Sonico-chan?
+0001 | Y-y-y-y-yes! I'm perfectly fime!
+0001 ! ばっちりでうっ: she flubs です into でう from nerves; "fime" for "fine".
+0002 | Yeah, you're super nervous.
+0003 | Th-th-th-that's not...
+0004 | It's okay. You practiced hard, so just calm down.
+0005 | Y-yes!
+0006 | Oh, right. Did you see the people performing on stage today?
+0007 | Ah, yes! I made sure to greet every one of them properly!
+0008 | What were they like?
+0009 | Um... Oh, right! There was a shrine maiden!
+0010 | Yeah, there was. She'll probably do a sacred kagura dance, or say some prayers for us.
+0011 | Oh, and there was someone wearing a gas mask!
+0012 | Yeah, there was. I bet they'll be a big hit on stage, spraying steam everywhere or something.
+0013 | Oh, and there was someone doing really thorough stretches...
+0014 | Yeah, there was. I bet they'll headbang like crazy. It'd be dangerous not to loosen up first.
+0015 | That's it! Um, and there seemed to be a man there too...
+0016 | Yeah, there was. Though the one inside might actually be a woman. But don't say so. That's the rule.
+0016 ! 中身は女性かも: "the one inside" as if a costume. Kept the Producer's deadpan "that's the rule".
+0017 | Oh, and, and...
+0018 | Yeah, lots of them. But that's a rock bar lineup for you. Quite the cast.
+0019 | They were such an eccentric bunch, there was no other way to put it.
+0020 | Somehow, I felt like I finally understood why the President recommends this rock bar.
+0021 | Oh, ya made it.
+0022 | Ah, Kamijou-san. Thanks for having us today.
+0023 | I-I may be an unworthy one, but please be good to me!
+0023 ! ふつつか者ですが: a stiff, old-fashioned greeting best known from brides meeting the in-laws. Over-formal on purpose.
+0024 | Unlike last time, Kamijou-san's tail was wagging right from the start.
+0025 | Last time was all right, but today, make it somethin', like, howlin'.
+0025 ! ワンダフル (wonderful) begins with ワン, "woof" in Japanese; Sonico echoes わん？ Swapped to "howlin'" / "Awoo?" so the dog joke (Kurumi's dog hat) still works. 0030 follows suit.
+0026 | Awoo?
+0027 | Hah?
+0028 | Ah, w-well, um, er...
+0029 | No, no, it's nothing. We'll do our best to live up to your expectations.
+0030 | I get it, Sonico-chan. When that scary voice suddenly says "howlin'," you just have to howl back.
+0031 | Yeah. I went outta my way to have ya close the show. So don't go draggin' the others down.
+0032 | Thank you for that. Thanks to you, Sonico is really fired up.
+0032 ! そに子の方も: plain "Sonico" (no -chan) when talking about his talent to an outsider.
+0033 | Don't mention it. If she don't do her job, I just won't ever book her again, that's all.
+0034 | Ha, hahaha...
+0035 | U-um! I'll do my best to be like Bellstar-san was last time!
+0036 | ...Like Bellstar? You?
+0037 | Y-yes... Well, I'm still at the stage of just hoping I could be... but...
+0038 | Hmm...
+0039 | Well, go for it.
+0040 | Y-yes.
+0041 | Come to think of it, what kinda vibe ya got in mind for today's stage?
+0042 | Um...
+0043 | At that, Sonico-chan sent a look my way.
+0044 | Looked like she wanted me to answer.
+0045 | A gentle finish
+0046 | Give 'em energy
+0047 | Endless encores
+0048 | We'll close the night on a soft, heartfelt note.
+0049 | Ahh? What kinda wet-blanket talk is that?
+0050 | But I bet you won't be able to look away. We'll make it moving, with an afterglow that lingers.
+0051 | Y-yes!
+0052 | Well, guess I'll see for myself.
+0053 | We'll fill everyone with energy, you'll see.
+0054 | Fill 'em with energyyy?
+0055 | Yes. The kind that makes even the people watching want to jump around.
+0056 | Hahh?
+0057 | Y-yes! I'm hoping to go out there and Hiyaaah!! it!
+0058 | We'll make it so the encores go on all night.
+0059 | Hahn... Big talk.
+0060 | That's how powerful a stage we'll make it.
+0061 | Yes! I-I'll give it my all until I drop!
+0062 | Well, go ahead and try it, if ya can.
+0063 | Right, things'll kick off in a bit.
+0064 | Okay. Thanks again for today.
+0065 | Thank you very much!
+0066 | I-it's almost time, it seems...!
+0067 | Yeah, that's right.
+0068 | Hawawa, um, I've finished greeting everyone else... so, um, what should I do now...!?
+0069 | Yeah, that's right.
+0069 ! He repeats うん、そうだね even though she asked a question: he's flustered too.
+0070 | Water okay?
+0071 | Outfit okay?
+0072 | Had enough water?
+0073 | Y-yes! I was careful not to drink too much!
+0074 | Good, good. And then...
+0075 | Is your outfit okay?
+0076 | Y-yes! It's fine... I think!
+0077 | We'll have to check that later too. And then...
+0078 | Can't forget this one: could you stop my hands from shaking?
+0079 | Y-yes!
+0080 | Sonico-chan took my hand and squeezed it tight.
+0081 | H-h-how's this?!
+0082 | ...Yeah. I'm calming down a little.
+0083 | Wait, huh? Why is Sonico-chan holding my hand?
+0084 | It's oka~y... It's oka~y, it's oka~y...
+0085 | Wait, hawawa!? I-I-I'm so sorry!!
+0086 | Sonico-chan must have come to her senses too. She let go and jumped back.
+0087 | U-um, I, I just did what you said without thinking... and squeezed your hand so hard... um, I'm sorry!
+0088 | Oh, no, no, I'm the one who said it because I was rattled.
+0089 | A-auu...
+0090 | Well, how should I put it. They say holding someone's hand calms you down. So? Feel calmer?
+0091 | Um... yes. I'm a little calmer.
+0092 | Well then, all's well that ends well.
+0093 | Y-yes, it is!
+0094 | Besides, you're on last, Sonico-chan, so why not just enjoy the other acts for now?
+0095 | Ah, yes! Actually, I was curious what kind of shows the others would put on...
+0096 | All right, let's watch until it's your turn.
+0097 | I'm sure you'll learn a lot from them.
+0098 | Y-yes! Understood!
+0099 | After that, Sonico-chan and I enjoyed the other acts.
+0100 | A few times, Sonico-chan cried out as if thunderstruck. Maybe it was good inspiration for her.
+0101 | And then--
+0102 | I-is it about time to get ready...?
+0103 | Yeah. You'd better head over soon.
+0104 | Th-then, um, I'll do my best--
+0105 | Sonico-chan.
+0106 | Yes?
+0107 | I believe in you.
+0108 | I know you'll see it through, Sonico-chan.
+0109 | ...Okay!
+0110 | Well then, I'm off, Producer!
+0111 | Yeah, I'll be right here watching!
+0112 | Okay!

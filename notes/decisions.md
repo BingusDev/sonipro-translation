@@ -36,3 +36,9 @@ Newest at the bottom. Each entry is dated and notes who decided.
 - **2026-12-22, user:** pilot approved ("Looks good, continue"). Scaling the same process to the main story.
 - **2026-12-22, user:** シド stays "Sid" (no expansion to Sid Vicious). Crude body words follow the Japanese word: ボイン = knockers, 乳/おっぱい = boobs, 胸 = chest.
 - **2026-12-22:** wave 1 (chapters 1–3 part 1) drafted and independently reviewed. 3 meaning slips and about 120 tone and polish fixes applied. 2,950/31,509 units done.
+- **2026-12-22:** wave 2 (chapter 3 part 2 to chapter 6) drafted and reviewed. 4 meaning slips and about 200 polish fixes applied. 6,000/31,509 units done.
+- **2026-12-22, user:**
+  - 4649 stays a bare name, with no gloss.
+  - Keep the abridged Jugemu.
+  - イケてる = "happening".
+  - General principle: don't add explanations to lines unless a line would otherwise make no sense.

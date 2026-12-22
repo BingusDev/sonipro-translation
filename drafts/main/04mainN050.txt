@@ -1,0 +1,80 @@
+@file main/04mainN050
+# Week 4, 4649, after Sonico's set (middling result: better than before, but she could have done more).
+# Her MC (stage talk between songs) was clearly modelled on Bellstar; she admits copying someone she
+#   respects. The Producer lets it go for now.
+# Bellstar's set: the crowd falls silent, captivated; he and Sonico stand there like empty shells.
+# Bellstar leaves straight after. George ("Not a bad live") silently stops the Producer from telling
+#   Sonico that Bellstar's coldness means she sees her as a rival. He doesn't know why, but it feels
+#   important. Mood: subdued, unresolved.
+0000 | And so Sonico-chan's stage came to an end.
+0001 | The crowd and the stage were both better than before, but I felt today's Sonico-chan could have done more...
+0002 | Good work, Producer!
+0003 | Yeah, good work, Sonico-chan.
+0004 | I'm sorry, I've still got a long way to go...
+0005 | Sonico-chan said it with her shoulders slumped.
+0006 | Nah, this is only the beginning.
+0007 | Besides, it wasn't that bad a stage.
+0008 | I'm glad, if that's true...
+0009 | By the way, there's something I was wondering about. Your MC, the talk between songs...
+0009 ! ＭＣ: an artist's talk to the crowd between songs.
+0010 | Ah, yes.
+0011 | You modeled it on someone else, didn't you?
+0012 | Yes, that was what had bothered me most about Sonico-chan's live.
+0013 | She didn't say so outright, but it really did look like she was thinking of Bellstar Hoshikage.
+0014 | Yes! I thought it'd be better to imitate someone I really respect.
+0015 | I see.
+0016 | So that's what it was.
+0017 | Was that... no good?
+0018 | ...No, that's not it.
+0019 | It bothered me, but... it's not really worth bringing up.
+0020 | N-next is Bellstar-san's stage, right!?
+0021 | Sonico-chan had apparently rushed out of the dressing room to see Bellstar Hoshikage's stage.
+0022 | Needless to say, the moment she appeared, the loudest cheers of the night went up.
+0023 | Waaah~~!!
+0024 | Even Sonico-chan, beside me, cried out without meaning to.
+0025 | And the moment Bellstar Hoshikage began to sing, the audience fell silent.
+0026 | Just like that time.
+0027 | Everyone was enchanted, completely captivated.
+0028 | An overwhelming performance, and the singing ability to match.
+0029 | It wasn't the first time I'd seen her live.
+0030 | Even so... I was drawn into the overwhelming world that Bellstar Hoshikage created.
+0031 | It felt as though my heart had been shaken, and seized in a tight grip.
+0032 | I-- no, we could only stand there dazed like empty shells, watching, transfixed.
+0033 | Before I knew it, Bellstar Hoshikage's live was over.
+0034 | ...Bellstar Hoshikage really is amazing, huh.
+0035 | Yes... she is...
+0036 | The moment I said it, I knew I'd messed up.
+0037 | Saying it like that might hurt Sonico-chan's feelings, wouldn't it?
+0038 | But it seemed Sonico-chan was still spellbound by Bellstar Hoshikage's live.
+0039 | She'd answered me, but her mind seemed somewhere else.
+0040 | ...Ah, th-that's right! The live's over, so we have to go say hello...!
+0041 | Y-yeah.
+0042 | ...Bellstar's already gone.
+0043 | Huh, ah, George-san...
+0044 | Th-thank you for today!
+0045 | Not a bad live...
+0046 | Th-thank you very much!
+0047 | Um, what do you mean, Bellstar Hoshikage's gone...?
+0048 | ...Went home.
+0049 | Oh... I see.
+0050 | It seemed she'd gone home right after the live ended.
+0051 | ...I hardly got to talk with her.
+0052 | W-well, it can't be helped. I'm sure she's busy.
+0053 | Y-yes, you're right.
+0054 | Besides, Bellstar doesn't talk to you much because she sees you, Sonico-chan, as--
+0054 ! JP breaks off at そに子ちゃんのこと―― ("about you, Sonico-chan--"); he's about to repeat George's "rival" remark from 04mainN030.
+0055 | ...Hey.
+0056 | Huh?
+0057 | For some reason, George-san stopped me before I could finish.
+0058 | It was as if he were silently warning me that it was better left unsaid.
+0059 | U-um...
+0060 | Ah, no, it's nothing.
+0061 | Really?
+0062 | Y-yeah. Oh, I know. More importantly, let's celebrate the live going off safely.
+0063 | Huh, but...
+0064 | Never mind, never mind. Thank you for today, George-san.
+0065 | Thank you very much...
+0066 | Good work...
+0067 | It was a little forceful, but I managed to change the subject.
+0068 | I don't know why George-san stopped me from saying it.
+0069 | But I had a feeling it was something important.

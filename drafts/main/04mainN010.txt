@@ -1,0 +1,102 @@
+@file main/04mainN010
+# Week 4, the office. The President rambles about "two wicker boxes" (the folk tale The Tongue-Cut
+#   Sparrow: the greedy one picks the big box and gets monsters). Her real point: a bigger ハコ (box =
+#   live-house slang for venue). Sonico guesses it; a bigger venue, a "gateway for newcomers", has
+#   offered Sonico a live after hearing good things about her.
+# Choices 0037-0038 (Live/Gravure); 0068-0070 (White/Pink/Black) what kind of live to aim for.
+# The Producer says they must overtake Bellstar; the President gives a gloriously non-committal
+#   multiple-negative answer. Sonico is unusually fired up.
+0000 | Now, let's say there are two wicker boxes here.
+0000 ! つづら: wicker baskets from the folk tale 舌切り雀. "Boxes" keeps the payoff at 0016 (ハコ = box = venue).
+0001 | ...Uh-huh.
+0002 | The two of them look about the same, but they're different sizes.
+0003 | Oh, it's the Tongue-Cut Sparrow story!
+0004 | Now, just wait.
+0005 | Ah, s-sorry...
+0006 | Of those two, if I had to take one home...
+0007 | I'd pick the big one without hesitation.
+0008 | That's the kind of person I want to be.
+0009 | ...So, President, you want to get eaten by monsters or whatever.
+0010 | Why?
+0011 | Because that's how the story goes. Right, Sonico-chan?
+0012 | Y-yes... I think the small box had gold coins, and the big box had snakes and monsters in it...
+0013 | See?
+0014 | That's just a fairy tale.
+0015 | You're the one who started telling it, President.
+0016 | No, that's not what I'm getting at! The important part is a big "box"!
+0016 ! ハコ: live-house slang for a venue ("the box"); Sonico decodes it next line.
+0017 | ...What is she even talking about?
+0018 | Ah! U-um, could it be... by "box," you mean a live house?
+0019 | Oh my, that's my Sonico-chan.
+0020 | Huh, seriously?
+0021 | Honestly, it was impressive that she figured that out from what was just said.
+0022 | Which is to say, we've got an offer for a live.
+0023 | For real?
+0024 | Of course it's for real.
+0025 | And from a place bigger than Kurumi's, too.
+0026 | Oh my!! Th-this is amazing, Producer!
+0027 | Y-yeah...
+0028 | What's more, it's a live house they call a gateway to success for newcomers.
+0029 | A-an offer from a place like that!?
+0030 | W-wawa, wh-what do I do...!?
+0031 | C-c-calm down, Sonico-chan.
+0032 | No, YOU calm down.
+0033 | Seems word about Sonico-chan has been getting around lately.
+0034 | Apparently that's why the person who made this offer got in touch: they heard the buzz.
+0035 | That's, um, uh, I'm truly honored! Thank you very much!
+0036 | But if offers are coming from a place like that, then...
+0037 | Your singing!
+0038 | Your dancing!
+0039 | Your singing's been recognized.
+0040 | I-I'd be really happy if that were true!
+0041 | Your dancing's been recognized.
+0042 | Hau... I'm still so inexperienced, it's embarrassing...
+0043 | Still, an even bigger "box," huh...
+0044 | Uuu~~~...
+0045 | Sonico-chan?
+0046 | Hiyaaaaaaah!!
+0047 | Producer!
+0048 | Y-yeah?
+0049 | I'm going to work even, even harder!
+0050 | Y-yeah. If it's an even bigger place, we've got to work all the harder.
+0051 | Yes! Next time, I want to do my best like Bellstar-san!
+0052 | Like Bellstar?
+0053 | That's right. We have to overtake Bellstar Hoshikage. She's heading for the top of the idol world right now.
+0054 | Bellstar Hoshikage, huh...
+0055 | You thought so too, President. That's why you had Sonico-chan open for her and all, right?
+0056 | Hmm? Well, I can't say for sure that it's not not the case that... maybe it isn't not the case, either~?
+0056 ! Deliberately tangled multiple negatives in the Japanese; kept as dodgy non-answer.
+0057 | Why are you being vague about it...?
+0058 | Anyway, so work hard and do it properly, 'kay~?
+0059 | Y-yes! Thank you very much for the job!
+0060 | We'll make it the best show we can.
+0061 | See ya~.
+0062 | And with that, having said only what she wanted to say, the President walked out.
+0063 | Producer!
+0064 | I'd like to start discussing how we should approach the next live right away!
+0065 | Y-yeah...
+0066 | Sonico-chan sure is fired up.
+0067 | I have to give her advice that'll steer this in a good direction...
+0068 | Stirring show
+0069 | Uplifting show
+0070 | Thrilling show
+0071 | A live that stirs people's hearts would be good.
+0072 | U-um, you mean... one that makes hearts tremble?
+0073 | Hmm, not quite. More like, the kind that makes you happy just watching it.
+0074 | U-understood!
+0075 | A live that lifts people's spirits would be good.
+0076 | One that lifts people's spirits...
+0077 | Yeah, the kind where, once you're cheered up, you feel like you can do anything.
+0078 | Okay, understood!
+0079 | A live that gets people's hearts racing would be good.
+0080 | H-hearts racing?
+0081 | Right. It's got to tug at people's heartstrings, you know?
+0082 | I-I see!
+0083 | And then...
+0084 | Yes!
+0085 | ...Yeah, you're plenty fired up. Now let's take it one step at a time, surely and steadily.
+0086 | Surely and steadily, got it!
+0087 | Y-yeah.
+0088 | Sonico-chan seems really charged up. Did she get past something, I wonder?
+0089 | Okay, let's start practicing right away.
+0090 | Yes! I'll put my all into it and do my best!

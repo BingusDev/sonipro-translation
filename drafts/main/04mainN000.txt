@@ -1,0 +1,81 @@
+@file main/04mainN000
+# Week 4 opens. On his way to the office, the Producer spots Sonico on a park bench, lost in thought.
+# Choice 0003-0005 (trust): wait until she notices / call out normally / startle her (he sneaks behind
+#   the bench and pokes her shoulder; she slumps, he feels he went too far).
+# She is still brooding over the last live (03mainN050: Bellstar's stage felt closer to the crowd).
+# Choice 0056-0058 (White / Pink / Black): try it cuter / livelier / push forward harder.
+# Mood: gentle, a little downcast; ends with them heading to the office together.
+0000 | The park, on my way to the office.
+0001 | There, I spotted Sonico-chan sitting on a bench.
+0002 | When I got closer, she seemed lost in thought and didn't notice me.
+0003 | Wait for her
+0004 | Just say hello
+0005 | Startle her
+0006 | She seems to be thinking about something, so I'll wait until she notices me.
+0007 | Mmmm~~...
+0008 | ...Haah.
+0009 | Uuu... What should I do...?
+0010 | .........
+0011 | Fuu...
+0012 | ...Huh?
+0013 | ...Hey there.
+0014 | Wawawa!? H-how long have you been here!?
+0015 | A little while, I guess?
+0016 | I-I'm sorry, um, I didn't notice you...
+0017 | Yeah, looked like you were thinking about something.
+0018 | Yes...
+0019 | Sonico-chan?
+0020 | Ah, Producer...
+0021 | Um, uh, h-hello!
+0022 | Yeah, hello.
+0023 | Running into you in a place like this is, how should I put it... a coincidence!
+0023 ! きぐう (奇遇) in hiragana: she reaches for a slightly formal word. Kept plain.
+0024 | Maybe so.
+0025 | By the way, you looked like you were thinking about something...
+0026 | Ah... Y-yes...
+0027 | Seeing Sonico-chan so oblivious to me lit a mischievous spark inside me.
+0028 | Careful not to let Sonico-chan notice, I circled around behind the bench.
+0029 | Hau...
+0030 | Mmmuu...
+0031 | ...Haah.
+0032 | Hweh?
+0033 | ...Was that my imagination?
+0034 | Fuu...
+0035 | Huh?
+0036 | ...Huh? Wait...?
+0037 | ...Heh heh.
+0038 | At that point I couldn't hold it in and burst out laughing.
+0039 | P-Producer!?
+0040 | Yep. Hello, Sonico-chan.
+0041 | Yes, hello... Wait, so the one tapping my shoulder just now was...
+0042 | Yep, me.
+0043 | You looked like you were thinking about something, so I couldn't resist.
+0044 | O-oh, so that's what it was... Hau...
+0045 | Sonico-chan's shoulders drooped in dismay.
+0046 | She'd apparently been thinking about something serious. Maybe I'd taken the joke too far.
+0047 | So what were you thinking about?
+0048 | Um, about the live the other day...
+0049 | The other day's?
+0050 | Yes...
+0051 | ...I keep thinking that... I could have done it better...
+0052 | ...I see. But it's not like the crowd didn't get into it. I don't think you need to brood that much.
+0053 | Do you... think so...?
+0054 | Um, but for the future... if it's all right, I'd like your opinion too, Producer. How could I do it better?
+0055 | With Sonico-chan asking me that seriously, I had to give her some kind of answer.
+0056 | Try it cuter
+0057 | Try it livelier
+0058 | Push harder
+0059 | Why not try doing it cuter?
+0060 | Cuter... you mean?
+0061 | Yeah. I think that kind of feel would work.
+0062 | It'd be good if you could do it with more energy.
+0063 | Even more?
+0064 | Yeah. I think you're at your best when you're full of energy, Sonico-chan.
+0065 | You could stand to push forward harder.
+0066 | Push forward...
+0067 | I think something forceful would be good, really going for it, like this.
+0068 | U-understood...
+0069 | But there's no use overthinking it either, so ease up a bit, okay?
+0070 | Y-yes...
+0071 | Okay, for now let's head to the office together.
+0072 | Understood!

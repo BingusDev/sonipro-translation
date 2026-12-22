@@ -1,0 +1,89 @@
+@file main/06mainN020
+# The office, rainy season. Practice keeps stopping because the Producer can't give Sonico a confident
+#   direction. Choice 0007-0009 (White/Pink/Black): vague advice he immediately hedges.
+# The President bursts in ("Yoo-hoo"), scolds them both for being as gloomy as the weather, and pitches
+#   her latest gimmick, Marching Drum Girl (the drum strap would cover Sonico's chest, so no top needed).
+# Then, seriously: he must decide Sonico's production direction by the end of the month (two weeks).
+# Sonico offers to help and quotes a First Astronomical Velocity lyric: bottling it up alone is a "Rainy Day".
+0000 | U-um... I'm sorry about today! Um... for making us stop practice...
+0001 | Don't worry about it.
+0002 | B-but...
+0003 | ...Sonico-chan is still unsure inside.
+0004 | Since I couldn't give her a direction with confidence, practice kept getting cut short more and more.
+0005 | This is bad.
+0006 | I have to find something to tell her...
+0007 | Show more grace
+0008 | Be more lively
+0009 | More aggressive
+0010 | Let's bring out your graceful side a little more.
+0011 | Graceful...?
+0012 | Yeah, maybe be more conscious of being cute.
+0013 | ...Though thinking about it too much might not be good either.
+0014 | O-okay...
+0015 | Maybe you should show off that lively side of yours.
+0016 | Something bright, you mean?
+0017 | Y-yeah. But, um, don't go modelling yourself on anyone too much, okay?
+0017 ! 参考にはしすぎないように: "don't lean on a reference/model too much", read as a nod to her copying Bellstar (06mainN010).
+0018 | U-understood...
+0019 | Let's be more aggressive.
+0020 | Aggressive... meaning...?
+0021 | Um, like, keep a positive feel, and think about going on the attack?
+0022 | On the attack...
+0023 | B-but don't get too hung up on it, okay?
+0024 | Okay...
+0025 | I'd managed to put something into words, but I couldn't push it through with conviction.
+0026 | I knew it wasn't good, but I just couldn't feel confident in my own advice.
+0027 | Yoo-hoo.
+0028 | Ah, President! Hello there!
+0029 | Good afternoon, President.
+0030 | Yeah, yeah... Geez, with weather like this, nothing ever feels fresh.
+0031 | All damp and muggy and soggy... Yuck.
+0032 | And the same goes for you two!!
+0033 | Auwah!?
+0034 | ...Please don't shout out of nowhere.
+0035 | I'm bored, so what do you expect?
+0036 | Aaargh, honestly!! Snap out of it, both of you!
+0037 | Y-yes...
+0038 | See? Even your answer has no pep!
+0039 | Okay. Watching you two, I've realised something.
+0040 | My ideas so far were so busy being quirky that I forgot about the classics.
+0041 | So this time, I say we go classic. I'm thinking we go with Marching Drum Girl...
+0042 | B-but... Fuuri-chan is better at drums...
+0043 | It's not about who's better, it's about the look!
+0044 | See, the marching drum's strap comes right across the chest. So she doesn't need a top, right?
+0045 | Eeeeeh, th-that's, um...
+0046 | Sonico-chan, give it up.
+0047 | She doesn't have to give it up, and that isn't classic in the slightest.
+0048 | Oh, come on, it's because you won't decide anything, isn't it?
+0049 | That's...
+0050 | That's it, I've made up my mind.
+0051 | ...About what?
+0052 | Decide how you're going to produce Sonico-chan.
+0053 | .........
+0054 | Words I'd known I would hear someday...
+0055 | No, words she'd been saying for a while now, and I'd kept putting off.
+0056 | But the President's eyes said clearly that she would allow no more delay.
+0057 | Your deadline is the end of the month.
+0058 | Wha... but that's only two weeks away!
+0059 | Well, naturally. You know whose fault it is that it came to this, don't you?
+0060 | .........
+0061 | Of course I did. It was my fault.
+0062 | Well then, I'll be looking forward to the end of the month~.
+0063 | Having said her piece, the President wandered off somewhere with her usual light tone and light step.
+0064 | Two weeks to decide which way Sonico-chan goes from here.
+0065 | I felt something settle heavily onto my shoulders with a thud.
+0066 | U-um... Producer...
+0067 | Sonico-chan looked anxious.
+0068 | She was worried too.
+0069 | ...It's okay. I've been watching you all along, Sonico-chan. I'll find the best way to produce you soon.
+0070 | U-um! I'll help with anything at all, so... um...
+0071 | I might not be much help to you, but... Uuu, how do I put it...
+0072 | If you worry all by yourself and keep it bottled up... um, that's a Rainy Day!
+0072 ! レイニーデイ: a lyric from a First Astronomical Velocity song (0074). The song isn't named; kept as a capitalised phrase.
+0073 | I knew those words.
+0074 | They were lyrics from a song of Sonico-chan's -- from a First Astronomical Velocity song.
+0075 | S-so, um...
+0076 | ...Thank you. Let's do our best together, Sonico-chan.
+0077 | ...Okay!
+0078 | I want to live up to Sonico-chan's hopes.
+0079 | But can I really do that, the way I am now?

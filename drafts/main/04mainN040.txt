@@ -1,0 +1,53 @@
+@file main/04mainN040
+# BAD END (plays if the 4649 live goes badly). After the show the crowd never really got into it;
+#   the Producer realises his chosen direction was wrong.
+# Sonico has hurt her throat again and can only mouth apologies. Kitamura appears, silently furious:
+#   entrusting Sonico to him "was a mistake", and takes her to the hospital.
+# Epilogue narration: he's taken off Sonico, now just the office tea-server. Her throat healed; she
+#   asked for him again, but it's too late. The ticket is gone. "My last production." Bleak, quiet.
+0000 | When the live ended, the strength seemed to drain out of my body.
+0001 | The crowd's reaction wasn't terrible, exactly, but they clearly never got fully into it.
+0002 | Even though Sonico-chan had worked so hard to express what I'd told her.
+0003 | It seemed the direction I'd come up with had been wrong from the start.
+0004 | ...Right. For now, I need to tell Sonico-chan "good work."
+0005 | Just then, Sonico-chan came out of the dressing room.
+0006 | ...Sonico-chan.
+0007 | ...!!
+0008 | I spoke to Sonico-chan, but no answer came back.
+0009 | She only answered with big, exaggerated gestures.
+0010 | Could it be...
+0011 | ...Did you hurt your throat?
+0012 | .........
+0013 | Sonico-chan apologized, moving only her lips.
+0014 | Oh no... Why didn't I notice?
+0015 | .........
+0016 | You don't have to force yourself to talk, Sonico-chan.
+0017 | ..........
+0018 | She'd hurt her throat in practice, too... Why couldn't I have been more careful with her?
+0019 | .........
+0020 | Kitamura-san, how long have you been there...
+0021 | .........
+0022 | Kitamura-san said nothing. But there was unmistakable anger in him.
+0023 | U-um...
+0024 | ...It seems entrusting Sonico to you was a mistake after all.
+0025 | Th-that's...
+0026 | Sonico. We're going to the hospital, just to be safe.
+0027 | ...B-but...!
+0028 | You don't need to say anything... Come.
+0029 | With that, Kitamura-san left with Sonico-chan, though she looked like she wanted to say something.
+0030 | All I could do was follow their backs with my eyes.
+0031 | Unable to say a word, I could only stand there dazed and watch them go.
+0032 | I'd failed to look after Sonico-chan. I had no right to do anything more.
+0033 | After that, things went downhill fast.
+0034 | I stepped down from producing Sonico-chan. Now I'm just the guy who makes the office tea.
+0034 ! お茶くみ係: the lowest office errand job (serving tea).
+0035 | Because I didn't think I could ever produce anyone again.
+0036 | I don't know what became of Sonico-chan after that.
+0037 | The President only mentioned, casually, that her throat had healed safely.
+0038 | Apparently Sonico-chan asked for me to produce her once more, but...
+0039 | It's all too late now. I made a mistake that can never be undone.
+0040 | Before I knew it, that ticket was gone too.
+0041 | ...I'll never get anywhere now.
+0042 | Sonico-chan. You'll succeed, I know it.
+0043 | Under any producer but me, I'm sure.
+0044 | And like that, my last production came to an end.

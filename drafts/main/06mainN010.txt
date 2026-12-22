@@ -1,0 +1,116 @@
+@file main/06mainN010
+# Chapter 6 opens. The office, rainy season (early summer). After the Bay Fest audition rejection
+#   (05mainN090), the Producer keeps replaying the President's question (05mainN070): had he explored
+#   every possibility, and was he certain? He spaces out; Sonico keeps catching him.
+# A magazine shows Bellstar on the page; she passed the audition. Choice 0036-0037: change the subject
+#   (muggy weather, Trust up) or point at the next page (another idol group "Performing at Bay Fest": backfires).
+# Sonico has worked out why she failed: she was only imitating Bellstar and not looking at the audience
+#   (Bellstar's parting question in 05mainN040: who do you sing for?). Then a direction choice (White/Pink/Black)
+#   that he can't commit to; Sonico doesn't know what she wants either. Mood: gloomy, guilty.
+0000 | Spring was over, and summer was on its way.
+0001 | This time of year, the damp, muggy days drag on and get you down whether you like it or not.
+0002 | Maybe that clammy air suited me perfectly right now.
+0003 | Since seeing "Not Selected," I'd thought it over and over, but I still didn't know why we'd failed.
+0004 | What on earth had been wrong?
+0005 | The President's words kept crossing my mind.
+0006 | Had I explored every possibility? Had I been certain my approach was definitely the right one?
+0007 | I couldn't say I'd been certain. And even if I had, the fact remained that we'd failed the audition.
+0008 | But then, what should I have done?
+0009 | ...The more I thought about it, the more regret filled my chest.
+0010 | We'd even decided to add a new song for Bay Fest.
+0011 | We'd practised it a little, too... but that was wasted now as well.
+0012 | Producer?
+0013 | Hm, what is it, Sonico-chan?
+0014 | N-nothing... Um, it's just, you seemed kind of spaced out...
+0015 | ...Sorry, sorry.
+0016 | How many times has Sonico-chan had to point that out now?
+0017 | I know this is no good, but...
+0018 | I idly opened a magazine.
+0019 | ...Ah.
+0020 | Bellstar Hoshikage filled the whole page.
+0021 | Her presence easily held its own against her gorgeous outfit, and she wore a defiant smile.
+0022 | A figure that radiated both dignity and charisma.
+0023 | Naturally, Bellstar Hoshikage had passed the audition.
+0024 | I found myself glancing over at Sonico-chan.
+0025 | She shouldn't be any less gifted than Bellstar.
+0026 | So why had she failed the audition?
+0027 | The cause was... me...
+0028 | Is something wrong?
+0029 | Ah, no...
+0030 | Maybe finding it odd that I'd frozen up, Sonico-chan spoke to me.
+0031 | Her eyes found the magazine article.
+0032 | Ah... Bellstar... -san...
+0033 | Her face showed a different colour from the last time she'd seen a magazine like this... sadness.
+0034 | ...I can't let things stay like this.
+0035 | I have to say something...
+0036 | So muggy lately
+0037 | Next page is...
+0038 | It's been so muggy lately, huh?
+0039 | ...Huh?
+0040 | Y-yes, it has. The weather's been so cloudy...
+0041 | Right, right. It makes the laundry a real pain, too.
+0042 | Oh, I know what you mean! I don't dislike rain, but that part is a bother.
+0043 | The kitties have been lying all flopped out on the floor a lot lately, too!
+0044 | Yeah, not long ago it was nice to lie in the sun, but it's already the rainy season.
+0045 | ...Looks like I managed to change the subject.
+0046 | Who's that on the next page...?
+0047 | Huh? ...Ah.
+0048 | The page didn't show Bellstar Hoshikage, but a different idol group.
+0049 | And beside them were the words "Performing at Bay Fest."
+0050 | Oh no... That only made things worse.
+0051 | .........
+0052 | Um, Producer...
+0053 | There's something I've been thinking about all this time.
+0054 | Something you've been thinking about?
+0055 | Yes...
+0056 | On the day of the Bay Fest audition...
+0057 | "Who are you singing for?"... Bellstar-san asked me that.
+0058 | .........
+0059 | She did say something like that as she was leaving.
+0060 | I was so happy she'd spoken to me that I didn't think much about it... but it's kept bothering me...
+0061 | When she said that to me... I think maybe Bellstar-san... already knew things would turn out like this...
+0062 | Had Bellstar Hoshikage already sensed, back then, that Sonico-chan would fail...?
+0063 | Aren't you overthinking it?
+0064 | Am I...?
+0065 | ...Either way, it's just a guess with nothing to back it up.
+0066 | But I thought about it in my own way.
+0067 | And... I realised something.
+0068 | I was... just imitating Bellstar-san.
+0069 | I went up on that stage wanting to reach Bellstar-san... and I wasn't really looking at the audience.
+0069 ! ベルスタさんにお届けしたい: she sang "to deliver it to Bellstar" (aimed at Bellstar) rather than at the crowd.
+0070 | I'm sure the judges could tell.
+0071 | And that's why...
+0072 | So that's why Sonico-chan failed the audition?
+0073 | My whole body shook with dismay.
+0074 | Because Sonico-chan had put her finger exactly on what had felt wrong to me all along.
+0075 | Bellstar Hoshikage had noticed it, and I, her producer, hadn't...
+0076 | B-but, if I've realised it, that means I can do better from now on, I think!
+0077 | Sonico-chan was trying desperately to cheer me up.
+0078 | Honestly, what am I doing? I'm the one who should be encouraging her.
+0079 | ...I'm sorry, Sonico-chan.
+0080 | You don't have anything to apologise for, Producer!
+0081 | ...Yeah, you're right, Sonico-chan. We've got to put it behind us and move on.
+0082 | Okay!
+0083 | I couldn't move on that easily, but someday this forced cheer would surely turn into the real thing.
+0084 | So, um, let's get right to our plans going forward...
+0085 | Focus on cute
+0086 | Push the energy
+0087 | A positive vibe
+0088 | Cute...
+0089 | Energy...
+0090 | Something positive...
+0091 | ...But is that really right?
+0092 | I swallowed my words before they were out.
+0093 | Producer? Is something wrong?
+0094 | Ah, no...
+0095 | Um, what do you think, Sonico-chan?
+0096 | Me...?
+0097 | Yeah.
+0098 | I...
+0099 | .........
+0100 | ...I'm sorry, I don't know...
+0101 | All this time, I've worked hard with Bellstar-san as my model. So I don't know what I should do from here...
+0102 | ...Ah, sorry for asking you something strange.
+0103 | Of course. This is where I, as your producer, need to give you some direction.
+0104 | Fine words, but I had nothing concrete to offer her right now.
+0105 | In the end, the rest of that day passed in nothing but wasted time...

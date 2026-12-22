@@ -1,0 +1,151 @@
+@file main/05mainN010
+# Chapter 5 opens. The office, daytime, early summer heat. The Producer and Sonico chat about summer:
+#   barbecue / wind chimes (choice 0013-0014, trust), then swimsuits (choice 0034-0036, White/Pink/Black).
+# The President barges in, demands he pick her swimsuit too (refused), then theatrically reminds them
+#   of the big summer event: the Tokyo Bay Festival, "Bay Fest" (湾フェス) for short.
+# Twist: this year Bay Fest has a special audition slot (up to three acts). Bellstar is entering it
+#   on merit. Sonico asks to try out; the Producer agrees: "Our next goal is Bay Fest!"
+# The President has already applied for them. Sonico charges off to practise; he chases her.
+# Alone, the President notes he's growing... "But..." -- an unspoken worry (seeded for later).
+0000 | Morning, Sonico-chan.
+0001 | Ah, good morning, Producer!
+0002 | Sonico-chan was already waiting at the office.
+0003 | It's been getting hotter little by little lately. I worked up a bit of a sweat on the way here.
+0004 | It has! I thought we still had a while before summer, but it might be here before we know it.
+0005 | Yeah. I'm not great with the heat, so I'm not really a fan of summer, but...
+0006 | Really?
+0007 | Yeah. How about you, Sonico-chan?
+0008 | I actually like summer a lot!
+0009 | Summer festivals, fireworks shows, and you can go to the beach, too... It's packed with events!
+0010 | Now that you mention it... summer does have plenty to look forward to.
+0011 | Is there anything you'd like to do this summer, Producer?
+0012 | Let's see...
+0013 | Barbecue, maybe
+0014 | Nothing much
+0015 | A barbecue might be nice.
+0016 | Ooh, that's a good one too!
+0017 | Kicking back by a river in summer, everyone digging into some meat together...
+0018 | Yes! When you do, please, please count me in!
+0019 | Haha, sure. Let's invite the President and everyone and make a lively party of it.
+0020 | Nothing much, I guess.
+0021 | Hmm! But that's such a waste!
+0022 | Hmm... Then maybe I'd like to stay in my room listening to wind chimes?
+0022 ! 風鈴 (wind chimes): faint callback to the President's "Wind Chime Girl" threat in 03mainN010; nothing in the line points to it, so no extra wording.
+0023 | Oh, wind chimes sound sooo pretty!
+0024 | Yeah. In a room with the AC cranked all the way up, listening to wind chimes.
+0025 | Th-that seems like kind of a waste too...
+0026 | Oh, don't you go to the beach or anything?
+0027 | The beach, huh... I don't dislike it, but I'd have to get in shape first.
+0028 | Get in shape?
+0029 | That's probably never a problem for you, Sonico-chan...
+0030 | I bet she's always careful about that.
+0031 | But, well... To see you in a swimsuit, Sonico-chan, I might just manage it.
+0032 | Wawa! When you put it like that, it's a little embarrassing...
+0033 | As for swimsuits, hmm...
+0034 | A one-piece
+0035 | A two-piece?
+0036 | Bikini, period
+0037 | A one-piece would be nice, I think.
+0038 | You think so?
+0039 | That's just my image. I thought a neat, modest look would suit you, Sonico-chan.
+0040 | I-I see~!
+0041 | For work shoots and things, I usually wear bikinis, but...
+0042 | I actually don't often get to wear a one-piece, so it might be nice to wear one when I'm out having fun!
+0043 | Yeah. When you do, I'd love to see it too.
+0044 | Something like a sporty two-piece, maybe.
+0044 ! セパレーツ: a sporty two-piece with more coverage than a bikini (beach-volleyball style); Sonico's next line clarifies.
+0045 | Um, you mean the kind with more fabric than a bikini?
+0046 | Exactly. The kind people wear for beach volleyball.
+0047 | They look easy to move in, so I figured they'd suit you, Sonico-chan.
+0048 | I see!
+0049 | Wear one, and let's race each other at beach flags.
+0049 ! ビーチフラッグ: "beach flags", the lifeguard sport of sprinting to grab a baton/flag stuck in the sand.
+0050 | Hmph! I won't lose~!
+0051 | I fully expected her to turn me down, but Sonico-chan was surprisingly into it.
+0052 | It's gotta be a bikini, right?
+0053 | You wear them a lot for work, and they look good on you.
+0054 | I'm happy you'd say that, but... um, if possible, I'd kind of like to try other kinds of swimsuits too...
+0055 | Oh, right. You wear them for work, so when you're having fun you'd rather wear something else.
+0056 | Ah, but if you'd prefer it, Producer, then I'll go with a bikini!
+0057 | I might have made her feel she had to humor me.
+0058 | But since she wears them for gravure too, that's the image that sticks in my head.
+0059 | Hey, hey, what's this fun little chat you're having without me?
+0060 | Oh, President. Hello.
+0061 | Hello, President!
+0062 | Right! In that case, you can pick out a swimsuit for me too.
+0063 | I'll pass.
+0064 | Not even a second's thought!?
+0065 | Sorry.
+0066 | ...So you're dead set on ending this conversation, huh.
+0067 | Honestly, you two! The theme is "summer," and you've forgotten something big, haven't you?
+0068 | ...Something important?
+0069 | That's right. When it comes to summer festivals... there's one, isn't there?
+0070 | Ah, c-could it be... the "＜２＞Tokyo Bay Festival＜２＞"!?
+0071 | Exactly. Top artists from Japan and abroad, of every genre, on stage at the same time, in the same place...
+0072 | That is the "Tokyo Bay Festival"! Or "＜２＞Bay Fest＜２＞" for short!
+0073 | Oh yeah, there's that.
+0074 | Don't you "oh yeah" me! As artists, you two ought to have your eyes on it as a matter of course!
+0075 | I-I'm sorry!
+0076 | Well, the President's right about that...
+0077 | All right, Sonico-chan. Let's go to Bay Fest, to learn something for the future.
+0078 | I'll get us two tickets.
+0079 | There's no need for that.
+0080 | Huh? President, don't tell me you have tickets?
+0081 | Take a look at this.
+0082 | ...An audition?
+0083 | This year's Bay Fest has a special slot.
+0084 | It's an audition, and up to three acts win the right to perform, no matter how popular or well known they are.
+0085 | You're not going to tell us to apply for this, are you?
+0086 | It'd be crazy not to! Stand on the Bay Fest stage, and your name will be known overnight.
+0087 | That may be true, but do you have any idea how many dozens, hundreds of acts will apply!?
+0088 | Haven't you been raising Sonico-chan so she can kick that kind of competition aside?
+0089 | W-well, yes, but I wanted to go one step at a time...
+0090 | Word is Bellstar Hoshikage is applying.
+0091 | Bellstar-san is...?
+0092 | Huh? But Bellstar Hoshikage could...
+0093 | Right. That girl has the talent to get on the bill without any audition.
+0094 | But instead... I suppose she's chosen to win her way through on her own ability.
+0095 | So what are you two going to do? Not even try, and just keep marking time?
+0096 | ......
+0097 | U-um, Producer...
+0098 | Sonico-chan, beside me, looked at me with determination on her face.
+0099 | I want to take the audition!
+0100 | Sonico-chan...
+0101 | I-I could never say I'll definitely pass... but even so, I want to reach for it!
+0102 | So, um... please!
+0103 | ......
+0104 | With Sonico-chan saying this much, was there any reason to stop her?
+0105 | Of course there wasn't.
+0106 | All right. Our next goal is Bay Fest!
+0107 | ...Okay! Thank you so much!
+0108 | So, President. We'll gratefully accept this...
+0109 | I knew you'd say that, so I already sent in the application.
+0110 | ...Huh?
+0111 | ...Fweh?
+0112 | The date's all set too, so I'm counting on you♪
+0113 | Hey! Why are you deciding things on your own!?
+0114 | What's the problem? You decided to do it anyway.
+0115 | Th-that's true!
+0116 | Uuuu~~...!!
+0117 | I've got to work harder and harder from now on!
+0118 | Let's start practicing right away!
+0119 | S-Sonico-chan!? Wait, you're going to the lesson studio!?
+0120 | Yes! There's no time to dawdle!
+0121 | Here I goooo!!
+0122 | Whoa!? W-wait, Sonico-chan!
+0123 | Maybe she didn't hear me calling, because Sonico-chan went flying out of the office.
+0124 | It's great that you're fired up, but that's dangerous!
+0125 | My, my. Sonico-chan's raring to go.
+0126 | But when Sonico-chan gets like that, sometimes she stops seeing what's around her!
+0127 | Sorry, President! I have to go after her!
+0128 | Ahh, youth~!
+0128 ! 青春ね: teasing "how youthful/romantic"; the Producer's denial follows.
+0129 | It's not like that!
+0130 | Yes, yes. Well, be careful~!
+0131 | Excuse me!
+0132 | ...Well, all's well that ends well.
+0133 | I was sure he'd try to back out, so I applied before he could, but...
+0134 | Hmm... Looks like he really is growing.
+0135 | But...
+0136 | ......
+0137 | Well, I suppose it'll be fine.

@@ -1,0 +1,179 @@
+@file main/06mainN060
+# The beach (day, then evening). Suzu, Fuuri, Sonico (in a tiger-print hoodie) and the Producer shout at the sea.
+#   Too early in the season to swim; Fuuri drools at the beach shack's yakisoba and runs off; Suzu chases her,
+#   deliberately leaving Sonico alone with the Producer ("I'm leaving Nico-chan to you").
+# Sonico apologises for being a burden; he blames himself; she says she's decided to follow him and believes in him.
+#   He admits he knows he must be strong, but still hesitates. The Ticket of Fate stays silent: decide for yourself.
+# Sonico has an idea: with Suzu and Fuuri she borrows PA gear from the beach shack for a solo beach live, "for you",
+#   singing the Bay Fest song with rearranged lyrics; Suzu does PA (she works part-time at a live house).
+#   Sonico confesses she has been afraid to perform since the audition. "I'll deliver some powerrr~ to you!"
+0000 | It's the ocean!!
+0001 | O~cean~!
+0002 | Oceeean!!
+0003 | ...Yep, it's the ocean.
+0004 | Just as Fujimi-san had said, we really had come to the sea.
+0005 | Sonico-chan, startled by the sudden call, kept apologizing to me, but now she was having fun with everyone.
+0006 | At a glance, she seemed her usual self, but...
+0007 | Ehehe, whenever I come to the sea, I just want to shout like that first thing!
+0008 | Yeah, I know what you mean.
+0009 | Why don't you try it too, Producer?
+0010 | Um, me...?
+0011 | I was going to say no, but wouldn't she worry if I acted gloomy at a time like this?
+0012 | ...All right, then. My turn.
+0013 | Oceeeaaan!!
+0014 | Oceeeeaaan!!
+0015 | O~ce~a~a~n~!!
+0016 | Oceeeeeaaan!!
+0017 | Not to be outdone by me, the three of them shouted too.
+0018 | To anyone watching, we must have looked like a strange bunch.
+0019 | Okay, we came to the sea and all... but there's nothing in particular to do!
+0020 | It's too early to even go swimming!
+0021 | *Sniff, sniff*... *Drool*...
+0022 | Wawa, Fuuri-chan, you're drooling!
+0023 | I smell something... the savoury aroma of sauce...
+0024 | Oh, looks like the beach shack is open.
+0024 ! 海の家: a seasonal beach shack selling food (yakisoba etc.).
+0025 | ...Wait, you came out here without any plan at all?
+0026 | The sea, for a change of pace! It's tradition, isn't it?
+0027 | A change of pace?
+0028 | Okay, okay, don't you worry about it, Nico-chan. Right, Fuuri-chan?
+0029 | Fuuri-chan...? Huh? Where'd she go...?
+0030 | Ah, over there!
+0031 | Sh-she couldn't resist the yakisoba, huh.
+0032 | ...Well, it works out, I guess.
+0033 | We'd better go after her...
+0034 | Nico-chan!
+0035 | Y-yes!
+0036 | I'll go after Fuuri-chan! You wait here with the producer guy, Nico-chan!
+0037 | B-but...
+0038 | Never mind, never mind!
+0039 | With that, Fujimi-san came over to me.
+0040 | So, I'm leaving Nico-chan to you.
+0041 | Huh? No, wait a...
+0042 | Fuuri-chan! I know it's tasty, but don't you eat the beach shack out of food all by yourself!!
+0043 | Hey!
+0044 | As if she hadn't heard me trying to stop her, Fujimi-san ran off after Watanuki-san.
+0045 | ...She's quite something, huh.
+0046 | Um, Suzu-chan is our leader, she always pulls everyone along...
+0047 | And she's actually the most level-headed one in the band!
+0048 | O-oh, I see...
+0049 | She did seem level-headed enough, but going by looks alone, I'd say she was pretty wild.
+0050 | Um, I'm really sorry...
+0051 | For suddenly dragging you all the way out to the sea...
+0052 | No, I was surprised, but... I don't mind at all.
+0053 | Auu... But I just feel so sorry...
+0054 | Suzu-chan, Fuuri-chan... and you too, Producer... I'm always causing everyone trouble...
+0055 | That's not true. Besides, they're bandmates who really care about their friend.
+0056 | Going this far, all for your sake, Sonico-chan.
+0057 | Yes...
+0058 | That's exactly why I know I shouldn't cause them any more trouble, but...
+0059 | And yet, here I am again...
+0060 | I'm telling you, that's not true. I'm sure those two don't think you're any trouble either.
+0061 | Besides, if you trace it back, it was my fault. I'm sorry, Sonico-chan.
+0062 | Th-there's nothing you need to apologise for, Producer...
+0063 | No. If I'd been on top of things, Sonico-chan, you wouldn't have had to go through this.
+0064 | That's not true! You're working so very hard, Producer, and you really think things through for me!
+0065 | Even so...
+0066 | I-I've decided I'll follow you, Producer! So, um, I believe in you!
+0067 | I'm sure that you, Producer, will, um, know what you need to do for everyone...
+0068 | ...Sonico-chan.
+0069 | ...I'm sorry. I ended up saying all sorts of things...
+0070 | ...Not at all.
+0071 | What I need to do, as a producer... huh.
+0072 | Thank you, Sonico-chan.
+0073 | N-not at all...
+0074 | Even with Sonico-chan saying all this to me...
+0075 | Why can't I just make a decision?
+0076 | ...I do know what I need to do.
+0077 | Producer...
+0078 | I have to become strong.
+0079 | But even so, I still end up hesitating.
+0080 | .........
+0081 | .........!
+0082 | U-um!
+0083 | Hm?
+0084 | Th-the thing is, there's something I'd like to show you!
+0085 | Okay...?
+0086 | Could you wait here a little while?
+0087 | Sure, I don't mind, but...
+0088 | Th-then I'll just go have a talk with Suzu-chan and Fuuri-chan!
+0089 | As if something had come to her, Sonico-chan ran off out of sight.
+0090 | Just what was it she wanted to show me?
+0091 | I couldn't imagine at all. Though from the look of her, it must be something important.
+0092 | Without thinking, I took the ticket out of my breast pocket.
+0093 | It used to glow or react whenever something important happened, but now it didn't respond at all.
+0094 | As if to say I had to decide for myself where this road would lead.
+0095 | Sonico-chan's direction, huh...
+0096 | Produceeeeer!!
+0097 | Hah... hah...
+0098 | Wh-what is it, Sonico-chan? What's the big rush...?
+0099 | W-we managed to sort it out!
+0100 | Sort what out...?
+0101 | G-geez, y-you didn't have to run that fast...
+0102 | Kyu, kyuuuu... M-my yakisoba...
+0103 | I-I'm sorry...
+0104 | Well, whatever, it sounds fun, so I'm in!
+0105 | Th-then there's nothing for it! If there's anything I can do, I'll help too!
+0106 | Um, I have no idea what any of you are talking about...
+0107 | Just watch, would you! Everyone, ready!?
+0108 | Yeaaah!
+0109 | Yeaaah!
+0110 | Without a word of explanation, the three of them got to work.
+0111 | Before I knew it, speakers, mics and other equipment were piling up.
+0112 | It seemed Fujimi-san had explained things to the people at the beach shack and borrowed it all.
+0113 | The setup was oddly well equipped; maybe it was for beach events.
+0114 | With a PA... in other words, someone to set up the sound, you could practically put on a live show.
+0115 | Actually, is this maybe...
+0116 | ...Okay, that just about does it!
+0117 | Um... what exactly is all this?
+0118 | Actually, Nico-chan is going to do a live show here, right now.
+0119 | B-but why would she...
+0120 | For you, obviously.
+0121 | For me?
+0122 | Yep. This is a stage for you, and a song for you!
+0123 | B-but what about the song...
+0124 | Nico-chan said she's got something special saved up, though?
+0125 | Phew~... Now everything's all set! Suzu-chan, Fuuri-chan, thank you so much!
+0126 | Don't mention it. It sounds like fun.
+0127 | Ehehe, I'm looking forward to it.
+0128 | I really wish we could all play together, but...
+0129 | It's fine. Neither Fuuri-chan nor I brought our instruments. Besides, that would defeat the purpose, right?
+0130 | I'm sorry...!
+0131 | Don't worry about it. I'm curious to see Nico-chan's solo stage too.
+0132 | Not going up on stage together with her, but a stage that's Nico-chan's alone...
+0133 | You're right, this'll be the first time we've seen that!
+0134 | Wawa, please don't keep saying that~! I'm getting nervous~...
+0135 | You're the one who said you'd do it, Nico-chan, so you'll just have to put up with that much.
+0136 | ...Um, Sonico-chan.
+0137 | Yes?
+0138 | So, you're doing a live show, right?
+0139 | Y-yes!
+0140 | With the songs you've been doing?
+0141 | No, um... I'm going to sing the song for Bay Fest.
+0142 | Bay Fest? Well, the song's finished... but will you be okay?
+0143 | Yes! And also, um... I thought I'd try rearranging the lyrics a little!
+0144 | But there's no PA, either, you know?
+0145 | I'll handle that. I do work part-time at a live house, after all.
+0146 | I'll help too!
+0147 | B-but why...
+0148 | All for someone like me...
+0149 | Um, I want you to cheer up, Producer, even just a little.
+0150 | And besides, I...
+0151 | To be honest, um, ever since I failed the audition... I've been scared.
+0152 | Scared of singing and dancing in front of people...
+0153 | I didn't know what I was singing for, or who I should be dancing for...
+0154 | S-so, I decided to do a live show to shake off all of that.
+0155 | I think I can do it now, I really do.
+0156 | For no one else... but you, Producer!
+0157 | If I start from here... I think I can try even harder!
+0158 | Sonico-chan...
+0159 | She'd been that troubled, keeping it all to herself and suffering alone...?
+0160 | I kept agonising, so she didn't want to worry me any more, and bore it all alone without a word to me...
+0161 | So, um... will you listen?
+0162 | ...Of course. I'll listen with all my heart.
+0163 | Okay! Then, here I go!
+0164 | Sonico-chan dashed off toward the stage.
+0165 | Partway there, she suddenly stopped...
+0166 | Turned around, and raised her fist with a smile.
+0167 | I'll deliver some powerrr~ to you, Producer, just you watch!
+0167 ! ぱわ～: cutesy drawn-out "power"; matches her fist-pump pose.

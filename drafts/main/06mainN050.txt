@@ -1,0 +1,89 @@
+@file main/06mainN050
+# A day off; the Producer alone in the office with bad coffee (Sonico usually makes it). Two girls outside
+#   ("???" plates): Suzu Fujimi drop-kicks the office door off its hinges ("Atmosphere-Breakout Drop Kick",
+#   a nod to the band name First Astronomical Velocity); timid Fuuri Watanuki tries to calm her.
+# They introduce themselves: Suzu (bass, band leader; nurse outfit) and Fuuri (drums). Worried about
+#   "Nico-chan", they suspect the Producer of doing who-knows-what to her, then announce a trip to the sea.
+# Suzu: "Don't think! Feel!"; threatens drop kicks. Fuuri sides with her ("feel the wind of Mother Nature").
+# Producer calls them Fujimi-san / Watanuki-san. Suzu calls Fuuri "Fuuri-chan"; Fuuri says "Suzu-chan".
+0000 | Before I knew it, I'd come to the office.
+0001 | It was a day off, and there was no sign of anyone else around.
+0002 | It wasn't as if I had anything in particular I had to do, either...
+0003 | For now, I'll sit down at my desk and take a break.
+0004 | ...Yep, that's awful.
+0005 | My first homemade coffee in ages was horribly bitter. I must have used the wrong amount of grounds.
+0006 | Sonico-chan had been the one making it for me a lot lately.
+0007 | Even in little ways like this, she'd been helping me.
+0008 | For her sake too, I need to think this through seriously and make a decision, but...
+0009 | --So THIS is that man's office!!
+0010 | --S-Suzu-chan, please calm down!
+0011 | --I'm perfectly calm!!
+0012 | --You're not calm at all!
+0013 | ...What's that?
+0014 | My thoughts were cut off by a conversation coming from outside.
+0015 | --Besides, this is all for Nico-chan's sake!
+0016 | --B-but...!
+0017 | --Here goooes! One, two, three... aaand...
+0018 | Is that a countdown? What on earth is about to sta--
+0019 | Atmosphere-Breakout Drop Kiiiiiick!!
+0019 ! 大気圏突破式: "atmosphere-breaking-through style", a space pun on the band name First Astronomical Velocity (escape velocity).
+0020 | Waaaaagh!?
+0021 | A sudden, deafening bang.
+0022 | When I looked toward the entrance, the office door had been blown clean off.
+0023 | An ominous, anti-government sort of word flickered through my mind.
+0024 | But surely even the President wouldn't do something that crazy... or so I'd like to believe.
+0025 | And then, appearing from the other side of the doorway...
+0026 | All right, time to crush him!
+0027 | Y-you can't crush him!
+0028 | A tough-looking girl in a nurse outfit, and a girl with a gentle, easygoing air.
+0029 | Hey, what do you think you're doing!
+0030 | Huh? But doors are for kicking down, right?
+0031 | No, no, no, just open it and come in like a normal person! It wasn't even locked!
+0032 | ...Ahaha, don't sweat the small stuff, don't sweat it!
+0033 | I-I'm sorry, um, we're...
+0034 | Hey, Fuuri-chan, if you start apologising right away, he'll walk all over us!
+0035 | Kyuu... B-but...
+0036 | ...I don't know what's going on, but how about we clean this up first, and then I'll hear you out?
+0037 | I said, pointing at the blown-off door.
+0038 | I'd been meeting so many strong personalities lately that, before I knew it, I'd just accepted even this.
+0039 | Still, they might be a bit odd, but they didn't seem like bad kids, so it would probably be fine.
+0040 | They were even helping me clean up.
+0041 | I really don't like how I seem to be getting as slapdash as the President...
+0042 | I'm ＜２＞Suzu Fujimi＜２＞! I play bass for First Astronomical Velocity, and I'm the leader!
+0043 | I am ＜２＞Fuuri Watanuki＜２＞. I'm privileged to play the taiko... I mean, the drums.
+0044 | First Astronomical Velocity's band members? So that means...
+0045 | Yep, Nico-chan's bandmates!
+0046 | ...So what do you two want?
+0047 | Nico-chan, obviously! What else!
+0048 | She's been acting weird lately, so we asked her what's up, and the trail led straight to you!
+0049 | Don't tell me you used your position to do thiiis and thaaat and whatnot to Nico-chan... Gr-gr-grrrAAAAH!!
+0049 ! もももも、もじゃーっ: a nonsense outburst of rage (she can't finish the thought). Rendered as a growl.
+0050 | Suzu-chan, calm down, calm down.
+0051 | There, there, whoa, whoa...
+0052 | ...Um, so basically you came all this way because you're worried about Sonico-chan?
+0053 | That's right.
+0054 | Nico-chan seems like a completely different person lately.
+0055 | Yeah, yeah! And because of that, the band's lost its momentum too! It's a disaster!
+0056 | Nico-chan always keeps everything to herself. Honestly...
+0057 | The two of them clearly cared about Sonico-chan when they talked about her.
+0058 | It made me feel sorry.
+0059 | Um, I'm sorry, you two. It seems I've made you worry...
+0060 | And so, we've decided we're going to the sea!
+0061 | ...Huh?
+0062 | Sunshine for the first time in ages, lovely warm weather, gloomy spirits.
+0063 | There's nothing for it but the sea!!
+0064 | I'm sorry, I have no idea what you're talking about.
+0065 | Don't think! Feel!
+0065 ! 考えるな！感じろ！: Bruce Lee's "Don't think. Feel!" (Enter the Dragon).
+0066 | Um, Watanuki-san, was it? Could you maybe stop her?
+0067 | I'm with Suzu-chan on this~.
+0068 | It's sudden, I know, but sometimes you need to feel the wind of Mother Nature, you know?
+0069 | Mother Nature...?
+0070 | Ugh, shut up already... Keep on complaining and I'll lay a drop kick on you, got it?
+0071 | Wait, "drop kick"... you mean the thing that just blew the door off?
+0072 | A chill ran down my spine...
+0073 | O-okay, fine. But what about Sonico-chan?
+0074 | Relax, relax, I already got in touch with her.
+0075 | Okay then, to the sea! Let's go!
+0076 | Go~!
+0077 | In the end, I couldn't say no. Doing just as the two of them said, I left the office and headed for the sea.

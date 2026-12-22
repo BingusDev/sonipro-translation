@@ -1,0 +1,65 @@
+@file main/04mainN020
+# Week 4, the office. Picking the song for the live at the new venue: a bright, upbeat First
+#   Astronomical Velocity song about the scenery of Kichijoji (not named here; red tag on Kichijoji).
+# Sonico was born and raised in Kichijoji; the Producer moved there when he joined the agency.
+#   She offers to be his local guide.
+# Choice 0033-0034 (Live/Gravure): win them over with singing / with performance.
+# Sonico notices the Producer seems low (he's still bothered by Bellstar's words, 03mainN050).
+#   She leads a rally cheer (えいえいおー, "Go, team, go!"). Her drive feels different than before.
+0000 | We need to pick the song for the live soon, too.
+0001 | Yes, that's right!
+0002 | I'm thinking we go with a new song again next time. Is that okay?
+0003 | Yes! It's a live house we're going to for the first time, so I think it's good for getting us fired up, too!
+0004 | Right, right. By the way, do you have any image of the kind of song you'd like this time?
+0005 | Let's see... mmmm...
+0006 | Something bright and cheerful might be good, maybe? What do you think?
+0007 | Yeah, sounds good. Um, in that case...
+0008 | I played a First Astronomical Velocity song I'd studied up on beforehand, one that seemed to fit.
+0009 | Ah, this one!
+0010 | You recognize it right away. Of course, it's your own song.
+0011 | Yes!
+0012 | ~♪
+0013 | How about this song?
+0014 | Yes! It's a bright song, so I think it's really great!
+0015 | Actually, um, I was kind of hoping it'd be this one...
+0016 | Oh? So that means we were on the same wavelength?
+0017 | I guess so!
+0018 | And so the next song was decided without any argument at all.
+0019 | I wrote this song about the scenery of Kichijoji.
+0020 | Come to think of it, you've lived in Kichijoji all your life, right, Sonico-chan?
+0021 | Yes! Born and raised in ＜１＞Kichijoji＜１＞!
+0022 | Ah, I thought so.
+0023 | You're not from here, Producer?
+0024 | No. I moved here when I started working at the agency.
+0025 | Oh, I see...
+0026 | Then, um, if there's anything you don't know, please, please ask me anything!
+0027 | Hahaha, maybe I'll take you up on that.
+0028 | Yes! Leave it all to meeee!
+0029 | Yeah, I'll be counting on you then.
+0030 | Okay, now that the song's decided, let's also decide how we'll fire up the crowd at the live.
+0031 | Ah, that's right.
+0032 | This time, let's see...
+0033 | Charm with song
+0034 | Hook with moves
+0035 | Let's captivate the audience with your singing.
+0036 | I think it'd be good if you put your feelings into the song with that much force. What do you think?
+0037 | Understood!
+0038 | Let's draw them in with your performance.
+0039 | Your dancing's gotten a lot sharper lately, so I think you can pull it off. What do you think?
+0040 | I-I'll do my best!
+0041 | Um, then, there isn't much time left before the live, so we have to start practicing right away!
+0042 | Because we have to put our all into it!
+0043 | Yeah, that's right.
+0044 | If anything, you're the one who seems down, Producer... Are you all right?
+0045 | ...Yeah, I'm fine.
+0046 | Okay, Sonico-chan. Let's do our best so the next live's a success too!
+0047 | Yes!
+0048 | When it's time to get fired up, nothing beats doing this!
+0049 | Huh?
+0050 | Go, team, go!
+0050 ! えいえいおー: a traditional rally cry before a battle or match. Rendered as a team cheer.
+0051 | G-go, team, go...
+0052 | Go! Team! Gooo!!
+0053 | Go, team, gooo!
+0054 | Sonico-chan's drive somehow felt different from before.
+0055 | Well, it's a live house people call a gateway to success. It's probably better that she's this fired up.

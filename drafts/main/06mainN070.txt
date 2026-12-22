@@ -1,0 +1,67 @@
+@file main/06mainN070
+# The beach live (so-so result variant; twin of 06mainN080, which plays after a good result).
+#   Only the opening lines differ; from 0003 on (= 080 0004 on) the lines are word-for-word identical.
+# Sonico sings the Bay Fest ballad solo on acoustic guitar at sunset; a crowd gathers. The song (keep going
+#   forward, using the low points as fuel) lifts the Producer's gloom, and he resolves to stop hesitating.
+# Afterwards Suzu (who did PA) jokes he'd get a drop kick if he hadn't got the message, then leaves him alone
+#   with Sonico ("I'll leave the rest to you two young folks", a matchmaker's line). He tells Sonico
+#   he has decided how to produce her.
+0000 | That live might not have been what you'd call a great performance.
+0001 | But none of that mattered.
+0002 | Because this live was a success as long as it moved my heart.
+0003 | A beautiful melody, opening with a guitar arpeggio.
+0004 | Played on acoustic guitar alone, the sound had a richness that came through even over the speakers.
+0005 | Sonico-chan's voice spread over the beach sinking into dusk, all the way past the horizon.
+0006 | On and on, farther and farther -- as if to reach the far side of the sky.
+0007 | The ballad blended sentimental feelings with the will to look ahead, in perfect harmony.
+0008 | Even when things get you down, use it as fuel and keep moving forward -- that was what it sang.
+0009 | Her voice was... exactly what I needed right now.
+0010 | Which was why it struck me all the more.
+0011 | And before I knew it, a crowd had gathered around us.
+0012 | The song came to an end -- the soulful guitar plucked its final chord.
+0013 | The music lingered in the air a while.
+0014 | Then, as the song ended, applause broke out.
+0015 | Before I knew it, I was applauding too.
+0016 | -- Applauding from the bottom of my heart.
+0017 | Because that song had swept away the dark clouds hanging over my heart.
+0018 | -- Yes. This is something that has to reach everyone.
+0019 | Sonico-chan's songs, her stage, that can make me feel like this... I want to bring them to everyone.
+0020 | And for that, this was no time for me to hesitate anymore.
+0021 | Once the cleanup was done, we could finally take a breather.
+0022 | The crowd that had gathered at some point had drifted away, too.
+0023 | Hafuu... I never thought all those people would stop and watch...
+0024 | Well, after a live that good, anybody would stop to watch.
+0025 | Th-that's not true!
+0026 | I was just so caught up in it, and...
+0027 | So, um... how was the live?
+0028 | It was really great.
+0029 | And it reached me. Loud and clear.
+0030 | Ah... E-ehehe...♪ I'm so glad...
+0031 | I mean, if you still didn't get it after all that, you'd be getting a drop kick for sure.
+0032 | S-Suzu-chan!
+0033 | True. And good work, Fujimi-san. That was some real PA work.
+0034 | You bet. I put in more effort than usual. It was Nico-chan's moment of truth, after all.
+0035 | Thank you, Suzu-chan!
+0036 | Where's Watanuki-san?
+0037 | Over there, eating. That girl can never resist food.
+0038 | I see. Then I should go thank her...
+0039 | Never mind that! You stay here and talk with Nico-chan.
+0040 | Huh, but...
+0041 | You too, Nico-chan.
+0042 | Wh-whaaat~?
+0043 | I'll leave the rest to you two young folks and make myself scarce.
+0043 ! あとは若い二人に任せて: the stock line of a matchmaker leaving a couple alone; Sonico protests at "young".
+0044 | Young folks? Suzu-chan, you're hardly any older...
+0045 | Never mind, never mind! See ya!
+0046 | Wha-- Hey, wait!
+0047 | She was gone before I could stop her.
+0048 | ...She'd been unpredictable from start to finish.
+0049 | But for now, I'll take her up on it.
+0050 | Um, Sonico-chan.
+0051 | Yes?
+0052 | I've decided. About what comes next.
+0053 | What comes next...?
+0054 | Yeah. How I'm going to produce you from here on, Sonico-chan.
+0055 | R-really?
+0056 | Would you hear me out, if that's okay?
+0057 | Yes!

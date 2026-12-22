@@ -1,0 +1,128 @@
+@file main/05mainN060
+# Chapter 5, the park at night, after the (successful) Bay Fest audition. The Producer walks
+#   Sonico home; no after-party until the results are in.
+# Sonico explains she was busier holding down her excitement after watching Bellstar's live
+#   than she was tired. He buys her a drink from a vending machine; they sit on a bench.
+# He remembers trading "good work"s at a park vending machine after his own band's early gigs.
+# Sonico dozes off on his shoulder (talks in her sleep about kitties); he dozes off too and wakes
+#   to find he was the one leaning on her. Choice: did she talk in her sleep? (trust)
+0000 | Since we didn't know the audition results yet, we decided to hold off on any after-party.
+0001 | So, to see Sonico-chan home, I'd come to the park.
+0002 | It's really gotten a lot warmer, huh.
+0003 | It sure has~.
+0004 | Did today's audition wear you out after all?
+0005 | N-no! More than that, it was hard keeping my feelings from running wild...
+0006 | Really?
+0007 | Y-yes.
+0008 | I ended up watching Bellstar-san's live before I went on stage, and...
+0009 | Well... I felt like I had to do my best too, and I was so happy to be standing in the same place as her...
+0010 | But I had my own performance to do, so I thought I had to focus on that...
+0011 | You had a lot on your mind, huh.
+0012 | N-no, not at all... It's just, how do I put it, I'm not very good at putting things into words...
+0013 | Auu... I even write lyrics, so I really shouldn't be saying things like this...
+0014 | Don't get down, don't get down. Your performance today was great. Don't sell yourself short.
+0014 ! もったいない: "it'd be a waste (to be down after such a good show)". Rendered as "Don't sell yourself short".
+0015 | Besides, you're working so hard, Sonico-chan. You don't need to think that way.
+0016 | I-I'm sorry...
+0017 | Oh, that's right. Are you thirsty?
+0018 | If you like, I'll treat you to something from that vending machine over there.
+0019 | Eh, but...
+0020 | Don't worry about it. After a live that good, at least let me treat you to this much.
+0021 | O-okay... Thank you so much.
+0022 | Maybe I was a bit pushy, but I really did want to do something for Sonico-chan after all her hard work.
+0023 | A vending-machine juice was nothing much, though. I almost felt bad about it.
+0024 | Here, this one's yours, Sonico-chan.
+0025 | Thank you so much!
+0026 | Let's sit on that bench and drink them.
+0027 | Okay!
+0028 | Sonico-chan and I sat down on the bench.
+0029 | Ehehe~, it's warm enough for cold drinks now!
+0030 | Nn, nn, nn, nn... Phaaah~! This is sooo good♪
+0031 | Hahaha, if it makes you that happy, I should've treated you to something nicer.
+0032 | No, no, not at all! I'm happy just that you gave me anything!
+0033 | Besides, a drink after being on stage is extra special. Even plain water tastes great, you know?
+0034 | Yeah, I know. On stage, the nerves and the hot spotlights make you thirstier than usual.
+0035 | That's right! And dancing moves your body more than guitar does, so I just couldn't stop sweating...
+0036 | But it feels really, really good!
+0037 | Mm-hmm. The stage's heat is still in you now, but the tiredness will hit all at once later.
+0038 | Right after a show, the release from the nerves and the sense of having pulled it off leave you on a high.
+0039 | That's true.
+0040 | Anyway, the audition's over, so just relax for now.
+0041 | Okay, then I'll take you up on that...
+0042 | ...Phewww...
+0043 | ...So mellow.
+0044 | Just as I said, Sonico-chan started to mellow out.
+0045 | Watching Sonico-chan like that reminded me of the old days.
+0046 | In my student band days, after shows we'd trade "good work"s at a vending machine in the park.
+0047 | I remember those moments better than being on stage.
+0048 | On stage you're just going all out, and time flies by. So you often remember what comes after better.
+0049 | So maybe Sonico-chan, too, will remember this moment more than the stage.
+0050 | .........
+0051 | Between the laid-back air and the release from her nerves, Sonico-chan was starting to nod off.
+0052 | .........
+0053 | Maybe I should let her rest a little longer.
+0054 | Just as I was thinking that--
+0055 | Nnn...
+0056 | Sonico-chan leaned against my shoulder.
+0057 | And just like that, she started breathing softly in her sleep.
+0058 | Zzz... zzz...
+0059 | When I turned my head, Sonico-chan's face was right there.
+0060 | Looking at her like this, she's really just a cute girl.
+0061 | She's maybe a little too defenceless... but I'll take it as a sign that she trusts me.
+0062 | ...Ehehe... kitties... so many...
+0063 | She seems to be having a happy dream, but should I wake her up?
+0064 | But...
+0065 | Zzz... nn... zzz...
+0066 | Somehow I found myself wanting to watch her happy sleeping face just a little longer.
+0067 | This had to be proof that she trusted me.
+0068 | Thinking that, I decided to stay like this a little longer.
+0069 | Mnya... zzz...
+0070 | Her sleeping face was so peaceful that I started getting sleepy myself.
+0071 | .........
+0072 | .........
+0073 | Nn... mnya?
+0074 | Fwaaah...
+0075 | Nnn...
+0076 | ............Huh?
+0077 | ...Wait.
+0078 | Wawawa! I-I'm s-s-so sorry! Producer!
+0079 | ...Pro...ducer?
+0080 | .........
+0081 | ...You must have been tired too, Producer.
+0082 | .........
+0083 | .........
+0084 | ...Huh?
+0085 | I'd apparently fallen asleep without noticing.
+0086 | Are you awake...?
+0087 | Whoa, sorry!
+0088 | Ah! No, no!
+0089 | I hurriedly pulled away.
+0090 | I'd meant to lend Sonico-chan my shoulder, but before I knew it, I was the one borrowing hers.
+0091 | W-was I heavy?
+0092 | No, it was fine!
+0093 | Besides... um, it seems I borrowed your shoulder too...
+0094 | Y-yeah, so, um, let's call it even... okay?
+0095 | Okay!
+0096 | Ah! But, um... I didn't say anything in my sleep, did I...?
+0097 | Nothing at all
+0098 | Maybe something
+0099 | You didn't say anything.
+0100 | Really?
+0101 | Yeah. I could just hear you breathing a little in your sleep, that's all.
+0102 | Then that's a relief!
+0103 | Ehehe... Talking in your sleep is embarrassing, after all...
+0104 | She actually had talked in her sleep a little, but...
+0105 | Sonico-chan seemed relieved, so I doubt I'll get in trouble for a little white lie like this.
+0106 | I think you said something...
+0107 | Wawa, wh-what did I say...?
+0108 | Nothing important, I don't think...
+0109 | Uuu... Really?
+0110 | Y-yeah...
+0111 | Auu... This is sooo embarrassing...
+0112 | Apparently she hadn't wanted anyone hearing her talk in her sleep.
+0113 | She didn't say anything important, so I don't think it's worth worrying about, but...
+0114 | Oh, look at the time. Let's head home.
+0115 | O-okay!
+0116 | And so, after seeing Sonico-chan home, I headed home myself.
+0117 | I got to see Sonico-chan's sleeping face, too, so I'm feeling a little happy.
+0118 | Now if only she passes the audition, it'll be perfect...

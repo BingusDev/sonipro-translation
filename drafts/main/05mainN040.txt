@@ -1,0 +1,60 @@
+@file main/05mainN040
+# Chapter 5, the venue after Sonico's audition set. OUTCOME: shaky result (05mainN050 is the
+#   good-result twin; from Bellstar's entrance on (040 #0013 = 050 #0010) the drafts are identical).
+# Sonico is downcast; the Producer cheers her up. Bellstar unexpectedly comes to say "good work",
+#   then turns back to ask Sonico whom she sings for and stands on stage for, and takes it back.
+# Sonico is thrilled Bellstar talked to her at all; the Producer is uneasy about the question.
+# Results come out at a later date.
+0000 | And so, the audition wasn't exactly a big success, but it looked like she'd somehow made it through.
+0001 | There were a lot of shaky moments, and it was pretty nerve-racking to watch...
+0002 | But her earnestness came through, and I'm sure it reached the judges, too.
+0003 | G-good work, Producer...
+0004 | Yeah, good work.
+0005 | Some parts may have been rough, but I don't think it went that badly.
+0006 | Y-yes...
+0007 | So come on, cheer up.
+0008 | I-I'm sorry...
+0009 | It's fine, really. The judges' reaction wasn't that bad, either.
+0010 | R-really?
+0011 | Yeah.
+0012 | If that's true, then I'm glad, but...
+0013 | Hello there, you two.
+0014 | Huh?
+0015 | B-Bellstar-san!?
+0016 | Sure enough, it was Bellstar Hoshikage standing there.
+0017 | I'd assumed she'd gone home as soon as her part was over, but...
+0018 | Good work today, Sonico.
+0019 | Y-yes! Bellstar-san, you too, um, er... good work today!
+0020 | I heard you were performing too, Sonico. We're hardly strangers, so I thought I'd at least say hello.
+0021 | Awa, wawawa! Th-that's, um, thank you so much for going out of your way!
+0022 | I hope we both pass the audition.
+0023 | Y... yes!
+0024 | Until next time, then.
+0025 | Yes! Good work today!
+0026 | I thought Bellstar Hoshikage would leave after just those few words, but...
+0027 | Just once, she turned back toward us.
+0028 | ...Sonico, may I ask you just one thing?
+0029 | Y-yes!
+0030 | Have you ever considered for whom you sing, and for whom you stand upon the stage?
+0030 ! Bellstar's question echoes her prologue in 05mainN030 and the theme set up in 01mainN060 ("What do you sing for?").
+0031 | Huh?
+0032 | ...No.
+0033 | Never mind. Feel free to forget what I just said.
+0034 | Farewell.
+0035 | With that, Bellstar Hoshikage really did leave this time.
+0036 | What was that last question about?
+0037 | P-Producer! D-did you see that just now!?
+0038 | Y-yeah. I saw, but...
+0039 | B-Bellstar-san came all the way over just to tell me "good work"!
+0040 | Wawa! H-how do I put it... This is exactly what they mean by "my heart is too full for words"!
+0041 | Unlike last time, Sonico-chan seemed delighted that Bellstar had actually spoken to her.
+0041 ! 前回: in 04mainN060 Bellstar left right after her set without talking to Sonico.
+0042 | To Sonico-chan, that seemed to have made a far bigger impression than the last question.
+0043 | But... Bellstar Hoshikage...
+0044 | Producer?
+0045 | Ah, no. Sorry, sorry. It's nothing.
+0046 | Really?
+0047 | Yeah.
+0048 | You must be tired too, Sonico-chan, so let's call it a day.
+0049 | Apparently the results won't be out until later, anyway.
+0050 | Okay.

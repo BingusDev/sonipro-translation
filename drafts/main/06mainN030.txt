@@ -1,0 +1,87 @@
+@file main/06mainN030
+# The office, then a cloudy walk by the station. The Producer agonises over the President's demand:
+#   give Sonico qualities she doesn't have, i.e. "change course". Sonico overhears; he covers with a
+#   sound-alike (方向転換 "change of direction" -> 気分転換 "change of mood"), rendered as
+#   "change of course" -> "change of pace". She insists on joining his walk.
+# Sonico hates humidity (her fine "kitty-cat hair" goes curly) but tries to look on the bright side;
+#   he tells her she needn't force cheerful talk.
+# Choice 0049-0051 (White/Pink/Black): he sounds out her taste (charming / powerful / dynamic).
+0000 | Haah...
+0001 | A new direction for Sonico-chan...
+0002 | No matter how much I looked back over what we'd done so far, no hints came to mind.
+0003 | No wonder. Until now, I'd only thought about how to make the most of Sonico-chan being Sonico-chan.
+0004 | What the President wanted was something else.
+0005 | She was suggesting Sonico-chan should gain qualities she doesn't have now.
+0006 | In the end, it means rejecting everything we've done so far and changing course...
+0007 | Changing course?
+0008 | Huh?
+0009 | Wha-- Sonico-chan!? When did you get here!?
+0010 | U-um, practice was over, so just a moment ago...
+0011 | Um, so... what did you mean, changing course...?
+0012 | ...Ah, no, how do I put it... Right! Not a change of course. I said a change of pace.
+0012 ! Pun: 方向転換 (change of direction) misheard/covered as 気分転換 (change of mood). Kept as a sound-alike: "change of course" / "change of pace" (also used in 0020, 0042).
+0013 | I was thinking of taking a walk outside.
+0014 | Oh, I see!
+0015 | It was a lame excuse, but Sonico-chan seemed to believe me.
+0016 | I still didn't know what to do myself.
+0017 | If I told Sonico-chan now, it would only confuse her more.
+0018 | Then shall we go right now?
+0019 | Huh?
+0020 | For a walk! You did say you wanted a change of pace, Producer!
+0021 | Ah, yeah... right. But you don't have to come if you don't want to, Sonico-chan.
+0022 | N-no! I was just thinking I'd like a walk outside too!
+0023 | Knowing she was being considerate only made me feel guiltier for covering it up.
+0024 | Um, let's go, then.
+0025 | Okay!
+0026 | We went outside... but unfortunately, the sky was overcast.
+0027 | Shame the weather isn't very nice.
+0028 | Y-yes, it is...
+0029 | Uuuuu... I can't stand humidity...
+0030 | Oh, really?
+0031 | Huh? Ah, yes! I have fine kitty-cat hair, so on humid days it goes all curly-whirly!
+0032 | ...Ah.
+0033 | B-but, um, cloudy days like this have their own good points, I mean...
+0034 | Th-that's right! It isn't raining!
+0035 | And there's no sunshine, so, um, you don't get sunburned, I mean...
+0036 | Sonico-chan.
+0037 | Yes...!
+0038 | You don't have to force yourself to talk about cheerful things.
+0039 | I... I'm sorry...
+0040 | I really am bad with damp, muggy weather... I don't hate it, but...
+0041 | Yeah, that I can relate to a lot more.
+0042 | Besides, even if the weather's bad, just breathing some fresh air makes for a change of pace.
+0043 | W-well, if that's so...
+0044 | Um, Producer, you seem to be really troubled about something...
+0045 | Of course, what was troubling me was Sonico-chan's direction.
+0046 | And of course, deciding it is my job as her producer.
+0047 | But maybe it would be okay to take Sonico-chan's own opinion into account, just a little.
+0048 | Sonico-chan...
+0049 | Like charming?
+0050 | Try powerful?
+0051 | Go dynamic?
+0052 | Do you like charming things?
+0053 | Char-ming...?
+0053 ! ちゃーみんぐ in hiragana: she repeats the loanword uncertainly. Same in 0055.
+0054 | Yeah. Um, I mean being cute and attractive...
+0055 | Yes! Then I think I like it! After all, the kitties are super char-ming!
+0056 | Thanks. I'll keep that in mind.
+0057 | How about something powerful?
+0058 | You mean being full of life?
+0059 | Yeah, that's right.
+0060 | Um, well, I like it, and I think it's a very good thing, but...
+0061 | ...I see. That's helpful.
+0062 | Could you go dynamic?
+0063 | That, um, would depend on what exactly it involves, I suppose...
+0064 | ...Ah!
+0065 | N-no, I mean! If those are your instructions, Producer, I-I'll do my best!
+0066 | Um, does that mean you trust me?
+0067 | Y-yes!
+0068 | Okay. Thank you, Sonico-chan.
+0069 | U-um... Was that any help to you?
+0070 | ...Yeah. It helped a lot.
+0071 | Th-thank you...
+0072 | Um, if there's anything else I can help with, please just tell me!
+0073 | Okay, thanks.
+0074 | Not at all! It's only natural!
+0075 | I'm glad Sonico-chan feels that way, but from here on, it's my job.
+0076 | As her producer, I have to pull myself together...

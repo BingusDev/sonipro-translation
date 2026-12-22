@@ -1,0 +1,78 @@
+@file main/04mainN025
+# Week 4, the lesson studio. Sonico has overworked her voice in practice and can barely speak.
+# The Producer blames himself: he saw how hard she was pushing and didn't want to dampen her drive.
+# He stops practice for the day. She insists she must push herself, even recklessly; he echoes his
+#   "reach out your hand" advice (03mainN050) but says he doesn't want her to overdo it: climb the
+#   stairs one step at a time, no skipping steps or escalators. "Will you trust me?" She does.
+# Serious, tender. Final two lines jump to the office the next morning, Sonico back to normal.
+0000 | When I got to the studio, practice had apparently just ended, and Sonico-chan was taking a break.
+0001 | Good work, Sonico-chan.
+0002 | .........
+0003 | Sonico-chan?
+0004 | ...Nnh.
+0005 | Good... work... today...
+0006 | Sonico-chan!?
+0007 | S-sorry... It's just, um...
+0008 | I... used my voice... too much...
+0009 | Ah, sorry. You don't have to force yourself to talk. Just rest for a while.
+0010 | Okay...
+0011 | After about thirty minutes, Sonico-chan was finally able to talk normally again.
+0012 | All that time, I could only regret not having seen this coming.
+0013 | I-I'm sorry, Producer...
+0014 | Um, for making you worry...
+0015 | Yeah...
+0016 | I'm sorry, Sonico-chan.
+0017 | As your producer, I should have seen this coming...
+0018 | N-no! It's my fault for not taking proper care of myself!
+0019 | Even though I was told so many times to be careful with my voice...
+0020 | No. If I'd been watching Sonico-chan more carefully, I should have noticed.
+0021 | ...That's not it.
+0022 | I had noticed. I'd noticed how hard Sonico-chan was trying this time.
+0023 | So... I decided I shouldn't say anything that might dampen her drive.
+0024 | And if this is the result... then it was all for nothing.
+0025 | I'm supposed to be managing her properly so she doesn't overdo it...
+0026 | B-but I'm fine now! And practice isn't over yet...
+0027 | No, let's call it a day.
+0028 | B-but...! There's not much time left before the live...
+0029 | Even so, no. Today you rest properly.
+0030 | O-okay...
+0031 | A silence settled between Sonico-chan and me.
+0032 | I understood how Sonico-chan felt, and I was rooting for her too.
+0033 | But... if I was really thinking about what's best for Sonico-chan, I had to make her rest today.
+0034 | Hau...
+0035 | You don't need to be in such a hurry. It's okay.
+0036 | You've worked hard all this time, Sonico-chan.
+0037 | ...B-but I'm still completely inexperienced, so I think I have to work really, really hard.
+0038 | I want to live up to everyone's hopes more and more, and bring lots of power to lots of people...
+0038 ! ぱわー in hiragana; kept as "power".
+0039 | So... even if I have to push myself a little too hard...
+0040 | Sonico-chan.
+0041 | ...Yes.
+0042 | It's true I said to reach out your hand. And I'm really glad you feel that way.
+0043 | But I don't want you pushing yourself too hard like this.
+0044 | O-okay...
+0045 | So, you know. Let's take it one thing at a time, and be sure of each one.
+0046 | Like climbing a staircase one sure step at a time.
+0047 | One step at a time...
+0048 | Yeah. Other people might run up, skipping a bunch of steps.
+0049 | Some people might even take the escalator.
+0050 | But I don't want you to be like that, Sonico-chan.
+0051 | Because I've seen lots of people rush too fast and fail.
+0052 | So, will you trust me?
+0053 | Producer...
+0054 | Sorry, it feels like I'm just pushing my own ideas on you.
+0055 | No, not at all!
+0056 | Um, you think about so many things for my sake, I can't thank you enough...!
+0057 | I trust you, Producer!
+0058 | I'll climb up one step at a time, steadily!
+0059 | ...Thank you, Sonico-chan.
+0060 | Wh-why are YOU thanking ME, Producer!?
+0061 | I'm the one who should be thanking you!
+0062 | Hhh...
+0063 | Thank you very much, Producer!
+0064 | I'm counting on you from now on, too!
+0065 | I was glad my words had really reached Sonico-chan.
+0066 | I swore to myself that from now on I'd watch over Sonico-chan more carefully.
+0067 | So that I'd never lose sight of Sonico-chan, smiling like this.
+0068 | Producer! Good morning!
+0069 | I look forward to working with you all day today!

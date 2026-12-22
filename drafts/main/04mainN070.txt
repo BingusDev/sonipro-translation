@@ -1,0 +1,103 @@
+@file main/04mainN070
+# Week 4, the night after the 4649 live. Out in town for an after-party, Sonico shyly asks to go to
+#   the lesson studio instead: seeing Bellstar made her want to move more. He agrees (no overdoing it).
+# At the studio she dances; a turn goes wrong and she falls onto him. He's very aware of her softness
+#   and sweet scent (light fanservice from his POV; keep the tone, don't add to it). She panics
+#   ("I-I'm s-s-s-so sorry~!!"), he privately wishes it had lasted longer.
+# Choice 0081-0082 (Gravure/Live): her movement was great (she muses about doing a live before every
+#   live) / she took care of her voice. The "after-party practice" ends happily.
+0000 | Okay, where should we go today?
+0001 | U-um, Producer.
+0002 | Hm?
+0003 | A-actually, um, there's somewhere I'd like to go... or rather, something I'd like to do...
+0004 | Oh yeah?
+0005 | It was rare for Sonico-chan to suggest something herself.
+0006 | B-but, um, it might not be much fun for you, Producer...
+0007 | You don't need to worry about me, okay?
+0008 | So, where do you want to go?
+0009 | Um... I want to go to the studio!
+0010 | The studio? Where we always practice?
+0011 | Y-yes.
+0012 | Um... I know it's after the live, but after seeing Bellstar-san's live, I just, um... want to move more...
+0013 | So, um... only if it's possible...
+0014 | I understood how Sonico-chan felt, but right after a live, I thought she'd better rest properly.
+0015 | But maybe precisely because it was right after a live, there was no point unless she did it now.
+0016 | All right, then that's what our after-party will be today.
+0017 | B-but, um, it's really just me wanting to do it on my own...
+0018 | And I can't make you come along with me, Producer...
+0019 | Not at all. I was thinking I'd like to keep watching you a bit longer, Sonico-chan.
+0020 | But don't go overboard, okay?
+0021 | Y-yes! Thank you very much, Producer!
+0022 | When we got to the studio, Sonico-chan immediately started loosening up.
+0023 | Hhhhh... haaaah...
+0024 | Okay! Now I'm all ready!
+0025 | Yeah, you stretched properly, so it looks safe to move around.
+0026 | Yes!
+0027 | Okaaay... Here I goooo!
+0028 | With that, Sonico-chan started taking light steps.
+0029 | I was a little relieved to see her move without a hint of post-live fatigue.
+0030 | It seemed she really was itching to move.
+0031 | Watching the girl who'd just been dancing on stage, this close... It felt like I had all the joy to myself.
+0032 | Tan, tan, ta-tan♪
+0033 | Humming a rhythm, her moves gradually got more serious.
+0034 | And now~... Hiyaaah!!
+0035 | I saw Sonico-chan go for a turn. That much, I saw.
+0036 | But--
+0037 | Wawa!?
+0038 | Gyaah!
+0039 | Gwah!?
+0040 | The next moment, everything went black.
+0041 | Wh-what just happened...?
+0042 | --!?
+0043 | Owowowow...
+0044 | When I opened my eyes, Sonico-chan was right in front of me.
+0045 | It seemed she'd lost her balance landing the turn and toppled onto me.
+0046 | Once I realized that, I couldn't help being aware of the soft feel of the girl against my chest.
+0047 | And even though she must have sweated a lot at the live, she smelled faintly sweet.
+0048 | ...Sonico-chan, are you okay?
+0049 | Ah, yes. I'm sorry... I guess I messed up...
+0050 | Seems... that way, yeah.
+0051 | I thought I could do it well now...
+0052 | Yeah, I think you almost had it.
+0053 | Really?
+0054 | Yeah.
+0055 | Mmm...! In that case, I'll take on the challenge one more time!
+0056 | Don't overdo it.
+0057 | Okay!
+0058 | By the way, Sonico-chan, it looks like you're not hurt, so... mind if I get up now?
+0059 | Ah...
+0060 | Only then did Sonico-chan finally seem to grasp the situation.
+0061 | --!
+0062 | I-I'm s-s-s-s-s-so sorry~!!
+0063 | To be honest, I'd have liked to enjoy that feeling a little longer, but that wouldn't do.
+0064 | U-um, well, it's not like I did it on purpose or anything...!
+0065 | I'm sorry!
+0066 | No, it's good. If I hadn't broken your fall, you might have gotten hurt.
+0067 | A-are you hurt, Producer...?
+0068 | No, I'm fine.
+0069 | Um, I'm really sorry! I guess I got way too absorbed...
+0070 | No, I was the one watching too close.
+0071 | Hau...
+0072 | ...Anyway, let's keep going, without overdoing it.
+0073 | Y-yes...
+0074 | Honestly, I'd almost like to thank her for it, but I'll keep that to myself.
+0075 | Phew~... Thank you for today!
+0076 | Yeah, good work.
+0077 | Um, how was it?
+0078 | Yeah, it was so good you'd never guess it was after a live.
+0079 | Th-thank you very much!
+0080 | And also...
+0081 | Great movement
+0082 | Good voice care
+0083 | Maybe thanks to the live, you were nicely relaxed, and your moves were really good.
+0084 | Oh my!
+0085 | Mmm... Then if I did a live before every live, it'd surely be a super great live...
+0086 | Ah, but then I'd have to do a live before that first live too... mmmm...
+0087 | ...I think just loosening up before a live is enough, you know?
+0088 | Th-that's true!
+0089 | You were really careful with your throat when you sang.
+0090 | Y-yes! Because you told me not to overdo it, Producer!
+0091 | Yeah. Thanks for really sticking to what I said, Sonico-chan.
+0092 | No, no! If anything, thank you for looking out for me...!
+0093 | And so our post-live after-party practice... also ended safely.
+0094 | I'd have liked to have a proper after-party too, but Sonico-chan seemed happy, so I guess it's fine.

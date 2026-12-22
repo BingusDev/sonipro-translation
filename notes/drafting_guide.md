@@ -30,6 +30,9 @@ Approved process (pilot, 2026-12-22). **Accuracy in context is the top priority.
   - `python tools/scripts.py check work/extracted/romfs translation`
   - Soft glossary warnings may stay only if the English deliberately rephrases (a pronoun, or "she" for 社長 in narration). Prefer naming the term.
 
+## Working files
+- Agents run in parallel. Put any helper scripts or scratch files in **your own subfolder**, `work/agents/<batch-name>/`. Never use a shared scratch folder. Run only scripts you wrote yourself or ones in `tools/`.
+
 ## Hard limits (measured in-game)
 - **Box size:** at most 3 lines in a box, at most 232 px per line. That's about 38 average characters; the checker measures the real font. Tighten the wording when it's over, never the meaning.
 - **Choices** (`[選択肢]` units): one line, **at most 15 characters**. The game cuts the rest off, and over 30 bytes crashes. Keep the choice's intent; the following dialogue carries the nuance.
@@ -45,6 +48,8 @@ Approved process (pilot, 2026-12-22). **Accuracy in context is the top priority.
 - **Settled conventions:**
   - **Crude words:** follow the Japanese. ボイン = "knockers", 乳/おっぱい = "boobs", 胸 = "chest".
   - **References:** keep vague references vague (シド = "Sid").
+  - **No added explanations** (the user chose the bare "4649" over a gloss). Add a gloss inside a line only when the line would otherwise make no sense in English. Otherwise keep the Japanese item and explain it in a `!` note.
+  - **Cultural items stay:** Jugemu is abridged, not replaced. Dated slang that suits a character (イケてる = "happening") is fine.
   - **Tics:** Sonico's な、なんとっ！ = "O-oh my!"; とりゃー = "Hiyaaah!!"; a startled はっ！ = "Ah!".
   - **みゃーこ** = "Myako"; the Producer says "Myako-san".
   - **トリ / メイン** = "closing the show" / "headliner"; 前座 = "opening act".

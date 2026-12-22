@@ -1,0 +1,167 @@
+@file main/05mainN030
+# Chapter 5, audition day at a small venue (小規模のハコ). Ten acts; Sonico is sixth.
+# The Producer is the nervous one again (stammering). Kitamura arrives, notes Bellstar is surely one
+#   of the three winners, then hesitantly asks "Was this... the right thing for Sonico?" and drops it.
+# Choice 0057-0058 (Live/Gravure): vocal warm-up (the Jugemu tongue twister, abridged) or an outfit
+#   check ("Underwear, check!" slip).
+# Bellstar performs first with a solemn spoken prologue ("--" lines; for whom and for what she sings;
+#   "Concordia"), crushing the other contestants; several withdraw and the order moves up.
+# The Producer notices Sonico watches with longing, not despair or jealousy -- she doesn't see herself
+#   as standing where Bellstar stands. He can't bring himself to say it.
+0000 | The day of the audition has finally come!
+0001 | It all went by in a flash.
+0002 | I think Sonico-chan and I have done everything we could.
+0003 | So...
+0004 | J-j-just don't get n-nervous, and d-do it like always, and there'll be n-n-no problem at all!
+0005 | Producer!? Your voice is shaking... and your face is so pale! Are you all right?
+0006 | Oh no, I'm the nervous one again.
+0007 | What am I doing, putting weird pressure on Sonico-chan?
+0008 | Ahem, ahem.
+0009 | Just do it like always, and I'm sure you'll be fine.
+0010 | Okay!
+0011 | How are you feeling?
+0012 | Good! Um, I got plenty of sleep, and I ate breakfast, too!
+0013 | Sounds like you're all set, then.
+0014 | Yes! Today, I hope to give it everything I've got!
+0015 | That's the spirit. If anything comes up, come talk to me right away. I'll do whatever I can.
+0016 | Okay! Thank you so much!
+0017 | Good morning.
+0018 | Good morning, Manager!
+0019 | Kitamura-san! You came?
+0020 | Yes. This is an important audition for Sonico, after all.
+0021 | It is. Whether she gets to perform at the "Tokyo Bay Festival" is riding on it.
+0022 | If she can take part in that live event, it will be a big step forward for Sonico.
+0023 | I'll do my very best!
+0024 | I can't promise she'll pass, but I think Sonico-chan and I have both put in the work.
+0025 | Yes, I have been watching closely.
+0026 | Incidentally, you are aware that Bellstar Hoshikage is also in today's audition?
+0027 | Yes. I've heard about it, at least.
+0028 | Three acts will pass, but one of those spots is surely hers already.
+0029 | ...I suppose so.
+0030 | Bellstar-san is amazing, after all...
+0031 | Even so, that still leaves a chance at two more tickets.
+0032 | Right. But we want to work hard enough not to lose even to Bellstar Hoshikage.
+0033 | Yes!
+0034 | ...Indeed. I am counting on that spirit.
+0035 | However...
+0036 | Huh? Is something worrying you?
+0037 | Perhaps it isn't so much a worry, but...
+0038 | Kitamura-san was being oddly vague.
+0039 | Was there something he found hard to say?
+0040 | Um... if something's on your mind, would you please tell me? Don't hold back.
+0041 | ...Perhaps I should not say this before the audition, but...
+0042 | Was this... really the right thing for Sonico?
+0043 | Huh? What do you mean by...
+0044 | P-Producer! It looks like it's about to start!
+0045 | Huh? B-but, Kitamura-san...
+0046 | No, never mind. Ahh, my apologies. That was no time to bring it up.
+0047 | Well then, I will be watching too, so do your best today.
+0048 | Y-yes...
+0049 | Okay!
+0050 | With only that, Kitamura-san walked off into the audience.
+0051 | What did he mean by that...?
+0052 | But there was no time to pursue it now.
+0053 | I had to focus on the audition in front of us.
+0054 | ...Sonico-chan, are you ready?
+0055 | Y-yes! I think I'm... all right, but...
+0056 | Let's see, for instance...
+0057 | Vocal warm-ups?
+0058 | Outfit checked?
+0059 | Did you do your vocal warm-ups?
+0060 | Ah, I-I haven't yet...
+0061 | Okay, then repeat after me.
+0062 | Y-yes!
+0063 | Jugemu, jugemu, goko no surikire, kaijari suigyo no suigyomatsu, unraimatsu, furaimatsu...
+0063 ! Jugemu (寿限無): the famous rakugo tongue twister, the absurdly long name of a boy, used for diction practice. The full text can't fit the boxes, so his recital (0063-0064) and Sonico's (0065-0066) are abridged with "..."; the start and the punchline name "Chosuke" are kept.
+0064 | Paipo paipo paipo no shuringan, shuringan no gurindai... ponpokona no chokyumei no chosuke.
+0065 | jugemujugemugoko nosurikirekaijari suigyonosuigyomatsu unraimatsufuraimatsu...
+0065 ! Sonico gabbles it in one breath, written in run-together hiragana in the Japanese; kept as run-together lower case, broken at odd places.
+0066 | paipopaipopaipono shuuringanshuurin gannoguurindai... ponpokonaano chokyumeino
+0067 | Chosuke!
+0068 | Uuuuu! It's so hard!
+0069 | Sorry, sorry, I got carried away...
+0070 | Well, I'm sure that made for some good enunciation practice.
+0071 | Y-yes!
+0072 | Did you check your outfit?
+0073 | Y-yes, more or less...
+0074 | Just to be safe, let's check it once more.
+0075 | Okay!
+0076 | Hair, cheeeck!
+0077 | Hair, che~eck♪
+0078 | Top, cheeeck!
+0079 | Top, che~eck♪
+0080 | Underwear, cheeeck!
+0081 | Under... Uweeeeeeh!?
+0082 | Uuuuuu~~...
+0083 | Ah, sorry. I was going from the top down, and it just slipped out...
+0084 | Okay, I think that covers everything.
+0085 | I'm all set!
+0086 | Okay, then let's give it our all when it counts.
+0087 | I'll do my best!
+0088 | Um, you're not on first... right?
+0089 | Ah, no! Um, I think I'm sixth out of ten acts...
+0090 | Then do you want to wait in the dressing room until your turn?
+0091 | Ah, no. If possible, I'd like to watch the others' performances for reference!
+0092 | I see. Want to watch from here, then?
+0093 | Okay.
+0094 | Just as we were talking, the lights went down. It seemed the first act was about to begin.
+0095 | What level of performer had come here, I wondered...
+0096 | With hope and anxiety in our hearts, Sonico-chan and I watched the stage.
+0097 | A stir ran through the crowd. But even that soon died away.
+0098 | Right. This wasn't a live. It was an audition.
+0099 | So it wasn't strange for her to go first.
+0100 | Even so...
+0101 | --Today is an audition.
+0102 | --And so, unlike always, I must sing not for the audience, but for the judges.
+0103 | --But that is wrong.
+0104 | --For whom I sing, and for what I sing...
+0105 | --That was decided the moment I stood in this place.
+0106 | --Since I was born into this world and gave my first cry, I have known whom my song must reach.
+0107 | --Into a time so wondrous that this very moment feels eternal.
+0108 | --Now, let us sing.
+0109 | --Even should I lose the light, even should I be unable to take another step...
+0110 | --Let us weave this Concordia.
+0110 ! コンコルディア: Concordia (Latin "harmony"; also the Roman goddess of concord). Unexplained in the game; kept as is.
+0111 | After those words, Bellstar Hoshikage's stage began.
+0112 | A live that lived up to every word. Everyone must have felt it.
+0113 | That's the kind of live it was.
+0114 | Some people in the audience were hanging their heads.
+0115 | Instinct told me they were contestants.
+0116 | They had probably never seen a Bellstar Hoshikage live before.
+0117 | Overwhelmed by her performance and aura, they'd lost heart at having to take the same stage after her.
+0118 | Bellstar Hoshikage's stage had... that much impact, the power to crush you.
+0119 | Without thinking, I looked at Sonico-chan beside me.
+0120 | She was just watching the stage in silence.
+0121 | Her face showed none of the gloom of the other contestants around us.
+0122 | Maybe because she'd seen Bellstar Hoshikage's stage before.
+0123 | Right now, there was no despair on Sonico-chan's face.
+0124 | But there was longing.
+0125 | And in it... there was nothing like jealousy.
+0126 | The others despaired because they saw themselves standing where Bellstar Hoshikage stood.
+0127 | If that was so, then Sonico-chan...
+0128 | ...No. I can't think like that.
+0129 | I couldn't bring myself to say it out loud.
+0130 | Waah...
+0131 | That's Bellstar-san for you!
+0132 | Yeah, it sure is.
+0133 | Will the day ever come when I can sing like that, too?
+0134 | ......
+0135 | Producer?
+0136 | ...Ah, sorry. Um, you'll be fine, Sonico-chan.
+0137 | O-okay...
+0138 | Just then, a staff member came hurrying over.
+0139 | Apparently the running order had been moved up.
+0140 | And that was surely... because of Bellstar Hoshikage.
+0141 | After seeing that stage, several acts had withdrawn.
+0142 | Wawa! I have to hurry to the dressing room...!
+0143 | Ah, Sonico-chan!
+0144 | Yes?
+0145 | Um, are you okay?
+0146 | Yes! I'm all ready to go!
+0147 | That's not what I meant...
+0148 | Huh...?
+0149 | ...No, sorry.
+0150 | Um, good luck! Just do it like always, and I'm sure you'll be fine.
+0151 | Okay! Got it!
+0152 | That's right. Sonico-chan and I have worked hard to get here.
+0153 | Even before now, whenever we felt uneasy, it all turned out fine, didn't it?

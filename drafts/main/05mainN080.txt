@@ -1,0 +1,141 @@
+@file main/05mainN080
+# Chapter 5, out in town alone, still waiting on the Bay Fest audition results. The Producer
+#   makes thank-you rounds, then shops for a congratulations gift for Sonico.
+# Chaotic Rush: Kurumi saw the audition, warns of pitfalls when things go well, offers a poster spot.
+# JET RECORDS: Hibiki has built a "Super Sonico Corner"; mistakes his thank-you visit for a man
+#   putting his affairs in order before death.
+# Nyan Q: Miyako (and the cat Regulus) serves the "Sonico Set": two puddings (a breast joke) and
+#   "fresh-squeezed" milk; she plays Sonico's songs in the cafe.
+# Muse Shop: Muse does fishmonger patter, hints at a coming "trial", and is crushed that nobody
+#   would want her comedy mask. He buys something "interesting" Muse seemed not to recommend.
+0000 | Mmm...! What nice weather.
+0001 | I'd come out into town on my own. There were two reasons.
+0002 | One was to make the rounds and thank the people who'd been helping us.
+0003 | The other was that I wanted to buy a gift for Sonico-chan, since she'd worked so hard at the audition.
+0004 | I'd get Sonico-chan's gift at the Muse Shop, so...
+0005 | Okay, I guess I'll start with Chaotic Rush.
+0006 | It's daytime, but I wonder if they're open?
+0007 | ...Well, if they aren't, I can just come another day.
+0008 | For now, I'll at least go and see.
+0009 | Hellooo.
+0010 | The place seemed to be open, but was Kamijou-san around?
+0011 | ...Hm?
+0012 | Oh, hello, Kamijou-san.
+0013 | Yo. What's up?
+0014 | Oh, nothing. You've been so good to our Sonico, I thought I'd come say hello.
+0015 | Ah. I saw that audition the other day too. Looks like things're goin' pretty well for you lately, huh?
+0016 | Ah, yes. Thanks to you.
+0017 | But if you were watching, you could have said hello.
+0018 | Doesn't matter, does it?
+0019 | Anyway, it's times like these when you fall into some kinda pitfall. So watch yourself.
+0020 | You're right. I'll keep that in mind.
+0021 | Oh yeah, she's workin' hard, so I figured I'd put up a poster of Sonico in a corner here. That okay?
+0022 | Really?
+0023 | Well, from where I'm standin', she's still got a long way to go. But it beats doin' nothin', right?
+0024 | That's a huge help! Thank you so much!
+0025 | It ain't nothin' worth thankin' me for.
+0026 | Well, keep at it.
+0027 | Yes. We look forward to working with you from now on, too.
+0028 | I never would have guessed she'd come to see the audition.
+0029 | And she's even putting up a poster in her place. She must really be expecting big things from Sonico.
+0030 | I'll have to tell Sonico-chan later.
+0031 | Ooh, if it isn't the producer!
+0032 | Ah, hello, thanks for everything.
+0033 | What brings you here today!?
+0034 | CDs!? Instruments!? Or perhaps live DVDs!?
+0035 | Ah, no, it's not that...
+0036 | But you've come at the perfect time! I've just finished setting up a corner!
+0037 | The Super Sonico Corner!
+0038 | Whoa!? Th-that's quite the full-scale corner.
+0039 | Indeed! Seeing her live at the audition the other day made me certain! This girl is going places!
+0040 | Fufufu! I'm extremely proud of this one!
+0041 | W-well, thank you very much.
+0042 | So, what was it you came here for again?
+0043 | Ah, no, I just wanted to say a word of thanks, since you're always so good to us...
+0044 | Hm!? Is... that so...
+0045 | Huh, why do you look a little down all of a sudden...?
+0046 | They say people who sense death coming put their affairs in order, but I never thought I'd see it here!
+0047 | Uh, I'm not dying or anything.
+0048 | What, so you don't have some kind of illness!?
+0049 | ...No, I don't.
+0050 | Then don't confuse me like that!
+0051 | You're the one who jumped to conclusions, Komatsuri-san...?
+0052 | Well, I intend to keep pushing Super Sonico from here on out, so rest assured!
+0053 | Okay, thank you very much!
+0054 | Now then, I must make this corner even more perfect!
+0055 | Thank you very much. Sonico will be thrilled.
+0056 | Well then, we'll be counting on you.
+0057 | Yes!
+0058 | I feel like I got steamrolled by her energy... but oh well.
+0059 | Next, Nyan Q.
+0060 | Welcome~.
+0061 | Hello, Myako-san.
+0062 | Meow~~.
+0063 | Hello to you too, Regulus.
+0064 | Sonico-san isn't with you today~?
+0065 | No, today's her day off.
+0066 | Is that so~.
+0067 | So, um, since you're always so good to Sonico, I wanted to thank you.
+0068 | Ara ara. If anything, Sonico-san is always so sweet to my little ones~.
+0069 | I wanted to do something for Sonico-san too, so I tried making a new menu item~.
+0070 | Huh, really?
+0071 | Yes~. Please try a sample, if you like~.
+0072 | Sorry to keep you waiting~.
+0073 | Th-this is...
+0074 | The Sonico Set~.
+0075 | What she set in front of me was two puddings and some milk.
+0076 | These puddings are Sonico a la Mode, and this is Fresh-Squeezed Sonico~.
+0076 ! プリン・ア・ラ・モード is a classic Japanese dessert; the two puddings stand for Sonico's chest (0078), and 生搾り "fresh-squeezed" is the milk. Innuendo kept as in the Japanese.
+0077 | After all, milk is best when it's fresh-squeezed~!
+0078 | What these two puddings represent is...
+0079 | Oh, is it not to your liking~?
+0080 | Ah, no, no! It's just that it came as a bit of a shock...
+0081 | Is that so~?
+0082 | Y-yes. But, um, it looks really delicious.
+0083 | I'm sure it'll taste really delicious, so please give it a try~.
+0084 | Oh, and also, I've been playing Sonico-san's songs as the cafe's background music~.
+0085 | Customers ask me sometimes, too. "Who sings this song~?"
+0086 | Is that so? Thank you for everything.
+0087 | Not at all~. I'm rooting for you, so please keep up the good work~.
+0088 | Okay! Thank you so much!
+0089 | Talking with everyone like this showed me just how much they were expecting of Sonico-chan.
+0090 | If she passes the audition, she'll take everyone's hopes to heart and soar even higher, I'm sure of it.
+0091 | It made me want to stand up straight all over again.
+0092 | ...All right!
+0093 | Now for my other goal: buying a gift for Sonico-chan.
+0094 | Hey, welcome, welcome!
+0095 | We've got items fresh off the boat today! Buy up, buy up, buddy!
+0095 ! Muse is doing fishmonger patter (へいらっしゃい, 活きのいい "fresh/lively (fish)", あんちゃん).
+0096 | ...Just what are you selling?
+0097 | As usual, she goes full throttle right from the start...
+0098 | So what brings you here, child of man?
+0099 | Actually, I wanted to buy a gift for Sonico-chan...
+0100 | I see. Well, I already knew that, of course.
+0101 | Then why bother asking?
+0102 | Even a goddess wants to interact with people once in a while, you know.
+0103 | I see...
+0104 | Um, unlike usual, I'm looking for something that'll make Sonico-chan truly happy.
+0105 | A gift to celebrate something?
+0106 | Yes. We don't have the results yet, but I want to give it to her when she passes the audition.
+0107 | Hmm, maybe not this one...
+0108 | .........
+0109 | Is there anything else that looks good... Wait, is something wrong?
+0110 | N-no. Something just caught my attention, that's all.
+0111 | Really?
+0112 | Yes. Keep on saving up those points just like this, okay?
+0113 | I'm sure this is one more trial, too.
+0114 | Uh-huh...
+0115 | I didn't really get what Muse was talking about.
+0116 | By the way, about the gift. How about this?
+0117 | ...What's this?
+0118 | It is a comedy mask.
+0118 ! 喜劇用のお面: a theatre comedy mask (the laughing half of the comedy/tragedy pair).
+0119 | Uh, no, nobody would be happy getting something like this.
+0120 | Wha!?
+0121 | Huh, why are you shocked by that? It's obvious.
+0122 | I-is that so. So this is something nobody would be happy to receive... I... see...
+0123 | No, just how shocked are you?
+0124 | After that I browsed this and that around the shop, and finally found something interesting.
+0125 | Muse seemed a little unwilling to recommend it, but I bought it without hesitation and left the shop.
+0126 | Once the audition notice arrives, I'll give it to Sonico-chan.
+0127 | I hope she'll like it.

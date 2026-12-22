@@ -1,0 +1,110 @@
+@file main/03mainN050
+# Week 3, Chaotic Rush, after Sonico's headline live (variant for a good result; twin of 03mainN040).
+# Only 0001-0003 differ (she made the most of her practice). Every other line is word-for-word
+#   identical to 03mainN040 (offset by 2 units): keep them in sync.
+# The Producer glimpses Bellstar Hoshikage in the crowd. Kurumi says Bellstar came incognito to see
+#   Sonico, but left unconvinced, muttering "Who is Sonico singing for, I wonder."
+# Sonico still feels the audience was far away compared with Bellstar's show. The Producer tells her
+#   to keep reaching out her hand, and keeps Bellstar's visit and words to himself.
+0000 | And then, the live was over.
+0001 | Sonico-chan had really put all her practice to good use, I thought.
+0002 | There were a few nerve-racking moments, but she got through it safely.
+0003 | All right, time to go give her some well-earned praise--
+0004 | It happened the moment I took my eyes off the stage.
+0005 | Huh...?
+0006 | At the edge of my vision was someone who shouldn't have been here.
+0007 | Beautiful silver hair that caught even the faint, candlelike glow of the dark rock bar.
+0008 | There was no way I'd miss someone that striking.
+0009 | Bellstar... Hoshikage...?
+0010 | By the time I murmured it, she had vanished from sight.
+0011 | But there was no way I could have mistaken her.
+0012 | What was she doing in a place like this?
+0013 | Yo, good work out there~.
+0014 | Ah, Kamijou-san! Wasn't Bellstar Hoshikage here just now!?
+0015 | ...Mm, yeah.
+0016 | Y-you could have told us. It would've fired Sonico-chan up even more...
+0017 | ...Wasn't worth mentionin'... Besides, she's here incognito today.
+0018 | Is that so... But why...
+0019 | Duh, 'cause she came to see Sonico.
+0020 | ...Huh!?
+0021 | What else would it be? Prob'ly.
+0022 | R-really!?
+0023 | Come to think of it, at the last live she told Sonico-chan to come with her...
+0024 | ...Was she serious about that?
+0025 | Is Bellstar Hoshikage taking notice of Super Sonico?
+0026 | Still, she might not come see the next one.
+0027 | She didn't look too convinced, y'know.
+0028 | ...Huh?
+0029 | It might not be much compared to Bellstar Hoshikage... but I still think the crowd got plenty fired up...
+0030 | That ain't what I mean.
+0031 | That's not what you mean... Then what do you mean?
+0032 | "--Who is Sonico singing for, I wonder."
+0033 | That's what she muttered.
+0034 | Who for... Well, that's...
+0035 | Well, that's all. Anyway, go tell Sonico she did good.
+0036 | Y-yes...
+0037 | With that, Kamijou-san wandered off somewhere.
+0038 | ...Right. For now, I need to go tell Sonico-chan "good work" after her live.
+0039 | Searching for Sonico-chan, I kept thinking about the Bellstar words Kamijou-san passed on.
+0040 | Ah, Producer.
+0041 | Sonico-chan. Great work on the live.
+0042 | Yes, thank you, good work today...
+0043 | Hm, are you okay, Sonico-chan? Your voice sounds kind of down...
+0044 | No, no, not at all...
+0045 | ...Did the live wear you out?
+0046 | N-no, um...
+0047 | ...Actually, um, just a little...
+0048 | Why do you sound so guilty saying that?
+0049 | Um, even after a live, I shouldn't let anyone see me without energy, or something like that...
+0050 | ...Hmm, looks like you're getting a real professional mindset, Sonico-chan.
+0051 | Oh, no... It's nothing so grand...
+0052 | But the live just ended, so showing it a little is fine, don't you think?
+0053 | Y-yes...
+0054 | I guess... you're right...
+0055 | ...Is there something else on your mind?
+0056 | That's...
+0057 | Hm?
+0058 | ...Producer, after watching today's live, what did you think of it, if I may ask...?
+0059 | What did I think... I thought you did your best, in true Sonico-chan style?
+0060 | N-no, that's not what I meant...
+0061 | Um, the distance between me and everyone in the audience... I guess...
+0062 | The distance between you and everyone?
+0063 | Y-yes... It felt like they were still far away, somehow...
+0064 | Um... With Bellstar-san, they were much closer... or rather, it felt completely different from today...
+0065 | ...You might be right about that.
+0066 | I knew it...
+0067 | But that's because, between Bellstar Hoshikage, the hot new star, and you, Sonico-chan--
+0068 | --there's bound to be a gap.
+0069 | I couldn't say it. I mustn't say it.
+0070 | Those were words a producer who meant to take Sonico-chan to the top must never say.
+0071 | If anything, maybe I was the one who needed to change how I thought.
+0072 | Sorry, you're right. You can't lose to Bellstar Hoshikage, Sonico-chan.
+0073 | N-no, um, I'd love to be like Bellstar-san, but I still have such a long way to go...
+0074 | Today, I sort of felt that for real...
+0075 | Was Bellstar Hoshikage still far away?
+0076 | Yes... Standing on the same stage... I understood.
+0077 | She's so, so far away... Even when I reach out, I can't get anywhere close...
+0078 | I... um, I have to apologize to Kamijou-san too...
+0079 | She went out of her way to let me stand on the same stage, and yet...
+0080 | Sonico-chan...
+0081 | Listening to Sonico-chan, a strangely nostalgic feeling came over me.
+0082 | Yes, it was a memory from back when I still called myself a musician.
+0083 | Back then, just like Sonico-chan now, I'd agonized over where I stood.
+0084 | Idols and bands stand in different places. But it's not as if their principles are any different.
+0085 | Sonico-chan, do you want to be like Bellstar?
+0086 | B-but... Bellstar-san and I are just...
+0087 | Just looking up at her won't get you anywhere.
+0088 | ......
+0089 | Reach out your hand for real. No matter what. Even if you fail once, twice, a hundred times, don't stop.
+0090 | Otherwise, you'll never reach it, and the day you finally can will never come.
+0091 | Reach out my hand for real...
+0092 | Yeah. Not that those are my own words, though.
+0093 | ...But they're really good words.
+0094 | Yeah, they are.
+0095 | ...I'll try harder, much, much harder!
+0096 | Thank you so much, Producer!
+0097 | Yeah, me too. I'll do my best to back you up as much as I can.
+0098 | Okay! I'm counting on you!
+0099 | And so, Sonico-chan's live came to an end.
+0100 | I couldn't tell Sonico-chan, the way she was now, that I'd seen Bellstar Hoshikage, or what I'd heard.
+0101 | Even so, I felt like I could see the road ahead, if only a little.
