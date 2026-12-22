@@ -1,0 +1,82 @@
+@file main/09mainN070
+# Summer Dream Festival results. After Bellstar's set, the contestants are called back on stage.
+# The MC announces the winner, who gets the ticket to Bay Fest: Super Sonico. The Producer, hand on the breast pocket
+#   (where the Ticket of Fate is), had been praying. Sonico's flustered winner's interview (thanking everyone,
+#   "I'm super nervous!") wins warm laughter from the crowd.
+# In the dressing room she rushes at him, trips ("Gyah!"), stammers, does deep breaths. Bellstar has already left,
+#   declining to give the winner's comment; the Producer takes it as her acknowledging Sonico as a rival.
+0000 | Bellstar's live ended, and the contestants were called back up onto the stage.
+0001 | Sonico-chan, who'd looked so downcast a little earlier, was now looking straight ahead.
+0002 | What was about to begin was the announcement of the judges' results.
+0003 | The final hurdle on the road to Bay Fest, one we absolutely couldn't afford to fail.
+0004 | On a stage lined with all the rivals, the results announcement began.
+0005 | Thank you all so much for taking part in this "Summer Dream Festival."
+0006 | The results of our rigorous judging are now in, so we will announce them here and now.
+0007 | ...The winner, who has earned a ticket to Bay Fest, is...!
+0008 | When I looked at Sonico-chan on the stage, I saw her pressing her hands together in prayer.
+0009 | Caught up in it, I'd pressed my hands together too.
+0010 | ...I'm sure she made it.
+0011 | But even as I tried to calm myself with that thought, a bad feeling kept creeping into my mind.
+0012 | As if to shake it off, I put my hand to my breast pocket.
+0012 ! 胸のポケット: presumably where he keeps the Ticket of Fate; the game doesn't say, so it isn't added.
+0013 | Please... God...
+0014 | Give her a ticket to Bay Fest...!
+0015 | And then the moment came.
+0016 | Super Sonico!!
+0017 | For an instant, my mind went blank, and I had no idea what was going on.
+0018 | Slowly... slowly, the huge cheers filling the venue reached my ears, and it began to sink in.
+0019 | Sonico-chan... had won the right to perform at Bay Fest!
+0020 | Sonico-chan was called forward on stage and handed the mic, but...
+0021 | Apparently, like me, it hadn't quite sunk in for her yet.
+0022 | ...Uh, eh, awa...
+0023 | Um, I don't know what to say...
+0024 | F-first of all, um, e-everyone, thank you so much for coming today!
+0025 | And, um, thank you so much for watching our stage!
+0026 | A-and also, um, o-oh, right! Thank you so much to everyone who voted, too!
+0027 | Sonico-chan's endless thank-yous drew laughter from the crowd.
+0028 | She was nothing like she'd been singing a moment ago, but the crowd seemed to love the contrast.
+0029 | Huh? Um, h-how I feel right now?
+0030 | How I feel... um, I-I'm super nervous!
+0031 | Oh, s-sorry... That's not it, I mean...
+0032 | Um, um, well... i-it still hasn't sunk in that I've won...
+0033 | Even getting to make a comment like this right now feels so, um, humbling!
+0034 | M-my ambitions for Bay Fest...?
+0035 | Y-yes, I hope I'll be able to give it everything I've got!
+0036 | After that too, Sonico-chan's comments drew warm laughter from the audience.
+0037 | She seemed less like an idol than an ordinary girl who'd suddenly been pushed up on stage.
+0038 | Once the interview was finally over, I followed Sonico-chan off the stage and headed to the dressing room.
+0039 | Sonico-chan, congratulations on qualif--
+0040 | Producerrr~~!!
+0041 | Gyah!
+0042 | The moment I called out to her, Sonico-chan came running and tripped.
+0043 | Ah, uh-uh-um, I-I, I d-d-d-did it!
+0044 | Whatever happened to the way she'd carried herself on stage?
+0045 | Sonico-chan was in a total flap.
+0046 | Uh-uh-uh-uh-um, uh-uh-um! Wh-wh-wh-wh-what happens now!? P-Pro, P, P, Pro, Pro...
+0047 | First of all, calm down, Sonico-chan. Come on, deep breaths, deep breaths.
+0048 | Y-yes!!
+0049 | Hhhhhhh... haaaaaa...
+0050 | Hhhhhhh... haaaaaa...
+0051 | Hhh... phewww~...
+0052 | Calmed down?
+0053 | Y-yes... um... I-I'm sorry for the trouble...
+0054 | ...Um, once I got off the stage, it finally started to sink in...
+0055 | And then...! All of a sudden my heart wouldn't stop pounding...!
+0056 | I-I can't really remember what I said up on stage, either...
+0057 | It's fine. The whole audience was laughing along.
+0058 | Hauuu...
+0059 | B-but this means I get to perform at Bay Fest, right!?
+0060 | That's right, Sonico-chan. At last... you get to stand on the Bay Fest stage.
+0061 | Hyaaaah...!
+0062 | Oh, th-that reminds me! Has Bellstar-san already gone home?
+0063 | Ah, yeah. Apparently she had another job, so she left early.
+0064 | I thought so...
+0065 | I really wanted to say hello to her if I could!
+0066 | ...Yeah.
+0067 | Originally, Bellstar had apparently been invited to give the winner a comment on stage.
+0068 | But she'd suddenly turned down the role and gone home.
+0069 | To the staff it must have seemed baffling, but I had some idea why.
+0070 | Bellstar Hoshikage had acknowledged Sonico-chan as a rival.
+0071 | And now that Sonico-chan was in Bay Fest too, the two of them were rivals in name and in fact.
+0072 | Could I really take Sonico-chan to those heights before Bay Fest...?
+0073 | I felt the full weight of my responsibility as a producer settle heavily on my shoulders.

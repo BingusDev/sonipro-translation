@@ -1,0 +1,77 @@
+@file main/08mainP020
+# Pink route, chapter 8. A photo studio: the poster shoot for the seaside event (offer in 08mainN010).
+#   Sonico is struggling with poses again and needs many retakes; Hibiki is there helping.
+# Hibiki: the composition and expressions are fine, but the photos lack "spirits", and the key is in the Producer's hands.
+# Choice 0021-0022 (Gravure/Live): summer gravure (fresh and energetic, not sexy; Hibiki: "make cleavage and flirt!")
+#   or the Bay Fest / live angle (show she can sing; Hibiki: "smash your bass on the ground!").
+# Sonico says listening to them gave her an idea. Choice 0044-0045 (trust): send her off, or say he's worried.
+#   The rest of the shoot goes smoothly: "So this is... spirits."
+# 0000-0001, 0021-0022 and 0044-0059 are identical in Japanese to 08mainW020 / 08mainB020.
+0000 | Today we'd come to the studio to shoot photos for the event poster.
+0001 | But Sonico-chan was having a hard time striking good poses, and seemed to be struggling just like last time.
+0002 | Good work!
+0003 | G-good work...
+0004 | Good work, both of you.
+0005 | S-sorry, Producer...
+0006 | Um, I needed a ton of retakes again this time...
+0007 | Don't worry about it.
+0008 | I'm sorry! I wasn't much help...!
+0009 | No, it's a big help just having you here.
+0010 | We got a few shots that looked good, so what was it that didn't work...?
+0011 | The composition and expressions are good, I think, and Sonico-san is trying hard, but...
+0012 | Something is missing!
+0013 | Something missing...?
+0014 | Yes! It lacks spirits!
+0015 | Without spirits dwelling in it, it will never be any good!
+0016 | And what's needed for that... is in your hands!
+0017 | You're suddenly putting it on me?
+0018 | Of course! The Producer should understand what matters most better than anyone!
+0019 | Put like that, I couldn't really argue.
+0020 | The most important thing for this shoot...
+0021 | Summer: gravure
+0022 | Bay Fest: live
+0023 | It's summer, so I think we should go for a gravure feel.
+0024 | I see!
+0025 | And rather than sexy, it'd be good to show how fresh and energetic she is.
+0026 | Yes, I understand completely!
+0027 | All right, Sonico-san! Let's squeeze out some cleavage and flirt it up for the camera!
+0028 | You didn't understand a thing!
+0029 | With Bay Fest coming, I think we should go for a live feel.
+0030 | That's exactly right!
+0031 | I'd like the picture to show that she doesn't just dance and look good, she can sing too. Can you do that?
+0032 | Leave it to me! I do work at a CD shop, after all!
+0033 | Sonico-san! Smash your bass on the ground!
+0033 ! ベース: Hibiki says "bass" though Sonico plays guitar; kept as written (Hibiki's rock-star cliche).
+0034 | Please don't.
+0035 | U-um!
+0036 | Hm?
+0037 | Listening to you and Komatsuri-san talk...
+0038 | Just a little bit, but I feel like I've figured out what to do!
+0039 | Huh... really?
+0040 | Yes!
+0041 | That's our Sonico-san!
+0042 | So, um... I'd like to get right back to shooting before I forget this image...!
+0043 | What we'd just said was... pretty out there, though. Would she be all right...?
+0044 | Send her off
+0045 | Say I'm worried
+0046 | ...Okay, got it. Go for it.
+0047 | Ah... okay!
+0048 | With that, Sonico-chan headed straight back to the shooting area.
+0049 | This time, I'll trust in Sonico-chan's drive and leave it to her.
+0050 | Um, are you really sure?
+0051 | Y-yes.
+0052 | ...Um, are you worried after all, Producer...?
+0053 | Y-yeah. Just a little, though...
+0054 | B-but I'm sure, really sure, it'll be okay!
+0055 | It looked like Sonico-chan had some kind of conviction inside her.
+0056 | ...Got it. Then go try it out.
+0057 | Okay! Thank you so much!
+0058 | If she was that confident, maybe I should've just trusted her from the start.
+0059 | After a few more shots, the shoot was over.
+0060 | Whatever she'd sensed from my talk with Komatsuri-san, Sonico-chan never hesitated after that.
+0061 | Good work!
+0062 | Good work, Sonico-chan. The second half looked spot on.
+0063 | Yes! I could feel the spirits dwelling in it!
+0064 | Thank you so much! I see... so this is... spirits...
+0065 | Little by little, Sonico-chan seemed to be figuring out what to do.
+0066 | If things kept going like this, we could expect a lot from the next live.

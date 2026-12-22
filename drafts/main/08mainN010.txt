@@ -1,0 +1,86 @@
+@file main/08mainN010
+# Chapter 8 (common to all routes), the office, after the Guerrilla Live. The fan vote for Bay Fest is under way.
+# Sonico rushes in: a video of the Guerrilla Live is online ("Mr. Computer", "Mr. Internet"). It is suspiciously professional.
+# Choice 0020-0021 (Gravure/Live): review her dancing or her singing in the video.
+# The view count is near 100,000 in under a week. The President scolds him for getting complacent,
+#   then announces a guest offer for a seaside event (beach season is opening); she has already said yes.
+# The flustered Producer babbles about swimsuits and the gym; the President complains goofing is HER job.
+0000 | The guerrilla live was over, but there was no time to sit back and relax.
+0001 | Unless we drew even more attention from here, she'd never get popular enough to make it into Bay Fest.
+0002 | P-Producer!
+0003 | What's wrong, Sonico-chan? You're in such a rush...
+0004 | U-um, the video of our last live is up where you can watch it on Mr. Computer!
+0004 ! パソコンさん / インターネットさん: Sonico puts さん on the computer and the internet, as she does with "kitties" (にゃんこさん). Rendered "Mr. Computer" / "Mr. Internet".
+0005 | Mr. Computer...?
+0006 | U-um, I mean, on Mr. Internet, there's a video someone shot of the live...
+0007 | ...Huh?
+0008 | Puzzled, I checked as Sonico-chan said, and sure enough, there was a video of the guerrilla live...
+0009 | Huh~. I guess one of the fans uploaded it.
+0010 | Even though it was such a sudden live, they filmed it really well, didn't they...?
+0011 | Y-yeah, this is pretty professional...
+0012 | It was filmed from the very start, and it was even properly edited.
+0013 | If someone told me this was the work of pros, I'd probably believe it...
+0013 ! プロの犯行 jokingly treats the video as a "crime" (犯行) by pros; the hint is that someone arranged it (likely the President).
+0014 | Auu... I'm still not good at all, am I...
+0015 | Having it on record like this makes it easy to check all kinds of things.
+0016 | B-but I find it, um, embarrassing...
+0017 | No dodging it, Sonico-chan. Since we've got it, let's look back on it properly, for next time too.
+0018 | O-okay.
+0019 | Let's see, for example...
+0020 | Check dancing
+0021 | Check singing
+0022 | Let's look at your dancing.
+0023 | See, right here, you come in just a little late.
+0024 | Ah, y-you're right...
+0025 | It's the kind of thing that's hard to notice unless you see it from the outside.
+0026 | Okay, I understand!
+0027 | Let's look at your singing.
+0028 | If you listen closely... there are spots where you run out of breath.
+0029 | Actually, this video's audio is recorded really cleanly too.
+0030 | Mmm... This is where I got my breathing timing wrong...
+0031 | I think things like this are much easier to understand when you actually check them.
+0032 | I see!
+0033 | As we went through the video like that, the view count under it caught my eye.
+0034 | Wait, look at those views!?
+0035 | It's been up for less than a week, and it's already close to 100,000 views.
+0036 | Wawa! Wh-what do we do!?
+0037 | Wh-what do you mean, what do we do? It's a good thing! At this rate, even Bay Fest really might...
+0038 | Excuse me? What are you being so naive about?
+0039 | I don't know when she'd come in, but before I knew it, the President was right beside me.
+0040 | If that's how you think, you've still got a long way to go.
+0041 | I-I'm sorry, President...
+0042 | It's not your fault, Sonico-chan, so you don't need to apologize, okay? It's all this guy's fault.
+0043 | ...I'm sorry.
+0044 | Now then, it was luck, but things seem to be catching fire nicely, so we need to follow up hard.
+0045 | Follow up hard?
+0046 | Yes. Maybe it's thanks to this video, but we've had a guest offer.
+0047 | Beach season opens soon, after all. You've been invited to an event by the sea.
+0048 | I've already said yes.
+0049 | ...Thank you very much.
+0050 | Honestly, I'd rather she checked with us properly before going ahead, if at all possible...
+0051 | Th-then we have to start practicing right away...!
+0052 | Calm down, Sonico-chan.
+0053 | We can't afford to fail the next live either. Let's not rush, and sort out where we stand.
+0054 | O-okay!
+0055 | Um, let's see. For starters, since beach season's opening, we go in the sea to cool our heads...
+0056 | The sea! I see~! Then I'll need a swimsuit!
+0057 | Right. Which means I'll have to tighten up this flabby body of mine.
+0058 | Looks like I'll be busy going to the gym and stuff!
+0059 | ...! Ah! I need to buy a new swimsuit too...!
+0060 | Wait, what? Am I supposed to be the straight man here?
+0061 | Excuse me?
+0062 | Listen. That kind of goofing around is my job, not yours.
+0063 | You're the one who's most confused here!
+0064 | S-sorry... I guess I got a bit rattled.
+0065 | Ah, I-I'm sorry...
+0066 | Honestly...
+0067 | Listen, you two. If you lose this online vote, you won't get into Bay Fest.
+0068 | Failure is not an option, so do this properly.
+0069 | ...Yes.
+0070 | U-understood!
+0071 | All right, then let's go pick out swimsuits for playing at the beach right away!
+0072 | ...So you just wanted to be the goofball after all.
+0073 | Still, the President had a point.
+0074 | If we missed this chance, the next one would be next year at the earliest.
+0075 | Thinking that, I naturally felt my resolve tighten.
+0076 | We'll make the next event a success too, and get into Bay Fest!

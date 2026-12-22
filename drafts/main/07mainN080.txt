@@ -1,0 +1,112 @@
+@file main/07mainN080
+# Chapter 7 (common to all routes), after the new Sonico's successful live.
+# As a reward the Producer takes Sonico to eat; she picks a ramen theme park full of ramen shops (first visit).
+# He points at "Ramen Deadline" by chance; Sonico spots a LOW Power album cover out front and charges in.
+# His "Sergeant Destroy" ramen leaves him drenched in sweat; she wipes his face with her handkerchief ("Wipey-wipe~").
+# She then drags him round shop after shop. On the way home she thanks him for looking after her;
+#   a shop's "Thank you very much!" lands right on cue and they both laugh. Warm, comic.
+0000 | The live had gone well, so I invited Sonico-chan out to eat as a reward.
+0001 | After I finally coaxed out of her, reserved as ever, what she wanted to eat...
+0002 | Wow~~!! There really are tons of ramen shops!
+0003 | Is this your first time here?
+0004 | Y-yes! I've always wanted to come, but I never got the chance...
+0005 | I see. Don't hold back today. We can go into any shop you like.
+0006 | Thank you so much, Producer!
+0007 | But with this many shops, it's so hard to choose~... Mmmmm...
+0008 | Want to find a place with good chashu ramen?
+0009 | Uu, that would be nice too, of course, but... since we're here, I kind of want something I haven't had much...
+0010 | And with all these different ramen smells... Uuuu~~... Wh-what should I do...!
+0011 | Let's see...
+0012 | How about that place?
+0013 | Ramen Deadline...?
+0014 | Huh?
+0015 | The sign on the shop I'd casually pointed at really did say "Deadline"...
+0016 | Their recommendation is chashu ramen...!!
+0016 ! She's reading the shop's sign. Later (0026, 0033) the Producer ordered a different "recommended" ramen; the Japanese has the same loose fit.
+0017 | S-sorry, Sonico-chan, let's try another shop after all...
+0018 | No! You picked this shop for me, Producer, so that one is just fine!
+0019 | B-but... there's a photo of a naked guy stuck up out front and stuff...
+0020 | Huh? Ah, th-this is...! Isn't this the album cover from LOW Power~!?
+0020 ! ＬＯＷぱわー: an in-universe (or parody) band, not identified. Kept as "LOW Power".
+0021 | Mmm! I'm even catching a whiff of something musical~...!
+0022 | Well then, let's go right in!
+0023 | W-wait, Sonico-chan...!
+0024 | Mmmm~~~, that was delicious~!
+0025 | Y-yeah...
+0026 | I shouldn't have gotten carried away and ordered the ramen the shop recommended...
+0027 | It was good, but it had way too much of a kick, and I haven't stopped sweating since.
+0028 | I should've played it safe and gotten chashu ramen too...
+0029 | Wawa! Producer, you're sweating like crazy!
+0030 | Y-yeah. It really packed a punch.
+0031 | Um, what you ordered, Producer, was...
+0032 | ...Sergeant Destroy.
+0033 | That's right! It said it was recommended, but... um, was it not good?
+0034 | No, that's not it. It was good. But the firepower was incredible.
+0035 | Firepower...?
+0036 | That's the only way I can put it...
+0037 | Is... that so?
+0038 | Ah!
+0039 | Then Sonico-chan reached into her pocket, as if she'd remembered something.
+0040 | Um, if you don't wipe off that sweat properly, you'll catch a cold, you know?
+0041 | With that, she brought a handkerchief up to my face.
+0042 | Huh? No, I couldn't. I'm probably all sweaty and smelly...
+0043 | No, no, not at all.
+0044 | And without a moment's hesitation, she wiped the sweat from my face.
+0045 | Wipey-wipe~♪
+0046 | Wow~, you really are sweating a lot... Are you okay?
+0047 | Y-yeah. But I'm fine now, okay?
+0048 | No, no, not yet! I haven't finished wiping properly!
+0049 | Sorry about this. I didn't bring a handkerchief or anything today...
+0050 | So you don't need to worry about it~? Wipey-wipe~♪
+0051 | Finally satisfied, it seemed, Sonico-chan moved away.
+0052 | There, all better!
+0053 | Yeah, thanks. I'll wash your handkerchief and give it back.
+0054 | No, no~, it's really nothing!
+0055 | With that, Sonico-chan went to put the handkerchief away right then.
+0056 | No, no, I'll wash it and give it back.
+0057 | Ah...
+0058 | I'd feel too bad letting her go that far for me.
+0059 | A little forcefully, I took the handkerchief.
+0060 | Okay, so, um, now that we've had our ramen...
+0061 | Ehehe... Where should we go next?
+0062 | Whaaa!?
+0063 | Oh, that ramen shop over there looks good too!
+0064 | S-Sonico-chan!? How much are you going to eat!?
+0065 | After that, I went round ramen shop after ramen shop with Sonico-chan until she was satisfied.
+0066 | I'd never seen her eat this much before, but...
+0067 | Could it be that to Sonico-chan, ramen is the same as sweets...?
+0067 ! I.e. it goes in a "separate stomach" (別腹), like dessert.
+0068 | Phew~~, I'm stuffed!
+0069 | Y-yeah...
+0070 | Honestly, I feel like my stomach's about to burst, though...
+0071 | Thank you so much for bringing me, Producer!
+0072 | Sure. As long as you enjoyed it, Sonico-chan, that's all that matters.
+0073 | Yes! I got to eat all kinds of ramen, and I'm so full of happiness♪
+0074 | Glad to hear it. Well then, shall we head home?
+0075 | Okay!
+0076 | It was just as I was about to start walking.
+0077 | Producer!
+0078 | Hm?
+0079 | U-um, the ramen shops distracted me and, um... we still haven't talked properly about today's live.
+0080 | Oh, now that you mention it, you're right...
+0081 | Yeah. It was a great live, so good I can't even find anything to fix.
+0082 | Yes. Thanks to you, Producer, I think I made it a really good live.
+0083 | No, that was all your own doing, Sonico-chan...
+0084 | No, it was thanks to you, Producer.
+0085 | I-I'm, um, not good at putting things into words, and I'm always causing you so much trouble...
+0086 | And, um, you watch over someone like me so closely... I've been meaning to thank you properly.
+0087 | If anything, I'm the one who should be thanking you.
+0088 | No, please let me be the one to say it!
+0089 | Today, too, you looked out for me in all sorts of ways... and that, um...
+0090 | It made me really happy... So, um, thank you so much!
+0091 | ...Yeah. Thank you too, Sonico-chan.
+0092 | Just as she bows her head, right on cue, a "Thank you very much!" rings out from the ramen shop.
+0092 ! Tagged as the Producer speaking but it describes the scene in front of him, so kept as present-tense narration (guide rule).
+0093 | Fweh?
+0094 | Having a talk like this, in a place smelling of ramen.
+0095 | Somehow it felt like such an odd, out-of-place thing to be doing.
+0096 | I couldn't help laughing.
+0097 | Wawawawawa!
+0098 | Noticing, Sonico-chan looked startled.
+0099 | But her face soon broke into a smile too, as if my laugh had rubbed off on her.
+0100 | And I thought that, far from being out of place, moments like this suited Sonico-chan and me best.

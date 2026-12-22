@@ -1,0 +1,60 @@
+@file main/09mainN010
+# Chapter 9 (common to all routes), a hot summer day. The Producer arrives at the office to find the President,
+#   Kitamura and Sonico already there, in a meeting about "Sonico-chan's contract" that is "none of your business".
+# The President jokes she isn't secretly planning the Summer Dream Fest (Sonico descending from the sky, fireworks).
+# Kitamura is glad Sonico made the Summer Dream Festival and will come to cheer, but falls silent oddly and leaves.
+# Sonico keeps her head down and spaces out afterwards; the Producer suspects it's tied to the meeting.
+# Seeds an unexplained worry about her contract (cf. Kitamura's and the President's doubts in chapter 5).
+0000 | Man, it's really turning into summer now.
+0001 | On my way to the office, beaten down by the blazing sun, I couldn't help grumbling.
+0002 | I'd better get to the office and cool off, fast...
+0003 | Good afternoon~... Huh?
+0004 | I'd expected the President, but Sonico-chan and Kitamura-san were waiting in the office too.
+0005 | Huh, did we have a meeting today?
+0006 | Not really, no.
+0007 | Indeed. I stopped by today because there was something I wished to confirm.
+0008 | Something to confirm? What would that be?
+0009 | Nothing big. Just the terms of Sonico-chan's contract.
+0010 | That part doesn't concern you, so it's none of your business.
+0011 | Okay...
+0012 | If so, the President was right, but...
+0013 | ......
+0014 | It bothered me a little that Sonico-chan was looking down at the floor...
+0015 | Oh my~? Don't tell me you're not convinced?
+0016 | It's not that, but...
+0017 | It's not like we're planning the Summer Dream Fest behind your back, you know?
+0018 | Nor are we discussing Sonico-chan floating down from the sky, fireworks going up as she lands on stage.
+0019 | I'd be in real trouble if you went and decided something like that on your own...
+0020 | Not even the President would go that far ahead without me.
+0021 | Still... I was delighted to hear she'll be performing at the Summer Dream Festival.
+0022 | I too, in my own small way, will be there to cheer her on.
+0023 | Oh... thank you very much.
+0024 | Knowing you'll be there too, Kitamura-san, is really reassuring.
+0025 | ......
+0026 | Kitamura-san?
+0027 | Ah, no... My apologies.
+0028 | Well then, I shall take my leave. Please take good care of Sonico.
+0029 | With just that, Kitamura-san left the office.
+0030 | Okay, I'm off too~.
+0031 | ...Yes, understood.
+0032 | What~? Looks like you've still got something to say.
+0033 | Um... what you were talking about with Kitamura-san...
+0034 | Like I said, it's none of your business.
+0035 | This is no time to be getting distracted by that kind of thing, is it?
+0036 | ...No.
+0037 | You too, Sonico-chan. Focus on the live in front of you.
+0038 | O-okay...
+0039 | Having said her piece, the President left the room.
+0040 | Like the President said, it did bother me, but this was no time to get distracted by it.
+0041 | Okay then, Sonico-chan. Let's get right to talking about the Summer Dream Fest...
+0042 | ......
+0043 | ...Sonico-chan?
+0044 | Y-yes? Wh-what is it?
+0045 | Is something bothering you? You seemed kind of spaced out.
+0046 | N-no... it's just, um, a little...
+0047 | Are you tired, maybe? If so, we can talk another time...
+0048 | No, I'm fine!
+0049 | O-okay... if you say so...
+0050 | Even after that, every so often, Sonico-chan would space out in between things, as if lost in thought.
+0051 | Was something worrying her after all?
+0052 | I had a feeling it had something to do with the meeting the President and the others had before I arrived...

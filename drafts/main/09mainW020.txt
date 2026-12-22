@@ -1,0 +1,63 @@
+@file main/09mainW020
+# White route, chapter 9. A gravure shoot, going smoothly; the Producer's worry about Sonico spacing out lately eases.
+# He asks Myako-san (coaching) how Sonico is doing: very well, but something bothers her. First she asks what
+#   bothers him. Choice 0013-0014 (Live/Gravure): her singing / her dancing; both can grow, but Miyako means
+#   something inner: Sonico lacks confidence that she can entertain everyone, so she seems "floaty".
+# On her break, Sonico worries they looked troubled; Miyako says they were talking about how cute she is and pets
+#   her until she melts mid-shoot. "Well, it beats being floaty from lack of confidence... I think?"
+# 0000-0002, 0013-0015, 0019 and 0031-0032 match 09mainP020 in Japanese (P wording copied).
+0000 | Today was a gravure shoot.
+0001 | She must have grasped something at the last shoot, since things were going smoothly.
+0002 | Sonico-chan had been spacing out a lot lately and I'd been worried... but it seemed I'd worried for nothing.
+0003 | How does Sonico-chan seem to you lately, Myako-san?
+0004 | Yes~, I think she's doing very well~.
+0005 | I'm relieved to hear you say so.
+0006 | But~... there is something that bothers me a little~.
+0007 | Huh, really?
+0008 | Something that bothers her... It seemed I'd overlooked something.
+0009 | Um, if you don't mind, could you tell me what it is?
+0010 | Yes~, I don't mind at all~...
+0011 | But before that, is there anything that bothers you, Producer~?
+0012 | Uh, um... let's see.
+0013 | Her singing?
+0014 | Her dancing?
+0015 | Her singing... maybe?
+0016 | I think it could still grow, if we push it.
+0017 | I see~. She's already very good, but if you say so, Producer, I'm sure she can sing even better~.
+0018 | Which means... what bothers you is something else, Myako-san.
+0019 | Her dancing... maybe?
+0020 | She's gotten better lately, but I think she can still grow a lot.
+0021 | Sonico-san's a good dancer too, isn't she~!
+0022 | But if you say so, Producer, then I'm sure she still has lots of room to grow~.
+0023 | Which means... what bothers you is something else, Myako-san.
+0024 | Let's see~... How should I put it? It's more of an inner thing~.
+0025 | An inner thing...
+0026 | I'm sure it'll come in time, but I wish she had more confidence in herself~.
+0027 | Since she doesn't have it yet, she seems kind of floaty, somehow~.
+0027 ! ふわふわ: floaty, up in the air, not grounded. Echoed in 0053.
+0028 | Confidence, huh...
+0029 | Yes~. If she showed confidence that she can entertain everyone, the audience would enjoy it more too~.
+0030 | You may be right...
+0031 | Good wooork!
+0032 | Ah, good work.
+0033 | Good work, Sonico-san~.
+0034 | Ah...
+0035 | U-um... did something go wrong, maybe...?
+0036 | Huh?
+0037 | W-well... it's just...
+0038 | You and Myako-san both looked so serious...
+0039 | Ah, yeah. It's not that there was a problem...
+0040 | Oh my~, we were just saying how cute you are, Sonico-san~.
+0041 | Wh-what!? Uweeeh...
+0042 | There, there~, so cute~!
+0043 | N-no, I'm not... auuu...
+0044 | S-Sonico-chan?
+0045 | Yes~...? What is it~...?
+0046 | M-Myako-san...? You're just petting her normally, right...?
+0047 | That's right~?
+0048 | Is it just me, or does it look like more than that...?
+0049 | We're still in the middle of the shoot, and Sonico-chan's completely relaxed...
+0050 | Hafuu~~...
+0051 | Sonico-chan? There's still more to shoot, okay? You haven't forgotten, right?
+0052 | Yes~... I'm fiiine...
+0053 | Well, it beats being floaty from lack of confidence... I think?

@@ -159,3 +159,77 @@ Collected from the drafting agents' reports. ✅ marks items you have decided.
   - The President's deadline is the end of the month.
   - The Bay Fest song is a star-themed ballad; its title is not yet known.
 - **Batch E review:** one omission fixed (040#0028 "listen to these"). The pun, slogan and whale jokes all confirmed as working; 070/080 twins in sync; 20 fixes ✅
+
+## Wave 3: chapter 9 common, part 2 (09mainN040–080)
+- **040#0021, `…………さんのためにも`:** Sonico mumbles whose sake she's doing this for. The name is hidden ("For the sake of..........., too..."); #0119 reveals it's the Producer.
+- **060#0092, 狂恋への階段:** Bellstar's signature phrase → "the stairway to a mad love" ✅ glossary.
+- **060#0095, 純潔をキミに捧げよう:** kept literal: "I shall offer my purity to you".
+- **060#0043:** Kitamura spells out "that kind" syllable by syllable: "That. Kind. Of. Relationship."
+- **070#0012, 胸のポケット:** "breast pocket"; the ticket isn't named.
+- **New terms:** Summer Dream Festival / Summer Dream Fest ✅; shrine festival; candy apple.
+- **Continuity:**
+  - 060 and 065 are twins.
+  - 050 is a game-over ending.
+  - Kitamura entrusts Sonico to the Producer.
+
+## Wave 3: Pink route (07–09mainP)
+- **07P030#0047, Hibiki's くそったれな政府:** "this damn government", not softened.
+- **08P020#0033:** Hibiki says "smash your bass" although Sonico plays guitar. Kept as written.
+- **08P030#0003, parody idol groups:** kept as names: "Private Ezo High School", "ABC109", "Zenith".
+- **09P020#0027, 響かない:** a pun on Hibiki's name ("won't resonate"); the pun is lost and noted.
+- **Capitalisation:** ✅ rule set: generic event words in lower case, proper event names capitalised.
+- **New terms:**
+  - Pink concept: "Delivering energy to everyone"
+  - ぱわー = "powerrr"
+  - Hibiki's "spirits"
+  - The call-and-response "Love, aaand...! / Rock 'n' rooolll!!"
+  - もっちのろん = "O-of course! You betcha!"
+- **Route sync:** the White drafts already match the Pink ones on shared lines; Black differs on many. ⏳ Sync after the reviews, using Pink as the reference.
+- **Review, ch9 common part 2:** one error fixed (060/065#0035: Kitamura means "may I interrupt"). 8 tone and 13 nit fixes, applied to both twins ✅
+
+## Wave 3: White route (07–09mainW)
+- **White concept 愛しさをお届けします:** "Delivering loveliness". Alternatives: "sweetness", "affection".
+- **07W010#0049, 体は大人、頭は子供 (Detective Conan's tagline reversed):** "A grown-up body with a child's mind."
+- **08W020#0031, お菓子系:** "sweets-style gravure". The word "gravure" was added so the joke makes sense.
+- **07W040#0029, スリルまんてん:** "full of thrills". It may hint at the song Thrill; left as a plain phrase.
+- **Sonico's baby talk (07W010):** "outsie", "nyan-nyans", and "Sonico" for herself.
+- **07W010#0071, 社長たちのOK:** Pink and White say "the President's OK"; Black says "...and the others". ⏳ Resolved at the route sync.
+- **New terms:** Lolita fashion; 女子力 = "feminine charm"; interim count; beach opening.
+
+## Wave 3: chapters 7–9 common, part 1 (07mainN020 to 09mainN010)
+- **07N020#0025, とっこーであります！:** "Special attack, sir!" (a vague 特攻 joke, left unexplained).
+- **08N010#0004–0006, パソコンさん / インターネットさん:** "Mr. Computer" / "Mr. Internet".
+- **08N080#0021, スザクゲンゲ:** "suzaku eelpout" (no common English name).
+- **"Guerrilla Live":** capitalised here; to be lower-cased in dialogue per the rule (done in review) ⏳
+- **New terms:**
+  - Tuba Girl (the President's next gimmick)
+  - Ramen Deadline
+  - LOW Power (band)
+  - Sergeant Destroy (ramen)
+  - online vote / fan vote
+- **Continuity:**
+  - Route mentors: Myako-san (White), Hibiki-chan (Pink), Kurumi (Black).
+  - The viral videos look professionally made.
+  - The contract thread: the Producer is left out of the meeting.
+  - The handkerchief he's keeping to return.
+
+## Wave 3: Black route (07–09mainB)
+- **07B010#0100, Black concept 刺激をお届けします:** "Delivering a thrill to everyone" (parallel to Pink's "energy").
+- **07B030#0034:** Kurumi's KILL / F××K → "KILL and F**K" (censored, as in the Japanese).
+- **07B030#0032 and 08B040#0071, references:** "eat a bat" (likely Ozzy) and "His Excellency" (閣下, a white-faced metal singer) are kept vague, per the Sid rule.
+- **07B060#0009, イケてる:** "on fire" rather than the settled "happening", which doesn't fit "a day I'm on form". ❓
+- **07B010#0061:** Kitamura's gangster-dialect outburst → "Yooou bastaaard! What the hell d'you think yer doin'!!" ❓ Strength OK?
+- **Route sync:** the Black drafter aligned 164 shared lines with Pink and White ✅
+- **Terms:**
+  - Black's tough lines that end politely ("shut up and follow me... please!!")
+  - the "switch" into stage mode
+  - corpse paint
+  - 覚悟 = "resolve"
+- **Continuity:**
+  - Kurumi is the Black coach (the Producer and Sonico say "Kamijou-san").
+  - Suzu and Fuuri are revealed as the videographers.
+- **Pink review:** five errors fixed, including テンション rendered as "tension" (four boxes) → "fired up" / "hype" (guide rule added), and 09P030#0052 "couldn't tell me *just yet*" (foreshadowing). 33 fixes ✅
+- **Route sync:** 45 shared lines copied from the reviewed Pink version into White and Black; 0 drift left ✅. 07W010/07B010 "OK from the President and Kitamura-san" resolves the たち question ✅
+- **Review, ch7–9 common part 1:** no meaning errors; 3 "Guerrilla Live" capitals lowered; 13 tone and polish fixes ✅
+- **White review:** no meaning errors; 2 British spellings fixed (spelling tool extended and re-run); 22 polish fixes; "Delivering loveliness" confirmed ✅
+- **Black review:** no errors. Kitamura's outburst confirmed as the same strength as the Japanese ✅. イケてる = "on fire" is correct here, because it means "on form", not "trendy" ✅. Black's polite-tail tough lines → "...I'll have you know." 24 fixes. White and Black shared lines synced; "agonizing" added to the spelling tool ✅

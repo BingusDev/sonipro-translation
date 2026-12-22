@@ -1,0 +1,80 @@
+@file main/08mainW020
+# White route, chapter 8. A photo studio: the poster shoot for the seaside event (the guest offer in 08mainN010).
+#   Sonico can't find her poses; Myako-san (coaching) makes her take a break, and the Producer feels his job's been taken.
+# Choice 0023-0024 (Gravure/Live): summer gravure -> Miyako proposes a cream-covered photo after misreading the
+#   gravure genre "okashi-kei" (sweets-style) as literal sweets; Bay Fest live -> "cute, but working hard as a
+#   singer", which Miyako calls the most charming Sonico in his eyes; he laughs it off.
+# Sonico suddenly "gets it" and wants to go straight back to shooting. Choice 0048-0049 (Trust up / none).
+# The rest of the shoot goes smoothly. 0000-0001, 0023-0024 and 0048-0063 match 08mainP020 / 08mainB020 in Japanese.
+0000 | Today we'd come to the studio to shoot photos for the event poster.
+0001 | But Sonico-chan was having a hard time striking good poses, and seemed to be struggling just like last time.
+0002 | Not like this... either... Mmmh...
+0003 | Uu~... Like this...?
+0004 | ...No, I guess not...
+0005 | U-um, Sonico-san~?
+0006 | Ah, y-yes!
+0007 | Um, I think it'd be good to rest for a little while~.
+0008 | B-but we haven't gotten a proper shot yet...
+0009 | Pushing yourself that hard won't make it turn out any better~.
+0010 | I agree. Why don't you take a break for now?
+0011 | ...Okay. Um, I'm sorry...
+0012 | Not at all~. Don't be so stiff~.
+0013 | It's break time now. Come on, relax~.
+0014 | O-okay~...
+0015 | Myako-san's quiet thoughtfulness.
+0016 | I felt a little lonely, as if she'd taken my job away.
+0017 | She's having a pretty hard time.
+0018 | Yes~. I'm sorry. I wish I could give her proper advice~.
+0019 | I've been looking into all sorts of things and studying in my own way, but~...
+0020 | Oh, no. That's not what I meant...
+0021 | Oh, if you don't mind, I'd love to hear your opinion too, Producer~.
+0022 | Hmm, my opinion, huh...
+0023 | Summer: gravure
+0024 | Bay Fest: live
+0025 | It's summer, so I think going in a gravure direction would be good...
+0026 | And while we're at it, I'd like her to aim for something cute and poppy.
+0027 | I see~.
+0028 | All right, I've decided~.
+0029 | Sonico-san! Let's go with a photo of you covered in cream~!
+0030 | Wh-wait, what? How did you get to that?
+0031 | I looked up the term "sweets-style" gravure~.
+0031 ! お菓子系 (okashi-kei, "sweets-type"): a real gravure-magazine genre of girl-next-door, schoolgirl-ish photos. Miyako takes "sweets" literally, hence the cream. "gravure" added so the term makes sense in English.
+0032 | It has such a cute ring to it, so I thought something like that might be good~.
+0033 | No, I'm pretty sure you've got the wrong idea about the "sweets" part...
+0034 | Bay Fest is coming up, so how about thinking in terms of a live?
+0035 | Cute, but also working hard as a singer, that kind of thing... though now that I say it, it sounds hard...
+0036 | Oh no~, not at all~.
+0037 | After all, that's the most charming Sonico-san in your eyes, isn't it, Producer~?
+0038 | Huh? No, um... ahahahaha...
+0039 | Producer!
+0040 | Huh?
+0041 | From what you two just said, I think I understand a little, sort of!
+0042 | F-from that?
+0043 | Yes! Um, I'd like to get back to shooting before I forget the image...
+0044 | Um, we only just started our break, but would that be okay...?
+0045 | W-well, hmm...
+0046 | Getting a grip on the image is definitely a good thing, but from that conversation...
+0047 | I was a little uneasy. What should I do?
+0048 | Send her off
+0049 | Say I'm worried
+0050 | ...Okay, got it. Go for it.
+0051 | Ah... okay!
+0052 | With that, Sonico-chan headed straight back to the shooting area.
+0053 | This time, I'll trust in Sonico-chan's drive and leave it to her.
+0054 | Um, are you really sure?
+0055 | Y-yes.
+0056 | ...Um, are you worried after all, Producer...?
+0057 | Y-yeah. Just a little, though...
+0058 | B-but I'm sure, really sure, it'll be okay!
+0059 | It looked like Sonico-chan had some kind of conviction inside her.
+0060 | ...Got it. Then go try it out.
+0061 | Okay! Thank you so much!
+0062 | If she was that confident, maybe I should've just trusted her from the start.
+0063 | After a few more shots, the shoot was over.
+0064 | Whatever Sonico-chan had picked up from my talk with Myako-san... she didn't hesitate once after that.
+0065 | Phew~, good work, everyone~...
+0066 | Good work, Sonico-chan. Just like you said, looks like you got hold of something.
+0067 | You were very cute, and lovely~.
+0068 | Wawa, ehehe... thank you so much!
+0069 | Little by little, I could feel that we were moving forward.
+0070 | If we can keep this up until the event, we might be able to show the audience an even better stage.

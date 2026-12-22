@@ -1,0 +1,48 @@
+@file main/09mainN050
+# BAD END at the Summer Dream Festival. Sonico's set is going badly (she's over-tense, see 09mainN040).
+# The lights cut out, and Bellstar Hoshikage, booked as the closing special guest, takes the stage beside Sonico
+#   with a "--" spoken prologue and turns it into a joint stage. It is brilliant, as if planned from the start:
+#   a challenge to the Producer's way of producing that he can't answer. He slips out of the venue.
+# Epilogue: he has abandoned everything and lives as a recluse on a remote island (background: deserted island),
+#   staring at the waves, half-hearing her voice and seeing her riding a dolphin. Game-over scene.
+0000 | As always, I watched over Sonico-chan's live from the audience.
+0001 | The crowd's response was... honestly, not good.
+0002 | The Sonico-chan I pictured was capable of far more than this...
+0003 | Was she putting too much pressure on herself, after all?
+0004 | At this rate, she wouldn't make it into Bay Fest, and I'd never win Kitamura-san's trust...
+0005 | Huh?
+0006 | Suddenly the lights went out, and everything went pitch-black.
+0007 | Nobody had told me about an effect like this.
+0008 | Was something going wrong...?
+0009 | I was about to rush toward the stage when, in the next instant...
+0010 | ...this time the world was dyed pure white with dazzling light...
+0011 | And there on the stage was Bellstar Hoshikage.
+0012 | Sonico-chan was thrown by the sudden turn of events too.
+0013 | Huh? Whaaat!? Wh-what is this...?
+0014 | B-Bellstar-san...! Why are you here...?
+0015 | As it happens, I was invited here today as a special guest.
+0016 | I was to appear last.
+0017 | But I found it too painful to keep watching...
+0018 | --Now, from this moment, the curtain rises on Sonico's stage and mine.
+0019 | --I am not alone. There is one who walks with me.
+0020 | --Let us play, as though singing of eternity within a cage.
+0021 | --No one can stand in our way.
+0022 | --For this is a story that belongs to us alone.
+0023 | ...And so the live went on.
+0024 | It was all so overwhelming that I don't remember much of what came after.
+0025 | It was a wonderful live, as if it had all been set up from the very start.
+0026 | It was, so to speak, a challenge that Bellstar Hoshikage had thrown down against my way of producing.
+0027 | And... I couldn't throw that challenge back.
+0028 | That's how captivating Sonico-chan was, up on that stage with Bellstar.
+0029 | As if running away, I quietly left the venue.
+0030 | I don't remember much of what happened after that.
+0031 | ...It's beautiful.
+0032 | Since then, I've thrown everything away...
+0033 | ...and now I live a hermit's life in the middle of nowhere.
+0034 | What became of Sonico-chan, what became of the President...
+0035 | I have no right to know any of that.
+0036 | Every day I just sit vacantly, watching the waves wash in and out.
+0037 | Now and then, I think I hear her singing voice from beyond the roar of the sea.
+0038 | Now and then, I think I see her riding a dolphin between the waves.
+0039 | Until the vision fades, I cover my ears and close my eyes.
+0040 | How much longer will it take until she has vanished completely from the scraps of my dreams...?

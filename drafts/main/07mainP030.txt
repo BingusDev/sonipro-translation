@@ -1,0 +1,68 @@
+@file main/07mainP030
+# Pink route. A photo studio: Sonico is struggling with the new Pink image in a shoot (for the guerrilla live
+#   set up in 07mainN020). The Producer has brought in Hibiki Komatsuri as her helper and coach.
+# Hibiki has never done a photo shoot but is sure she'll manage ("Shining sweat! Flowing flesh! Trembling throat!").
+# Choice 0017-0018 (Gravure/Live): she relays his wish bluntly ("show your cleavage!") or tells Sonico to put
+#   "spirits" into her photos like a song. Then a burst of rock-lyric slogans; both yell "Hiyaaah!!".
+# Comic; the Producer is the bemused straight man. 0000-0006 match 07mainW030/B030.
+0000 | Good work, Sonico-chan.
+0001 | Good work, Producer!
+0002 | How's it going? Getting the hang of it?
+0003 | Uu... um, it's still hard, after all...
+0004 | Maybe because it's all so new to her, Sonico-chan seemed to be struggling.
+0005 | At this rate, I'm a little worried about the live...
+0006 | No, but that's exactly why I'd called in a helper.
+0007 | Um, we're having all sorts of trouble with the shoot... Could you give us some advice, Komatsuri-san?
+0008 | Leave it to me!!
+0009 | I've never done anything of the sort, but never fear, with me on the job it'll be done in no time!
+0010 | Shining sweat! Flowing flesh! Trembling throat!
+0011 | With all that, you'll be perfect!
+0012 | I-I see!
+0013 | And let's see, we'd better ask for the Producer's opinion too!
+0014 | Mine?
+0015 | There's no other producer here! Now, let's hear it!
+0016 | U-um...
+0017 | Think gravure
+0018 | Think musician
+0019 | If possible, I'd like her to think gravure.
+0020 | Understood!
+0021 | Sonico-san, the Producer says he desires your chest! Play up your cleavage!
+0022 | Wh-whaaat!? A-auu...
+0023 | Komatsuri-san, that's pretty blunt...
+0024 | What's the point of saying things that are hard to understand!?
+0025 | Well, that's true, but...
+0026 | I-I'll be fine! I-I'll do my best!
+0027 | Sonico-chan says so too, and it's not like Komatsuri-san is wrong, exactly...
+0028 | If possible, I'd like her to think like a musician.
+0029 | I see!
+0030 | Listen up, Sonico-san! The way you put your soul into a song, put your spirits into the photos too!
+0031 | The same as a song... mmmm...
+0032 | K-Komatsuri-san, isn't that a little abstract and hard to follow...?
+0033 | It's fine! Sonico-san is a band member, so she should be able to feel this sort of thing!
+0034 | Yes! I-I'll do my best!
+0035 | That's what Sonico-chan said, but...
+0036 | Was she really getting what it meant...?
+0037 | Now then, we've received our guidance from the Producer.
+0038 | Y-yes!
+0039 | All that's left is to fire up and give it your all!
+0040 | Yes!
+0041 | Listen! Whether it sells or not is nothing you need to think about, Sonico-san!
+0042 | The first thing you should think about is being seen and being heard! And what you need for that is...
+0043 | Wh-what I need is!
+0044 | Spirits!
+0045 | Spiritsss!
+0046 | That word's in a song I love, too!
+0046 ! スピリッツ ("spirits"): Hibiki's rock buzzword; the song Sonico means isn't named.
+0047 | Yes, what we have to do is say to hell with this damn government and raise a ruckus!
+0047 ! 0047-0050: Hibiki is quoting punk/rock lyrics again (as in 06mainN040); no source is named, so they're kept as generic slogans.
+0048 | G... government?
+0049 | Now, turn up the radio! Stop listening to the news! That's not what you should be doing!
+0050 | Yes, turn up the volume, and that's all you need to do! All-night rock show!!
+0051 | R-rock showww!!
+0052 | Nnnnnn~~!!
+0053 | Hiyaaah!!
+0054 | Hiyaaaah!!
+0055 | The two of them yelled back and forth, as if to rally each other.
+0056 | ...I mean, I guess it's fine.
+0057 | Wh-what is this? I never thought they'd get this fired up just for taking some photos...
+0058 | I-I'd better do my best too...

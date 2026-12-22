@@ -1,0 +1,46 @@
+@file main/07mainW070
+# White route. After the guerrilla live in the park (good result). Right after the show people kept gathering
+#   into a huge crowd, some cheering her on: an amazing reaction for a guerrilla live. The Producer admits his
+#   worries may have been wrong.
+# Sonico is stuck in cat mode, answering only in meows, until they finish packing up. At night, back to normal,
+#   she apologises: she was told becoming the part was what mattered. He says she overdid it, but the reaction wasn't bad.
+# Her "new discovery": the distance to the audience felt different, a strange atmosphere, but she feels she can move forward.
+# Twin of 07mainW060 (middling result): 0003 and 0006-0037 (except 0007, 0009) are identical; keep in sync.
+0000 | Right after the live, people kept on gathering, and before I knew it there was a huge crowd.
+0001 | Some were captivated by Sonico-chan's performance, and cheered her on.
+0002 | For a guerrilla live, a reaction like this was amazing.
+0003 | Maybe that was all thanks to the atmosphere Sonico-chan gave off on stage.
+0004 | For a while I'd worried how it would turn out, but it seems I may have been wrong about that...
+0005 | Nyau!!
+0006 | Good work, Sonico-chan.
+0007 | Nya, nya!
+0008 | ...Hm?
+0009 | Nyau~~, purr purr purr purr~...
+0010 | S-Sonico-chan?
+0011 | Nyau?
+0012 | Sorry, I can't understand what you're saying...
+0013 | Nyau! Nya, nya!
+0014 | Nyau~~n... purr purr purr~...
+0015 | Don't tell me... you can't switch back?
+0016 | Nyau...
+0017 | W-well, anyway, the live's over, so just take it easy.
+0018 | Nya, nyaaa--!
+0019 | Sonico-chan didn't get her words back until we'd finished packing up.
+0020 | I-I'm back...
+0021 | I-I'm sorry, Producer. I made you worry...
+0022 | It's fine. You're back safe and sound, so all's well.
+0023 | W-well... I'd been told that really becoming the part is what matters, so I thought I had to do it properly...
+0024 | Uuu~... I know I need to get better at it, but...
+0025 | Y-yeah. Well, more like you were too good at it, or got too far into the part...
+0026 | I-I'm sorry...
+0027 | No, it's nothing to apologize for. The audience's reaction wasn't bad, either.
+0028 | I hope so...
+0029 | This is only the beginning, so let's keep looking forward.
+0030 | Y-yes! You're right!
+0031 | I still have a long way to go, but I made a new discovery, too, so I want to keep at it.
+0032 | A new discovery?
+0033 | Oh, yes! Um, the distance to the audience felt different from before, sort of!
+0034 | It was a really strange atmosphere...
+0035 | But somehow, I felt like I could move forward!
+0036 | Yeah, yeah. That's the spirit.
+0037 | Okay!

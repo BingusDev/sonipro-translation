@@ -47,7 +47,7 @@ Decisions are logged in `notes/decisions.md`. To change a term, edit it here and
 | 上条 胡桃 | **Kurumi Kamijou** | fan | 1,030 | Owner of the live house Chaotic Rush. Rough tomboy speech (アタシ, ねぇよ, お前). Strict mentor with a soft side. Calls Sonico "Sonico" and you "Producer" or "you" (お前). |
 | 小祭 響 | **Hibiki Komatsuri** | official (SoniAni English cast) | 978 | Clerk at JET RECORDS. Hyper-enthusiastic; ends almost every line with ッ！ Polite but loud. Calls Sonico "Sonico-san". Also appears as 店員 ("Clerk") before her introduction. |
 | 宮 美也子 | **Miyako Miya** | fan | 920 | Owner of the cat café Nyan Q. Slow and dreamy, drags out sentence endings (～), ladylike (あらあら～, うふふ). Calls Sonico "Sonico-san". Others call her "Myako" (みゃーこ). |
-| 星影ベルスタ | **Bellstar Hoshikage** | fan (Siliconera 2014 once wrote "Starlight Bellstar") | 268 | Rival idol. Theatrical and princely ("――キミ次第だ", "狂恋への階段"). Calls you "Producer-kun" or "you" (キミ), and calls Sonico "Sonico". |
+| 星影ベルスタ | **Bellstar Hoshikage** (signature phrase 狂恋への階段 = "the stairway to a mad love") | fan (Siliconera 2014 once wrote "Starlight Bellstar") | 268 | Rival idol. Theatrical and princely ("――キミ次第だ", "狂恋への階段"). Calls you "Producer-kun" or "you" (キミ), and calls Sonico "Sonico". |
 | ジョージ | **George** | fan | 93 | Owner of the live house **4649** (a pun on yoroshiku; a "gateway to success for newcomers"). Taciturn; speaks in clipped fragments (……おい。). The Producer calls him "George-san". Calls Kurumi "Kurumi". |
 | ミューズ | **Muse** | fan | 136 | Goddess of music. Gentle and formal, a little naïve. Competes for "Muse Gold" with her sister Mel. |
 | メル (mentioned) | **Mel** | default (no objection) | — | Muse's sister and rival muse. |
@@ -73,6 +73,9 @@ Decisions are logged in `notes/decisions.md`. To change a term, edit it here and
 | 居酒屋「つぇっぺりん」 | **Tseppelin** (izakaya) | decided | Sonico's family izakaya (spelled cutely in hiragana). |
 | 吉祥寺 | **Kichijoji** | standard | |
 | 東京湾フェスティバル / 湾フェス | **Tokyo Bay Festival / Bay Fest** | decided (wiki: "Tokyo Bay Festival") | The big goal festival. "Bay Fest" mirrors the abbreviation 湾フェス. |
+| サマードリームフェスティバル / サマードリームフェス | **Summer Dream Festival / Summer Dream Fest** | wave 3 | |
+| ４６４９ | **4649** | decided (bare name; a pun on yoroshiku, deliberately not glossed) | George's live house |
+| 縁日 | **shrine festival** | wave 3 | |
 | ロックキャッスル | **Rock Castle** | proposed | |
 | ポテンシャル／ヘビー／ハードセルステージ | **Potential / Heavy / Hard Sell Stage** | proposed | Festival stages. |
 | ミューズショップ | **Muse Shop** | in-game English (shop logo "MUSE SHOP") | |
@@ -119,7 +122,7 @@ Suffixes: （アレンジ） → "(Arrange)"; "ARR." stays "ARR.". `☆` renders
 | ライブ | Live / live show | "Live" is idol-fan standard; "show" in casual lines. |
 | グラビア | Gravure | decided |
 | チャレンジ | Challenge | |
-| ゲリラライブ | Guerrilla Live | |
+| ゲリラライブ | Guerrilla Live (menus and ＜n＞-tagged system names only); "guerrilla live" in dialogue | |
 | レッスン | Lesson | |
 | 依頼 / クライアント | Request / Client | |
 | ミューズゴールド | Muse Gold | currency |

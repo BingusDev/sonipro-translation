@@ -1,0 +1,144 @@
+@file main/09mainN065
+# Twin of 09mainN060 for a good (not outstanding) result at the Summer Dream Festival. Only 0000-0005 differ:
+#   not world-class, but her feelings came through clearly, and he means to cheer her on.
+# From 0006 on, every line is word-for-word identical to 09mainN060 (same unit numbers): the thank-you,
+#   Kitamura entrusting Sonico to him, and Bellstar's closing stage that leaves them both shaken.
+0000 | When the live was over, I made my way back to the dressing room.
+0001 | A stage where Sonico-chan had poured out all the effort she'd made so far.
+0002 | I couldn't call it world-class... but it was a stage where Sonico-chan's feelings came through clearly.
+0003 | I'm sure the fans took those feelings to heart, too.
+0004 | Sonico-chan is hard on herself and may think she has far to go, but it's up to me to lift her up!
+0005 | Full of confidence, I strode back to the dressing room.
+0006 | Wah, Producer!
+0007 | Were you watching from in here?
+0008 | No way. I could never watch a live that good through a monitor!
+0009 | Ah, awa, um, that's...
+0010 | Yeah, I watched it from the audience, and there was something I just had to tell you.
+0011 | So I hurried over here.
+0012 | O-oh my! Is that so!
+0013 | ...So, um, the thing you wanted to tell me is...?
+0014 | Thank you!
+0015 | ...Huh?
+0016 | Watching your live, I felt how wonderful you are, Sonico-chan, more than ever.
+0017 | It was a stage where I could truly feel that this was what we'd been looking for.
+0018 | And in your singing, Sonico-chan, I felt you wanted to do your best for everyone, not just for me.
+0019 | So I wanted to thank you.
+0020 | She'd believed in my producing and given a wonderful live. I was so happy I could hardly bear it.
+0021 | So... more than "good work," more than anything... I wanted to tell you how I feel, first.
+0022 | Producer...
+0023 | Ah, um, well... hearing words like that from you is the best reward of all, I mean...
+0024 | ...I'm so happy.
+0025 | Hearing you say that, Producer, means more to me than anything...
+0026 | I... I'm always making mistakes...
+0027 | And I'm always making you worry, Producer...
+0028 | So just hearing you say that makes me feel like this live really went well...
+0029 | ...Thank you so much!
+0030 | No, thank you. Really.
+0031 | For believing in someone like me, and following my lead...
+0032 | ......
+0033 | ...Ehehe.
+0034 | We both broke into smiles... surely because we truly understood each other.
+0035 | ...Um, may I interrupt now?
+0036 | ...Huh?
+0037 | ...Oh, I did knock, of course.
+0038 | Though you seemed too absorbed in your conversation to notice.
+0039 | S-sorry...
+0040 | I-I'm so sorry~!
+0041 | Hm, what's this? Don't tell me... you got carried away and want that kind of relationship...?
+0042 | "That kind of relationship"...?
+0043 | That. Kind. Of. Relationship.
+0043 ! そ、お、い、う、関係: Kitamura spells out そういう syllable by syllable, with menace.
+0044 | Why is Kitamura-san angry...?
+0045 | N-no, that's not it! I was just so happy she'd given such a wonderful live, and I was telling her so!
+0046 | Y-yes!
+0047 | ...I'm joking.
+0048 | I trust you know better than that, at least.
+0049 | However, should that day ever come, by some remote chance...
+0050 | Y-yes! I swear that day will never come!
+0051 | In any case, good work today.
+0052 | Yes, good work today!
+0053 | Good work today.
+0054 | I watched your live very closely.
+0055 | Y-yes...
+0056 | I held my breath without meaning to.
+0057 | Watching from the audience, I had no doubt the live had been a success.
+0058 | But how had it looked to Kitamura-san, from where he stood as her manager...?
+0059 | ...Well, I suppose I ought to tell you honestly.
+0060 | ...Okay.
+0061 | ...
+0062 | Having seen this live...
+0063 | ...I find myself looking forward to seeing how she grows from here.
+0064 | ...R-really?
+0065 | As always, Kitamura-san's expression is impossible to read behind that mask.
+0065 ! Tagged as the Producer speaking, but it describes Kitamura in front of him, so it stays present-tense narration (guide rule).
+0066 | But from his words, his trust comes through loud and clear.
+0067 | Producer. I am entrusting Sonico to you.
+0068 | Please lead her, in your own way, to become a top idol.
+0069 | Y... yes!
+0070 | P-Produceeer!
+0071 | Yeah, thank you, Sonico-chan. It's all thanks to you.
+0072 | Well then, I'll take my leave here.
+0073 | Sonico, be careful going home.
+0074 | Y-yes! ...Good work today!
+0075 | Kitamura-san strode briskly out of the dressing room.
+0076 | We'd seen something through... and that sense of achievement filled my whole body.
+0077 | I'd been acknowledged as Sonico-chan's producer.
+0078 | ...It's all thanks to your live, Sonico-chan. It was a really, really good live.
+0079 | Yes, thank you so much!
+0080 | We did everything we could, so now all we can do is wait for the judges' results...
+0081 | I turned my eyes to the stage monitor, and my breath caught.
+0082 | On the stage, where no one should be standing anymore, I could see a figure.
+0083 | Cheers coming through the speakers. That could only be...!
+0084 | Huh, that's...!
+0085 | Bellstar-san...?
+0086 | ...Looks like it.
+0087 | The insane excitement was reaching us as vibrations, all the way to the dressing room backstage.
+0088 | --My gratitude to this stage.
+0089 | --Who would have thought I would come to feel this way?
+0090 | --I doubt I could hold it back if I tried. I feel this impulse searing my heart.
+0091 | --I know full well why this ache wells up within me.
+0092 | --Yes, now I climb the stairway to a mad love.
+0092 ! 狂恋への階段: one of Bellstar's signature phrases (glossary §1 role notes). "the stairway to a mad love"; reuse this wording if it recurs.
+0093 | --This is a Concordia for you.
+0093 ! コンコルディア: Concordia, as in 05mainN030.
+0094 | --This song will lead me to still greater heights.
+0095 | --And with this song... I shall offer my purity to you.
+0096 | With those words, she swiftly pointed at the camera.
+0097 | As if... to pierce Sonico-chan, on the other side of the monitor.
+0098 | And so began Bellstar Hoshikage's live.
+0099 | As always, it had the power to pull you into her world, but was it just me, or did it lack its old impact?
+0100 | If so, then Sonico-chan's live today was every bit as good.
+0101 | Maybe we'd finally closed in on Bellstar Hoshikage.
+0102 | Then even if we stood on the same stage at Bay Fest...
+0103 | The moment I thought that, just as the song was drawing to a close, my mind went blank.
+0104 | The stage was bathed in light, and the melody that should have been ending turned into a signal to begin.
+0105 | This wasn't just a medley.
+0106 | Striking just as the crowd's guard was down, the staging and the music transformed the world.
+0107 | A chill ran down my spine.
+0108 | Next came a pounding rock sound that set the crowd jumping, as fierce as any live could want.
+0109 | Normally, a dramatic change like that would only confuse the audience.
+0110 | But this was Bellstar Hoshikage's stage.
+0111 | She planted a foot on a monitor speaker and let her emotions explode into sound.
+0112 | Even through a monitor, her sound pierced my heart as if I were in the front row of the venue.
+0113 | I'd never known anything like this.
+0114 | I'd been around music plenty, and in my line of work I'd seen more lives than most.
+0115 | But this was the first time I'd experienced anything like this.
+0116 | --Bellstar Hoshikage, breaking new ground.
+0117 | I wanted to punch myself for being so optimistic a moment ago.
+0118 | Could Sonico-chan... really ever stand on equal footing with that...?
+0119 | Bellstar Hoshikage's stage was finally over.
+0120 | I'd been glued to the screen. I think I even forgot to breathe.
+0121 | It had been a stage of less than thirty minutes, and yet...
+0122 | Oh, Sonico-chan?
+0123 | ...Huh?
+0124 | Oh, yes, what is it...?
+0125 | Sonico-chan had apparently been just as absorbed in the live as I was.
+0126 | But unlike me, she must have been watching her as a rival she'd actually face on stage.
+0127 | Um... are you okay?
+0128 | ...Well...
+0129 | Bellstar-san really is amazing, isn't she.
+0130 | S-so, um, I...
+0131 | ......
+0132 | No words came after that.
+0133 | Because she'd truly closed in on Bellstar Hoshikage, Bellstar's greatness left her speechless.
+0134 | It looked like we still had plenty of work ahead of us.

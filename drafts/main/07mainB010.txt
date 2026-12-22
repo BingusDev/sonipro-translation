@@ -1,0 +1,127 @@
+@file main/07mainB010
+# Chapter 7, Black route opener. The office. The Producer presents Sonico's new direction to the President and Kitamura.
+# Sonico (Black outfit: summer clothes, western boots) makes an entrance trying to act tough and keeps slipping into politeness.
+# She clings to the Producer's arm because written instructions said it would look "provocative" (せんじょーてき = 扇情的, mispronounced).
+# Kitamura draws a sword in yakuza-style fury; the President is delighted ("sexy angle that doesn't suit her at all").
+# Concept: ＜３＞Delivering a thrill to everyone＜３＞ (Pink route: energy, White route: its own). Coach: Kurumi Kamijou.
+# 0000-0022 and 0109-0112 are identical in Japanese to 07mainP010/W010; keep them in sync.
+0000 | I had called the President and Kitamura-san to the office.
+0001 | It was to explain Sonico-chan's direction from here on.
+0002 | You're sure this is really going to be okay?
+0003 | ...Yes. Sonico-chan and I talked it over thoroughly before deciding.
+0004 | Hmm... I hope it's at least a little better than before.
+0005 | Well, if this doesn't work, I'll just take her in the direction I came up with.
+0006 | I won't let that happen.
+0007 | Kitamura-san, thank you for coming today, too.
+0008 | Not at all. This is an important moment that will set Sonico's course from here on.
+0009 | However, I must admit I'm a little uneasy about what sort of plan you have in mind.
+0010 | If Sonico is satisfied with it, then nothing could be better, but...
+0011 | Yes. I'm sure you have your worries, but seeing is believing.
+0012 | Right now, Sonico-chan is getting ready in another room.
+0013 | I'd like you to see the newly reborn Sonico-chan for yourselves, and judge from that.
+0014 | You seem awfully confident today.
+0015 | Yes. I'm her producer, after all.
+0016 | Of course, I knew the method I'd chosen wasn't guaranteed to be safe.
+0017 | But even if it failed, I was absolutely confident it was the best choice I could make right now.
+0018 | Just then, an email arrived from Sonico-chan.
+0019 | It looks like she's ready. Please direct your attention over there.
+0020 | At my signal, the President and Kitamura-san turned toward the door.
+0021 | Come on, Sonico-chan. Let's show the President and Kitamura-san the path we chose!
+0022 | All right then... Sonico-chan!
+0023 | Slowly, the door opened.
+0024 | But it didn't open all the way; it stopped, leaving an awkward gap.
+0025 | A leg came sprouting out of it.
+0026 | That movement alone made it plain to see how flustered she was.
+0027 | That, how do I put it, that skittish, timid look of hers was... creepy.
+0028 | Suddenly the leg shot back in, and then...
+0029 | Wah, gyaaaaaah!!
+0030 | A scream came from the other side of the door.
+0031 | I think she lost her balance and fell... but as horror effects go, it was pretty good.
+0032 | The office fell silent.
+0033 | After a pause that felt like an eternity, the door finally opened, slowly, for real this time.
+0034 | U-um...
+0035 | Wh-what are you looking at, if you plea-- ...What're you lookin' at!
+0035 ! なに見てるんで……だよっ！: she starts the polite なに見てるんですか and switches mid-word to the rough だよ. Rendered as a polite "if you please" cut off and restarted rough.
+0036 | I-I'm doing a live now, s-so... y-you'd better listen to my sooong...!
+0036 ! Echoes her Black option in 02mainN050 ("You'd better listen up!").
+0037 | ......
+0038 | ......
+0039 | The President and Kitamura-san still couldn't seem to keep up with this totally different Sonico-chan.
+0040 | Um... what else was there...
+0041 | Sonico-chan came over to me.
+0042 | Hm? What's wro--
+0043 | H-hiyaaaaah!!
+0044 | With a cry like she'd made a huge decision, Sonico-chan grabbed hold of my arm.
+0045 | She was hanging back a bit, but... I guess she wanted to link arms with me?
+0046 | S-Sonico-chan?
+0047 | I-it's embarrassing, but I have to endure it, endure it...
+0048 | Wh-what are you doing?
+0049 | W-well, um, it said that doing this, um, would let me come across as... pro-vo-ca-tive...
+0049 ! せんじょーてき = 扇情的 (provocative, suggestive), which she reads out haltingly. Who wrote the instructions isn't said here (in the Pink route it's a note from Hibiki).
+0050 | S-so, um, I'm sure it's hot for you too, Producer, but, um, if you could please bear with it...
+0051 | I-I'm embarrassed too, but... um... auuu... I'm so sorry~...!
+0052 | ......
+0053 | Apparently she'd been given some sort of instructions, but there seemed to be a misunderstanding.
+0054 | ...B-be that as it may.
+0055 | For now, what I'd pictured had come across to the President and Kitamura-san loud and clear.
+0056 | ...Or so I think.
+0057 | What do you think, Kitamura-san?
+0058 | Y...
+0059 | Y?
+0060 | Y-y-y-y-y-y-y-y...!
+0061 | Yooou bastaaard! What the hell d'you think yer doin'!!
+0061 ! 貴様ァッ、なぁにしてくれとるんじゃぁぁっ！！ is gangster-style dialect; his stutter き… is the start of 貴様, so the English stutter starts "You".
+0062 | Whoa!?
+0063 | Hyaah!?
+0064 | I have no idea when he'd pulled it out, but Kitamura-san had a sword in his hand, quivering with rage.
+0065 | Unforgivable... Unforgivable...
+0066 | H-hey, p-please calm down, Kitamura-san!
+0067 | Get away... from Sonico...
+0068 | W-wait, S-Sonico-chan! Don't cling to me for dear life, um, let go!
+0069 | B-but if I let go, Producer, you'll be...!
+0070 | As if to protect me from Kitamura-san, Sonico-chan pressed herself even closer.
+0071 | The killing intent grew stronger; the soft body pressed tighter against me.
+0072 | I had no idea what was going on anymore...!!
+0073 | ......
+0074 | P-President! Don't just stand there watching, help me!
+0075 | W...
+0076 | W?
+0077 | W-w-w-w-w-w-w...!
+0078 | Wonderful!!
+0078 ! す…素晴らしい; the stutter is matched to "Wonderful", as with Kitamura's "You" in 0058-0061.
+0079 | ...Huh?
+0080 | Hweh?
+0081 | Such forward yet endlessly modest words! A sexy angle that seems to suit her but doesn't at all!
+0082 | Auu...
+0083 | I never imagined you understood fetishism this well!
+0084 | U-um... well, actually, this wasn't something I planned either...
+0085 | Then I can leave her to you! Right, Kitamura-san?
+0086 | Th-there's no way I can leave her to him!?
+0087 | ...Sonico, doing something so indecent... I can't...!
+0088 | She's only pretending to.
+0089 | ...Pretending?
+0090 | Look closely. See how she's clearly hanging back?
+0091 | She's obviously pushing herself!
+0092 | I-I-I'm not pushing myself!
+0093 | Sonico-chan, I know you're trying hard, but please don't "help" right now!
+0094 | Can't tell if she's bold or timid... and in that, I sense potential!!
+0095 | N-now that you mention it...
+0096 | A-amazing. It was a misunderstanding, but she talked Kitamura-san around!
+0097 | S-Sonico-chan. It's okay to let go now.
+0098 | Y-yes...
+0099 | Um, well, there seem to be all kinds of misunderstandings, but...
+0100 | With the concept "＜３＞Delivering a thrill to everyone＜３＞," I'd like to aim for an active Sonico-chan.
+0100 ! 「皆さんに刺激をお届けします」. Parallel lines in the other routes: Pink 「元気を皆さんにお届けします」. "Deliver" matches Sonico's "I'll deliver some powerrr~" (06mainN060).
+0101 | And for that, I'd like to ask Kurumi Kamijou-san of Chaotic Rush for her help.
+0102 | Go for it! I'm cheering you on!
+0103 | No objections from you either, Kitamura-san, right?
+0104 | ...Y-yes.
+0105 | If you, her producer, and Sonico are both satisfied with it...
+0106 | However... should anything untoward ever happen to Sonico...
+0107 | Y-yes! I swear nothing untoward will ever happen!
+0107 ! 過ち = "a mistake", with the implication of an indiscretion; "untoward" keeps both.
+0108 | I nodded with the greatest sincerity I'd mustered all day.
+0109 | It was hardly a smooth pitch... but we'd gotten the OK from the President and Kitamura-san.
+0110 | Now we just had to charge down this new path and live up to everyone's expectations.
+0111 | Now that Sonico-chan's direction is decided, I won't need to produce her musical style anymore.
+0112 | You can no longer buy and give items that affect Sonico-chan's color.

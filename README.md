@@ -18,6 +18,8 @@ This repository holds tools, notes and our English text only. **It contains no g
 | `extract_3ds.py` | Extracts ExeFS and RomFS from a decrypted .3ds into `work/` |
 | `scripts.py` | Story scripts: `extract` units with context, `roundtrip` (byte-exact check), `check` (fit rules), `build` (writes LayeredFS) |
 | `bintext.py` | Fixed-record tables (costumes, staff credits, lyrics): extract, roundtrip, check, build |
+| `consistency.py` | Lists identical Japanese lines that were translated differently (twin scenes, routes) |
+| `apply_fixes.py` | Applies reviewer fixes (`file unit \| text`) to drafts and reloads them |
 | `sheet.py`, `fill.py` | Scene sheets for drafting and review; load drafts into `translation/` |
 | `darc.py`, `bclim.py`, `bcfnt_info.py` | Archive, texture and font helpers |
 | `text_stats.py` | Text volume statistics |

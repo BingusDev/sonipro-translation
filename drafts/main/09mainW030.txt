@@ -1,0 +1,63 @@
+@file main/09mainW030
+# White route. The office, before the Summer Dream Fest (the final audition for the last Bay Fest slot; see
+#   09mainN005). Sonico feels she can face the audience better than at the guerrilla live and beach stage, and
+#   understand what they want. The song: an existing song rearranged to fit the White direction, bleepy and
+#   a little techno; she thinks it'll be fun to dance to. Choice 0019-0020 (Live/Gravure): vocals / dance.
+# Then Sonico struggles to say something important: "Next time for sure... I'll get my feelings across to
+#   everyone... and live up to what you expect, Producer!" She insists it's just a declaration of resolve; he
+#   senses she can't say more yet, but her eyes say plenty.
+# 0000-0011 and 0018-0052 are identical in Japanese to 09mainP030 0000-0011 / 0020-0054 (P wording copied).
+0000 | ...Okay, then.
+0001 | How about it, Sonico-chan? Are you starting to see what you need to do?
+0002 | Y-yes. Little by little...
+0003 | Oh, but! At the guerrilla live, and the stage for the beach opening...
+0003 ! 海開き: the official opening of the beach season (the seaside event in 08mainW040).
+0004 | Compared to then, I feel like I can face the audience a lot more now.
+0005 | Like, I feel like I'm starting to understand what everyone wants...
+0006 | And that's exactly why I have to work hard so I can make it come true!
+0007 | Yeah, that's right. That's one of our challenges for the Summer Dream Fest.
+0008 | Y-yes.
+0009 | So... about this time's song, I'm thinking of going with this one.
+0010 | Could you give it a listen?
+0011 | Y-yes! Well then... mm...
+0012 | Wah... it's kind of bleepy-bloopy, how should I put it...
+0013 | It has a little bit of a techno feel...
+0014 | Yeah. It was originally a different song, but I had it arranged to fit our direction.
+0015 | I see! I don't know much about this kind of music, but I think it's a really good song!
+0016 | Great. So, think we can go with this one?
+0017 | Yes! With sounds like these, the dancing looks like it'll be super fun too. I think it's great!
+0018 | Okay, the song's decided, so now, let's see...
+0019 | The singing
+0020 | The dancing
+0021 | You need to be careful with how you sing it.
+0022 | Precisely because you know the song, it might throw you off at times, so be careful.
+0023 | Y-yes! Understood!
+0024 | The dancing.
+0025 | Even if you know the song, you still have to learn the choreography.
+0026 | Th-that's right! I-I'll do my best!
+0027 | Um, Producer...
+0028 | Hm?
+0029 | I-I... um...
+0030 | What's wrong? Is something worrying you?
+0031 | N-no, it's not that, you see...
+0032 | U-um... n-next time for sure...
+0033 | Yeah...?
+0034 | Next time... for sure...
+0035 | Sonico-chan was desperately trying to tell me something, but faltered.
+0036 | I could tell from the mood that she was trying to tell me something important, but...
+0037 | I waited patiently for her next words.
+0038 | Sonico-chan stared hard at my face and spoke, as if she'd been agonizing over it.
+0039 | Next time for sure... I'll do my best to get my feelings across to everyone.
+0040 | So, next time for sure, I'll live up to what you expect of me, Producer...!
+0041 | ...Sonico-chan?
+0042 | ...Ah. S-sorry... um, for suddenly saying something like that...
+0043 | No, I'm happy to hear how you feel, Sonico-chan.
+0044 | But, um... Sonico-chan, if there's something you're carrying that I don't know about...
+0045 | N-no, I'm fine! It's just, um, I thought I should make a sort of declaration that I'll work hard...
+0046 | ...Okay. I see. Then that's fine.
+0047 | All right, let's make the Summer Dream Fest a success!
+0048 | Okay!
+0049 | I didn't know exactly what Sonico-chan had wanted to tell me.
+0050 | It was probably something she couldn't tell me just yet.
+0051 | But... Sonico-chan's gaze clearly conveyed her feelings.
+0052 | For now, all I could do was trust her and pray the stage would be a success.

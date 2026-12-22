@@ -48,6 +48,12 @@ Approved process (pilot, 2026-12-22). **Accuracy in context is the top priority.
 - **Settled conventions:**
   - **Crude words:** follow the Japanese. ボイン = "knockers", 乳/おっぱい = "boobs", 胸 = "chest".
   - **References:** keep vague references vague (シド = "Sid").
+  - **テンション** is Japanese-English for energy or hype ("fired up", "hyped"). Never use "tension", which means stress in English.
+  - **Spelling:** American (realize, color, favorite, practice, apologize). `tools/spelling.py` normalizes the drafts.
+  - **Capitalisation:** in dialogue, generic job and event words are lower case ("a guerrilla live", "the final audition", "a gravure shoot"). Capitalise only:
+    - proper names of specific events (Bay Fest, Summer Dream Fest, Tokyo Bay Festival)
+    - menu and system names inside ＜n＞ tags (＜３＞Status＜３＞)
+  - **Routes:** lines that are identical in Japanese across the Pink, White and Black routes must have identical English. The Pink route's reviewed English is the reference; `tools/consistency.py` checks this.
   - **No added explanations** (the user chose the bare "4649" over a gloss). Add a gloss inside a line only when the line would otherwise make no sense in English. Otherwise keep the Japanese item and explain it in a `!` note.
   - **Cultural items stay:** Jugemu is abridged, not replaced. Dated slang that suits a character (イケてる = "happening") is fine.
   - **Tics:** Sonico's な、なんとっ！ = "O-oh my!"; とりゃー = "Hiyaaah!!"; a startled はっ！ = "Ah!".

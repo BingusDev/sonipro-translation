@@ -42,3 +42,8 @@ Newest at the bottom. Each entry is dated and notes who decided.
   - Keep the abridged Jugemu.
   - イケてる = "happening".
   - General principle: don't add explanations to lines unless a line would otherwise make no sense.
+- **2026-12-22:** American spelling standardised across the drafts (tools/spelling.py).
+- **2026-12-22:** wave 3 (chapters 7–9: common scenes plus the Pink, White and Black routes) drafted and reviewed.
+  - Pink is the reference for shared route lines, synced with tools/sync_routes.py.
+  - About 10 meaning or tone errors fixed (including テンション ≠ "tension") and about 150 polish fixes.
+  - 9,111/31,509 units done.

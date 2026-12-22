@@ -1,0 +1,34 @@
+@file main/08mainN060
+# Chapter 8 (common), backstage at the seaside event after Sonico's guest live: middling result.
+# Twin of 08mainN070 (good result). From 060 #0014 / 070 #0015 on, the lines are word-for-word identical.
+# Many nervous moments, but the crowd was satisfied. Sonico apologises for her mistakes and looks pale;
+#   he gives her a drink. She felt closer to the audience and could see what they wanted.
+# He sees this as a vital skill for a performer, and wonders how the live will affect the online vote.
+0000 | ...It was a live that made it clear we still had plenty of homework left.
+0001 | There were nervy moments from start to finish, but the audience was satisfied. I'd call it a success.
+0002 | Even so, it didn't mean there was nothing to regret.
+0003 | Sonico-chan likely felt the same. The face I glimpsed as she left the stage looked a bit clouded.
+0004 | G-good work today, Producer!
+0005 | Good work, Sonico-chan.
+0006 | U-um... I'm sorry...! I made so many mistakes...
+0007 | No, don't worry about it.
+0008 | More importantly, have you had something to drink? You look a little pale...
+0009 | Oh, I haven't had any water since the stage ended...
+0010 | Then here, take this.
+0011 | With that, I handed Sonico-chan the drink I'd bought for her.
+0012 | Um... you think of everything... Thank you so much... Uuu...
+0013 | It's fine, it's fine. You really did work hard, Sonico-chan.
+0014 | So, did you discover anything new at today's live?
+0015 | Ah! Y-yes...! I don't know if it's a discovery, but, um...
+0016 | Um, it was just like last time... I felt even closer to the audience than before...
+0017 | I could see everyone really well. So what everyone wanted...
+0018 | I feel like I understood it... just a little.
+0019 | ...Yeah, it looks like you're making steady progress.
+0020 | I-is that so...?
+0021 | Don't worry. You're definitely moving forward.
+0022 | Really looking at the audience, and answering what they want.
+0023 | For someone who stands on a stage, that's a crucial skill.
+0024 | I'm sure it'll be a big weapon for Sonico-chan from here on.
+0025 | All that was left... was how this live would affect the online vote...
+0026 | Just from how lively the venue got, there was no way to tell.
+0027 | I hope it turns out well...

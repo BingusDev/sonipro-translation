@@ -1,0 +1,53 @@
+@file main/07mainB040
+# Black route, chapter 7. The office. The Producer proposes a new song for the guerrilla live that isn't a First Astronomical Velocity song.
+# Sonico admits those songs are special to her and leaving them is scary and lonely, but she vows to become a new Sonico.
+# The Bay Fest song from the beach live (06mainN060) is being saved as a trump card.
+# The new song is SPACESHIP (written with her "space" band name in mind). Choice 0034-0035 (Gravure/Live): dance / singing.
+# 0000-0023 are identical in Japanese to 07mainW040; 0034-0045 to both P and W.
+0000 | Sorry for calling you in so suddenly today.
+0001 | Not at all! I'd heard it was something important, so it's no trouble!
+0002 | Yeah. I'm thinking of doing a new song for the guerrilla live, but...
+0003 | This time, I want to do a song that isn't a First Astronomical Velocity song.
+0004 | N-not a First Astronomical Velocity song...?
+0005 | Yeah. It's a new character, so I want to show all the fans a new direction.
+0006 | What do you think?
+0007 | Ah... um... how should I put it...
+0008 | T-to me, First Astronomical Velocity's songs are really, really special!
+0009 | Going on stage with any other song... it makes me nervous, and, um, a little lonely, too...
+0010 | So I can't honestly promise I'll do it well right from the start... I'm sorry...
+0011 | But... but!
+0012 | I'm going to become a new me!
+0013 | And for that... I think it's something I'll have to get past someday... so!
+0014 | I'll give it my very all, so it's every bit as good as my stages so far!
+0015 | It's a big help to hear you say that.
+0016 | Oh, but, um, there's one thing I'm wondering about...
+0017 | What is it?
+0018 | The song I sang at the sea... the one we got ready for Bay Fest. What will happen to it?
+0019 | ...Right. That one's our trump card. This time, a new song should suit our direction better.
+0020 | I see... Understood!
+0021 | So, this is the song for this time...
+0022 | Oh, is it okay if I listen?
+0023 | Sure.
+0024 | W-well then, excuse me...
+0025 | Ooh~...
+0026 | Tan-tan-tan-tan, beyond time and space~...
+0026 ! A snatch of the new song (SPACESHIP) as she hums along.
+0027 | Phew~...
+0028 | "SPACESHIP"... so that means a ship that flies through space!
+0029 | Yeah. When I told them about Sonico-chan, it seems they kept that in mind.
+0030 | Thank you so much!
+0031 | So, what do you think?
+0032 | Yes! It's a really great song, and, how do I put it, I can't wait to do a live with it!
+0033 | Okay. We still have to work out the choreography, but before that, here's what I want you to watch out for...
+0034 | Nail the dance
+0035 | Nail the vocals
+0036 | Get the dancing down solid, too.
+0037 | So you can really show them you're different from before.
+0038 | Y-yes! Understood!
+0039 | Make sure you can sing it properly on the day.
+0040 | This time especially, you've got to get it right.
+0041 | U-understood!
+0042 | All right, now that we've picked the song, let's get practicing.
+0043 | Okay!
+0044 | ...All riiight! New song, new me, I'm gonna give it my all!
+0045 | With the song decided, all that was left was to run full tilt toward the guerrilla live.

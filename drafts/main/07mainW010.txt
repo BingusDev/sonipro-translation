@@ -1,0 +1,88 @@
+@file main/07mainW010
+# White route, chapter 7 opens. The office: the Producer has called the President and Kitamura (masked) to
+#   present Sonico's new direction. He is unusually confident ("I'm her producer").
+# Sonico enters as "White Sonico" in frilly Lolita fashion and talks like a small child (baby talk, calls herself
+#   "Sonico", the cats are "nyan-nyans"). Stunned silence; Kitamura screams, the Producer weeps and apologises,
+#   the President finds it "niche" but fine. Sonico drops the act at once: it was Myako-san's advice taken too literally.
+# Concept: "Delivering loveliness" (feminine gentleness and cuteness); Miyako Miya of Nyan Q will coach her.
+# 0000-0022, 0032-0034 and 0071-0074 are identical in Japanese to 07mainP010 / 07mainB010 (P wording copied).
+0000 | I had called the President and Kitamura-san to the office.
+0001 | It was to explain Sonico-chan's direction from here on.
+0002 | You're sure this is really going to be okay?
+0003 | ...Yes. Sonico-chan and I talked it over thoroughly before deciding.
+0004 | Hmm... I hope it's at least a little better than before.
+0005 | Well, if this doesn't work, I'll just take her in the direction I came up with.
+0006 | I won't let that happen.
+0007 | Kitamura-san, thank you for coming today, too.
+0008 | Not at all. This is an important moment that will set Sonico's course from here on.
+0009 | However, I must admit I'm a little uneasy about what sort of plan you have in mind.
+0010 | If Sonico is satisfied with it, then nothing could be better, but...
+0011 | Yes. I'm sure you have your worries, but seeing is believing.
+0012 | Right now, Sonico-chan is getting ready in another room.
+0013 | I'd like you to see the newly reborn Sonico-chan for yourselves, and judge from that.
+0014 | You seem awfully confident today.
+0015 | Yes. I'm her producer, after all.
+0016 | Of course, I knew the method I'd chosen wasn't guaranteed to be safe.
+0017 | But even if it failed, I was absolutely confident it was the best choice I could make right now.
+0018 | Just then, an email arrived from Sonico-chan.
+0019 | It looks like she's ready. Please direct your attention over there.
+0020 | At my signal, the President and Kitamura-san turned toward the door.
+0021 | Come on, Sonico-chan. Let's show the President and Kitamura-san the path we chose!
+0022 | All right then... Sonico-chan!
+0023 | Slowly, the door opened.
+0024 | And peeking out from it was, of course...
+0025 | Sonico-chan, in a frilly outfit: what you'd call Lolita fashion.
+0026 | Outfits that ornate hide the body's lines, so I'd worried it wouldn't suit Sonico-chan. Needless worry.
+0027 | Slowly, she opened her mouth.
+0028 | Ummm, my name is Super Sonico!
+0029 | Ehehe~, it's vewy, vewy nice weather outsie!
+0029 ! 0029-0031: baby talk. おんも = toddler word for "outside" ("outsie"); にゃあにゃ = toddler word for cat ("nyan-nyans"); she calls herself "Sonico" in the third person.
+0030 | The nyan-nyans wanna go outsie, but Sonico has to go out, so Sonico gave them pat-pats to be good.
+0031 | But I wanted to bring the nyan-nyans too~.
+0032 | ......
+0033 | ......
+0034 | ......
+0035 | ...Hmm~?
+0036 | Wh-what's happened to Sonicooo!?
+0037 | Kitamura-san's scream echoed through the office.
+0038 | My, you've raised her in quite a niche direction.
+0039 | Sonico-chan!? What's wrong!?
+0040 | Fweh!?
+0041 | I-I'm sorry... It's because I kept making unreasonable demands of you... I'm sorry, I'm so sorry...
+0042 | Wh-what's wrong, Producer!?
+0043 | Uuu... Why didn't I notice before it came to this...
+0044 | T-to think this could happen while I was looking after her...
+0045 | Huh? Isn't this kind of okay in its own way?
+0046 | Of course it isn't... If we let her out in public like this...
+0047 | Exactly. She's defenseless enough as it is, so precarious. I worry about her constantly...
+0048 | Hau... I-I'm sorry...
+0049 | You know what they say: "A grown-up body with a child's mind."
+0049 ! 体は大人、頭は子供: a flip of Detective Conan's tagline 見た目は子供、頭脳は大人 ("a child's body, an adult's mind"). Kept as a pseudo-saying; no gloss.
+0050 | This is no time for jokes, President!
+0051 | U-ummm...
+0052 | ...Hm?
+0053 | S-so, um... was that just now... no good?
+0054 | ......
+0055 | Sonico-chan's back to normal!?
+0056 | Th-thank goodness...! I-I believed in you, Sonicooo...
+0057 | Thank goodness, thank goodness...
+0058 | Wah! Huh? Wh-why are you crying!?
+0059 | I-I'm sorry for causing such a fuss...
+0060 | No, I'm the one who's sorry. It just seemed so natural that I...
+0061 | Apparently, Sonico-chan seeming to turn into a little kid had been on Myako-san's instructions.
+0062 | Though "Get to a child's eye level, like soothing a little one~" seems an odd reason to talk like that...
+0063 | Well, well, that gave me quite a fright. I'm ashamed to have lost my composure like that...
+0064 | Yes, we all feel the same. Um, so, let me start over...
+0065 | From now on, I'd like to produce Sonico-chan around the concept "＜３＞Delivering loveliness＜３＞."
+0065 ! 愛しさをお届けします: 愛しさ = the quality of being dear/lovable. Parallel to Pink's "Delivering energy to everyone" (07mainP010).
+0066 | To bring out her feminine gentleness and cuteness, I'd like advice from Miyako Miya of Nyan Q.
+0067 | Well, that bit just now had plenty of impact too. Anyway, trying a new character isn't a bad idea, is it?
+0068 | Indeed... Sonico chose this herself, so I'll watch over her for the time being.
+0069 | Yes. We'll give it everything we've got, so we can live up to your expectations!
+0070 | I look forward to working with you all!
+0071 | It was hardly a smooth pitch... but we'd gotten the OK from the President and Kitamura-san.
+0071 ! 社長たちのＯＫ ("the President and co.'s OK"); worded as in 07mainP010 0072 for cross-route consistency.
+0072 | Now we just had to charge down this new path and live up to everyone's expectations.
+0073 | Now that Sonico-chan's direction is decided, I won't need to produce her musical style anymore.
+0074 | You can no longer buy and give items that affect Sonico-chan's color.
+0074 ! System notice: Gifts that raised Pink/White/Black points (カラー) no longer apply now that her type is fixed. Worded as in 07mainP010.

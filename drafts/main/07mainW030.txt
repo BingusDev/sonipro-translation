@@ -1,0 +1,72 @@
+@file main/07mainW030
+# White route, chapter 7. A photo studio: Sonico is struggling with the new White image during a shoot
+#   (prep for the guerrilla live set up in 07mainN020). The Producer has brought in Miyako (Myako-san) to help.
+# Miyako knows nothing about idols, but the Producer wants her "feminine charm".
+# Choice 0014-0015 (Gravure/Live): gravure -> she has Sonico turn around and bend over to show her bottom
+#   ("kitties' tails are so cute"); Sonico panics. Musician -> she pets Sonico ("there, there") until she purrs.
+# Miyako's real advice: always see things from the other's point of view (children's eye level, a cat's feelings).
+#   The Producer worries Sonico will take it too literally again (as at the unveiling in 07mainW010).
+# 0000, 0002, 0004-0006 match 07mainP030 / 07mainB030 in Japanese (P wording copied).
+0000 | Good work, Sonico-chan.
+0001 | Yes, good work.
+0002 | How's it going? Getting the hang of it?
+0003 | Ah... yes. I think I'm trying my best, but...
+0004 | Maybe because it's all so new to her, Sonico-chan seemed to be struggling.
+0005 | At this rate, I'm a little worried about the live...
+0006 | No, but that's exactly why I'd called in a helper.
+0007 | Um, this time, I thought we'd ask Myako-san for some advice.
+0008 | Um, but I don't know very much about idols. Will that really be all right~?
+0009 | Yes. What we need is your feminine charm, Myako-san~.
+0009 ! 女子力 ("girl power", feminine accomplishments). The Producer echoes Miyako's drawn-out ～ here.
+0010 | Well, if that's the case, please let me be of help~.
+0011 | Thank you so much for this!
+0012 | Yes~, I look forward to working with you~.
+0013 | So, what I'd like to ask of you is...
+0014 | Think gravure
+0015 | Think musician
+0016 | If possible, I'd like her to think gravure.
+0017 | Gravure, is it~.
+0018 | Let's see~...
+0019 | Ah, I know~. All right then, Sonico-san, please turn around~.
+0020 | Turn around?
+0021 | Yes~.
+0022 | Like... this?
+0023 | And then bend forward~.
+0024 | Like this...?
+0025 | Myako-san? What exactly is this...?
+0026 | Oh, yes~. I thought it might be cute if she showed off her bottom a little~.
+0027 | Because kitties' tails are just so cute~.
+0028 | I-I see... But, um...
+0029 | If she points her bottom this way, in a pose like that...
+0030 | Ara ara~.
+0031 | ...Huh? ...Wawawa!?
+0032 | I-I'm sorry, um... I...!
+0033 | ...It's okay, I didn't see anything.
+0034 | Hau... I'm sorry...
+0035 | If possible, I'd like her to keep in mind that she's a musician.
+0036 | A musician~... That sounds rather difficult~.
+0037 | I'm sure it is, but please, do what you can.
+0038 | Understood~.
+0039 | Let's see~. Then how about this~?
+0040 | Fweh?
+0041 | There, there~...
+0042 | Mmm~~...♪
+0043 | There, there~♪
+0044 | Funyaa~...♪
+0045 | ...Myako-san? What exactly is that...?
+0046 | Your voice comes out when you feel nice like this, too, I thought~.
+0047 | Sure, Sonico-chan's voice does sound relaxed, but...
+0048 | It doesn't seem to have much to do with being a musician...
+0049 | Doesn't it~?
+0050 | Ah...
+0051 | Huh? You look kind of disappointed, Sonico-chan.
+0052 | N-no, it's just... the way Myako-san pets me feels sooo good, I couldn't help it...
+0053 | It looked like she was only petting her, but was there more to it than that?
+0054 | And as for advice from me~...
+0055 | I'd say it's always seeing things from the other one's point of view~.
+0056 | Playing with children, you get down to their eye level. Playing with cats, you feel what the cat feels~.
+0057 | I see!
+0058 | S-Sonico-chan? You don't need to throw yourself into it that completely, okay?
+0059 | I couldn't help warning her, remembering Sonico-chan at the unveiling in the office.
+0060 | She and Myako-san seem a good match. My one worry: Sonico-chan takes things too literally...
+0061 | Still, the advice is pointed the right way, so let's keep building on this character.

@@ -1,0 +1,73 @@
+@file main/08mainN080
+# Chapter 8 (common), after the seaside guest live: the Producer takes Sonico to a nearby aquarium to thank her.
+# Sonico (marine-biology student, regular visitor) is in her element: sardine schools, predators in the tank.
+# Choice 0017-0018 (Trust up / no change): ask about the fish in front of them (a rare deep-sea suzaku eelpout,
+#   shown only at this aquarium) or move on (clownfish; not quite the same species as the movie one).
+# She says she's gaining confidence in the "new me" he's producing; he tells her not to overdo it and to rely on him,
+#   and she offers the same in return. She stays excited from start to finish. Warm, light.
+0000 | Partly to thank Sonico-chan for her hard work, we came to a nearby aquarium.
+0001 | Wow! It's a huge school of sardines~!
+0002 | It's all silver! It's always so impressive, isn't it!
+0003 | Oh, but I hear that to keep them on their toes, they sometimes keep a natural predator in the same tank...
+0004 | When you hear things like that, this pretty sight makes you think, kind of...
+0005 | If you know things like that, Sonico-chan, this isn't your first time here, is it?
+0006 | That's right! I sometimes come here on my own time too!
+0007 | I see.
+0008 | The fish move around and you can see them grow, so I never get bored, no matter how often I come~!
+0009 | Ooh, you can even tell things like that. That's Sonico-chan for you.
+0010 | Ehehe~, so if there's anything you don't know, please, please ask me♪
+0011 | Okay, I will.
+0012 | Though I'm not as interested as Sonico-chan, so I doubt I'll be asking much...
+0013 | Even so, of course it isn't boring.
+0014 | Just watching Sonico-chan having so much fun is plenty for me.
+0015 | Wait, that's not the point. I'm supposed to be making sure Sonico-chan has fun, not me.
+0016 | From how she acted just now, she seemed to want me to ask her things...
+0017 | Ask about fish
+0018 | Move elsewhere
+0019 | Um, Sonico-chan. About this fish...
+0020 | Wait, it's not fair to just spring that on you, is it?
+0021 | Oh, you mean the suzaku eelpout!
+0021 ! スザクゲンゲ: a deep-sea eelpout (ゲンゲ = eelpout). No common English name; "suzaku eelpout" keeps the Japanese name plus the fish family.
+0022 | Huh, you know it!?
+0023 | Y-yes. It's a famous deep-sea fish, so...
+0024 | And this aquarium is the only one that has it on display!
+0025 | O-oh, really...
+0026 | I'd only asked at random, but apparently it was a famous fish.
+0027 | First, since it was discovered in Japan, its scientific name includes the name of the place, and--
+0028 | After that, Sonico-chan told me all about this deep-sea fish called the suzaku eelpout.
+0029 | Seeing her so happy, I could tell she really did love sea creatures.
+0030 | Then let's go see the next area.
+0031 | Okay!
+0032 | Oh, it's a clownfish! So cute~!
+0033 | Oh, I think I know this one. There's a movie with this fish as the hero, right?
+0034 | Yes! Partly thanks to that, it's a super popular species~!
+0035 | I thought so.
+0036 | Oh, but... to be precise, this one and the one in the movie are actually different species...
+0037 | Whatever fish we looked at, Sonico-chan happily explained it to me.
+0038 | Thanks to her, the conversation flowed, and we kept lingering in front of each tank.
+0039 | We've seen quite a lot. You're not tired?
+0040 | No, I'm totally fine!
+0041 | Watching the fish gives me power, I guess you could say... It's really soothing!
+0042 | ...Oh, Producer, are you maybe tired...?
+0043 | No, I'm fine, but you just had a live, Sonico-chan.
+0044 | But... you really do look full of energy.
+0045 | Yes... but that's thanks to you too, Producer.
+0046 | Huh?
+0047 | The new me that you're producing...
+0048 | At first, I wasn't confident I could do it well... I was just trying as hard as I could...
+0049 | I even thought it might be too hard for me... but.
+0050 | A-actually, um, lately, just a little, um, I've started to feel more confident...!
+0051 | Even after the live, I've been feeling like "I can keep goi~ng"...
+0052 | So, um...
+0053 | Sonico-chan...
+0054 | Yeah, then that's good. But don't push yourself too hard, okay?
+0055 | You always end up trying too hard, Sonico-chan. If anything's troubling you, you can always rely on me.
+0056 | Ah...
+0057 | Y-yes, thank you so much!
+0058 | Um, and if anything's troubling you too, Producer, please talk to me!
+0059 | ...Okay, I will.
+0060 | All right, then let's go see the next area!
+0061 | Okay♪
+0062 | After that, Sonico-chan and I took our time and enjoyed the aquarium to the fullest.
+0063 | I thought she'd be tired after the live, but Sonico-chan was bubbling over from start to finish.
+0064 | She really seemed to have shaken off the live's fatigue, and above all, I was glad she'd loved every minute.

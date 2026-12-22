@@ -1,0 +1,55 @@
+@file main/07mainB030
+# Black route, chapter 7. A photo studio. Sonico is struggling with the new Black image during a shoot.
+# Kurumi Kamijou (the coach the Producer asked for in 07mainB010) attends; she wants the Producer to set a direction first.
+# Choice 0012-0013 (Gravure/Live): think gravure (Kurumi: leather, open neckline) or think musician (headbanging).
+# Kurumi then goes metal-extreme (eating bats, a rain of blood, shouting KILL and F**K); the Producer reins her in.
+# He resolves to act as the brake on how far the image goes.
+0000 | Good work, Sonico-chan.
+0001 | Good work!
+0002 | How's it going? Getting the hang of it?
+0003 | W-well... I still can't quite get the hang of it...
+0004 | Maybe because it's all so new to her, Sonico-chan seemed to be struggling.
+0005 | At this rate, I'm a little worried about the live...
+0006 | No, but that's exactly why I'd called in a helper.
+0007 | Um, we're having all kinds of trouble with the shoot... Could you give us some advice, Kamijou-san?
+0008 | Look, I said I'd do it, so I'm gonna do it properly.
+0009 | But first, Producer, you gotta have some idea how you want her, or my advice'll be useless.
+0010 | Kamijou-san was right.
+0011 | Let's see. What I'd like you to keep in mind as her producer is...
+0012 | Think gravure
+0013 | Think musician
+0014 | If possible, I'd like her to think gravure.
+0015 | Yeah, leave it to me.
+0016 | Okay, let's start by gettin' you a new skin.
+0016 ! 皮から入る plays on 形から入る ("start with the look"); 皮 (hide/skin) is what makes Sonico ask "Leather?".
+0017 | Leather... you mean?
+0018 | Yup. Be ready to open up that neckline.
+0019 | M-my chest... auuu...
+0020 | Huh? Can't do it?
+0021 | N-no! I'll do my best! I'll give it my very best!
+0022 | Yeah, keep that attitude.
+0023 | Y-yes!
+0024 | Jumping straight to leather... No, but I'm sure Sonico-chan can pull it off.
+0025 | If possible, I'd like her to keep in mind that she's a musician.
+0026 | A musician, huh...
+0027 | Sonico, how fast can you swing your head?
+0028 | My head... you mean?
+0029 | Yup. For starters, headbanging is the most basic of basics.
+0030 | I-I might not be able to go very hard, but I'll swing it with all my might!
+0031 | Be careful not to hurt your neck, okay...?
+0032 | Well, I'm not gonna tell ya to eat a bat on stage, but you gotta at least make it rain blood.
+0032 ! コウモリ食え: "eat a bat", likely an Ozzy Osbourne nod; kept vague as in the Japanese.
+0033 | Rain... blood?
+0034 | And as long as you're blurtin' out KILL and F**K, you'll be fine.
+0034 ! The Japanese has "ＫＩＬＬ、F××Ｋ" in Latin letters; the censored F××Ｋ is kept as F**K.
+0035 | Wh-whaaaaat!?
+0036 | U-um, Kamijou-san? Leaning that far in that direction is a bit...
+0037 | Huh? Ain't I s'posed to say what I think?
+0038 | No, that's true, but... going that extreme is a little...
+0039 | Fine, fine. I'll go a little easy on her.
+0040 | Sorry. I don't think Sonico-chan is any good at that kind of thing, either.
+0041 | Sheesh, you've got some annoying rules, huh.
+0042 | I'm sorry! But I'll do my best, as much as I can!
+0043 | There looked to be plenty of hurdles, but this was definitely a catchy approach.
+0044 | The real test would be finding just the right balance in how close she gets to the audience.
+0045 | And for that, I had to properly play the role of the brakes, as her producer...

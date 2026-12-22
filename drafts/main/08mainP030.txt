@@ -1,0 +1,74 @@
+@file main/08mainP030
+# Pink route. The office: the Producer checks the online Bay Fest fan vote daily. The top three never change
+#   (Private Ezo High School, ABC109, Zenith: parody idol groups). Sonico has been too scared to look.
+# Since the guerrilla live she has climbed into the top 10 (9th). Top 3 by the July 15 count gets her into the
+#   final audition at the end of July; the beach event is the last chance to appeal.
+# The new live song: Sonico brings an arrangement of Jyonetsu Rocket, with her joining Suzu on the bass intro
+#   she always thought was cool; an existing song suits a guest slot. Bright, summery. Choice 0050-0051
+#   (Gravure/Live): start with dance review / with vocals ("Baby, baby, baby...!").
+# 0000-0022 are identical in Japanese to 08mainW030 / 08mainB030.
+0000 | The results of the fan vote for a place at Bay Fest could be checked online at any time.
+0001 | Checking them had become part of my daily routine, but...
+0002 | The top names are the same as ever...
+0003 | Private Ezo High School, ABC109, Zenith. All three were groups even I knew.
+0003 ! Parody idol-group names: 私立蝦夷高校 (cf. Shiritsu Ebisu Chugaku), ＡＢＣ１０９ (cf. AKB48), ゼニス. Kept as names; the same three appear in 08mainW030/B030.
+0004 | Further down, the rankings shifted around fairly often.
+0005 | Oh, it's the fan vote page.
+0006 | Yeah. Have you checked it lately, Sonico-chan?
+0007 | N-no... actually I'm scared, so I haven't been able to really look...
+0008 | My name might not even be on there anywhere... and when I think about that...
+0009 | I know how you feel, but you need to have more confidence.
+0010 | Besides, you've gone up in the rankings since the last guerrilla live. You're in the top 10 now.
+0011 | ...Wh-whaaat!?
+0012 | See, you're 9th right now. We can definitely aim for the top spots.
+0013 | ...Um... th-there it is...! W-wawawa! Th-that's amazing!
+0014 | We did it, Producer!
+0015 | Yeah. But save the real celebrating for when you're top three and can enter the final audition.
+0016 | Y-yes!
+0017 | Bay Fest, with one last slot up for grabs.
+0018 | The final audition, held at the end of July... that's where everything would be decided.
+0019 | But for that, she first had to make the top three in the interim count on July 15.
+0020 | Otherwise, she couldn't even enter the final audition.
+0021 | Timing-wise, the next live was our last chance to make an impression...
+0022 | The top three... and for that...
+0023 | For that, we have to make this event a success no matter what. And what we need for that is...
+0024 | Y-yes, h-here it is!
+0025 | Picking up where I left off, Sonico-chan handed me sheet music and a recording.
+0026 | Right, we need a new song for the live!
+0027 | Let's see, this time's song is...
+0028 | I put on headphones and listened to the recording.
+0029 | Uuu... I'm so nervous...
+0030 | Hm?
+0031 | Y-yes!?
+0032 | Ah, sorry... hang on a sec.
+0033 | For a moment I mistook it for a different song. Anyway, I'd listen to it all the way through.
+0034 | When the song finished, I took off the headphones.
+0035 | Maybe it's just me, but... did you arrange this a bit?
+0036 | I know the song, but the start and stuff seem different somehow...
+0037 | Y-yes!
+0038 | Um, the bass at the start of Jyonetsu Rocket is so cool, I wanted to try it too.
+0039 | So this time, I joined in on the intro together with Suzu-chan!
+0040 | Ah, I see.
+0041 | Um, I did think maybe a brand-new song would be better, but...
+0042 | This time we were invited as guests, so I went with a song we already have... um...
+0043 | ...Yeah, it's got a really energetic feel. I think it's great.
+0044 | R-really!?
+0045 | Yeah. The chorus is easy to get into, and it's fresh and summery. It's good.
+0046 | I-I thought so too... I went back and forth, but in the end I picked this song since it fits the image!
+0047 | All right, then let's get you ready to practice with this song right away.
+0048 | Okay!
+0049 | First, let's see...
+0050 | Dance first
+0051 | Vocals first
+0052 | Let's start with the dance.
+0053 | Y-yes... dance, right.
+0054 | Though we'll add choreography later, so for now just review your moves so you can adapt quickly.
+0055 | Got it! ...All riiight, time to review!
+0056 | Vocals first, I guess.
+0057 | Okay... vocals, right.
+0058 | I know you know the song, but let's make sure you can sing it properly on the day.
+0059 | Okay! I'll do my best not to make mistakes!
+0060 | ...Um, baby, baby, baby...!
+0060 ! Presumably a lyric from Jyonetsu Rocket; kept in English as sung.
+0061 | With the event song decided, we just had to practice until the day and get ready for the show.
+0062 | I need to take care of all sorts of things too, so Sonico-chan can focus.

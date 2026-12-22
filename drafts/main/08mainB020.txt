@@ -1,0 +1,73 @@
+@file main/08mainB020
+# Black route, chapter 8. Photo studio: the poster shoot for the seaside event (offered in 08mainN010).
+# Sonico can't find her poses; Kurumi says nothing's wrong, but it lacks a clincher. They take a break.
+# Choice 0023-0024 (Gravure/Live): summer gravure (Kurumi: "go topless") or Bay Fest live (Kurumi: "smash the lights, get banned").
+# Sonico says she now has an idea. Choice 0044-0045 (Trust up / no change): send her off, or say he's worried.
+# The rest of the shoot goes smoothly; Kurumi: "could be a bit more extreme".
+0000 | Today we'd come to the studio to shoot photos for the event poster.
+0001 | But Sonico-chan was having a hard time striking good poses, and seemed to be struggling just like last time.
+0002 | Somethin' about this just ain't clickin'.
+0003 | I-I'm sorry...
+0004 | I know I'm askin' for somethin' tough, so don't worry about it.
+0005 | O-okay...
+0006 | Um, I think maybe we should take a break about now. What do you think?
+0007 | ...Yeah, guess so.
+0008 | Okay...
+0009 | A good shoot needs a change of pace, too.
+0010 | Sonico-chan seemed to look a little relieved, somehow.
+0011 | It doesn't seem to be turning out the way you'd like.
+0012 | Yeah...
+0013 | I got no complaints, exactly... It just feels like it's missin' that clincher.
+0014 | A clincher... huh.
+0015 | Yeah. If she had that, I figure Sonico could go for it without hesitatin'.
+0016 | I-I'm sorry...
+0017 | Like I said, it ain't somethin' to apologize for.
+0018 | Hmm...
+0019 | Maybe because Kamijou-san's way of putting things is harsh, Sonico-chan was shrinking back.
+0020 | At this rate, her natural charm will go to waste.
+0021 | Could I say something to help turn this around?
+0022 | Something to be the clincher, huh...
+0023 | Summer: gravure
+0024 | Bay Fest: live
+0025 | It's summer, so how about keeping gravure in mind?
+0026 | The venue's by the sea, too, so it fits the scene perfectly.
+0027 | I see...
+0028 | Well, but nothing too extreme--
+0029 | Okay, Sonico. Let's go topless.
+0030 | Please, let me finish!?
+0031 | With Bay Fest coming up, how about keeping a live show in mind?
+0032 | Since we've got the chance, I don't think it'd hurt to start thinking that way ahead of time.
+0033 | Bay Fest, huh. Yeah, that could work.
+0034 | All right, Sonico. Smash every light around here you can get your hands on.
+0035 | Wh-what, why would you tell her to do that?
+0036 | Gettin' banned from the venue is where it all starts, right?
+0037 | P-please, spare us that...
+0038 | U-um! Producer!
+0039 | Hm, what's up?
+0040 | Um, listening to you and Kamijou-san talk...
+0041 | I feel like I've figured out what to do, just a little bit!
+0042 | S-so, before I forget this image, I'd like to go right back to the shoot...
+0043 | That conversation... I feel like it was nothing but dangerous talk, though...
+0044 | Send her off
+0045 | Say I'm worried
+0046 | ...Okay, got it. Go for it.
+0047 | Ah... okay!
+0048 | With that, Sonico-chan headed straight back to the shooting area.
+0049 | This time, I'll trust in Sonico-chan's drive and leave it to her.
+0050 | Um, are you really sure?
+0051 | Y-yes.
+0052 | ...Um, are you worried after all, Producer...?
+0053 | Y-yeah. Just a little, though...
+0054 | B-but I'm sure, really sure, it'll be okay!
+0055 | It looked like Sonico-chan had some kind of conviction inside her.
+0056 | ...Got it. Then go try it out.
+0057 | Okay! Thank you so much!
+0058 | If she was that confident, maybe I should've just trusted her from the start.
+0059 | After a few more shots, the shoot was over.
+0060 | Whatever Sonico-chan took from my talk with Kamijou-san, she didn't hesitate at all after that.
+0061 | Good work, everyone!
+0062 | Good work, Sonico-chan. The second half looked spot on.
+0063 | Yeah, not bad. Coulda been a bit more extreme, though, if ya ask me.
+0064 | E-extreme... ...O-okay, I'll strive to improve.
+0065 | And so the shoot wrapped up without a hitch.
+0066 | At the end, Sonico-chan seemed to grasp something. If she gets the whole picture, it could be amazing.

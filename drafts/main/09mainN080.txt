@@ -1,0 +1,97 @@
+@file main/09mainN080
+# Night after winning the Bay Fest spot: the Producer and Sonico celebrate at a shrine festival near the venue,
+#   crowded with people from the live. Stalls: goldfish scooping, water-balloon yo-yos, yakisoba, masks.
+# Sonico's childhood candy-apple story (she thought the apple was candy too). They try a crab-apple candy apple,
+#   lose at goldfish scooping, get seaweed flakes in their teeth. She wishes she'd worn a yukata; he'd wear one too.
+# Before heading home they pray at the shrine. He blurts his wish (for her future); she says wishes must stay secret,
+#   then declares she "didn't hear anything". She won't tell hers, but her hint is: "It's about you, Producer."
+0000 | Our place at Bay Fest was set, and still buzzing, we dropped by a shrine festival to celebrate.
+0001 | It seemed a lot of the audience had drifted over from the venue too, and the place was bustling with people.
+0002 | Wow~! There was a festival going on right near the live venue~!
+0003 | Yeah. It's really lively.
+0004 | It sure is~... There really are sooo many people here...
+0005 | We'll have to be careful not to get separated.
+0006 | Oh, y-yes!
+0007 | Well then, let's take our time and look around.
+0008 | As if savouring the afterglow of the live, we strolled through the festival.
+0009 | All the classic stalls were there: goldfish scooping, water-balloon yo-yos, yakisoba, masks...
+0010 | Oh, candy apples♪
+0011 | Um... this is from when I was little, but...
+0012 | I used to think even the apple part of a candy apple was made of candy...
+0013 | Like, "Wow, what a suuuper big piece of candy"...
+0014 | Ahaha, it's true that a whole apple inside is pretty amazing.
+0015 | Yes... So the first time I had one, I was sure it was candy and kept licking it for the longest time.
+0016 | And I thought, "It doesn't taste like anything~..."
+0017 | And then, at the very end, I dropped it... and I was so bummed!
+0018 | Yeah, yeah... They're big and hard to eat, after all.
+0019 | But look, it seems they have little ones now.
+0020 | Huh? ...Wah, oh my!
+0021 | Um... crab apples?
+0022 | Looks like they made candy apples out of that kind of apple.
+0023 | Oooh, they look just the right size! Even I could eat one of those easily~♪
+0024 | Oh, but then you'd kind of lose the real thrill of a candy apple...
+0025 | Ooh, spoken like a true connoisseur.
+0026 | Th-that's not true at all~!
+0027 | But shall we try one?
+0028 | Yes! I'd love to!
+0029 | After that, Sonico-chan and I wandered all over, crab-apple candy apples in hand.
+0030 | We had a goldfish-scooping contest and got splashed by their tails...
+0031 | We ate yakisoba and got green seaweed flakes stuck in our teeth...
+0032 | At every turn we were doubled over laughing. It felt like being back in school.
+0033 | Fuaaah... We ate so much, I'm stuffed~.
+0034 | Yeah. Maybe we got a little carried away...
+0035 | But just a little while ago, we were doing a live to get into Bay Fest...
+0036 | ...It feels kind of strange.
+0037 | That's true. It almost feels like we came here to enjoy the festival from the start.
+0038 | Mmmm... If that's the case, I wish I'd worn a yukata!
+0039 | Ah, yeah, I see what you mean.
+0040 | Sonico-chan in a yukata, huh.
+0041 | If I ever got the chance, I'd love to see that.
+0042 | If we ever get a chance to go to a festival again, then definitely!
+0043 | Yeah. If it comes to that, I'll wear a yukata too.
+0044 | Ehehe~, that sounds like so much fun~♪
+0045 | It does.
+0046 | Come to think of it, we've walked quite a bit. Aren't you tired?
+0047 | No, no, I'm totally fine!
+0048 | Okay. Good, then. Well, if we stay out too late it'll affect tomorrow, so let's call it a night.
+0049 | Oh, okay...
+0050 | ...Mm.
+0051 | ...Ah...!
+0052 | Hm?
+0053 | Producer...
+0054 | If it's all right with you... um, could we visit the shrine before we go home?
+0055 | ...Sure. Since we're here, after all.
+0056 | Wah! Thank you so much!
+0057 | Right. I'll pray for your future, Sonico-chan.
+0058 | Uwaaaaaaah~!?
+0059 | Y-you can't! You can't say your wish out loud!
+0060 | Oh, is that right?
+0061 | Yes! You can't tell anyone until it comes true~...
+0062 | Hmm, then I guess I'll have to pray for something else...
+0063 | Huh? Oh, no, but, um... well...
+0064 | Mmmmmm~...
+0065 | ...Th-that's it!
+0066 | I-I didn't hear a thing!
+0067 | Huh?
+0068 | I didn't hear anything, so...!
+0069 | O-okay...
+0070 | Does she mean it's okay to make the wish I just said after all...?
+0071 | By the way, what about you, Sonico-chan...?
+0072 | Th-that's a secret!
+0073 | ...I'll pretend I didn't hear it, too.
+0074 | Even if you say that, it's still no good.
+0075 | ...Not even a hint?
+0076 | A-a hint?
+0077 | Uuu... I-I guess that would be okay... maybe...?
+0078 | Sure, sure. No problem at all.
+0079 | A-all right...
+0080 | Really? Then will you tell me the hint?
+0081 | ...P...
+0082 | Hm?
+0083 | It's... about you, Producer.
+0084 | Huh, about me?
+0085 | A wish that has something to do with me...?
+0086 | What could it be...?
+0087 | W-well then, let's go and pray~!
+0088 | Without giving me any more hints, Sonico-chan headed off toward the shrine.
+0089 | Now I want to know what she's wishing for even more...

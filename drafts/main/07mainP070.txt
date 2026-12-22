@@ -1,0 +1,42 @@
+@file main/07mainP070
+# Pink route. After the guerrilla live in the park (good result; twin of 07mainP060, the so-so version).
+# A big crowd stopped to watch and the show really took off, amazing for a trial run. Sonico is still stuck
+#   in high-tension Pink mode until cleanup is done. That night she says she could really see the audience and
+#   felt closer to them, realising she'd been looking somewhere else entirely before (i.e. at Bellstar).
+# 0003-0004 and 0008-0035 are word-for-word identical to 07mainP060 0003-0004 / 0007-0034; keep them in sync.
+0000 | The live was a hit.
+0001 | Even though we'd put it on out of nowhere, before I knew it, lots of people had stopped to watch.
+0002 | It got so lively you'd never believe we were still at the stage of trying things out.
+0003 | Good wooork!
+0004 | Yeah, good work.
+0005 | How was it!?
+0006 | It was really great. The audience's reaction was amazing, too.
+0007 | Yes! I gave it everything I had, so I'm really glad to hear that!
+0008 | Y-yeah...
+0009 | Is something wrong?
+0010 | Um, the stage is over now, so you can flip your switch back, you know?
+0011 | Yes! I know that too, but...!
+0012 | It's not working! I'm sorry!
+0013 | It isn't?
+0014 | Nope! Once a fire's been lit, it's really hard to put it out!
+0015 | I-I see...
+0016 | It looked like we still had a lot of work ahead of us...
+0017 | After that, Sonico-chan stayed fired up until we'd finished cleaning up.
+0018 | I-I'm so sorry...
+0019 | No, I'm sorry for pushing you so hard...
+0020 | N-no! That's not true! It's just that I can't do it well yet.
+0021 | And, um, I got to do the live with a sort of fresh feeling.
+0022 | So, um, I don't think your way of doing things is wrong, Producer.
+0023 | It's a relief to hear you say that, but...
+0024 | Yes, I'm sure it'll be fine!
+0025 | ...Yeah, you're right.
+0026 | By the way, what was that fresh feeling like?
+0027 | How should I put it... I could really see everyone in the audience.
+0028 | It felt like... the distance between us had gotten a little shorter than before.
+0029 | In other words, until a little while ago, I'd been looking somewhere completely different...
+0030 | I realized that really, really clearly...
+0031 | By taking on a new character, it seemed Sonico-chan had discovered something.
+0032 | For me, that was good news.
+0033 | Okay. Let's make sure we don't lose that.
+0034 | Okay!
+0035 | Because I was sure that would be our guidepost from here on.

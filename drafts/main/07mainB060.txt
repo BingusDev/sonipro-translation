@@ -1,0 +1,45 @@
+@file main/07mainB060
+# Black route, chapter 7. After the guerrilla live in the park (so-so result; 07mainB070 is the good-result version).
+# Sonico stays stuck in her tough "Black" mode after the show (the "switch" from 07mainB050) and makes excuses ("I was off today").
+# She only returns to normal after cleanup, apologises for being rude, and says she felt a new kind of response:
+# she could see the audience better than before. The Producer resolves to support her as she grows.
+0000 | It wasn't a performance you could call a clear success.
+0001 | But Sonico-chan had worked hard in her own way, and the audience's reaction wasn't terrible, either.
+0002 | At this stage, maybe this level of reaction was about right.
+0003 | Before long, Sonico-chan came over.
+0004 | Good work, Sonico-chan.
+0005 | Yeah, y-you were watching me properly, right?
+0006 | Yeah, I was, but...
+0007 | Th-that was just me having an off day, I could really do way better... I'll have you know.
+0008 | O-oh, I see.
+0009 | On a day when I'm really on fire... I just wasn't in top form... that's all.
+0009 ! もっとイケてる日なら. The settled "happening" for イケてる (04mainN015) doesn't fit "a day when I'm on form", so "on fire" here.
+0010 | Y-yeah...
+0011 | Um, Sonico-chan?
+0012 | Wh-what is it?
+0013 | The stage is over now, so you can flip your switch back, you know...
+0014 | I know that.
+0015 | ...Really?
+0016 | R-really! I-I just, um, wanna stay like this a little longer... I'll have you know.
+0017 | ...Don't tell me... you can't switch back?
+0018 | I-I have no idea what you're talking about!
+0019 | ...W-well, the live's over, so take it easy, okay?
+0020 | Y-yeah, but of course!
+0021 | Even after the cleanup started, Sonico-chan stayed the same.
+0022 | In the end, she didn't go back to her usual self until the cleanup was done.
+0023 | I-I'm so sorry, Producer...
+0024 | F-for saying such rude things to you...!
+0025 | No, it wasn't all that rude. You don't need to worry about it.
+0026 | Uuuuu... This is really hard...
+0027 | Sorry for pushing you so hard.
+0028 | N-no, not at all.
+0029 | And, um, it felt different from before... like I really got some kind of response.
+0030 | A response?
+0031 | Yes! Um, compared to before, I think maybe I could see the audience...
+0032 | At the new me's show, I got lots of reactions from all sorts of people...
+0033 | I bet the old me wouldn't have been able to see that.
+0034 | ...Yeah. If you say so, Sonico-chan, I'm sure it's true.
+0035 | Let's be careful not to lose sight of that.
+0036 | Okay!
+0037 | With her new character, Sonico-chan was making progress, little by little.
+0038 | I'll make sure I can support her properly, too.

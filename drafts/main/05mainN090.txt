@@ -37,7 +37,7 @@
 0028 | I steeled myself, let out a deep breath, and read the paper that had been inside.
 0029 | Thank you very much for entering the "Tokyo Bay Festival."
 0030 | This time, we received applications from far more people than we have places for.
-0031 | As a result, we are unable to answer the hopes of every one of you, for which we deeply apologise.
+0031 | As a result, we are unable to answer the hopes of every one of you, for which we deeply apologize.
 0032 | After rigorous screening, the result is--
 0033 | I couldn't read any further.
 0034 | Because the big words "Not Selected" leapt out at me.

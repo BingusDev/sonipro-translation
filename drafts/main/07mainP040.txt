@@ -1,0 +1,48 @@
+@file main/07mainP040
+# Pink route. The office: Sonico brings the new First Astronomical Velocity song the Producer asked her for,
+#   for the guerrilla live. She asks why they aren't using the song she sang at the beach (the one made for Bay
+#   Fest); he's saving it as their trump card. The new song (title not given) is a fast, distorted rock number
+#   that keeps accelerating, written around the Pink theme he gave her ("a beginning, accelerating on and on").
+# He loves it; she admits she was nervous handing it in. Choice 0029-0030 (Gravure/Live): nail the dancing / the
+#   singing. 0029-0040 match 07mainW040 / 07mainB040 word for word in Japanese.
+0000 | Sonico-chan, sorry for making you come all the way to the office today.
+0001 | Not at all! Um... it's about what you asked me for, Producer...
+0002 | The new First Astronomical Velocity song... right?
+0003 | Yeah. I said I wanted to do a new song at the guerrilla live, but...
+0004 | Yes! It's done, but...
+0005 | Um, a new song is, well... it's fun for me too, or I mean, it makes me happy, but...
+0006 | The song I sang at the beach... the one we prepared for Bay Fest, we're not singing that one?
+0007 | ...No. That one's our trump card. This time, a new song should fit better.
+0008 | I see... Understood!
+0009 | Then, could I hear the new song right away?
+0010 | Y-yes!
+0011 | I played the CD Sonico-chan had handed me.
+0012 | Heavily distorted guitar. Drums building momentum. A feeling of it gradually picking up speed.
+0013 | The pleasant sound of the guitar, and Sonico-chan's singing voice.
+0014 | Her voice raced ahead, and before I knew it, I was moving to the rhythm.
+0015 | U-um, I did try to keep in mind what you told me, Producer, but...
+0016 | Um, it's like a beginning, or like, accelerating on and on and on, forever...
+0017 | Yeah, I think you've expressed that really well.
+0018 | And it's a really good song, too.
+0019 | It's so cool, I couldn't help moving along.
+0020 | Th-thank you so much!
+0021 | Okay, then let's go with this one!
+0022 | Okay!
+0023 | I'm so glad you said that, Producer...
+0024 | Actually, um, ehehe... I was kind of nervous even handing it in...
+0025 | Well, I'm not just flattering you. I really did think it was a good song.
+0026 | Okay! Hearing you say that, I feel like I'm getting more confident!
+0027 | And, um, is there anything you think I should watch out for, Producer?
+0028 | Let's see, um...
+0029 | Nail the dance
+0030 | Nail the vocals
+0031 | Get the dancing down solid, too.
+0032 | So you can really show them you're different from before.
+0033 | Y-yes! Understood!
+0034 | Make sure you can sing it properly on the day.
+0035 | This time especially, you've got to get it right.
+0036 | U-understood!
+0037 | All right, now that we've picked the song, let's get practicing.
+0038 | Okay!
+0039 | ...All riiight! New song, new me, I'm gonna give it my all!
+0040 | With the song decided, all that was left was to run full tilt toward the guerrilla live.

@@ -18,7 +18,7 @@
 0008 | But then, what should I have done?
 0009 | ...The more I thought about it, the more regret filled my chest.
 0010 | We'd even decided to add a new song for Bay Fest.
-0011 | We'd practised it a little, too... but that was wasted now as well.
+0011 | We'd practiced it a little, too... but that was wasted now as well.
 0012 | Producer?
 0013 | Hm, what is it, Sonico-chan?
 0014 | N-nothing... Um, it's just, you seemed kind of spaced out...
@@ -40,7 +40,7 @@
 0030 | Maybe finding it odd that I'd frozen up, Sonico-chan spoke to me.
 0031 | Her eyes found the magazine article.
 0032 | Ah... Bellstar... -san...
-0033 | Her face showed a different colour from the last time she'd seen a magazine like this... sadness.
+0033 | Her face showed a different color from the last time she'd seen a magazine like this... sadness.
 0034 | ...I can't let things stay like this.
 0035 | I have to say something...
 0036 | So muggy lately
@@ -74,7 +74,7 @@
 0064 | Am I...?
 0065 | ...Either way, it's just a guess with nothing to back it up.
 0066 | But I thought about it in my own way.
-0067 | And... I realised something.
+0067 | And... I realized something.
 0068 | I was... just imitating Bellstar-san.
 0069 | I went up on that stage wanting to reach Bellstar-san... and I wasn't really looking at the audience.
 0069 ! ベルスタさんにお届けしたい: she sang "to deliver it to Bellstar" (aimed at Bellstar) rather than at the crowd.
@@ -84,11 +84,11 @@
 0073 | My whole body shook with dismay.
 0074 | Because Sonico-chan had put her finger exactly on what had felt wrong to me all along.
 0075 | Bellstar Hoshikage had noticed it, and I, her producer, hadn't...
-0076 | B-but, if I've realised it, that means I can do better from now on, I think!
+0076 | B-but, if I've realized it, that means I can do better from now on, I think!
 0077 | Sonico-chan was trying desperately to cheer me up.
 0078 | Honestly, what am I doing? I'm the one who should be encouraging her.
 0079 | ...I'm sorry, Sonico-chan.
-0080 | You don't have anything to apologise for, Producer!
+0080 | You don't have anything to apologize for, Producer!
 0081 | ...Yeah, you're right, Sonico-chan. We've got to put it behind us and move on.
 0082 | Okay!
 0083 | I couldn't move on that easily, but someday this forced cheer would surely turn into the real thing.

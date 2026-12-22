@@ -1,0 +1,81 @@
+@file main/09mainP020
+# Pink route, chapter 9. A gravure photo shoot. Sonico seems to have grasped something last time and the shoot
+#   goes smoothly, easing the Producer's worry about her recent spacing out.
+# Hibiki says only the bare minimum has improved, and makes him think for himself. Choice 0012-0013 (Live/Gravure):
+#   "Her singing?" / "Her dancing?" Both have room to grow, but Hibiki means something else: spirits,
+#   which dwell in the heart (she thumps her chest): guts, fighting spirit, passion, hunger, rebellion, peace,
+#   freedom, love... "That's music, that's rock!" The Producer thinks Sonico is plenty passionate already.
+# On her break Sonico asks what they were discussing; Hibiki: "You lack love!" Sonico loves... rock. "Love,
+#   aaand... Rock 'n' rooolll!!" Hibiki is satisfied. 0000-0002 and 0012-0014 match 09mainW020/B020.
+0000 | Today was a gravure shoot.
+0001 | She must have grasped something at the last shoot, since things were going smoothly.
+0002 | Sonico-chan had been spacing out a lot lately and I'd been worried... but it seemed I'd worried for nothing.
+0003 | How does it look to you, Komatsuri-san?
+0004 | Not bad, I'd say!
+0005 | At least the bare minimum has improved, I'd say!
+0006 | The bare minimum...
+0007 | Yes! It looks like I still have plenty to teach her!
+0008 | I'd assumed she was fine by now, but it seems I've overlooked something.
+0009 | Um... which areas should we work on?
+0010 | You have no intention of thinking for yourself at all!
+0011 | From your point of view as Producer, where exactly do you think she can grow?
+0012 | Her singing?
+0013 | Her dancing?
+0014 | Her singing... maybe?
+0015 | It's not that she's lacking... but I think she still has room to grow.
+0016 | I see! I hadn't thought of that! If you say so, she certainly does seem to have plenty of room to grow!
+0017 | So that means you have some other fix in mind, Komatsuri-san?
+0018 | Her dancing... maybe?
+0019 | She's been dancing well lately, but I think she can still grow a lot.
+0020 | Indeed! She's gotten used to it, but there's still plenty there to train!
+0021 | So you think it's something else, Komatsuri-san?
+0022 | Exactly!
+0023 | It's true, Sonico-san has worked hard to digest my advice!
+0024 | However! It's still not enough! Not nearly enough!!
+0025 | Spirits don't live on the surface! This is where spirits dwell!
+0026 | Komatsuri-san thumped her chest, right over her heart.
+0027 | She doesn't have enough of it yet! That way, it won't resonate!
+0027 ! 響かない ("won't resonate") puns on Hibiki's own name (響); not reproducible in English.
+0028 | ...So what exactly are these spirits?
+0029 | Sometimes it's guts! Sometimes it's fighting spirit! And it's passion, too!
+0030 | Yes, you always need to feel hungry!
+0031 | Rebelling against the government! Seeing the contradictions in the law! Writing off the news as noise!
+0032 | Wishing for peace! Seeking freedom! Believing in love!
+0033 | Pack it all in and scream it out like you're spewing it! That is music! That is rock!
+0034 | Komatsuri-san looked very pleased with herself, but...
+0035 | Um... we're talking about music, right?
+0036 | Oops! I let that slip out!
+0037 | But this applies to everything!
+0038 | And that's what Sonico-san is missing!!
+0039 | I-I see...
+0040 | I guess she meant that Sonico-chan still lacked that kind of burning passion...
+0041 | ...But did she really?
+0042 | From where I stood, it seemed like Sonico-chan was tackling it with tremendous passion...
+0043 | Good wooork!
+0044 | Ah, good work.
+0045 | The shoot must have gone on break, because Sonico-chan came over to us.
+0046 | Wawa, it looks like you and Komatsuri-san were talking about something, Producer...!
+0047 | Hmmm~? What were you talking about?
+0048 | ...Ah, could it be that I was falling short somewhere!
+0049 | Yeah, um, well...
+0050 | How should I put it to Sonico-chan...?
+0051 | Sonico-san! You lack love!
+0052 | Yes, LOVE!
+0053 | L-love... you say?
+0054 | Huh, Komatsuri-san...?
+0055 | Was that really what we were just talking about?
+0056 | Well? Are you loving properly!?
+0057 | Um, well... y-yes, I am!
+0058 | Huh, y-you are?
+0059 | What is it you love!
+0060 | It's...
+0061 | It's...!
+0062 | Rock!
+0063 | That's iiit!
+0064 | Huh? That's all it takes!?
+0065 | Love, aaand...!
+0066 | Rock 'n' rooolll!!
+0066 ! ラブ、アンドォ～ / ロックン、ローール: "Love and rock 'n' roll", kept as a call-and-response.
+0067 | Perfect... Sonico-san...!
+0068 | Th-thank you very much!
+0069 | Komatsuri-san seemed satisfied... Well, if that refills her spirits, I guess that's fine.

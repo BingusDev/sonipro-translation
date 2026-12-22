@@ -1,0 +1,59 @@
+@file main/09mainB020
+# Black route, chapter 9. Photo studio, a gravure shoot going smoothly; Sonico has been spacing out lately, but seems fine here.
+# Kurumi says Sonico is "not bad" but still far off, and will slip up somewhere. Choice 0015-0016 (Live/Gravure): is the issue singing or dancing?
+# Kurumi: neither; the problem is deeper. Sonico lacks resolve (覚悟): the will to throw anything away for what she wants.
+# Punchline: Kurumi's first lesson in resolve is "Strip." The Producer stops her ("Kitamura-san will kill me!").
+0000 | Today was a gravure shoot.
+0001 | She must have grasped something at the last shoot, since things were going smoothly.
+0002 | Sonico-chan had been spacing out a lot lately and I'd been worried... but it seemed I'd worried for nothing.
+0003 | How is she doing, Kamijou-san? Sonico-chan, I mean.
+0004 | Well... she ain't bad, I guess.
+0005 | But... she's still got a long way to go. Looks like I got plenty left to teach her.
+0006 | Huh, really?
+0007 | Yeah. At this rate, she's gonna screw up somewhere.
+0008 | Coming from Kamijou-san, who must have seen countless live shows, those words carried real weight.
+0009 | I'd thought she was fine now... but I still couldn't let my guard down.
+0010 | Um, from where you stand, Kamijou-san, what are Sonico-chan's weak points?
+0011 | Huh? You can't tell?
+0012 | Well... I kind of think she's doing pretty well as it is...
+0013 | Even so, there's somethin' buggin' you, right?
+0014 | That's...
+0015 | Her singing?
+0016 | Her dancing?
+0017 | Her singing... maybe?
+0018 | She plays in a band, so she's definitely good, but... I think it could still be polished more.
+0019 | Hmm... Well, I guess ya could say the same about her singing too.
+0020 | Her dancing... maybe?
+0021 | I think there's still room to train it more.
+0022 | I see. Yeah, ya could say the same about her dancing too.
+0023 | "The same"... So the weak point you see isn't that, Kamijou-san?
+0024 | Yeah. No matter how much ya patch up the surface, the cracks are gonna show sooner or later.
+0025 | The problem's down at the root.
+0026 | At the root...? Meaning?
+0027 | Put simply, she ain't got enough resolve.
+0028 | Resolve... huh.
+0029 | That's right. If you want somethin', you gotta see it through, no matter what you gotta throw away.
+0030 | Sonico ain't got enough of that resolve. Resolve is what she needs.
+0031 | I see...
+0032 | The resolve to get what you want, whatever the price.
+0033 | What Sonico-chan needs is the courage to pay that price... huh.
+0034 | Good work!
+0035 | Oh, Sonico-chan. Good work. Is the shoot over already?
+0036 | No, they just gave me a short break!
+0037 | I see. It seems to be going well, though.
+0038 | Y-yes!
+0039 | Don't get cocky. You still got a long way to go.
+0040 | Auu... I-I'm sorry...
+0041 | Well, you're definitely moving forward, though.
+0042 | Y-yes.
+0043 | So, I've decided what you're doin' at the next shoot.
+0044 | Okay, what is it?
+0045 | Strip.
+0046 | Hweh?
+0047 | Let's see some of that resolve.
+0048 | Wheeeeeeeeehhh!?
+0049 | Th-that's the resolve you meant!?
+0050 | Hyaah!? K-Kamijou-san!? Gyaaaaaaaah!!
+0051 | N-no, you can't! Kitamura-san will kill me!
+0052 | I somehow managed to calm Kamijou-san down, and the shoot resumed.
+0053 | Well, well... I almost lost my life back there...

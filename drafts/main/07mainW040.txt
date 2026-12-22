@@ -1,0 +1,61 @@
+@file main/07mainW040
+# White route, chapter 7. The office: the Producer tells Sonico the guerrilla live will use a new song that is
+#   NOT a First Astronomical Velocity song, to show fans the new direction. Those songs are special to her; she's
+#   nervous and a little lonely, but vows to become "a new me". The beach song (made for Bay Fest) is kept as a trump card.
+# The new song (title not given) is a slightly scary, heart-pounding number "full of thrills": the aim is a cute
+#   girl you can't take your eyes off, whose fright makes people want to protect her.
+# Choice 0040-0041 (Gravure/Live): nail the dancing / the singing.
+# 0000-0023 match 07mainB040 in Japanese; 0040-0051 match 07mainP040 0029-0040 (P wording copied).
+0000 | Sorry for calling you in so suddenly today.
+0001 | Not at all! I'd heard it was something important, so it's no trouble!
+0002 | Yeah. I'm thinking of doing a new song for the guerrilla live, but...
+0003 | This time, I want to do a song that isn't a First Astronomical Velocity song.
+0004 | N-not a First Astronomical Velocity song...?
+0005 | Yeah. It's a new character, so I want to show all the fans a new direction.
+0006 | What do you think?
+0007 | Ah... um... how should I put it...
+0008 | T-to me, First Astronomical Velocity's songs are really, really special!
+0009 | Going on stage with any other song... it makes me nervous, and, um, a little lonely, too...
+0010 | So I can't honestly promise I'll do it well right from the start... I'm sorry...
+0011 | But... but!
+0012 | I'm going to become a new me!
+0013 | And for that... I think it's something I'll have to get past someday... so!
+0014 | I'll give it my very all, so it's every bit as good as my stages so far!
+0015 | It's a big help to hear you say that.
+0016 | Oh, but, um, there's one thing I'm wondering about...
+0017 | What is it?
+0018 | The song I sang at the sea... the one we got ready for Bay Fest. What will happen to it?
+0019 | ...Right. That one's our trump card. This time, a new song should suit our direction better.
+0020 | I see... Understood!
+0021 | So, this is the song for this time...
+0022 | Oh, is it okay if I listen?
+0023 | Sure.
+0024 | Th-then, if you'll excuse me...
+0025 | As the song began, Sonico-chan listened intently, her fists clenched tight.
+0026 | Only once it ended did her expression finally relax.
+0027 | ...Phew~~...
+0028 | Uu... it's a song that feels a little scary somehow, and makes my heart pound...
+0029 | The lyrics are kind of strange, too... Sort of... full of thrills...?
+0029 ! スリルまんてん: "full to the brim with thrills". Possibly a nod to the band song Thrill (スリル); the scene never names it, so it stays a plain phrase.
+0030 | Yes, that's exactly the idea, Sonico-chan!
+0031 | Wawa, the idea... it is?
+0032 | Yeah. The new Sonico-chan we're aiming for is an adorable girl you can't take your eyes off!
+0033 | So when people see Sonico-chan frightened, they can't help wanting to protect her!
+0034 | I had them make the tune feel just like that.
+0035 | I-I see~... So that's what it was for...
+0036 | Um... then does that mean I should look frightened and scared while I sing...?
+0037 | That's right, but you mustn't actually get scared, okay?
+0038 | R-right, of course... Hmmm...
+0039 | Selling the audience on this song's flavor is important, but...
+0040 | Nail the dance
+0041 | Nail the vocals
+0042 | Get the dancing down solid, too.
+0043 | So you can really show them you're different from before.
+0044 | Y-yes! Understood!
+0045 | Make sure you can sing it properly on the day.
+0046 | This time especially, you've got to get it right.
+0047 | U-understood!
+0048 | All right, now that we've picked the song, let's get practicing.
+0049 | Okay!
+0050 | ...All riiight! New song, new me, I'm gonna give it my all!
+0051 | With the song decided, all that was left was to run full tilt toward the guerrilla live.

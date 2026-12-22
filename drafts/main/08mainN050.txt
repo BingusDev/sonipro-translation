@@ -1,0 +1,43 @@
+@file main/08mainN050
+# Chapter 8 BAD END (common to all routes): the seaside guest live has failed. Backstage at the beach venue.
+# Sonico apologises through tears that she couldn't do as he said, then collapses: heatstroke.
+# The Producer blames himself, quits as her producer, and watches from afar as she becomes a top idol anyway.
+# In an interview her one regret is never playing Bay Fest. The Ticket of Fate is lost. Bleak, quiet.
+# Game-over scene: continuity does not carry forward (compare 04mainN040).
+0000 | And then the live was over.
+0001 | Sonico-chan had tried hard, but one look at the audience's reaction told me the result.
+0002 | What had gone wrong... I didn't even need to think about it.
+0003 | It was all on me, on how I'd produced her.
+0004 | I-I'm sorry... Producer...
+0005 | I couldn't... do it properly... the way you told me...
+0006 | ...No, it's not your fault, Sonico-chan.
+0007 | My approach must have been wrong.
+0008 | N-no... if I had... worked harder... just a little... harder...
+0009 | I was the one who'd made Sonico-chan this sad, too.
+0010 | U-um... n-next time I'll... do... better... so...
+0011 | ...Sonico-chan?
+0012 | ...I'm... so sorr...
+0013 | Sonico-chan!?
+0014 | The reason Sonico-chan collapsed was heatstroke.
+0015 | No wonder, after pushing herself that hard on stage.
+0016 | And yet, instead of thanking her for her hard work, all I could think about was my producing...
+0017 | I hadn't been watching her properly.
+0018 | Never mind as a producer, I'd failed as a human being.
+0019 | I couldn't even fully bring out her charm...
+0020 | I had no right to be her producer.
+0021 | After that, I bowed my head to Kitamura-san and the President and stepped down as her producer.
+0022 | I'd betrayed their hopes, and now I have nothing left.
+0023 | No dreams, no hope.
+0024 | Days of walking the streets like this, watching Sonico-chan from afar.
+0025 | Sonico-chan never made it to Bay Fest, but it seems she kept working hard, step by step.
+0026 | These days, just walking down the street, I can see Sonico-chan thriving as a top idol.
+0027 | Posters, street screens, magazine covers... She was everywhere, smiling.
+0028 | She really had had what it takes to succeed.
+0029 | Which meant I'd failed to make the most of it and had only held her back for nothing.
+0030 | One day, in a magazine I'd picked up, there was an interview with Sonico-chan.
+0031 | Asked if she had any regrets, her answer was... not getting to perform at Bay Fest.
+0032 | ...That was my fault.
+0033 | To her, I must have been nothing but in the way.
+0034 | Even the ticket to my dreams that Muse gave me was gone before I knew it...
+0034 ! 夢へのチケット: the Ticket of Fate (運命のチケット) from 00mainN020, here called the "ticket to my dreams".
+0035 | All I could do was live out my life like an empty shell.

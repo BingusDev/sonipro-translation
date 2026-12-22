@@ -1,0 +1,63 @@
+@file main/07mainW050
+# White route. The guerrilla live in the park where the Producer and Sonico first met (00mainN010). Just before
+#   the show, a curious crowd is gathering; Sonico is pale and can't say what's wrong. He guesses she fears she
+#   isn't doing it the way he imagined; any failure is his responsibility. "Let's face forward." "No regrets."
+# He reminds her this is where they met: no better place to start over. To flip her switch, he tells her to
+#   treat this spot as the stage; she turns into a cat (meows, purring) and won't answer in words,
+#   just like the baby-talk unveiling (07mainW010). He wonders what Myako-san told her.
+# 0000-0041 are identical in Japanese to 07mainP050 / 07mainB050 (P wording copied; keep in sync).
+0000 | ...Okay, Sonico-chan. Are you all set?
+0001 | Y-yes...
+0002 | Preparations went ahead, and now it was just before the show.
+0003 | The people around us seemed to sense something, and curious onlookers were starting to gather.
+0004 | Since this was a guerrilla live we'd gotten all sorts of permits for, there was no hiding it at this stage.
+0005 | Maybe she'd picked up on the change in the air; Sonico-chan's face had gone pale.
+0006 | U-um...
+0007 | What's wrong?
+0008 | Well...
+0009 | Yeah...
+0010 | S-sorry, it's nothing after all...
+0011 | ...Sonico-chan.
+0012 | Yes...
+0013 | You're worried about whether this is going to work, aren't you?
+0014 | N-no, it's not that...
+0015 | Sonico-chan. You don't have to lie.
+0016 | Um, well... aauu...
+0017 | I thought so.
+0018 | N-no, um... it's not that I doubt you, Producer, or anything like that...
+0019 | I just wonder... if I'm really doing it the way you're picturing, Producer...
+0020 | Yeah, Sonico-chan, you're doing it just right.
+0021 | If the audience doesn't accept it, that's my responsibility.
+0022 | Th-that's not true!
+0023 | Thanks. If you can shout like that, you'll be fine.
+0024 | Sonico-chan. You and I both gave it everything we had. Let's face forward and do our best, together.
+0025 | Okay! Face forward!
+0026 | So that we never have any regrets.
+0027 | So we never have any regrets!
+0028 | And this place is perfect for that.
+0029 | This place... ah...!
+0030 | This was the place where Sonico-chan and I met.
+0031 | Back then, when I was close to losing my confidence as a producer, I found her.
+0032 | There was no better place for a fresh start.
+0033 | Let's make this live a success.
+0034 | ...Okay, Producer!
+0035 | I'll do my best to deliver this live by the new me to everyone, loud and clear!
+0036 | ...All right, Sonico-chan. Let's pretend this is the stage.
+0037 | Huh?
+0038 | It's almost showtime. You've got to start flipping your switch.
+0039 | Come on, you're already up on stage. Should you be making that face in front of the audience?
+0040 | N-no, I shouldn't! U-um, well...!
+0041 | ...Nn! ...Nn! ...Nnn!!
+0042 | Nya~♪
+0043 | Nyaa, nya, nyau~♪
+0044 | Nyanya~~... purr purr purr purr~♪
+0045 | S-Sonico-chan?
+0046 | Nya!
+0047 | Uh, sorry. You're going with that?
+0048 | Nyau~~!
+0049 | H-hang on, this is just like the first time...
+0049 ! 最初の時: the baby-talk unveiling in the office (07mainW010).
+0050 | Nya! Nyau~~~~!
+0051 | W-wait! Don't you think that's a bad idea!?
+0052 | But the only answer I got was a cat's voice...
+0053 | I don't know what Myako-san told Sonico-chan... but isn't that going way too far!?

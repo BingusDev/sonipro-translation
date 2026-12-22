@@ -1,0 +1,89 @@
+@file main/07mainN020
+# Chapter 7 (common to all routes), soon after the President approved Sonico's new direction (07main*010).
+# The office. The Producer and Sonico plan small lives to build up step by step; Bay Fest seems out of reach.
+# The President bursts in: an act has dropped out of Bay Fest (a goth-loli idol's live blew up and she vanished),
+#   so a replacement will be picked by fan vote: top three by July 15 go to the final audition at the end of July.
+# She orders a Guerrilla Live for the "new Sonico" and has already arranged it and the instructor.
+# 0063-0065 are route branches: Myako-san (White), Hibiki (Pink), Kurumi (Black). Keep the rest route-neutral.
+0000 | Since Sonico-chan and I settled on how to produce her, it's been trial and error after trial and error.
+0001 | I didn't expect it to go well right away, but I never imagined it would be this hard.
+0002 | Still, compared to before, when I had no idea which way to go, it's like night and day.
+0003 | I truly felt that we were on the right path.
+0004 | Now that we've decided which way to produce you, let's talk about what we'll do from here.
+0005 | Okay!
+0006 | I'm thinking we start with small live shows, watch the crowd's reaction and step up from there. Okay?
+0007 | I think that's the best way too!
+0008 | It's too late for this year's Bay Fest, but...
+0009 | One sure step at a time, right!
+0009 ! Callback to the "one step at a time" (一歩ずつ) motif from 04mainN025.
+0010 | Hold it right theeeeere!
+0011 | Wawa!?
+0012 | ...Please don't suddenly start yelling, President.
+0013 | But, but! That won't do! It just won't do! No, no, no, no, nooooo!!
+0014 | Why are you suddenly throwing a tantrum like a little kid...?
+0015 | For the two of you, I have good news.
+0016 | Huh?
+0017 | An act has dropped out of Bay Fest.
+0018 | What? No, nobody would ever drop out of that...
+0019 | Honestly... Don't you keep up with the news at all?
+0020 | What the President tossed over to me was this morning's paper.
+0021 | The headline was splashed across it in huge letters: "Mysterious Explosion at Idol's Live".
+0022 | A blast at an eye-patched goth-loli idol's live. Likely the finale fireworks; the cause is under investigation...?
+0022 ! ゴスロリ = gothic lolita fashion; "goth-loli" is the usual English shorthand.
+0023 | The fire was only a small one, so there were no casualties...
+0024 | ...Wait, don't tell me.
+0025 | She's been missing since right after it. Her last words were apparently "Special attack, sir!"
+0025 ! とっこーであります！ = a cutesy military "特攻であります" ("[it's a] special attack / kamikaze run, sir!"). Kept as a vague in-joke; no explanation, per the references rule.
+0026 | So anyway, someone dropped out, and they've hastily decided to pick a replacement act by fan vote.
+0027 | S-Sonico-chan!
+0028 | Hmmm...? Eye-patch goth-loli... could it be...
+0029 | No, no, not the incident!
+0030 | Y-yes!
+0031 | Did you hear what the President just said!?
+0032 | I-I'm sorry... I was, um, reading the article...
+0033 | Bay Fest! We might get to be in it after all!
+0034 | Ooh~... Oh?
+0035 | Um...
+0036 | ...Whaaaaaaat!?
+0037 | If we take first place in the fan vote, that is.
+0038 | W-wow, r-really!?
+0039 | The conditions are simple and clear.
+0040 | First, place in the top three of the fan vote, which runs until July 15, and make the "＜３＞final audition＜３＞".
+0041 | The final audition...!
+0042 | Then, only the one act chosen at that final audition...
+0043 | ...gets the honor of a ticket to Bay Fest.
+0044 | The final audition will be held at the end of July.
+0045 | Do better this time, you two. You know what you need to do, right?
+0046 | Y-yes!
+0047 | We're doing it... a guerrilla live.
+0048 | ...Huh?
+0049 | Don't tell me you two think you've already won just because you've found some personality?
+0050 | Obviously that won't cut it!
+0051 | No, I know that, but...
+0052 | Exactly. The new Sonico-chan's first time on stage... That needs more setting up than ever before!
+0053 | An impact even stronger than anything so far!
+0054 | I've already dropped hints to the people involved, so all that's left is whether you two want to.
+0055 | Please let me do it!
+0056 | Sonico-chan!?
+0057 | I-I... I want to be in Bay Fest!
+0058 | And, um, this time I want to face Bellstar-san properly!
+0059 | ...Yeah, you're right.
+0060 | All right! Then I'll go settle things with them right away.
+0061 | And with the instructor too.
+0062 | Instructor...?
+0063 | Myako-san, of course!
+0063 ! 0063-0065 are route branches (White / Pink / Black); only one plays.
+0064 | Hibiki-chan, of course!
+0065 | Kurumi, of course!
+0066 | You contacted her, President?
+0067 | Of course. Who do you think got you two to meet that girl in the first place?
+0068 | You mean...
+0069 | Hello~? It's me, it's me. About that thing earlier, it's a go. Yep, yep.
+0070 | The President hurried out, phone in hand, to set up the next live.
+0071 | ...Could the President have known it would turn out like this?
+0072 | Producer!
+0073 | Huh? Wh-what is it, Sonico-chan?
+0074 | Um, I think we should start practicing right away!
+0075 | ...Yeah! You're right!
+0076 | This was no time to be impressed with the President.
+0077 | She'd gone to the trouble of setting the stage for us, so we had to do everything we could do.

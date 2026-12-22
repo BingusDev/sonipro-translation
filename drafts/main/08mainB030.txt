@@ -1,0 +1,62 @@
+@file main/08mainB030
+# Black route, chapter 8. The office. The Producer checks the online Bay Fest fan vote daily.
+# The top three never change (Private Ezo High School, ABC109, Zenith); Sonico, too scared to look, learns she's risen to 9th.
+# Top three by the July 15 interim count are needed to reach the final audition at the end of July.
+# For the seaside event (the last chance to make an impression) he proposes another new song: raw, heavy, aggressive.
+# Sonico loves it ("a zing right through me"). Choice 0042-0043 (Gravure/Live): start with dance / with singing.
+# 0000-0022 are identical in Japanese to 08mainP030/W030 (the group names must match across routes).
+0000 | The results of the fan vote for a place at Bay Fest could be checked online at any time.
+0001 | Checking them had become part of my daily routine, but...
+0002 | The top names are the same as ever...
+0003 | Private Ezo High School, ABC109, Zenith. All three were groups even I knew.
+0003 ! 私立蝦夷高校 / ＡＢＣ１０９ / ゼニス: fictional idol groups that look like parodies (of Shiritsu Ebisu Chugaku and AKB48 / Shibuya 109). Kept as names; they must match the Pink and White routes.
+0004 | Further down, the rankings shifted around fairly often.
+0005 | Oh, it's the fan vote page.
+0006 | Yeah. Have you checked it lately, Sonico-chan?
+0007 | N-no... actually I'm scared, so I haven't been able to really look...
+0008 | My name might not even be on there anywhere... and when I think about that...
+0009 | I know how you feel, but you need to have more confidence.
+0010 | Besides, you've gone up in the rankings since the last guerrilla live. You're in the top 10 now.
+0011 | ...Wh-whaaat!?
+0012 | See, you're 9th right now. We can definitely aim for the top spots.
+0013 | ...Um... th-there it is...! W-wawawa! Th-that's amazing!
+0014 | We did it, Producer!
+0015 | Yeah. But save the real celebrating for when you're top three and can enter the final audition.
+0016 | Y-yes!
+0017 | Bay Fest, with one last slot up for grabs.
+0018 | The final audition, held at the end of July... that's where everything would be decided.
+0019 | But for that, she first had to make the top three in the interim count on July 15.
+0020 | Otherwise, she couldn't even enter the final audition.
+0021 | Timing-wise, the next live was our last chance to make an impression...
+0022 | The top three... and for that...
+0023 | So, getting right to it, I'm thinking of going with a new song again this time.
+0024 | I really think impact is important.
+0025 | Understood!
+0026 | This is the song... If you're okay with it, Sonico-chan, I'd like to go with this one.
+0027 | W-well then, excuse me for a moment...
+0028 | ...
+0029 | ...Wawa, what a sound...!
+0030 | Yeah, this time it's even heavier and grittier.
+0031 | Um, it's wild... it's like raw, naked sound itself...
+0032 | Yeah. So, what do you think?
+0033 | Yes! How do I put it, it's a really fun song, so I'd love, love to try it!
+0034 | I'm glad to hear you say that.
+0035 | I was worried the mood might not be your kind of thing, Sonico-chan.
+0036 | I like songs like this too!
+0037 | A sound that shakes your heart directly... is that how to put it? It sends a zing right through me!
+0038 | Yeah, I like this feel too, so I get it.
+0039 | Okay, then we'll go with this song for the live.
+0040 | Okay!
+0041 | First, let's see...
+0042 | Dance first
+0043 | Vocals first
+0044 | Let's start with the dance.
+0045 | Okay! Dancing it is!
+0046 | There's no choreography yet, but you can get the feel. Knowing the rhythm will help with the dance, too.
+0047 | I think so too! ...Alriiight! I'll listen hard and learn it starting right now~!
+0048 | Vocals first, I guess.
+0049 | Singing, right... Understood!
+0050 | You need to be able to sing it properly by the day of the show.
+0051 | Okay! ...Alriiight! I'll do my best to learn it properly~!
+0052 | With the event's song decided, all that was left was getting her ready to perform it properly by the day.
+0053 | I'll get things moving now too, so Sonico-chan can focus on the live until then.

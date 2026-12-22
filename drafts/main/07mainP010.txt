@@ -1,0 +1,86 @@
+@file main/07mainP010
+# Pink route, chapter 7 opens. The office: the Producer has called the President and Kitamura (masked) to
+#   present Sonico's new direction. He is unusually confident ("I'm her producer").
+# Sonico bursts in as "Pink Sonico" and recites a wild intro from a sheet Hibiki wrote for her (space, smashing
+#   the sun, a 24-hour "rock night festival"). Stunned silence; the President is plainly unimpressed.
+# Kitamura unexpectedly backs it: it plays to Sonico's existing strengths rather than forcing a gimmick.
+# Concept: "Delivering energy to everyone"; Hibiki Komatsuri of JET RECORDS will coach her. The President: "Well, give it a go."
+# 0000-0022 and 0072-0075 are identical in Japanese to 07mainW010 / 07mainB010.
+0000 | I had called the President and Kitamura-san to the office.
+0001 | It was to explain Sonico-chan's direction from here on.
+0002 | You're sure this is really going to be okay?
+0003 | ...Yes. Sonico-chan and I talked it over thoroughly before deciding.
+0004 | Hmm... I hope it's at least a little better than before.
+0005 | Well, if this doesn't work, I'll just take her in the direction I came up with.
+0006 | I won't let that happen.
+0007 | Kitamura-san, thank you for coming today, too.
+0008 | Not at all. This is an important moment that will set Sonico's course from here on.
+0009 | However, I must admit I'm a little uneasy about what sort of plan you have in mind.
+0010 | If Sonico is satisfied with it, then nothing could be better, but...
+0011 | Yes. I'm sure you have your worries, but seeing is believing.
+0012 | Right now, Sonico-chan is getting ready in another room.
+0013 | I'd like you to see the newly reborn Sonico-chan for yourselves, and judge from that.
+0014 | You seem awfully confident today.
+0015 | Yes. I'm her producer, after all.
+0016 | Of course, I knew the method I'd chosen wasn't guaranteed to be safe.
+0017 | But even if it failed, I was absolutely confident it was the best choice I could make right now.
+0018 | Just then, an email arrived from Sonico-chan.
+0019 | It looks like she's ready. Please direct your attention over there.
+0020 | At my signal, the President and Kitamura-san turned toward the door.
+0021 | Come on, Sonico-chan. Let's show the President and Kitamura-san the path we chose!
+0022 | All right then... Sonico-chan!
+0023 | The door flew open.
+0024 | And standing there was...
+0025 | Sonico-chan, dressed in an outfit just a little different from usual.
+0026 | Her whole air was different, too. It looked like she was keeping my instructions in mind.
+0027 | Slowly, she opened her mouth, and--
+0028 | I'm Super Sonico!
+0029 | With First Astronomical Velocity, I'll take everyone on and on, all the way to the edge of the universe!
+0030 | And blast right through even that... um, right! I'll even s-s-s-smash the sun to bits!!
+0031 | And then, not just Saturdays, but every day, all 24 hours! It'll all be one big rock-night festival!!
+0031 ! 0029-0031: lines from Hibiki's sheet (0039). "First Astronomical Velocity" is both the band name and the speed needed to reach orbit, hence the space talk. 土曜だけじゃなくて...ロックナイト: "not just Saturday (night)"; kept literal.
+0032 | ......
+0033 | ......
+0034 | ...Uh, huh?
+0035 | ...Yes?
+0036 | S-Sonico-chan, could I have a moment?
+0037 | Y-yes...
+0038 | What... was that just now?
+0039 | Huh? Um, it was written on the paper Komatsuri-san gave me, so...
+0040 | She gave you something like that?
+0041 | Y-yes. Um, this is it.
+0042 | I took the paper, which was worn to tatters. She must have read it over and over.
+0043 | Sure enough, there were her words, plus a list of others that looked written on sheer momentum.
+0044 | ...So this is what you wanted to show us?
+0045 | S-sorry. There are still a lot of things we need to try out...
+0046 | ......
+0047 | The President was clearly dissatisfied.
+0048 | The confidence I'd had until a moment ago was cracking all at once...
+0049 | ......
+0050 | Kitamura-san, meanwhile, stayed silent. What kind of expression could be under that mask...?
+0051 | S-sorry, Kitamura-san... um...
+0052 | There's no need to apologize.
+0053 | This is the path Sonico and you have chosen...
+0054 | And I don't dislike this direction.
+0055 | Huh...
+0056 | K-Kitamura-san. But with such a half-baked character gimmick...
+0057 | Sonico was never good at character gimmicks to begin with.
+0058 | But to me, this seems less a gimmick than a strategy to make the most of Sonico's strengths.
+0059 | Y-yes. I think Sonico-chan's strength is how lively she is, or rather, how full of energy she is!
+0060 | Our concept is "＜３＞Delivering energy to everyone＜３＞"! We'll make Sonico-chan even more Sonico-chan!
+0061 | Hmm. But how is that different from before? How are you going to play up that Sonico-chan energy?
+0062 | Actually, I'm planning to ask Hibiki Komatsuri, JET RECORDS' famous clerk, for help.
+0063 | If she learns from Komatsuri-san's natural energy, Sonico-chan is sure to climb one step higher!
+0064 | I seeee...
+0065 | And Sonico is happy with this as well?
+0066 | Y-yes! I want to deliver powerrr to everyone!
+0067 | ...It feels like it lacks a bit of punch, but that depends on how you go about it from here.
+0068 | S-so that means...
+0069 | Well, give it a go.
+0070 | Yes!
+0071 | Thank you very much, President!
+0072 | It was hardly a smooth pitch... but we'd gotten the OK from the President and Kitamura-san.
+0073 | Now we just had to charge down this new path and live up to everyone's expectations.
+0074 | Now that Sonico-chan's direction is decided, I won't need to produce her musical style anymore.
+0075 | You can no longer buy and give items that affect Sonico-chan's color.
+0075 ! System notice: Gifts that raised Pink/White/Black points (カラー) no longer apply now that her type is fixed.

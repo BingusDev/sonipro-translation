@@ -1,0 +1,140 @@
+@file main/09mainN040
+# Summer Dream Festival day: the dressing room at the outdoor event venue, before Sonico's set.
+# Sonico (in her route outfit) insists she's ready but is visibly over-tense ("I can't fail... for ....'s sake").
+#   Choice 0011-0012 (Live/Gravure): lyrics or choreography check. Choice 0040-0041 (Trust): encourage her or say nothing.
+# Kitamura drops by, then sends Sonico off on a pretext so he can talk to the Producer alone.
+# He apologises: he voiced his doubts to the President (the meeting in 09mainN010); the President asked him to let the
+#   Producer keep going his own way. Kitamura came today to see for himself. Sonico likely overheard and is trying
+#   too hard for the Producer's sake. Stiff, polite Kitamura; Sonico calls him "Manager".
+0000 | We were in the dressing room, waiting for the live to start.
+0001 | This is it, Sonico-chan.
+0002 | Y-yes...!
+0003 | Are you all ready?
+0004 | I'm all set!
+0005 | Um, I ate a proper breakfast, and I played with the kitties too!
+0006 | And I brushed my teeth really well!
+0007 | Oh, and I made a list of things I need to buy on the way home...
+0008 | So far... I think everything's perfect!
+0009 | Okay, that's important too, but that's not what I meant. I meant getting ready for the live...
+0010 | Like, for instance...
+0011 | Lyrics all set?
+0012 | Dance all set?
+0013 | Have you got the lyrics down?
+0014 | Y-yes! I went over them carefully again this morning!
+0015 | Have you got the choreography down?
+0016 | Yes! I've memorized it all, so as long as I dance it properly in the real show, I think I'll be fine!
+0017 | Then you really are ready for anything.
+0018 | Yes, I've done everything I could... I think!
+0019 | Because I absolutely... can't afford to fail!
+0020 | Yeah, that's right.
+0021 | I can't... afford to fail... For the sake of.................., too...
+0021 ! ……さんのためにも: she mumbles the name, so it is hidden. 0119 reveals it is the Producer. The trailing さん is dropped so the gap stays unreadable.
+0022 | ...Sonico-chan?
+0023 | It's okay... I just have to do it the way I practiced...
+0024 | I-I'm fine! If I just do it right, really right, then I'm sure...!
+0025 | O-okay...
+0026 | She was certainly fired up... but...
+0027 | Was it just my imagination, or was she putting too much pressure on herself?
+0028 | Something felt a little off...
+0029 | Ah!
+0030 | Hm?
+0031 | Is that today's stage, on the screen over there...?
+0032 | On the monitor Sonico-chan pointed at, footage of what looked like the stage was playing.
+0033 | Looks like a lot of the audience is already here...
+0034 | I could see people packed in tight right to the edges of the stage on the screen.
+0035 | People eagerly waiting for the live to begin.
+0036 | Even without any sound yet, their excitement and anticipation seemed to come right through the screen.
+0037 | ......
+0038 | Maybe Sonico-chan felt the same, because she was staring intently at the monitor.
+0039 | Should I say something encouraging?
+0040 | Do it your way
+0041 | Say nothing
+0042 | Just do it the way you want to, Sonico-chan, and you'll be fine.
+0043 | Huh?
+0044 | You've worked hard all along. If you do it your way, Sonico-chan... I'm sure you'll satisfy all those people.
+0045 | The way I want to...
+0046 | ...Okay!
+0047 | I'll do my best... the way I want to!
+0048 | She might be concentrating before the live. Maybe I'd better not say anything careless.
+0049 | I decided not to say anything to Sonico-chan.
+0050 | There was a knock at the door.
+0051 | Oh, come in!
+0052 | One of the venue staff, maybe?
+0053 | Excuse me.
+0054 | Oh, it's you, Kitamura-san.
+0055 | Good work today, Manager.
+0056 | Good work to you as well. Sorry to intrude when you're so busy before the live~.
+0057 | Not at all, don't worry about it.
+0058 | So, how are you feeling?
+0059 | Great! I'm going to make today's live a success, no matter what!
+0060 | I see. Plenty of fighting spirit, it would seem.
+0061 | Yes. She's practiced thoroughly, so I think she'll get results.
+0062 | I'm very glad to hear it. Then I can watch with high hopes.
+0063 | I... suppose so.
+0064 | Oh? Is something on your mind?
+0065 | No, how should I put it...
+0066 | My eyes drifted toward Sonico-chan.
+0067 | Kitamura-san, the President and Sonico-chan.
+0068 | Ever since the three of them had talked without me, Sonico-chan hadn't seemed quite herself.
+0069 | ...I see.
+0070 | Ahh~, come to think of it, I heard just now that they're about to start briefing the performers.
+0071 | Huh? Really?
+0072 | Yes.
+0073 | Awawa, th-then shouldn't I go too...?
+0074 | But if that were the case, wouldn't someone come to get us...?
+0075 | Why not go and check, just to be safe?
+0076 | Good idea. Then I'll go...
+0077 | No, if the briefing's already started, that would be terrible, so I'll go!
+0078 | Uh, okay... Be careful.
+0079 | Okay! I'll be right back!
+0080 | Will she be all right...?
+0081 | It seems they're going round to each room now, so she should run into a staff member in the hallway.
+0082 | Huh... Then wouldn't it have been better to just wait here...?
+0083 | Isn't there something you'd find hard to say in front of Sonico?
+0084 | ...Thank you.
+0085 | Apparently Kitamura-san had said all that on purpose, so the two of us could talk alone.
+0086 | So, is something on your mind?
+0087 | It's... about Sonico-chan.
+0088 | You said she's full of fighting spirit... but that's exactly what worries me.
+0089 | Somehow, she looked like she was brooding over something.
+0090 | Kitamura-san, um... do you have any idea...
+0091 | ...First, I must apologize.
+0092 | I'm sorry. It seems I overstepped.
+0093 | Overstepped...?
+0094 | ...Some time ago, I discreetly raised a concern with the President.
+0095 | You mean that day.
+0096 | Yes...
+0097 | To be frank... I still have my doubts.
+0098 | Whether this is truly doing Sonico any good.
+0099 | ...I see.
+0100 | By rights, we should have discussed it properly with you present.
+0101 | But... President Amagi asked me to let you do things your way a little longer.
+0102 | The President did?
+0103 | I'd figured the President would take Sonico-chan away from me the moment she found a flaw in me.
+0104 | I never dreamed she'd recommend leaving it to me...
+0105 | That you are right in the middle of trial and error, and it is too soon to judge...
+0106 | That you can surely show Sonico a good path, so...
+0107 | That is what President Amagi told me.
+0108 | There is some of it I can agree with, and yet I still can't be fully convinced.
+0109 | After that, I stopped bringing the matter up.
+0110 | ...So that's what happened.
+0111 | Then today... you came to see for yourself whether you can trust me with Sonico-chan.
+0112 | Kitamura-san nodded quietly.
+0113 | I'm sorry for testing you like this, at this late stage.
+0114 | ...No, it's only natural for you to worry, Kitamura-san.
+0115 | If at all possible, I want to move forward with everyone on board.
+0116 | ...However, Sonico is most likely so tense and unlike herself because she heard that conversation.
+0117 | I see...
+0118 | That would also explain why Sonico-chan couldn't tell me what was bothering her.
+0119 | She'd been pushing herself so hard for my sake.
+0120 | The door opened, and Sonico-chan came back.
+0121 | Phew~... I went and heard what they had to say!
+0122 | When she got back, I tried to speak to Sonico-chan in my usual tone.
+0123 | ...Right. How did it go?
+0124 | Great, I've got it all!
+0125 | Then there's nothing left undone. Right?
+0126 | Yes!
+0127 | No amount of talking would ever dispel Kitamura-san's doubts.
+0128 | To win his trust, we had to prove on stage that our way was right.
+0129 | Um, Producer!
+0130 | I... I'll make this live a success, no matter what!

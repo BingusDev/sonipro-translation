@@ -1,0 +1,59 @@
+@file main/08mainW030
+# White route, chapter 8. The office: the Producer checks the online Bay Fest fan vote daily. The top three never
+#   change (Private Ezo High School, ABC109, Zenith: parody idol groups). Sonico has been too scared to look.
+# Since the guerrilla live she has climbed into the top 10 (9th). Top 3 in the July 15 interim count gets her into
+#   the final audition at the end of July; the beach event is the last chance to appeal.
+# The new song for the event: an existing song rearranged to fit the White theme, moody and "swe~et".
+# Choice 0038-0039 (Gravure/Live): start with the dance / the vocals.
+# 0000-0022 and 0037-0040, 0044 copied from 08mainP030; 0033, 0041-0043, 0045-0049 from 08mainB030 (same Japanese).
+0000 | The results of the fan vote for a place at Bay Fest could be checked online at any time.
+0001 | Checking them had become part of my daily routine, but...
+0002 | The top names are the same as ever...
+0003 | Private Ezo High School, ABC109, Zenith. All three were groups even I knew.
+0003 ! Parody idol-group names: 私立蝦夷高校 (cf. Shiritsu Ebisu Chugaku), ＡＢＣ１０９ (cf. AKB48), ゼニス. Worded as in 08mainP030.
+0004 | Further down, the rankings shifted around fairly often.
+0005 | Oh, it's the fan vote page.
+0006 | Yeah. Have you checked it lately, Sonico-chan?
+0007 | N-no... actually I'm scared, so I haven't been able to really look...
+0008 | My name might not even be on there anywhere... and when I think about that...
+0009 | I know how you feel, but you need to have more confidence.
+0010 | Besides, you've gone up in the rankings since the last guerrilla live. You're in the top 10 now.
+0011 | ...Wh-whaaat!?
+0012 | See, you're 9th right now. We can definitely aim for the top spots.
+0013 | ...Um... th-there it is...! W-wawawa! Th-that's amazing!
+0014 | We did it, Producer!
+0015 | Yeah. But save the real celebrating for when you're top three and can enter the final audition.
+0016 | Y-yes!
+0017 | Bay Fest, with one last slot up for grabs.
+0018 | The final audition, held at the end of July... that's where everything would be decided.
+0019 | But for that, she first had to make the top three in the interim count on July 15.
+0020 | Otherwise, she couldn't even enter the final audition.
+0021 | Timing-wise, the next live was our last chance to make an impression...
+0022 | The top three... and for that...
+0023 | For the next one, I'm thinking of going with a new song. It just came in, so...
+0024 | Would you mind giving it a listen?
+0025 | Yes! Of course!
+0026 | Then, if you'll excuse me...
+0027 | ...Ohh~...
+0028 | How should I put it... It's a song with so much atmosphere!
+0029 | Yeah. It was originally a different song.
+0030 | Really?
+0031 | I had it arranged to fit our theme this time.
+0032 | I see~! So it feels all swe~et because it was arranged that way!
+0033 | Yeah. So, what do you think?
+0034 | Yes! I'd really, really love to try it!
+0035 | Okay, then this is our song this time.
+0036 | Understood!
+0037 | First, let's see...
+0038 | Dance first
+0039 | Vocals first
+0040 | Let's start with the dance.
+0041 | Okay! Dancing it is!
+0042 | There's no choreography yet, but you can get the feel. Knowing the rhythm will help with the dance, too.
+0043 | I think so too! ...Alriiight! I'll listen hard and learn it starting right now~!
+0044 | Vocals first, I guess.
+0045 | Singing, right... Understood!
+0046 | You need to be able to sing it properly by the day of the show.
+0047 | Okay! ...Alriiight! I'll do my best to learn it properly~!
+0048 | With the event's song decided, all that was left was getting her ready to perform it properly by the day.
+0049 | I'll get things moving now too, so Sonico-chan can focus on the live until then.
