@@ -1,0 +1,66 @@
+@file main/10mainW030
+# White route, chapter 10. Myako-san's overnight special training. The Producer meets Miyako and Sonico (summer White
+#   outfit) at the station; Miyako won't say where they're going ("a surprise for when we arrive~"), and carries a
+#   suspiciously big bag. Hours later: blue sea, white sand, a tropical-looking deserted island (setting shared with
+#   10mainN060). The bag held Regulus, who dives into Sonico's clothes again (callback to 02mainN/12mainN019).
+# First drill: onomatopoeia. Sonico must add a sound effect to everything she does ("toddle toddle~" for walking).
+#   Gentle comedy; continues in 10mainW040/050 (the live).
+# Prefilled from 10mainP030 (reviewed reference route): 0 shared units. Do not change them.
+# TODO units to draft (56): 0000,0001,0002,0003,0004,0005,0006,0007,0008,0009,0010,0011,0012,0013,0014,0015,0016,0017,0018,0019,0020,0021,0022,0023,0024,0025,0026,0027,0028,0029,0030,0031,0032,0033,0034,0035,0036,0037,0038,0039,0040,0041,0042,0043,0044,0045,0046,0047,0048,0049,0050,0051,0052,0053,0054,0055
+# shared
+0000 | After a call from Myako-san, I was heading to the station.
+0001 | The clear sky made it perfect weather for a trip, but we weren't going off to play.
+0002 | What we were about to do was Sonico-chan's special training.
+0003 | Good morning, Producer~.
+0004 | Ah, Myako-san. Good morning.
+0005 | Lovely weather today, isn't it~.
+0006 | It is. By the way, where are we going today?
+0007 | Ufufu~, that's a surprise for when we get there~.
+0008 | I see...
+0009 | If I told you first, it would spoil the fun, wouldn't it~.
+0010 | W-well, I guess so...
+0011 | Good morning~!
+0012 | Just then, Sonico-chan arrived too.
+0013 | Sorry, did I keep you waiting...?
+0014 | No, I just got here myself.
+0015 | I only just arrived as well~.
+0016 | Well then, let's be off~.
+0017 | Ah, okay!
+0018 | At Myako-san's urging, we headed into the station.
+0019 | I was a little curious about the awfully big bag Myako-san was carrying, but...
+0020 | She's a woman, so I suppose having lots of luggage can't be helped.
+0021 | With thoughts like that, we traveled on, and a few hours later...
+0022 | Spread out before us were a blue sea and a white sandy beach.
+0023 | What a beautiful place~!
+0024 | The sea is so clear... and the scenery doesn't even look like Japan!
+0025 | It doesn't, does it~.
+0026 | Any way you looked at it, it felt like we'd come to the tropics on vacation, but...
+0027 | Um, we're training here?
+0028 | Yes~. Here, it's fine to make loud noises, and it seemed just right for taking on nature~.
+0029 | That's true, but...
+0030 | Wait, Myako-san? Is that...
+0031 | Yes~?
+0032 | Meow.
+0033 | Wa, wawa, Regulus-chan! It's been so long~!
+0034 | What caught my eye was the cat cradled in Myako-san's arms... Regulus.
+0035 | You brought it all the way here?
+0036 | Yes~, it simply insisted on coming along~.
+0037 | Apparently, that big bag had Regulus inside it.
+0038 | I never thought I'd get to see you here~!
+0039 | Meow!
+0040 | It had been a long trip, but Regulus was full of energy.
+0041 | Maybe Regulus wanted to see you too, Sonico-san~.
+0042 | Meooooow!!
+0043 | Gyaaaah! N-not inside my clothes again~! Uhyaaah!?
+0044 | It seemed that habit was alive and well.
+0045 | Well then, shall we start the training right away~?
+0046 | Y-yes! I'm in your hands!
+0047 | First, we'll practice onomatopoeia~.
+0048 | Onomatopoeia... You mean sounds like "boom!" or "crash!"... right?
+0049 | That's right~. From now on, please add a sound effect to everything you do, Sonico-san~.
+0050 | Everything!?
+0051 | For example~, like this~... when you're walking~...
+0052 | Toddle toddle toddle~.
+0053 | Something like that~.
+0054 | Ooh~! I-I see! U-understood!
+0055 | Well then... here I go!

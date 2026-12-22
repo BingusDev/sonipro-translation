@@ -1,0 +1,171 @@
+@file main/10mainN010
+# Chapter 10 opens (common). Office, daytime. Since the Summer Dream Festival win, Sonico's fame has soared (fan letters
+#   daily, her name all over the internet), but Bellstar's Summer Dream Fest stage has become a kind of legend.
+# The Producer studies Bellstar's live videos; Sonico brings barley tea. Her remark that Bellstar's world is already built
+#   during the MC makes him realize Bellstar's song starts from the MC: the whole stage is one piece, like a concept album.
+# Singing or dancing alone won't beat that; something more basic must change. Copying Bellstar won't work either.
+# The President comes in drenched in sweat from "making the rounds" (where, she won't say), needles him about lacking
+#   confidence, lists Sonico's weapons (boobs, looks; Bellstar has both). About a month until Bay Fest.
+0000 | Sonico-chan had made it through the Summer Dream Festival and won her place at Bay Fest.
+0001 | Thanks to that, Sonico-chan's name recognition had shot up dramatically.
+0002 | Fan letters came to the office almost daily, and Sonico-chan's name was all over the internet.
+0003 | Normally we'd have been over the moon about it, but we didn't have that luxury.
+0004 | Because... there was someone who outshone even Sonico-chan.
+0005 | The stage Bellstar Hoshikage put on at the Summer Dream Fest had become a kind of legend.
+0006 | Bellstar's live enthralled not only the crowd there, but everyone who saw the videos flooding the net.
+0007 | Right now, Sonico-chan didn't have that kind of power.
+0008 | But I believed that she could surely put on a live like that too.
+0009 | What should we do to get there?
+0010 | Watching videos of Bellstar Hoshikage's live, I analyzed what drew people in so strongly.
+0011 | Producer, here's some barley tea.
+0012 | Thanks, Sonico-chan.
+0013 | Oh, is that a video of Bellstar-san's live you're watching?
+0014 | Yeah. There are a few things about it that caught my attention.
+0015 | ...How should I put it?
+0016 | There's something strange about this live. But I can't figure out what it is...
+0017 | Ask Sonico-chan
+0018 | Think it over
+0019 | Did you get that kind of feeling too, Sonico-chan?
+0020 | Something strange...
+0021 | Oh, but I think I know what you mean!
+0022 | Is it, um, the way you get pulled into her world? I think that's what's different from everyone else~.
+0023 | Yeah, that's exactly it...
+0024 | Even her MC has some lines that could come off as pretentious, but they don't bother me at all.
+0025 | Maybe it's because "Bellstar Hoshikage" is such an established image, but I feel there's more to it.
+0026 | Part of it is that her world is already complete, but how should I put it...
+0027 | Before you know it, you've been pulled into her world, right?
+0028 | Right, right. Maybe that's why even her slightly cocky MC sounds totally natural.
+0029 | I'd like to try doing MC like that too, but I don't think I could pull it off...
+0030 | Hmm, is that because it's different from your style, Sonico-chan?
+0031 | A difference in style... Ah... I see.
+0032 | You mean her MC only works because Bellstar-san has such a solid image!
+0033 | That's right. The image of "Bellstar Hoshikage" already exists, after all.
+0034 | ...But I feel like that isn't the only reason.
+0035 | Mmm~, it's so hard to figure out~...
+0036 | Well, yeah. It feels like a lot of it comes down to instinct...
+0037 | But I think that instinct is something I need to learn to put into words properly, too.
+0038 | Like the feelings I get on stage!
+0039 | It's hard, and I can't really put it into words, but... I...
+0040 | But Bellstar-san gets even the choice of words just right. I think that's amazing.
+0041 | I just found myself thinking... maybe her world is already complete by the time she does her MC.
+0042 | Ah, you're right...
+0043 | She builds her world in the MC, not in the song... That might be exactly it.
+0044 | ...Hm? In the MC?
+0045 | ...Ah, I see. So that's it.
+0046 | Huh? Wh-what is it?
+0047 | I think I've figured out where Bellstar Hoshikage's pull comes from.
+0048 | Really!?
+0049 | Yeah... It was what you said, Sonico-chan, that made me realize it.
+0050 | Um, basically...
+0051 | For Bellstar Hoshikage... the song has already started with the MC.
+0052 | The song starts... with the MC?
+0053 | Even her MC is part of the song, and from there... how do I put it... she connects it all to build her world.
+0054 | Bellstar Hoshikage's stage is all one piece, sort of...
+0055 | Um, is it kind of like... when the story carries on across a whole album?
+0056 | Right, right. The kind of thing people call a concept album.
+0057 | Yes, that's it!
+0058 | She's doing the same thing on a single live stage.
+0059 | On a live stage...
+0060 | Put like that it sounds ordinary, but she pulls it off with this perfect balance.
+0061 | That's why it's easy for her to build her world and pull people in.
+0062 | Ohh~, I see!
+0063 | All right. Now that I understand Bellstar Hoshikage a little better, we just need to use it.
+0064 | And to do that...
+0065 | Train her voice
+0066 | Train her moves
+0067 | Let's train your singing voice more.
+0068 | Then...
+0069 | .........
+0069 ! Japanese is just "......" (silent pause).
+0070 | ...Producer?
+0071 | ...Singing and dancing are both important, but I feel like that alone isn't going to cut it.
+0072 | Something besides singing and dancing... Mmm...
+0073 | Let's train your dancing more.
+0074 | Then...
+0075 | .........
+0076 | Um...?
+0077 | ...No, that's not it. Dancing and singing matter, but I feel there's something even more important.
+0078 | Something besides dancing and singing...? Mmm...
+0079 | Yes, I felt like we had to change things from somewhere more fundamental.
+0080 | Um, what if, for example, I did the same kind of thing at my lives...
+0081 | No, that only works because it's Bellstar. It's not something you can pull off overnight.
+0082 | Uu... You're right, of course...
+0083 | Hmm... I felt like we'd made a little progress for now, but...
+0084 | That's true...
+0085 | Still, that's Sonico-chan for you. If you hadn't said that, I'd never have noticed what Bellstar was doing.
+0086 | No, no, that's not true at all!
+0087 | I was just, um... thinking that if I copied her, maybe...
+0088 | I couldn't do anything like thinking it through properly and then an-a-ly-zing it!
+0089 | You're amazing, Producer!
+0090 | Anyone could do that, given the time.
+0091 | Including you, of course, Sonico-chan.
+0092 | Y-you really think so...?
+0093 | Really, what I'd figured out didn't amount to much.
+0094 | Sonico-chan had hit on that part almost purely by instinct.
+0095 | That's something I don't have, so she should be prouder of it, but...
+0096 | Uu~, in that case! I'll have to work even harder and study more!
+0097 | Seeing her fire up again, I thought it was because she never gets complacent and always looks ahead.
+0098 | For Sonico-chan's sake too, I had to think of a way for her to surpass Bellstar...
+0099 | Hoooot...
+0099 ! あづー: slurred あつい, "so hot"; rendered as a drawn-out "Hoooot...".
+0100 | Wawa, President, you're sweating buckets!
+0101 | I was making the rounds here and there, but... it was hotter than I thought... Haaah~...
+0102 | Th-then I'll bring you some cold barley tea right away!
+0103 | Thanks, Sonico-chan.
+0104 | Sonico-chan went to the kitchen to get the barley tea.
+0105 | So where were you today?
+0106 | Hmm? Well, it's nothing big.
+0107 | More importantly, how's Sonico-chan doing?
+0108 | Well, she's able to perform at Bay Fest, so I think things are going smoothly.
+0108 ! The President's reply (含みのある言い方) means he's hinting at something unsaid; he then names Bellstar.
+0109 | You always have to say things with a hidden meaning, don't you?
+0110 | ...It's Bellstar Hoshikage.
+0111 | At the last live, I felt it again: she really is in a league of her own.
+0112 | We have to get Sonico-chan to where she can stand up to someone like her.
+0113 | Otherwise, I feel like Bay Fest might end up crushing Sonico-chan's potential.
+0114 | So I'm trying to think of a plan right now, but...
+0115 | What, not feeling confident?
+0116 | It's not that, but...
+0117 | Looks to me like you're not confident at all~?
+0118 | ..........
+0119 | Even when the President said that, I couldn't flatly deny it.
+0120 | And that was as good as admitting I wasn't confident...
+0121 | Honestly! You've finally got Bay Fest locked in, so have some more confidence!
+0122 | ...I know.
+0123 | And anyway, what's so great about Bellstar Hoshikage?
+0124 | Sonico-chan's got plenty of weapons of her own, hasn't she?
+0125 | Like, her boobs!
+0126 | ...Bellstar has those too.
+0127 | Her good looks!
+0128 | Bellstar has those too.
+0129 | You've got an answer for everything...!
+0130 | Well, of course I do...
+0131 | Here you go, President!
+0132 | Just then, Sonico-chan came back.
+0133 | Nn, nn, nn... Puhaaah~~!!
+0134 | Ohh~! Summer really means barley tea!
+0135 | Yep, yep, you said it!
+0136 | ...So, where were we?
+0137 | ...Never mind, it's fine now.
+0138 | Ah... I-I'm sorry! Was I maybe interrupting something...?
+0139 | A little bit
+0140 | Not at all
+0141 | A little bit.
+0142 | Um, I-I'm sorry...!
+0143 | Ah, no, I didn't mean it like that...
+0144 | The moment it slipped out, I realized I'd put it the wrong way.
+0145 | Even the President was giving me a cold look.
+0146 | Sorry, Sonico-chan. Um, that's not what I meant...
+0147 | R-right. I was thinking I'd like a little barley tea too, that's all.
+0148 | Huh...? Oh, oh, i-is that what you meant~! I'm sorry, I didn't notice!
+0149 | I'll go pour one for you right away, Producer~!
+0150 | I'd forced the subject change, but I was glad Sonico-chan seemed to have cheered up again.
+0151 | I'd better be a bit more careful about what I say.
+0152 | Not at all.
+0153 | R-really...?
+0154 | We'd just finished talking anyway.
+0155 | ...Okay! Then that's good!
+0156 | I had to find Sonico-chan's charm myself.
+0157 | There had to be something I could find.
+0158 | About one month until Bay Fest.
+0159 | I had to figure something out by then.

@@ -1,0 +1,108 @@
+@file main/12mainN010
+# Chapter 12 opens (common). The office, daytime, after Rock Castle. Magazines cover the event sensationally, true and false;
+#   some claim a feud between Sonico and Bellstar. In one interview Bellstar says there was "a misunderstanding" and that
+#   "despite the wish to understand each other, we drifted apart": lip service to outsiders, but only the few insiders know what she means.
+# Sonico wants to tell everyone the truth and understand her fans and Bellstar; the answer is to make Bay Fest a huge success.
+# The Producer's conclusion: she must put her heart out there and get the audience to understand it. He quotes a famous
+#   guitarist: music is the most powerful language in the world. Choices on how to convey feelings (comic: she tries it right away).
+# Ending: Bellstar's shadow is gone from their new goal; a great Bay Fest will be their answer to her.
+0000 | What happened at Rock Castle was picked up by all kinds of magazines, and I couldn't help seeing them.
+0001 | Some articles were favorable, and of course some were critical.
+0002 | All sorts of things, true and false, were written up sensationally.
+0003 | Some played up a feud between Sonico-chan and Bellstar, saying the two didn't acknowledge each other...
+0004 | Some magazines even declared it as fact.
+0005 | I knew I should just ignore what outsiders said, yet I couldn't help checking each new article.
+0006 | Among them was one where Bellstar answered an interview.
+0007 | At a glance, it looked like a harmless enough article.
+0008 | But one remark in it shook us both.
+0009 | --There was a misunderstanding.
+0010 | --Despite our wish to understand each other, we drifted apart.
+0010 ! 距離が離れてしまった: literally "the distance grew"; refers to the Bellstar events of chapter 11 (route scenes), known only to insiders.
+0011 | To anyone who didn't know the circumstances, it would seem like meaningless lip service.
+0012 | After all, the only ones who knew what those words really meant were us, a tiny handful of people involved.
+0013 | U-um... did another article say something...?
+0014 | Hm...? No, it's nothing.
+0015 | It's just more outsiders who don't know what's going on, writing whatever they like.
+0016 | O... okay...
+0017 | ...Things have gotten so out of hand.
+0018 | Yeah. It just means that's how much attention the world is paying you, Sonico-chan.
+0019 | B-but... in that case, I want to tell everyone what really happened, properly!
+0020 | And... I want to understand my fans, and Bellstar-san...
+0021 | Then, what do we need to do for that...?
+0022 | Huh... um... well...
+0023 | ..........Ah.
+0024 | Make Bay Fest a huge success, maybe?
+0025 | Correct! So...
+0026 | Keep up dancing
+0027 | Value opinions
+0028 | Don't slack off on your dance practice.
+0029 | Y-yes!
+0030 | I did my stretches properly this morning too!
+0031 | Good. You can't neglect the basics.
+0032 | Value everyone's opinions.
+0033 | Y-yes!
+0034 | I'll work hard so I can understand everyone better!
+0035 | Good. Your attitude is what counts.
+0036 | To make Bay Fest a success, we need the fans to accept you more than ever before.
+0037 | And to do that, you need to throw your own heart out there, Sonico-chan.
+0038 | Throw my heart... out there?
+0039 | Right. Get the audience to understand how you truly feel, Sonico-chan.
+0040 | In the end, that was the answer I'd arrived at.
+0041 | Sonico-chan might seem timid at first glance, but deep down she had a really strong core.
+0042 | Only by showing that heart would she truly shine.
+0043 | You'll have doubts and worries, but keep holding what's in your heart straight and true, without bending it.
+0044 | ...Okay.
+0045 | Cherish what's here... straight and true...
+0046 | Sonico-chan gently hugged her hands to her heart.
+0047 | You know, music is the most powerful language in the world.
+0048 | More powerful than English or Japanese, of course, or any other language on earth.
+0049 | Those were the words of a guitarist from a famous, big-name band.
+0049 ! 著名なビックバンド: probably ビッグバンド, "big band"; could also mean simply "a famous, big-name band". The guitarist is unnamed in the game; kept vague.
+0050 | They always give us strength.
+0051 | And you have that power, Sonico-chan.
+0052 | You know what the power of music should be used for, don't you, Sonico-chan?
+0053 | Yes!
+0054 | ...Music is... feeling "This is fun!" all together with everyone!
+0055 | And when you listen, power wells up and you go, "Let's do this~!"...!
+0056 | Music...!
+0057 | It should be able to get across what I'm feeling, too!
+0058 | Yeah, I think so too.
+0059 | So that your heart reaches all the people filling the Bay Fest venue, Sonico-chan, loud and clear...
+0060 | ...Let's do our best.
+0061 | Yes!
+0062 | ...Well then, let's get right to it!
+0063 | Conveying my feelings well...
+0064 | What's the best way to do that... Producer!?
+0065 | Feel strongly
+0066 | Shout it loud
+0067 | No idea offhand
+0068 | Feel it strongly, maybe.
+0069 | Then I'm sure people will be able to feel it from your stage, Sonico-chan.
+0070 | Strongly...
+0071 | Got it!
+0072 | Mmmmmnnn~~~...!!
+0073 | Y-you don't have to do it right now, okay?
+0074 | Shout it loud, maybe.
+0075 | Loud, got it!
+0076 | All right...
+0077 | Hhhhhhh~~~...
+0077 ! Sonico takes a huge breath, about to shout right there in the office.
+0078 | W-wait a second. If you're going to do it, do it on stage, okay?
+0079 | Ah! Y-yes, I-I'm sorry...!
+0080 | Nothing comes to mind right away.
+0081 | I-I see...
+0082 | But... yes, you're right! I have to think it through myself!
+0083 | I'm sorry, um, for springing a question on you like that...
+0084 | ...I'll try to find the answer on my own somehow!
+0085 | Okay. I'm sure you'll come up with a good idea, Sonico-chan.
+0086 | Th-thank you very much! I'll do my best!
+0087 | I'd love to help her out, but...
+0088 | Right now, nothing came to mind. If I thought of a good idea, I'd tell her.
+0089 | We don't have much time left, but we're never going to have regrets again.
+0090 | Yes!
+0091 | I'll keep working hard to make Bay Fest a huge success~!
+0092 | Hiyaaah!!
+0093 | Sonico-chan and I fired ourselves up all over again.
+0094 | Bellstar's shadow was nowhere in our new goal.
+0095 | But we had no doubts.
+0096 | Making Bay Fest a huge success... that would surely be our answer to Bellstar, too.

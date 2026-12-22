@@ -1,0 +1,59 @@
+@file main/12mainW040
+# White route ending (typhoon branch), the Hard Sell Stage live. A bright live indoors that feels like open sky; the
+#   whole crowd smiling. Sonico thanks everyone for their "powerrr"; encore; before the last song she points at the
+#   Producer and smiles (flashback to her promise to Kurumi, 12mainN019). The show streams worldwide, surely reaching
+#   Bellstar. The ticket glows; a message (not shown) is engraved in its blank, probably meant for Sonico. Tragedy avoided
+#   (00mainN020). He thanks the ticket, pockets it, and cheers her name to the end.
+# Shared with 12mainP040: 0019-0021, 0024-0029, 0037 (0026 had a broken line break from prefill; restored as \n).
+# Prefilled from 12mainP040 (reviewed reference route): 10 shared units. Do not change them.
+# TODO units to draft (37): 0000,0001,0002,0003,0004,0005,0006,0007,0008,0009,0010,0011,0012,0013,0014,0015,0016,0017,0018,0022,0023,0030,0031,0032,0033,0034,0035,0036,0038,0039,0040,0041,0042,0043,0044,0045,0046
+# shared
+0000 | Under the dazzling spotlights, Sonico-chan was singing.
+0001 | We were indoors, yet it felt as if we were out in the open air.
+0002 | That's how boundlessly bright it was, a live like light pouring down from a blue sky.
+0003 | Light spilling from the stage lit up the audience.
+0004 | From the smiles I glimpsed, I could tell everyone was enjoying this live with all their hearts.
+0005 | And the one creating that space was Sonico-chan herself.
+0006 | Even in the middle of a typhoon, the way she stood on that stage never wavered.
+0007 | She truly was an idol.
+0008 | Everyone~! Thank you so much for today!
+0009 | Your cheering became my powerrr!
+0009 ! ぱわー in hiragana: "powerrr" as in 12mainP030/P040.
+0010 | It's because all of you are here that I can stand on this stage!
+0011 | So really, thank you so, so much!
+0012 | Sonico-chan said it with her sweat sparkling, and everyone cheered back in answer.
+0013 | A sense of unity enveloped the whole venue.
+0014 | And then came the call for an encore.
+0015 | Sonico-chan answered it with a smile.
+0016 | This... will be our last song for today.
+0017 | Um, I'll do my best to sing it properly, so if you'd like, please listen all the way to the end!
+0018 | She bowed deeply, then slowly raised her head.
+0019 | In that instant, Sonico-chan's eyes met mine...
+0020 | No, wait, that's ridiculous.
+0021 | In a venue packed this full, there's no way she could tell where I was...
+0022 | Ehehe♪
+0023 | There was no mistaking it: she pointed my way and smiled.
+0024 | She did it so naturally that the rest of the crowd probably didn't notice, but...
+0025 | All of a sudden, I remembered that talk with Kamijou-san.
+0026 | --Because I'm... really watching\n--all of you!
+0027 | A wry smile escaped me.
+0028 | Sonico-chan was looking at each face in the crowd, one by one, and truly delivering her song to them.
+0029 | This scene was being streamed all over the world.
+0030 | From this stage, Sonico-chan's feelings would reach out as far as they could go, and be felt.
+0031 | Even by Bellstar, who was surely watching this live somewhere.
+0032 | Suddenly, I noticed my chest growing hot.
+0033 | When I checked... the cause was the ticket.
+0034 | It was shining dazzlingly, as if responding to Sonico-chan's stage.
+0035 | The message now engraved where the ticket had been blank was... I see.
+0035 ! The message is never shown, as on the Pink route.
+0036 | It must be meant for Sonico-chan.
+0037 | It looked like I'd managed to avoid that thing called tragedy.
+0038 | At first I hadn't known what to make of it, but now I'm grateful to this ticket.
+0039 | Without it, I might never have met Sonico-chan.
+0040 | I might never have been able to put her on this stage.
+0041 | But from now on, even without this ticket, I don't think I'll lose my way.
+0042 | ...Thank you, for everything so far.
+0043 | I put the ticket back in my pocket.
+0044 | Then I turned my eyes to the stage.
+0045 | To the idol who would surely keep charging on and on from here, I threw my arm high into the air.
+0046 | Until that live was over, I kept calling her name at the top of my voice.

@@ -1,0 +1,8 @@
+@file main/11mainW030
+# Prefilled from 11mainP030 (reviewed reference route): 4 shared units. Do not change them.
+# TODO units to draft (0): 
+# shared
+0000 | So this is today's stage...
+0001 | Wow... it's way bigger than it looked in the pictures...
+0002 | It is... I heard the tickets sold out, so it should be packed.
+0003 | This whole venue, full of people...!

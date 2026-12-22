@@ -1,0 +1,122 @@
+@file main/10mainN060
+# Chapter 10 (common). Night on the deserted island where the overnight special training is held (route coaches set it up).
+# After the day's training the Producer and Sonico walk under a breathtaking starry sky: "a natural planetarium".
+# Sonico says everything (fun, happy, sad, painful) can become lyrics; he says that outlook is a talent, and admits he
+#   couldn't keep his band going because he couldn't keep looking forward. She tells him what matters is now: "It's never too late!"
+# He asks about love songs: she has never really been in love; her lyrics lean to cheering on and longing. She turns it on him.
+# Choice: "I do" (he jokes he's dating the President, then admits it's a lie; had someone once) / "I don't" (work is too fun).
+# Either way she asks to hear about his past love; they talk under the stars, a summer night that brings them closer.
+0000 | For now, the special training had reached a stopping point.
+0001 | We took a break and talked about what came next, and before we knew it, the sun had gone down.
+0002 | And then...
+0003 | On the darkened deserted island, the sight spread out before us took our breath away.
+0004 | It might be a cliche, but it was just like someone had tipped over a jewelry box.
+0005 | The stars were all shining away, each in its own way.
+0006 | Far from the city, with almost no artificial light, the stars here were amazingly clear.
+0007 | Sonico-chan and I decided to take a walk under that starry sky.
+0008 | I couldn't think of anything else to do.
+0009 | Just being under a sky like this was enough.
+0010 | It's so beautiful...
+0011 | It's like we've come to a planetarium!
+0012 | A natural planetarium, huh? That's true.
+0013 | Ah, that sounds kind of like song lyrics!
+0014 | Like, "Above us, there's always a natural planetarium~"...
+0014 ! Sonico improvises a lyric from his phrase 天然のプラネタリウム; 僕たち in her lyric = "us".
+0015 | Oh, but a planetarium is an ar-ti-fi-cial version of space, so...
+0016 | Maybe "natural planetarium" is a bit weird?
+0017 | But, but, these days you hardly ever get a chance to see the stars this beautifully, so...
+0018 | Maybe it is a natural planetarium after all!
+0019 | Haha, you really are always thinking about songs, Sonico-chan.
+0020 | Yes! All around us, there are always sooo many things you could turn into lyrics, you know?
+0021 | Fun things, happy things, sad things, painful things...
+0022 | You can turn every single one of them into lyrics or put them to music!
+0023 | Fun things, you can share just as they are.
+0024 | And painful things, you can use to cheer people on, and tell them they can get through it.
+0025 | Yeah, maybe you're right.
+0026 | But you know, being able to always think that way is a talent, I think.
+0027 | R-really?
+0028 | Yeah. Seeing you just now, Sonico-chan...
+0029 | I think I understand why I couldn't keep my band going.
+0030 | ...It wasn't like that for you, Producer?
+0031 | No. I couldn't keep looking forward and doing what I loved, like you do, Sonico-chan.
+0032 | Saying I was young, or that it was youthful folly, is just an excuse.
+0033 | I should have done it when it counted, but I just couldn't.
+0034 | B-but you don't... seem like that at all...
+0035 | That's probably because it's you, Sonico-chan.
+0036 | Besides, Sonico-chan, you didn't know me back then...
+0037 | Th-that's not what I mean...!
+0038 | Producer, aren't you doing what you need to do right now, and doing it properly?
+0039 | What matters isn't the past, it's now... isn't it?
+0040 | It's never, ever too late!
+0041 | ...Sonico-chan was right.
+0042 | As a producer, I shouldn't have been grumbling like that.
+0043 | I'm sorry, Sonico-chan.
+0044 | ...Yeah. Right now, I'm doing what I need to do.
+0045 | Yes!
+0046 | Honestly, you're much more grown-up than I am, Sonico-chan.
+0047 | Th-that's not true, but...
+0048 | But hey, Sonico-chan. Speaking of lyrics, you write love songs too, right?
+0049 | So, um, how are things on that front?
+0050 | L-love... you mean?
+0051 | Yeah. I know it's rude to ask about something so private.
+0052 | I just wondered how it was for you.
+0053 | ..........
+0054 | Let's see...
+0055 | Hmmm... That's a hard one...
+0056 | Right now, this job is so much fun, and...
+0057 | I don't think I've ever really experienced that yet, in the true sense, so...
+0058 | So maybe that's why my lyrics are more about cheering people on, or longing for things!
+0059 | Ehehe.
+0060 | I see.
+0061 | Yes.
+0062 | ...Though maybe a day will come when I'll really have to face it head-on.
+0063 | Maybe so.
+0064 | Wh-what...? Wawawa...!
+0065 | Uuuu~... Th-this is sooo embarrassing...
+0066 | Sonico-chan said that, blushing.
+0067 | Like this, she was just an ordinary girl, nothing special about her.
+0068 | But once she went up on stage, that wasn't so.
+0069 | She had to be everyone's idol.
+0070 | Not one person's, but everyone's.
+0071 | Up on stage, it was inevitable that she had to become that.
+0072 | But...
+0073 | Maybe Sonico-chan was different.
+0074 | Maybe it meant something, had value, precisely because an ordinary girl went on stage as she was.
+0075 | I felt like she could do that.
+0076 | Th-that's right, it's not just about me... Producer, do you, um...
+0077 | Do you have someone like that?
+0078 | Huh, me?
+0079 | Y-yes.
+0080 | I...
+0081 | I do
+0082 | I don't
+0083 | I do.
+0084 | Wawa, r-really? Wh-what kind of person are they?
+0085 | Actually, I'm going out with the President.
+0086 | O-o-o-o-oh my!?
+0087 | I-is that so... I didn't notice at all...
+0088 | Of course not. It's a lie.
+0089 | R-right... Eh? Huh?
+0090 | Sorry, I was just showing off a little.
+0090 ! 見栄張っちゃった: he was showing off / trying to look good.
+0091 | Oh, i-is that so... G-geez, you really surprised me~!
+0092 | I should've just answered honestly... Instead I told a pointless lie.
+0093 | I did have someone once, but lately there's been work and all.
+0094 | Once...
+0095 | I don't.
+0096 | Work keeps me busy... and more than anything, it's just too much fun.
+0097 | Maybe that's why I don't feel like I want one that badly right now.
+0098 | Is that so...?
+0099 | Yeah.
+0100 | But "right now" means... you did have someone before, right?
+0101 | Well, before, yeah.
+0102 | U-um... if you don't mind...
+0103 | Could I ask what it was like...!?
+0104 | It's just, um, I've never had a chance to hear about that kind of thing from a man...
+0105 | I don't mind, but it's a pretty ordinary story, you know?
+0106 | P-please, I'd love to hear it!
+0107 | Okay then, let's see. If I remember right, it was...
+0108 | Under a starry sky that stretched on forever...
+0109 | We had a long, lively talk about love.
+0110 | I did most of the talking, but Sonico-chan still listened with a happy look on her face.
+0111 | That one summer night deepened our understanding of each other.

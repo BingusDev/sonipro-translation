@@ -1,0 +1,113 @@
+@file main/12mainW015
+# White route, chapter 12. The office. The Producer has finished the lyrics for the new Bay Fest song with Myako-san's
+#   help ("treasure the keywords"). Sonico arrives and hears it: a phrase that sticks in your head, built so people go
+#   home humming it. Miyako sings her lyric "Paradise Summa~, nya-nyan-nya~" (Paradise☆Summer); Sonico loves the
+#   call-and-response and joins in. Choice: "Be confident" (trust up) / "Ask Myako-san" (Miyako: confidence; anxiety
+#   on stage reaches the fans; remember the training). Bay Fest briefing as in 12mainP015 (several named stages; Sonico
+#   plays the Potential Stage; audiences roam between stages), with Miyako as the one who knows nothing about it.
+# Prefilled from 12mainP015 (reviewed reference route): 10 shared units. Do not change them.
+# TODO units to draft (90): 0000,0001,0002,0003,0004,0005,0006,0007,0008,0009,0010,0011,0012,0013,0014,0015,0016,0017,0018,0019,0020,0021,0022,0023,0024,0025,0026,0027,0028,0029,0030,0031,0032,0033,0035,0036,0037,0038,0039,0040,0041,0042,0043,0044,0045,0047,0048,0049,0050,0051,0052,0053,0054,0055,0056,0057,0059,0060,0061,0062,0063,0064,0065,0066,0067,0068,0069,0070,0071,0072,0073,0074,0075,0076,0077,0078,0079,0080,0081,0082,0083,0084,0087,0089,0091,0092,0093,0094,0095,0096
+# shared
+0000 | Let's see~, I do think it's best to treasure the keywords after all~.
+0001 | Yes, I think so too.
+0002 | Hello!
+0002 ! お疲れさまです as a greeting on arrival (as in 10mainP030 #0004).
+0003 | Oh, Myako-san, you're here too!
+0004 | Yes, I was told there was something to discuss~.
+0005 | Yeah, there was something I wanted to check. Thanks to Myako-san, it all came together.
+0006 | I'm glad I could be of help~.
+0007 | Um, what came together...?
+0008 | The lyrics for our new song for Bay Fest.
+0009 | Th-the new Bay Fest song is done!?
+0010 | I'd like you to check it too, Sonico-chan. Is that okay?
+0011 | Yes, please, let me check it!
+0012 | Sure, it's over here.
+0013 | Okay! Thank you so much!
+0014 | Right away, I had Sonico-chan listen to the recording.
+0015 | O-ooh~...
+0016 | First Sonico-chan let out a cry of surprise. Then she listened closely to the song.
+0017 | Wow... that phrase really sticks in your head!
+0018 | We want people to go home remembering the song. This time I had it built around that.
+0019 | And that's why Myako-san helped me with the lyrics.
+0020 | Paradise Summa~, nya-nyan-nya~.
+0020 ! パラダイスサマ～: a lyric of the song Paradise☆Summer (glossary §3), sung in Miyako's catlike style. Kept as sung, without ☆.
+0021 | That's how it went~.
+0022 | It was my first time, so there were all sorts of embarrassing bits, though~.
+0023 | Ooh~... I see~! That's Myako-san for you~!
+0024 | It's got a real impact, doesn't it? What do you think, Sonico-chan?
+0025 | Yes! It's perfect for Bay Fest in the summer, and I think it's super good!
+0026 | Plus, I think this song is really easy to chime in on, so...
+0026 ! 合いの手: the audience's chant/calls between lines; Miyako and Sonico demonstrate them in 0028-0031.
+0027 | I'd be so happy if the audience sang along with us~!
+0028 | Paradise Summa~.
+0029 | Summa-summa♪
+0030 | Paradise Summa♪
+0031 | Pappaya~ya~.
+0032 | Yeah, that really sounds great.
+0033 | Then let's practice so the audience can really get into it.
+0034 | Yes!
+0035 | And for that, let's see...
+0036 | Be confident
+0037 | Ask Myako-san
+0038 | You'll need to sing with confidence.
+0039 | Then I'm sure the feelings you want to deliver will reach the audience.
+0040 | Understood!
+0041 | There's still so much I'm lacking... but so that I can be more confident!
+0042 | I'm going to practice lots and do my best!
+0043 | I'll help too, Sonico-san~.
+0044 | Yes! I'm in your hands!
+0045 | Okay, then let's go over the rest of the plans too.
+0046 | Okay!
+0047 | Let's ask Myako-san.
+0048 | Me~?
+0049 | Yes, we'd really appreciate it.
+0050 | Please help us!
+0051 | Let's see~, I think it's having confidence, after all~.
+0052 | Any anxiety on stage gets passed on to the fans~.
+0053 | Remember your special training, and go for it~.
+0054 | Confidence... right! Thank you so much, Myako-san!
+0055 | It looked like asking Myako-san had been the right call.
+0056 | Maybe it really should have come from me, though...
+0057 | Okay, then let's go over the rest of the plans too.
+0058 | Okay!
+0059 | Sonico-chan, are you up to speed on Bay Fest?
+0060 | W-well... I've been there a few times, but...
+0061 | How about you, Myako-san?
+0062 | I'm sorry, I only know the name. Apart from that, I know practically nothing~.
+0063 | I see.
+0064 | Simply put, it's a big outdoor event with Japan's top artists, plus artists invited from overseas.
+0065 | It's a kind of festival where lots of artists gather in one place to perform.
+0066 | I see~. So it's not just the audience; lots of artists come too~.
+0067 | That's right. So there are several stages, too.
+0068 | Several... stages~?
+0069 | Yes! Um, each of the stages has its own name.
+0070 | The Elec Stage, the Heat Stage, the Magnet Stage, the Light Stage... and then...
+0071 | The Potential Stage, the Heavy Stage, and the Hard Sell Stage.
+0072 | There are so many~...
+0073 | It's a super big event, with performers not just from Japan but from overseas too!
+0074 | By the way, Sonico-chan, do you remember which stage is yours?
+0075 | Um, the Potential Stage!
+0076 | Potential... So does that mean people with promising futures stand on that stage~?
+0077 | That's right. It's where artists with big hopes riding on their future perform.
+0078 | That's our Sonico-san~.
+0079 | So that I can live up to everyone's expectations... I'll give it everything I've got!
+0080 | And by the way, do you know what's special about Bay Fest?
+0081 | W-well~... it's a festival~, and there are several stages~.
+0082 | ...Ah, that you can move between those stages even in the middle of a live... maybe...?
+0083 | Exactly!
+0084 | I see~. That's certainly not something you get at an ordinary live~.
+0085 | Right. So if mistakes keep piling up during the show...
+0086 | The audience might move on to another stage.
+0087 | ...That would be really sad...
+0088 | That won't happen to you now, Sonico-chan. Besides, the opposite can happen too.
+0089 | Do you... really think so...?
+0090 | Yeah. Catch their interest with a good performance, and more and more people might gather mid-show.
+0091 | ...U-understood!
+0092 | Before trying to keep them there, first I have to get them to come... right!
+0093 | If you just do as you always do, you'll be fine, Sonico-san~.
+0094 | Y-yes. Thank you so much, Myako-san!
+0095 | I humbly ask for your help, all the way to the end!
+0096 | Yes~, of course~.
+0097 | There was hardly any time left before Bay Fest, but to make it a live with no regrets...
+0098 | Sonico-chan and I kept on planning.
+0099 | One sure step at a time, we worked out what the stage would be.

@@ -1,0 +1,49 @@
+@file main/10mainP050
+# Pink route, chapter 10. The deserted island, after Sonico's live (good result; twin of 10mainP040).
+# The live was wonderful: a performance unlike anything she'd shown before.
+# With no proper equipment, her voice carries across the sea; at the chorus, a pod of whales surfaces, spouting in sync
+#   with her song, and a rainbow forms over the sea. Hibiki nods, satisfied; the President would never believe it.
+# Hibiki: no one can stand in her way now. The Producer: let's show Bellstar a live like that. He believes she can win.
+# 0002 onward is word for word the same as 10mainP040 0003 onward (keep in sync).
+0000 | The live was wonderful.
+0001 | Sonico-chan had shown us a performance unlike anything she'd ever done before.
+0002 | Holding a live somewhere like this, without even proper equipment.
+0003 | And yet Sonico-chan's voice rang out on and on, as far as it could go.
+0004 | Across the sea, and beyond, and further still...
+0005 | Before our eyes spread a sight that proved just how wonderful her voice was.
+0006 | In the middle of the live, right around when Sonico-chan's song reached the chorus...
+0007 | Suddenly, far out at sea, water shot up like a fountain.
+0008 | And not just one. Two, three... In the blink of an eye, the fountains multiplied.
+0009 | For a moment, I didn't understand what was happening.
+0010 | Even now, I can hardly believe that what threw up that spray was a pod of whales.
+0010 ! 今でも: the narration briefly steps outside the moment ("even now"), so present tense here and in the eyelids line.
+0011 | The reason they suddenly appeared...
+0012 | It couldn't have been anything but Sonico-chan's song.
+0013 | Because the spouting fountains were clearly in sync with her voice.
+0014 | Again and again, pillars of water rose toward the sky, glittering as they caught the sunlight.
+0015 | Before long, a rainbow arch spanned the sea.
+0016 | Seeing a sight like this, how could anyone doubt it?
+0017 | Beside me, Komatsuri-san nodded, satisfied.
+0018 | Even if I told the President, she'd never believe me, but...
+0019 | No one but Sonico-chan could have a voice capable of something like this.
+0020 | The moment the song ended, the whales dove back into the sea, and the great rainbow vanished.
+0021 | As if everything we'd just seen had been an illusion.
+0022 | But that sight is still vividly burned into the backs of my eyelids.
+0023 | ...How was it!?
+0024 | And so, her live over, Sonico-chan came back to us.
+0025 | That was perfect, Sonico-san!
+0026 | If you can show off this voice, no one, whoever they are, will be able to stand in your way!
+0027 | Prove that, and you can say "I'm Sonico, so shut up!" or "Music is the clothes you wear!"--no problem!
+0027 ! 私はそに子だ黙ってろ / 音楽ってのは着る服の事だ: brash rock-star boasts in Hibiki's style (probably paraphrased rock quotes; source unidentified), kept literal.
+0028 | Wha!? N-no, no, I wouldn't go that far...
+0029 | There's no need to be so modest!
+0030 | Good work, Sonico-chan.
+0031 | Y-yes, good work to you too!
+0032 | That was a really great live.
+0033 | Th-thank you very much...
+0034 | Smiling like that, Sonico-chan was the girl I'd always known.
+0035 | I could hardly believe she was the same girl who'd been bursting with energy on stage moments ago.
+0036 | Let's make Bellstar see a live like that one, too.
+0037 | Yes! Understood, Producer!
+0038 | Sonico-chan nodded firmly.
+0039 | If she could bring out this power when it counted, she could surely beat even Bellstar Hoshikage!

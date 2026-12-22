@@ -1,0 +1,169 @@
+@file main/12mainW050
+# White route, Bay Fest dressing room (typhoon diverted). 0000-0016 shared with 12mainP050 (the typhoon changed course;
+#   Sonico more excited than nervous). White-specific: Myako-san visits with homemade macarons (chocolate banana, praised
+#   lavishly). Her "special recommendation" is a brown one that turns out to taste of tonkatsu: eat katsu to "katsu"
+#   (win) before a contest. They thank her for the thought. She urges them to look at the audience area, and is thanked
+#   for everything; she has already had plenty of fun: "You go have fun, Sonico-chan~." The packed venue (stages by the
+#   sea closed, overseas acts grounded). Key: "＜１＞I'll make it a live I enjoy too!＜１＞". The ticket burns hot.
+#   Continues in 12mainW060.
+# Prefilled from 12mainP050 (reviewed reference route): 23 shared units. Do not change them.
+# TODO units to draft (133): 0017,0018,0019,0020,0021,0022,0023,0024,0025,0026,0027,0028,0029,0030,0031,0032,0033,0034,0035,0036,0037,0038,0039,0040,0041,0042,0043,0044,0045,0046,0047,0048,0049,0050,0051,0052,0053,0054,0055,0056,0057,0058,0059,0060,0061,0062,0063,0064,0065,0066,0067,0068,0069,0070,0071,0072,0073,0074,0075,0076,0077,0078,0079,0080,0081,0082,0083,0084,0085,0086,0087,0088,0089,0090,0091,0092,0093,0094,0095,0096,0097,0098,0099,0100,0101,0102,0103,0104,0105,0106,0107,0108,0109,0110,0111,0112,0113,0114,0115,0116,0117,0118,0119,0120,0121,0122,0123,0124,0125,0126,0127,0128,0129,0130,0135,0136,0138,0139,0140,0141,0142,0143,0144,0145,0146,0147,0149,0150,0151,0152,0153,0154,0155
+# shared
+0000 | At last, the day of Bay Fest had come.
+0001 | Shown to the dressing room, Sonico-chan and I were going over things one last time.
+0002 | Not that there was much left to do. We were well prepared.
+0003 | If anything, the point was to ease Sonico-chan's nerves.
+0004 | So, Sonico-chan, how are you feeling? Nervous?
+0005 | Ah, no, I mean, of course I'm nervous too, but, um...
+0006 | I feel like I'm just a teeny bit more excited than nervous.
+0007 | Good. Enjoying yourself is what matters most, Sonico-chan.
+0008 | Still... it's a good thing the typhoon turned away.
+0009 | Yes, it really is...!
+0010 | I was so worried my heart was pounding, but I heard it suddenly changed course...
+0011 | When I heard Mr. Typhoon's news, I let out a funny noise before I knew it!
+0012 | Maybe our wish reached all the way to the gods.
+0013 | If that's true, I'll have to thank them a whole lot!
+0014 | Then let's put our gratitude into the live.
+0015 | That's what would make them happiest, I bet.
+0016 | Okay, got it!
+0017 | Yes?
+0018 | When I answered the knock, the dressing room door opened and Myako-san peeked in.
+0019 | Ah, so this was the right room~.
+0020 | Myako-san!
+0021 | Wah! Good morning!
+0022 | I thought you'd be busy before the live, but I wanted to say hello~...
+0023 | Am I bothering you~?
+0024 | Not at all. Right, Sonico-chan?
+0025 | Yes! If anything, I'm super happy you came!
+0026 | Well, that's good, then~... Oh, here, this is for you~.
+0027 | With that, she handed me the box she was holding.
+0028 | What's this...?
+0029 | I thought something sweet might be good for concentrating~.
+0030 | Wawa! Th-this is...!
+0031 | Macarons!!
+0032 | I hope they're to your taste~.
+0033 | M-may I have one...?
+0034 | Of course~, go right ahead~?
+0035 | Th-then, don't mind if I do...
+0036 | I'll have one too, then.
+0037 | Go ahead, go ahead~. I brought tea, too~!
+0038 | Nom...
+0039 | Mm! Mmmm~~...!!
+0040 | Delicious!
+0041 | ...This crispness! This melt-in-your-mouth texture!
+0042 | Light and clean, not too sweet...!
+0043 | And... it's chocolate banana flavor!
+0044 | Mm-hm~.
+0045 | Ehehe~...
+0046 | These are so delicious they make you smile without even trying~♪
+0047 | Following Sonico-chan's lead, I popped one into my mouth too.
+0048 | A crisp bite and a fluffy inside.
+0049 | The gentle sweetness of the cream filled my mouth.
+0050 | These are... delicious!
+0051 | U-um... if you don't mind, could you please tell me which shop sells these!
+0052 | They're so delicious, it's amazing...!
+0053 | Fufufu~, actually, I made them myself~.
+0054 | You did, Myako-san!?
+0055 | Yes~, I'm just glad you like them~.
+0056 | Th-that's amazing...! To be able to make such delicious macarons!
+0057 | Thank you very much~. But this time, there's one I especially recommend~.
+0058 | That brown macaron~.
+0059 | This is... chocolate... or something like that?
+0060 | Fufufu~, the flavor is a surprise for when you eat it~?
+0061 | If you like, why don't you both have one at the same time~?
+0062 | Together?
+0063 | Yes~.
+0064 | ...All right, then.
+0065 | Thank you for the treat♪
+0066 | Just as Myako-san said, I put it in my mouth at the same moment as Sonico-chan.
+0067 | The texture was the same as before, crisp and fluffy, but...
+0068 | Mm!?
+0069 | ...Mm!?
+0070 | The taste of sauce spread through my mouth.
+0071 | Instead of melting away, something solid stayed behind in my mouth.
+0072 | Th-this is... katsu... isn't it...?
+0073 | That's right~!
+0074 | I thought before a contest you must eat katsu, since "katsu" means "win"~!
+0074 ! 勝つ ("win") / カツ (cutlet): a real Japanese good-luck custom (eating katsu before exams or matches). The pun is glossed lightly in the line, since the joke makes no sense otherwise.
+0075 | I-I see...
+0076 | It's my proudest creation, made as close to tonkatsu as I possibly could~. How is it~?
+0077 | Um... well... yes, it tasted like tonkatsu...
+0078 | Y-yes... I thought it would be something sweet, so it surprised me a little, but...
+0079 | Was it not to your liking~...?
+0080 | N-no! I was just surprised, that's all. Your kindness made me super happy!
+0081 | Thank you so much, Myako-san!
+0082 | Thank you very much.
+0083 | Not at all~.
+0084 | To be honest, since it was a macaron, I couldn't help thinking sweet would've been just fine.
+0085 | But I was happy that Myako-san had thought of us and taken on the challenge of a whole new sweet.
+0086 | I'll be watching from the audience too~.
+0087 | Okay! Please do!
+0088 | I'll make it a live that's truly me!
+0089 | So I'm sure... you'll enjoy it too, Myako-san!
+0090 | Yes~, I'm looking forward to it~.
+0091 | Oh, that's right~, have you two seen the audience area yet~?
+0092 | Ah, no, not yet, but...
+0093 | We were brought straight here when we arrived, so not yet...
+0094 | Then I think you should take a look before it starts~.
+0095 | Is something going on?
+0096 | Mm-hm~.
+0097 | Myako-san smiled sweetly as she said it.
+0098 | Whatever it was, apparently we'd have to see it for ourselves.
+0099 | We still have a little time. Shall we go take a look?
+0100 | Okay.
+0101 | I'll wait in the audience for the stage to begin~.
+0102 | Um, Myako-san.
+0103 | Yes~?
+0104 | Thank you for everything so far. You've done so much for us...
+0105 | Y-yes! Um, thank you so much for teaching me so many things!
+0106 | I'll think of today's stage as, um, my way of repaying you, and give it my all!
+0107 | So please, really, enjoy it!
+0108 | Yes~.
+0109 | But you've already given me lots and lots of fun times~.
+0110 | You're the one who should go have fun, Sonico-chan~.
+0110 ! Miyako says そに子ちゃん here instead of her usual そに子さん: a warmer, more familiar farewell. Kept.
+0111 | Y... yes!
+0112 | To the very end, Myako-san wore a smile that put you at ease just talking to her.
+0113 | If only to keep that smile from clouding over, today's stage couldn't fail.
+0114 | Waaah~~...
+0115 | A sigh of wonder escaped at the sight before us.
+0116 | The whole venue was packed with people.
+0117 | From end to end, so thick you couldn't see the ground.
+0118 | I'd heard the attendance figures, but...
+0119 | Seeing it with my own eyes stirred a whole different feeling.
+0120 | Every one of these people was eagerly waiting for the live to begin.
+0121 | ...Are you okay, Sonico-chan?
+0122 | The words slipped out before I knew it.
+0123 | Just imagining standing in front of this many people had made me the nervous one.
+0124 | ...That's so many people, isn't it.
+0125 | If I could make this many people happy... that would be really wonderful, wouldn't it!
+0126 | ...Yeah. You can definitely do it, Sonico-chan.
+0127 | Even looking at all these people, she wasn't the least bit daunted.
+0128 | On the contrary, she meant to put on a live that would satisfy everyone.
+0129 | No... but even so, weren't there just too many people...?
+0130 | Oh, right... Some of the stages are out of use, aren't they...?
+0131 | R-really?
+0132 | Yeah. I heard the stages closer to the sea were closed because of the typhoon.
+0133 | And... several overseas acts couldn't make it, because their flights were grounded.
+0134 | So some people changed their plans and came over here instead.
+0135 | Yeah. That's probably why it's this crowded.
+0136 | In that case...
+0137 | I need to make it a stage that those people will enjoy too!
+0138 | That's right. But what you mustn't forget is...
+0139 | ＜１＞Right!＜１＞ ＜１＞I'll make it a live I enjoy too!＜１＞
+0140 | Exactly. Give it everything you've got, so you have no regrets, Sonico-chan.
+0141 | Okay! I'll make it a wonderful stage, for sure!
+0142 | Please cheer me on, Producer!
+0143 | Go get 'em, Sonico-chan!
+0144 | Sonico-chan started running toward the stage.
+0145 | She was about to stand in front of all these people.
+0146 | Yet there were no nerves in her face; if anything, she wore a happy smile.
+0147 | Honestly, I'm the one who's filled with happiness.
+0148 | Just as I was thinking that, I suddenly felt something odd against my chest.
+0149 | A heat different from body warmth...
+0150 | It was the ticket.
+0151 | Hotter and more dazzling than ever before...
+0152 | Something decisive must be about to happen.
+0153 | Only a little longer until the live began.
+0154 | Forgetting I was even a producer, just like the rest of the audience...
+0155 | I simply waited, heart racing, for Sonico-chan.

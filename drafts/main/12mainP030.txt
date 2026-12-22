@@ -1,0 +1,92 @@
+@file main/12mainP030
+# Pink route, chapter 12. Bay Fest morning at the office: Typhoon No. 16 has made landfall (the Producer's prayer to
+#   Muse in 12mainN019 didn't work). Cancellation looms; Sonico can't sit still and starts stretching.
+# Hibiki bursts in, too worried to stay away: with fighting spirit a typhoon is no problem... though she admits spirit
+#   can't beat everything, you mustn't let it break your heart. The organizers call; they must leave at once.
+# Dressing room: the outdoor Potential Stage was cancelled, but acts who wish can play the indoor Hard Sell Stage, one
+#   of the few indoor venues, arriving just in time. Smaller, much like their usual venues, but Sonico: "Wherever I
+#   play, I'm still me!" Hibiki: what matters is spirits. Bellstar may not come, but the footage will remain.
+# Sonico runs off to "deliver powerrr". The ticket glows hot, as if about to change; the Producer thanks it as a charm,
+#   then heads to the audience with Hibiki. (Typhoon branch; the typhoon-diverted branch is 12mainP050.)
+# 0000-0018 are identical in Japanese to 12mainN020 (the typhoon BAD END) and copied from that draft word for word.
+0000 | Typhoon No. 16 has just made landfall in the Kanto region.
+0001 | Conditions are dangerous, so please be on full alert for sudden gusts and lightning.
+0002 | We just listened to the forecast in silence.
+0003 | Outside, as if mocking us, the rain was lashing down sideways.
+0004 | Our prayers hadn't been answered.
+0005 | Could a live even happen in the middle of this?
+0006 | Producer...
+0007 | What's going to happen with Bay Fest today...?
+0008 | Sonico-chan's face was clouded with worry.
+0009 | We don't know yet, but...
+0010 | The word "canceled" flashed through my mind.
+0010 ! 中止の二文字: lit. "the two characters 中止 (cancellation)"; rendered as "the word".
+0011 | An outdoor live in this downpour...
+0012 | .........
+0013 | ...I'll go do some warm-ups, okay!
+0014 | She couldn't sit still, it seemed. Sonico-chan started some simple stretches she could do indoors.
+0015 | She didn't have to say it for me to know.
+0016 | She wants to stand on the Bay Fest stage.
+0017 | She can't bring herself to think, "We can just do it next year."
+0018 | After all, she'd been preparing for today all this time.
+0019 | Good morning!
+0020 | Komatsuri-san? Wh-what are you doing here?
+0021 | What am I doing here? What do you think!
+0022 | I'm not so short on energy that I can sit still while I'm worried about you two!
+0023 | Oh, w-well... thank you.
+0024 | Komatsuri-san! Good morning!
+0025 | Sonico-san, you look like you're all fired up!
+0026 | Yes! So I don't lose to the dark sky!
+0027 | I thought that at a time like this, I should be even more energetic!
+0028 | Excellent attitude!
+0029 | With fighting spirit, a typhoon isn't much of a problem at all!
+0030 | Watching Komatsuri-san, I strangely started to feel that way myself.
+0031 | Storms, thunder, hail, whatever comes, if you set your mind to it, you can do it!
+0032 | W-well, that might be going a little far...
+0033 | I know that! I know there are times when fighting spirit really can't pull you through!
+0034 | But you mustn't let that be a reason for your heart to break!
+0035 | ...You're right. It's not like they've decided to cancel yet.
+0036 | Just then, my cell phone rang.
+0037 | Yes... yes... understood. Goodbye.
+0038 | U-um, who was that just now...!
+0039 | Yeah, that was the Bay Fest organizers.
+0040 | So what happened!?
+0041 | I'll tell you on the way. It sounds like we have to leave right now.
+0042 | Sonico-chan, are you ready to go?
+0043 | Yes!
+0044 | All right, then let's get going.
+0045 | Our live, which had been scheduled for the Potential Stage...
+0046 | ...had been canceled because of the typhoon.
+0047 | However, acts who wanted to could perform at the Hard Sell Stage, one of the few indoor venues this time.
+0048 | In the storm... counting travel time, we'd get there just before the open slot was due to start...
+0049 | But even so.
+0050 | I took the offer without hesitating.
+0051 | It's indoors, so it's smaller than the Potential Stage...
+0052 | And, well, it'll be a live in a place not that different from usual...
+0053 | It's okay!
+0054 | Wherever I do a live, I'm still me!
+0055 | It's not about where you do the live! Right, Komatsuri-san!
+0056 | That's right! What matters is... spirits!
+0057 | Komatsuri-san nodded at her words.
+0058 | I'd made the decision on my own, but it looked like my call wasn't wrong.
+0059 | Um, I don't know if Bellstar will be here today... but it'll all be on video.
+0060 | Yes! So I can really get my feelings across!
+0061 | And I'll work hard so everyone can smile!
+0062 | And... most of all, so you can enjoy yourself.
+0063 | Y-yes!
+0064 | I'm expecting a live that rings out in everyone's hearts!
+0064 ! 心に響く: "resonates in the heart", another 響 pun on Hibiki's name (as in 09mainP020).
+0065 | Yes! Well then, I'm off to deliver powerrr to everyone!
+0066 | With that, Sonico-chan dashed energetically out of the dressing room.
+0067 | The way she looked, she was sure to be fine.
+0068 | Just then, I noticed something hot against my chest.
+0069 | It was... the ticket.
+0070 | ...It seemed this ticket, too, was about to change somehow.
+0071 | I gently put it back inside my jacket.
+0072 | It was a precious good-luck charm.
+0073 | I thanked this ticket from the bottom of my heart for guiding us this far.
+0074 | Now then, let's head to the audience seats too!
+0075 | ...Okay.
+0076 | The live was about to begin.
+0077 | It was sure to be a wonderful stage.
+0078 | To become one of the audience myself, I headed to the seats with Komatsuri-san.

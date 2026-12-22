@@ -1,0 +1,7 @@
+@file main/11mainP030
+# Pink route, chapter 11. Rock Castle day: the Producer and Sonico (in her Pink outfit) arrive at the indoor concert
+#   hall. It's far bigger than in the photos, and tickets have sold out. Short, awed lead-in to the show.
+0000 | So this is today's stage...
+0001 | Wow... it's way bigger than it looked in the pictures...
+0002 | It is... I heard the tickets sold out, so it should be packed.
+0003 | This whole venue, full of people...!

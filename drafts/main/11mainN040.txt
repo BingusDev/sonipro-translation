@@ -1,0 +1,72 @@
+@file main/11mainN040
+# Chapter 11 (common): Rock Castle, after Sonico's set (middling result). Twin of 11mainN050 (good result).
+# Only 0000-0004 differ: not her best (the training is too recent to have sunk in), but few in the crowd would notice,
+#   and the excitement is beyond any of her previous lives. From 040 #0005 / 050 #0004 on, both files are word for word identical.
+# The packed hall is already at climax before Bellstar, the last act. Bellstar's prologue ("This song is the price... of a
+#   Concordia never to be woven"). The Producer spots Sonico watching from the wings. Mid-show he senses something off:
+#   Bellstar doesn't seem like Bellstar. Then it clicks: her moves and gestures are the same as Sonico-chan's.
+# Last line: in the dressing room, Sonico greets him.
+0000 | When Sonico-chan's live ended, I found myself heaving a sigh of relief.
+0001 | She was by no means in top form.
+0002 | Not many days had passed since the special training, and there was a lot she hadn't gotten used to yet.
+0003 | But probably only a handful of people in the audience had noticed that.
+0004 | The excitement there was something none of Sonico-chan's lives had ever had before.
+0005 | It was such a huge venue, and yet the whole place was gripped by an almost unnatural fever.
+0006 | Bellstar Hoshikage, up next, was the last act, but the crowd's excitement had already hit its climax.
+0007 | In a sense, it would be a live with the crowd already warmed up.
+0008 | Normally that would be welcome, but what would Bellstar think of it?
+0009 | While I was thinking about that, the venue lights went down for the next stage.
+0010 | I have to go and tell Sonico-chan she did great...
+0011 | Even as I thought that, my attention was drawn helplessly toward the stage...
+0012 | --Let us begin.
+0013 | --Before the flames burn this body away.
+0014 | --This song is the price I pay...
+0015 | --For a Concordia that shall never be woven.
+0015 ! コンコルディア: Concordia, as in 05mainN030 ("Let us weave this Concordia") and 09mainN060; 紡がれる kept as "woven".
+0016 | With those words her MC came to an end, and the song began.
+0017 | The live opened with formidable force.
+0018 | Wild, yet glamorous.
+0019 | Light, yet dazzling.
+0020 | She danced in perfect balance between them.
+0021 | ...No, this was no time to get caught up watching.
+0022 | I had to go tell Sonico-chan she did great.
+0023 | Was she back in the dressing room?
+0024 | No, Sonico-chan would surely want to see Bellstar's live in person.
+0025 | In that case, wouldn't she have come out somewhere in the venue?
+0026 | Tearing myself away from the live, I looked around.
+0027 | She shouldn't be... in the audience.
+0028 | Then in the staff seats?
+0029 | No, those were far from the stage; the show would start before she got there.
+0030 | Which meant the only possibility was...
+0031 | I turned my gaze to the edge of the stage.
+0032 | A spot the spotlights didn't reach.
+0033 | That was where Sonico-chan was.
+0034 | It looked like she'd stepped back into the wings and decided to watch Bellstar's live from there.
+0035 | It would be hard to get over there right now.
+0036 | In that case, I'd focus on Bellstar Hoshikage's stage.
+0037 | And so, I turned my eyes back to the stage.
+0038 | Under the spotlight, Bellstar looked up to the heavens.
+0039 | Swinging her head down, she let out a shout she threw her whole body into.
+0039 ! 頭を振り下げながら: a headbanging-style downward swing of the head as she shouts.
+0040 | Her voice was so powerful, it seemed it would fill the whole venue even without a mic.
+0041 | Sweat flew through the air above the stage.
+0042 | Catching the glare of the spotlights, it sank into the floor.
+0043 | No matter how much sank in, the drops never stopped.
+0044 | As if craving them, the people in the front row reached out their hands.
+0045 | Their hands grasped nothing, and before they knew it, the music had thrust them up into the air.
+0046 | ...Before I knew it, I'd almost raised my arm too.
+0047 | Just as I thought, she was a singer and an entertainer through and through.
+0048 | But... right then, something felt off.
+0049 | Why? Somehow the girl in front of me didn't seem like Bellstar...
+0050 | I'd only seen a handful of her lives, and yet that's what I felt.
+0051 | As if I were watching someone else's stage...
+0052 | Once it started to bug me, the spell I'd been under broke, as if it had never been.
+0053 | Her moves... her singing... The way she stepped... the state of her throat...
+0054 | I checked them carefully, one by one.
+0055 | ...Ah, so that's it.
+0056 | I'd realized what that odd feeling really was.
+0057 | Bellstar Hoshikage's moves and gestures.
+0058 | No wonder I felt like I'd seen them before.
+0059 | They were the same as Sonico-chan's!
+0060 | Good work today, Producer!
+0060 ! The background is reused as the dressing room after the show; Sonico greets him with おつかれさまです.

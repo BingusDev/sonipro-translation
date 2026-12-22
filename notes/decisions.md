@@ -47,3 +47,7 @@ Newest at the bottom. Each entry is dated and notes who decided.
   - Pink is the reference for shared route lines, synced with tools/sync_routes.py.
   - About 10 meaning or tone errors fixed (including テンション ≠ "tension") and about 150 polish fixes.
   - 9,111/31,509 units done.
+- **2026-12-22:** American punctuation (periods and commas inside quotation marks) applied to 7 lines; rule added to the guide.
+- **2026-12-22:** wave 4 (chapters 10–13: common scenes, finale, Pink, White, Black) drafted and reviewed.
+  - White and Black were prefilled from the reviewed Pink route (tools/prefill_route.py). Twin scenes are kept in sync with tools/sync_pair.py.
+  - **Main story complete (13,537 units).** Checker: 0 problems. Routes and all 15 twin pairs verified in sync.

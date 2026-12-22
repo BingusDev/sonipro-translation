@@ -1,0 +1,187 @@
+@file main/13mainN010
+# Epilogue (common ending, chapter 13). Over half a year after the legendary Bay Fest live, Sonico (in her route
+#   outfit) and Bellstar, now reconciled, hold their first joint live. Sonico is a top idol. In the dressing room,
+#   the Producer feels his job is over: the ticket has been silent since Bay Fest.
+# He slips out to the night-blossom park where they met exactly a year ago. Muse appears: he can no longer reach
+#   the shop; the ticket was his from the start; his reward will come. Did she beat her sisters? She just smiles.
+# A girl watching Sonico's broadcast on her phone has a dream in her eyes: "Haven't you ever thought about
+#   becoming an idol?" He'll raise an idol to stand beside Sonico.
+# Back in the dressing room, Sonico finds the ticket he left behind, guesses he found a new dream, thanks him and
+#   goes back on stage. Bellstar is friendly now (calls her "Sonico").
+0000 | Huge cheers echoed from the venue.
+0001 | It seemed the stage had begun.
+0002 | I still had some scheduling to sort out here in the dressing room, but...
+0003 | Hearing cheers like that, I couldn't keep my mind on it.
+0004 | That live at the Tokyo Bay Festival was now spoken of as a legend.
+0005 | Word spread fast, and for over half a year after that live, Sonico-chan was busy every single day.
+0006 | Even among all that, today was an important stage.
+0007 | The first live for just the two of them, Sonico-chan and Bellstar Hoshikage, since they'd made peace.
+0008 | Sonico-chan had now become a ＜１＞top idol＜１＞ worthy of standing on the same stage as Bellstar.
+0009 | "I'm off!" Sonico-chan had said, dashing out full of energy, just like always.
+0010 | Watching her go, I realized something had come to an end.
+0011 | She'll be fine, even if I'm not watching over her.
+0012 | There's no need for me to show her the way anymore.
+0013 | Even the ticket hadn't shown the slightest reaction since the Tokyo Bay Festival.
+0014 | As if to say its work was done.
+0015 | ...I'd like to get some fresh air.
+0016 | Tossing my work aside, I left the dressing room.
+0017 | In the park, the cherry blossoms were blooming in the night.
+0018 | I sat down on a bench, for no particular reason.
+0019 | ...Come to think of it, it's been exactly one year since the day I met Sonico-chan.
+0020 | Ever since Bay Fest, I'd been too busy to give things like that a thought, but...
+0021 | Time sure flies.
+0022 | We started here, and made it all the way to that stage.
+0023 | As a producer, I'm never short of work these days.
+0024 | After all, I raised a popular idol...
+0025 | ...Phew.
+0026 | A sigh slipped from my mouth.
+0027 | I'd gotten the life I wanted. I'd made my dream come true, hadn't I? And yet...
+0028 | Why do I feel so unsettled?
+0029 | No, it's not that I feel unsettled.
+0030 | I've simply... seen it through to the end.
+0031 | Sonico-chan had started running.
+0032 | Never knowing how to slow down, she keeps accelerating, on and on, as far as she can go.
+0033 | She doesn't need my help anymore.
+0034 | It's a little lonely, but surely it's a good thing.
+0035 | It should be... a good thing.
+0036 | What am I doing?
+0037 | Where on earth should I be heading?
+0038 | Now that I've already reached my goal, is there anything left for me to do?
+0039 | Now that I've watched her go on ahead, where on earth do I go from here?
+0040 | Oh my, what are you doing in a place like this?
+0041 | Huh?
+0042 | The one who'd spoken to me as I sat hunched over on the bench was Muse.
+0043 | I just wanted some fresh air. I'm only spacing out, really.
+0044 | It is a pleasant night tonight, after all.
+0045 | ...It's been a while.
+0046 | Yes, it has. It's been a long time. You should show your face at the shop once in a while.
+0047 | Without time to play with the children of man, one does get lonely.
+0048 | ...You know, don't you? That I can't get to the shop anymore.
+0049 | ...Hehe, so I do.
+0050 | Muse smiled like a mischievous child.
+0051 | It must have happened the moment the message was engraved on the ticket and it went silent.
+0051 ! The message engraved on the ticket appears at the end of the Bay Fest live (12mainP060 0067 and route twins); the game never shows its text.
+0052 | I could no longer find my way to the Muse Shop.
+0053 | Just like that ticket... it's a shop you no longer need.
+0054 | ...Is that so?
+0055 | The signpost called fate has guided you and that girl this far.
+0056 | From here on, you can walk on your own. Isn't that right?
+0057 | ...Then I should give it back.
+0058 | I reached into my breast pocket... and realized the ticket wasn't there.
+0059 | Have you lost it?
+0060 | I-I'm sorry...
+0061 | It's all right. That was already... no, it was yours from the very beginning.
+0062 | Not exactly a smooth exit, is it? ...How very like me.
+0063 | Is it?
+0064 | The old you would surely be at that girl's side right now, I think.
+0065 | ...You're right.
+0066 | Are you unsure of your path?
+0067 | ...Can you tell?
+0068 | I am a goddess, after all... technically.
+0069 | Then what should I...
+0070 | There is no need to worry.
+0071 | You made Sonico-san's talent blossom. You shared joy with a great many people.
+0072 | Surely, your reward will come to you as well.
+0073 | Her expression was full of boundless compassion, and Muse said it, clear as day.
+0074 | Somehow, I felt ashamed of myself.
+0075 | That's right.
+0076 | This is a fate I have to find the answer to, and decide, on my own.
+0077 | ...Honestly, I can never do anything smoothly, can I?
+0078 | That is how people always are.
+0079 | From where I stand, you are all still children, no matter your age.
+0080 | ...You're acting awfully proper today.
+0081 | I am always proper.
+0082 | You seem different from how you are at the shop.
+0083 | If that's how I seem, then surely...
+0084 | It's an illusion these cherry blossoms are showing you.
+0085 | The cherry blossoms, lit by the streetlights, swayed in the wind.
+0086 | The fluttering pink petals were so beautiful they hardly seemed of this world.
+0087 | Well then, I'll be going.
+0088 | Can I ask just one last thing?
+0089 | What is it?
+0090 | ...Did you win your contest with your sisters?
+0090 ! Callback to 02mainN030: Muse competes with her sister muses (Mel) for Muse Gold.
+0091 | .........Hehe.
+0092 | Muse left a smile behind and vanished beyond the falling cherry blossoms.
+0093 | ...The happiness Sonico-chan and I gathered must have brought her victory.
+0094 | Breathing in the scent of the cherry blossoms, I gently closed my eyes.
+0095 | Meet again someday--
+0095 ! またいつか: echoes Sonico's parting words in the park, "I hope we meet again someday!" (00mainN010 0079).
+0096 | .........
+0097 | I hear a voice.
+0098 | Just like on that day.
+0099 | Sonico-chan couldn't possibly be here.
+0100 | It's just an echo, played by memories of days gone by.
+0101 | That's what I thought, and yet...
+0102 | Before I knew it, I was walking toward the voice.
+0103 | Far off in the darkness, a faint light.
+0104 | Sonico-chan's back, moving forward, ever forward.
+0105 | Somehow, watching her from behind like this has become my job.
+0106 | Her back grows farther, and farther, and farther away...
+0107 | Chase her. I'll chase her. I have to chase her!
+0108 | If I lose sight of that light, what am I supposed to do?
+0109 | Standing frozen in the darkness, I...
+0110 | I...
+0111 | A girl was standing in the park.
+0112 | A slightly plump girl, her bright hair sparkling in the night lights.
+0112 ! ちょっとぽっちゃりとした女の子: probably a nod to Nitroplus's plump idol character Super Pochaco; she is never named, so kept as a description.
+0113 | She was staring intently at the phone in her hand.
+0114 | A live broadcast on her phone's TV, maybe...? Faintly, I could hear Sonico-chan singing.
+0114 ! ワンセグ: Japanese mobile TV broadcasting (1seg), rendered "her phone's TV".
+0115 | Was that the sound that drew me all the way here...?
+0116 | For a moment, I almost accepted that, but...
+0117 | I couldn't take my eyes off her as she stared into her phone.
+0118 | Does she... resemble Sonico-chan?
+0119 | No, they look nothing alike, but...
+0120 | That's not it... it's more like...
+0121 | ...A dream. That's it.
+0122 | It's not just admiration.
+0123 | It's not half-hearted respect.
+0124 | She longs to shine herself, like the idol on the other side of that screen.
+0125 | I could tell just from the look in her eyes.
+0126 | And how could I tell?
+0127 | Because I'm a producer.
+0128 | ...That's right. There's still plenty left for me to do.
+0129 | Before I knew it, I was walking toward that girl.
+0130 | The months I'd spent walking alongside Sonico-chan.
+0131 | They'd shown me that my dream could come true.
+0132 | Then...
+0133 | --Say, you...
+0134 | Why not make someone else's dream come true, too?
+0135 | --Wouldn't you like to become an idol?
+0136 | So, let's start again, from here.
+0137 | I'll raise an idol who can stand alongside Sonico-chan.
+0138 | So that I won't just be watching her from behind, but can chase after her myself.
+0139 | I'm moving forward too.
+0140 | Good work out there! Producer...?
+0141 | ...Huh? The Producer... isn't here.
+0142 | What's the matter, Sonico?
+0143 | Oh, um, the Producer is...
+0144 | Hm? Stepped out somewhere, perhaps?
+0145 | B-but, going off somewhere in the middle of a live... that's never happened before...
+0146 | Well, it's probably just the restroom or some such. I'm sure it won't be long.
+0147 | More to the point, come now, we have to get back on stage right away.
+0148 | The backing band's number bought us a short break, but we haven't much time.
+0149 | Y-yes...
+0150 | Honestly... there's no need to get so anxious just because your producer isn't here, is there?
+0151 | Th-that's true, but...
+0152 | ...Very well. I'll go on ahead to the wings, so you can wait here for just a little while, Sonico.
+0153 | I-I'm sorry...
+0154 | Worry about the audience, not me. Come back on stage with that face, and I won't forgive you.
+0155 | Y-yes...
+0156 | .........Phew.
+0157 | Producer...
+0158 | ...Huh? Isn't this...
+0159 | This ticket...
+0160 | You said the reason you could come this far was thanks to this ticket...
+0161 | So why would you leave behind just this, your precious ticket...
+0162 | .........
+0163 | ...Could it be, Producer...
+0164 | ...that you've found a new dream... your next dream...?
+0165 | I see...
+0166 | ...All right.
+0167 | The reason I could come this far is all, truly all, thanks to you, Producer.
+0168 | So, really... thank you for everything!
+0169 | .........
+0170 | Well then... I'm off!
+0170 ! 行ってきます, as in 0009 ("I'm off!").

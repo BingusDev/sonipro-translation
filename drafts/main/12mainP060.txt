@@ -1,0 +1,89 @@
+@file main/12mainP060
+# Pink route, chapter 12 ending (typhoon-diverted branch, after 12mainP050). Sonico's Bay Fest set on the outdoor stage:
+#   the crowd keeps growing, maybe the biggest of any stage. She sings with the mic the Producer gave her yesterday
+#   (12mainN019): his dream and hers, both come true. She thanks everyone and bows out.
+# The overexcited crowd surges forward; the front barrier nearly falls, the venue is far over capacity, and Sonico's
+#   pleas don't reach them. A voice (plate ??? until seen) rings out: Bellstar, standing on a speaker stand mid-crowd,
+#   tells them not to make Sonico sad and asks what they should be saying instead of pushing. The Producer shouts
+#   "Encore!" first; the chant spreads. Bellstar smiles her usual fearless smile: Sonico's stage reached her.
+# The ticket glows: a message now fills the blank (not shown); "the gods sure know how to be thoughtful". Final song;
+#   he cheers not as her producer but as one of her fans.
+0000 | So many people filled the venue that you couldn't see the ground.
+0001 | An audience in a frenzy, throwing their arms in the air.
+0002 | People gazing at the stage, entranced, with looks of sheer rapture.
+0003 | A crowd surging forward, and forward again.
+0004 | And the one causing all of it was Sonico-chan, up on the stage.
+0005 | Sonico-chan's voice rang out far and wide, catching the interest of everyone who heard it.
+0006 | Even after the live began, the crowd kept growing.
+0007 | It might even have become the biggest crowd at any of the stages right now.
+0008 | We're not done yet, everyone!
+0009 | As if answering Sonico-chan, an even louder roar rose from the audience.
+0010 | Under the summer sun, drawing every burning gaze, Sonico-chan held the stage with unmistakable presence.
+0011 | She was a true idol, through and through.
+0012 | And what she held in her hands was...
+0013 | The mic I'd given her yesterday.
+0014 | Gripping it in both hands, she sang with all her might, and I strove to burn that sight into my memory.
+0015 | My dream, and Sonico-chan's dream.
+0016 | Two dreams, made real, were right there in front of my eyes.
+0017 | Thank you all so much!
+0018 | I'll never, ever, ev~er forget doing a live here!
+0019 | To all of you who gave me this wonderful time, I'm really, really, rea~lly grateful!
+0020 | So... from the bottom of my heart, thank youuuuu!!
+0021 | Sonico-chan bowed deeply and headed for the wings.
+0022 | And with that, the stage was safely over...
+0023 | Or so I thought.
+0024 | Crying out that they didn't want the live to end, the excited crowd surged toward the front.
+0025 | Voices that could have been shouts or screams echoed through the venue.
+0026 | Whoa, e-everyone! Um, please calm dowwwn!
+0027 | Sonico-chan quickly called out to them, but her words didn't reach the frenzied crowd.
+0028 | The front barrier looked ready to topple at any moment, and the staff hurried to hold it up, but...
+0029 | Th-this is bad.
+0030 | The venue had been way over capacity to begin with.
+0031 | If things got any more chaotic, there'd be no way to get them under control.
+0032 | The only one who could do anything about this was Sonico-chan, but...
+0033 | I-it's dangerous! Please don't push!
+0034 | Her calls were a drop in the bucket.
+0035 | Even if Sonico-chan left the stage now, it didn't look like that would settle things.
+0036 | Then what on earth could we do...
+0037 | --Honestly, at this rate a stage this fine will be ruined.
+0038 | A voice rang out across the whole venue.
+0039 | It wasn't a forceful voice at all, yet her words reached the heart of everyone in the venue, clear as day.
+0040 | Startled, the audience all looked around.
+0041 | Like them, I searched for her.
+0042 | ...There!
+0043 | In the very middle of the crowd...
+0044 | On top of a stand where the speakers were set up...
+0045 | There she was.
+0046 | --You mustn't make Sonico sad.
+0047 | Bellstar-san!
+0048 | --Sonico, I'm sure you understand this too. The audience won't be satisfied like this.
+0049 | --You know what you have to do... don't you?
+0050 | Bellstar said it as if speaking for the fans' hearts.
+0051 | There was no coldness in her voice. If anything...
+0052 | I felt a sort of warmth toward her.
+0053 | --Now, everyone. Isn't there something you ought to say right now?
+0054 | --Something to do before you push and shove!
+0055 | Encore!
+0056 | Before anyone else, the word had burst out of me.
+0057 | My voice rang out across the hushed venue, and then it spread, like an echo...
+0058 | Encore! Encore! Encore!
+0059 | Encore! Encore! Encore!
+0060 | Encore! Encore! Encore!
+0061 | Little by little, Sonico-chan's stiff face broke into a smile.
+0062 | And Bellstar--
+0063 | --wore the same fearless smile as always.
+0064 | It seemed Sonico-chan's stage had struck a chord in her heart.
+0065 | ...I felt heat from my breast pocket.
+0066 | It was that ticket.
+0067 | Looking closely, I saw that a message had been engraved where the words had been missing.
+0068 | Haha...
+0069 | A laugh slipped out of me.
+0070 | Honestly, to put words like these on this ticket...
+0071 | The gods sure know how to be thoughtful.
+0072 | Okay, this is going to be the very last song, for real!
+0073 | Her voice called me back to the live.
+0074 | Come on, let's enjoy this from the heart. This incredible stage.
+0075 | Here we gooooooo!
+0076 | Her voice rang out across the clear blue sky.
+0077 | To the idol singing on for everyone, her cheeks flushed pink, I threw my hand up without thinking.
+0078 | Not as her producer now, but as one of her fans, I kept on cheering.

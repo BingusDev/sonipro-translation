@@ -1,0 +1,203 @@
+@file main/10mainP030
+# Pink route, chapter 10. Hibiki's overnight training camp. The Producer and Sonico meet at the station; Hibiki (still in
+#   her JET RECORDS apron) won't say where they're going. Time skip: a boat drops them on a deserted tropical island.
+# Sonico (marine biology) is thrilled by the sea; the Producer is aghast. Hibiki: tame animals won't do, only wild
+#   "antisocial" ones; they're surely harmless, and if not, Sonico can calm them with song. Sonico must call her
+#   "Master" (Sonico: "Master-san"). The Producer frets about an overnight trip with two girls, and glimpses an angry Kitamura.
+# Lesson: feel nature, befriend it, prove you're harmless: not just smiling but becoming one with nature, so: strip off
+#   everything made by human technology. The Producer is blindfolded; Hibiki strips herself, then "helps" Sonico. Two
+#   unseen hours of girl talk and a swimming contest. Afterwards: odd drills (keep singing whatever happens). Sonico's
+#   resolve: "My energy becomes your energy... Wherever on Earth this is!" The island live begins (song chosen at random).
+0000 | Just as Komatsuri-san had told me, I'd come to the station.
+0001 | I still hadn't been told where we were going.
+0002 | I figured we'd probably be taking the train, though.
+0003 | She'd said it was about connecting with animals, so maybe we were going to a zoo?
+0004 | Hello, Producer!
+0004 ! お疲れさまです: the showbiz all-purpose greeting ("good work"), here used on meeting up.
+0005 | Hi, Sonico-chan.
+0006 | It's super hot again today, isn't it!
+0007 | Yeah. Just standing here, I feel like I'm going to get heatstroke.
+0008 | Ah, did I maybe keep you waiting...!?
+0009 | No, I just got here myself.
+0010 | Has Komatsuri-san told you where we're going, Sonico-chan?
+0011 | No, she hasn't. You don't know either, Producer?
+0012 | No... Every time I ask, she dodges the question.
+0013 | What kind of training could Komatsuri-san be cooking up...?
+0014 | Hellooooooooo!!
+0015 | Drive! Energy! Hibiki! It's Hibiki Komatsuri, famous for that line, reporting for duty!
+0015 ! おなじみ: "familiar / you all know her"; the motto as in 10mainP020 #0015.
+0016 | Ah, Komatsuri-san, hello~.
+0017 | ...Komatsuri-san, you wear that outfit outside too?
+0018 | Naturally! As the famous clerk of JET RECORDS, I could never take off this apron!
+0019 | I-I see...
+0020 | Now then, both of you, follow me!
+0021 | Um, could you maybe tell us where we're going by now...?
+0022 | Never mind the details! Come on, let's goooo!
+0023 | O-ohhh~!
+0024 | Well, I couldn't exactly back out now...
+0025 | I had my worries, but for now I'd keep quiet and follow Komatsuri-san.
+0026 | ......
+0027 | ......
+0028 | Wow~, what a beautiful sea~!
+0029 | It certainly is! Sonico-san, you study marine science, don't you?
+0030 | Yes!
+0031 | As you can see, it's beautiful here!
+0032 | I'm sure there are lots of fish you'd never normally get to see!
+0033 | I bet there are~!
+0034 | Uuu~~, if only I could see the fishies right there in the sea~...!
+0035 | And maybe even swim with them, if I could...
+0036 | Um, sorry to interrupt while you're having fun, but... could I have a moment?
+0037 | Yes?
+0038 | Why did we end up coming to a place like this?
+0039 | Before us stretched a sky-blue sea.
+0040 | There was no one around but us.
+0041 | Even the man who'd brought us here by boat had dropped us off and left.
+0041 ! 船でここまで送ってくれた人: gender unstated; "man" for flow (could be "whoever").
+0042 | Isn't it obvious? We're here to train!
+0043 | It's an exciting! Heart-pounding! Two-day, one-night overnight training camp, starting now!
+0044 | Ah, I see. So that's what this is.
+0045 | ...As if I'd accept that!?
+0046 | Moving animals' hearts meant wild animals!?
+0047 | I never imagined it would come to this...
+0048 | Um, Komatsuri-san, this is really going a bit...
+0049 | If we don't go this far, how will we know whether she can win over animals!?
+0050 | Social animals that are used to people are no good!
+0051 | If she can't win over antisocial animals that aren't used to people, she can't talk about spirits!
+0052 | B-but isn't it dangerous...?
+0053 | It's fine! There's no one here, true, but there shouldn't be any animals that harm people either!
+0054 | Shouldn't be!?
+0055 | And if one does show up, Sonico-san can just calm it down with her singing and dancing!
+0056 | That's not based on anything!?
+0057 | Sonico-san can do it! She'd better be able to!
+0058 | Right, Sonico-san!!
+0059 | Yes! I'll deliver my feelings to the animals, you'll see!
+0060 | Good! Then let's get right into training!
+0061 | Yes! I'm in your hands, Komatsuri-san!
+0062 | Wrong, Sonico-san! For now, you will call me Master!
+0063 | Yes! Master-san!
+0063 ! おししょーさん: Sonico's cute, drawn-out 師匠さん; "Master-san" keeps her habit of adding さん.
+0064 | With that, the two of them ran off.
+0065 | It seemed my voice wasn't reaching them...
+0066 | Was this training really going to be okay?
+0067 | Wait, overnight... Had Komatsuri-san and Sonico-chan both forgotten I'm a guy...?
+0068 | If Kitamura-san found out, there'd be hell to pay...
+0069 | Huh!?
+0070 | D-did I just see Kitamura-san...?
+0071 | ......
+0072 | That was... just my imagination, right?
+0073 | Listen, Sonico-san!
+0074 | What matters is what you feel and what you think, right now!
+0075 | What I feel... what I think...!
+0076 | What do you feel right now!?
+0077 | Mmm...!
+0078 | Um, the sea breeze feels really nice! And I can hear the waves and the seagulls!
+0079 | Yes, right now, we're in direct contact with nature!
+0080 | Yes!
+0081 | So, in the midst of it, what should you do... do you know!?
+0082 | ...Make friends with nature?
+0083 | Just as I'd expect of you, Sonico-san! You understand perfectly!
+0084 | Then, what should you do to make friends with nature!?
+0085 | Th-that's...! Let it know "I won't do anything bad~"...? Is that it...!?
+0086 | Close! Extremely close!
+0087 | Then, to prove you're harmless, what must you do!?
+0088 | What I have to do... Th-that's...
+0089 | That's...!?
+0090 | ...Smile? Is that it?
+0091 | ...Too bad!
+0092 | A smile is certainly important, but it isn't enough on its own!
+0093 | Th-then what on earth...!?
+0094 | The answer is... to become one with nature!
+0095 | B-become one with nature!
+0096 | Is that really possible...!?
+0097 | It is!
+0098 | Oh my!
+0099 | If I could do that... I feel like I could get so much closer with the dolphins!
+0100 | Master-san! Please, teach me how!
+0101 | Of course!
+0102 | But if I'm going to teach you, Sonico-san, you must follow my instructions absolutely!
+0103 | If you can't do that... then this discussion is over!
+0104 | Komatsuri-san looked Sonico-chan straight in the eye, as if testing her resolve.
+0105 | This training was no game.
+0106 | ...Understood!
+0107 | I'll do it!!
+0108 | Very well... Then, Sonico-san!
+0109 | Yes!
+0110 | Take off every piece of clothing made with human technology!
+0111 | Yes... wait, whaaaaaat!?
+0112 | It's fine! Everyone here is someone you know, Sonico-san!
+0113 | B-but, um... hauuu...
+0114 | I asked you a moment ago, didn't I!? Whether you'd follow my instructions absolutely!
+0115 | Th-that's true, but...
+0116 | Listen, with that little resolve, you'll never put on a live that makes hearts tremble!
+0117 | Come on, come on, come on, come on! Pretend this is a changing room and take them off!
+0118 | B-but... the P-Producer is here...
+0119 | Sonico-chan glanced my way.
+0120 | We might know each other well... no, precisely because we did, she had to be embarrassed.
+0121 | That's true! It slipped my mind!
+0122 | Then, Producer, could I have a moment!?
+0123 | Huh? Sure, what is it?
+0124 | Pardon me!
+0125 | Suddenly everything went dark.
+0126 | Is this a blindfold?
+0127 | That's right!
+0128 | Think of it as part of Sonico-san's training, and bear with it, okay?
+0129 | W-well, I don't mind... but this really is for Sonico-chan's own good, right?
+0130 | Of course!
+0131 | Please don't push things too far, okay?
+0132 | Of course!
+0133 | Komatsuri-san surely knew better than I did how this training should go.
+0134 | In that case, I'd trust her and leave Sonico-chan in her hands.
+0135 | That should do it!
+0136 | B-but...
+0137 | What on earth is there to be afraid of!
+0138 | Now that we've left society and are one with nature! We have no need to be human!
+0139 | In other words!
+0140 | We have no need for things like these!
+0141 | Awawawawawa... A-as expected of Master-san...
+0142 | Naturally!
+0143 | ...I'm pretty sure Komatsuri-san just took off all her clothes...
+0144 | She did say it was a deserted island, but to do that out here, in the open, facing the sea...
+0145 | I couldn't help admiring her courage.
+0146 | Now! You too, Sonico-san!
+0147 | U-uuuuuu~~~...!!
+0148 | I-i-it's so embarrassing...
+0149 | Honestly, it can't be helped! Then I'll give you a hand!
+0150 | Wait, awa, p-please wai-- GYAAAAAAH~!!
+0151 | Ooh, so soft, just as I thought!
+0151 ! 柔らかい with a groping sound effect; the Japanese names no body part, so neither does the English.
+0152 | Auuu! ...P-please don't touch so mu-- Hyaaah...!?
+0153 | ...It seemed Komatsuri-san had run out of patience and started stripping Sonico-chan herself.
+0154 | Normally I'd want to step in, but...
+0155 | I'd entrusted this training to Komatsuri-san.
+0156 | I had to endure... yes, endure...!
+0157 | ...Hang in there, Sonico-chan!
+0158 | That was all I could murmur in my heart...
+0159 | What happened over the next two hours, I cannot tell.
+0160 | Suffice it to say, it began with something like girl talk between Komatsuri-san and Sonico-chan...
+0161 | And then something like a swimming contest took place... apparently.
+0162 | Blindfolded as I was, I could only imagine it all...
+0163 | On a deserted island, with paradise right before me, blindfolded and left hanging like some kinky game...!
+0163 ! 放置プレイ: "neglect play", a kinky-slang joke; 桃源郷 = earthly paradise (Shangri-La).
+0164 | I would humbly ask to be spared that ever again.
+0165 | ...Sonico-san! I have taught you everything I can teach...!
+0166 | All that's left is to put it into practice!
+0167 | For several more hours after she took off my blindfold...
+0168 | Komatsuri-san put every demand imaginable to Sonico-chan.
+0169 | Things like keep singing, no matter what happens to you.
+0170 | Or answer anything anyone says with your own name...
+0171 | Honestly, watching from the side, I had no idea what was going on.
+0172 | However...
+0173 | Yes!!
+0174 | There wasn't the slightest hesitation in Sonico-chan's answers.
+0175 | No matter where I am, if I can't get it across to everyone...
+0176 | That has to mean I'm not putting on a live that resonates in their hearts, right!
+0177 | Yes! Anything that spirits dwell in will always get a response!
+0178 | Yes!!
+0179 | My energy becomes everyone's energy! Everyone's energy becomes my energy!
+0180 | I'm going to sing!!
+0181 | It doesn't matter where!
+0182 | Wherever on Earth this is, I'll put on a live that resonates in everyone's hearts!
+0183 | Here I gooooooo!!!
+0184 | And so, as if to send her voice out to the whole world...
+0185 | Sonico-chan's live began.
+0186 | A Normal-difficulty song is picked at random: HAPPY☆LUCKY STAR!, Jyonetsu Rocket or Love & Peace+.

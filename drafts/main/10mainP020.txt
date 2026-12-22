@@ -1,0 +1,155 @@
+@file main/10mainP020
+# Pink route, chapter 10. The office, before a gravure shoot. The Producer has told Hibiki about the Bellstar problem
+#   (10mainN010: how to surpass her before Bay Fest) and asks her advice. She has no quick answer, but praises the "love"
+#   she now senses in Sonico (09mainP020) and shouts her motto, "Drive! Energy! Hibiki!".
+# The President bursts in, oddly cheerful: she has booked Sonico as headliner of ＜２＞Rock Castle＜２＞, a big live at a big
+#   venue (this is what she was "making the rounds" for). It's a double headliner, and the other is Bellstar Hoshikage.
+#   "Prove Sonico won't lose to Bellstar." It's on August 18, only two weeks away. She sweeps out.
+# Hibiki: "This is a chance!" Bellstar moves people who understand her words; Sonico must learn to move those who can't...
+#   by winning over wild animals. Clear your schedules! She runs off before the shoot. Comic, with a serious core.
+# 0000 matches 10mainW020/B020; 0089-0090 and 0138-0139 also occur in the other routes' 020.
+0000 | We had a gravure shoot today, but we'd come to the office.
+0001 | So, um, that's more or less the situation. I wanted to hear what you think, Komatsuri-san...
+0002 | I see!
+0003 | However, it doesn't look like we'll find a good answer that easily... This is what they call a tough one...!
+0004 | I suppose not...
+0005 | I'm sorry... I can't think of a good idea either...
+0006 | Sorry, Sonico-chan. You should be focusing on the shoot...
+0007 | No, this is our problem, so I want to help think about it too!
+0008 | Ah, but, um... I might not be much help, though...
+0009 | That's not true at all! That attitude is what matters!
+0010 | When people's hearts are moved... that is...!
+0011 | When spirits dwell in a song! When it speaks people's true feelings and screams, no matter how it looks!
+0012 | And... when it conveys LOVE!
+0013 | I can clearly feel LOVE in Sonico-san as she is now! You mustn't lose that!
+0014 | And!
+0015 | Drive! Energy! Hibiki! That's what it's all about!
+0015 ! やる気！　元気！　響ッ！: Hibiki's motto (her name 響 also means "resonate"). やる気 = "drive" as in 07mainP050; 元気 = "energy" (the Pink concept). Repeated in 10mainP030 #0015.
+0016 | Y-yes, understood! Yes!
+0017 | I wondered why it was so lively in here... So you're here too, Hibiki-chan.
+0018 | Ah, President, good morning!
+0019 | President Amagi! I'm so glad to see you looking well!
+0020 | Well, naturally~
+0021 | Watching them, I remembered that the President and Komatsuri-san knew each other.
+0022 | But what bothered me more than that was...
+0023 | ...Are you plotting something, President?
+0024 | What's that? You want to know why I'm in such a good mood?
+0025 | You look super excited, President!
+0026 | Fufufu...
+0027 | I smell danger...
+0028 | Before Bay Fest, Sonico-chan... you're going to play this live!
+0029 | Um... "＜２＞Rock Castle＜２＞"?
+0030 | Wow! What a super big venue~!
+0031 | Ooh! This is amazing!
+0032 | That's right!
+0033 | At this show...!
+0034 | You'll be performing as the headliner!
+0035 | The headliner... th-that means...
+0036 | ...I'm the star of the show!?
+0037 | Whaaat!? Out of nowhere like this...
+0038 | It's not out of nowhere, you know?
+0039 | Ever since the Summer Dream Fest... I've been running all over the place for this!
+0040 | Come to think of it, she'd seemed busy lately, but I never dreamed she was scheming something like this...
+0041 | U-um... President, I'm super happy to get this offer, but...
+0042 | Hmmm?
+0043 | Um, how should I put it... It's like I still haven't found the answer...
+0044 | Producer...!
+0045 | Am I up to it... the way I am now...?
+0046 | ...Sonico-chan... you'll be fi--
+0047 | You'll be fine. It's a double headliner.
+0047 ! The President cuts off the Producer's だい―― (大丈夫, "it'll be fine") with her own 大丈夫; mirrored as "fi--" / "You'll be fine."
+0048 | Double headliner... Which means...
+0049 | ...There's one more star of the show?
+0050 | That's right. Disappointed?
+0051 | No, not at all.
+0052 | Just getting to perform as a headliner is something to be happy about.
+0053 | Y-yes, thank you very much!
+0054 | What a commendable attitude.
+0055 | But that's President Amagi for you!
+0056 | Landing a headliner slot at a venue this big, just like that...!
+0057 | Fufufu...!
+0058 | It just goes to show I'm not president of this agency for show, or for kicks!
+0059 | Bravo, President!
+0059 ! よッ！　社長ッ！: a stock flattering cheer (like a kabuki shout) that also plays on 社長 as "boss".
+0060 | Hahaha! Approach, approach~!
+0060 ! ちこうよれ: a lord in a period drama summoning a retainer; Sonico answers with the retainer's bow, ははあ～.
+0061 | U-um... A-as you command~~!
+0062 | ...What are you all doing?
+0063 | Anyway, so that's why you've been so busy lately. To land this.
+0064 | If it were just about being headliner, I wouldn't have gone to all this trouble, you know?
+0065 | ...Huh? But that's what all your running around was for, right, President?
+0066 | Not just to get her on the bill. There was some groundwork to lay.
+0067 | With that, the President showed us another sheet of paper.
+0068 | On it was...
+0069 | Super Sonico, and...
+0070 | ...Huh... No way!?
+0071 | ...Bellstar Hoshikage!?
+0072 | Wait, so the headliners are Sonico-chan AND Bellstar!?
+0073 | That's right!
+0074 | Now that's a card that'll get people talking!
+0075 | That certainly explains the size of the venue!
+0076 | Right?
+0077 | No, no, no, that may be true, but!
+0078 | Why Bellstar, of all people...
+0079 | You told me, didn't you? That Sonico-chan wouldn't lose to Bellstar.
+0080 | Then... go ahead and prove it properly!
+0081 | Sure, you'll stand on the same stage at Bay Fest. But that's not the same, is it?
+0082 | It's only when you stand in the same spot, in the same position, that you can tell who's better!
+0083 | That may be true, but this is way too sudden...!
+0084 | And August 18... That's only two weeks away!
+0085 | Bay Fest is less than a month away anyway. You've just got about half the time, that's all.
+0086 | Y-you make it sound so easy...
+0087 | I've set the stage. All that's left is to do it. Right?
+0088 | ......
+0089 | Right, then, I have a meeting about this. Make sure you practice properly!
+0090 | The President laid down the law and left like a passing storm.
+0091 | No... this can't be.
+0092 | The time we had to build the strength to take on Bellstar... cut in half...
+0093 | What did Sonico-chan make of all this?
+0094 | I stole a glance at her.
+0095 | ......
+0096 | Sonico-chan kept her eyes fixed seriously on the paper the President had handed her, without a word.
+0097 | What could I possibly say to her?
+0098 | Anything at all would do. I was just about to say something when...
+0099 | This is... a chance!!
+0100 | Komatsuri-san suddenly raised her voice.
+0101 | Just as President Amagi said, there's nothing to do but go for it!
+0102 | Come on, Sonico-san!
+0103 | Fire yourself up! Now is the time to stand up!
+0104 | Y-yes!
+0105 | Sonico-chan actually stood up.
+0106 | I don't think that's quite what Komatsuri-san meant, though...
+0107 | If there are only two weeks, there's only one thing to do!
+0108 | In that time, you must master a skill that Bellstar Hoshikage can't pull off!
+0109 | Something Bellstar-san can't do...?
+0110 | Yes! There must be something even she can't do!
+0111 | K-Komatsuri-san?
+0112 | I've got it, Producer!
+0113 | Bellstar Hoshikage strikes a chord in people's hearts because they understand her words and staging!
+0113 ! 心に響く ("strikes a chord / resonates") again puns on Hibiki's name, as in 09mainP020.
+0114 | Then she just has to master a stage that strikes a chord even with those who can't understand!
+0115 | I see what you're getting at, but...
+0116 | In other words...!
+0117 | In other words...!
+0118 | All we need is for her to win over the wild animals!
+0119 | Th-the animals!?
+0120 | Yes!
+0121 | But that's not something you can learn overnight, is it...?
+0122 | Then she must learn it!
+0123 | Listen, both of you! Clear your schedules!
+0124 | Things are going to get busy! And now, I have preparations to make!
+0125 | K-Komatsuri-san!? We haven't even done the shoot yet! Where are you going!?
+0126 | My words didn't seem to reach her, and Komatsuri-san was gone.
+0127 | Next Sunday...
+0128 | Wh-what on earth is going to happen...!?
+0129 | I-I don't know...
+0130 | F-for now, let's focus on the gravure shoot.
+0131 | I'll check with Komatsuri-san about the rest.
+0132 | Y-yes...
+0133 | Komatsuri-san's words were pushy, but they had a persuasive force that left no room for argument.
+0134 | Bellstar Hoshikage was Bellstar Hoshikage, and Sonico-chan was Sonico-chan.
+0135 | A path different from Bellstar's... We had to find a way to make the most of Sonico-chan's strengths.
+0136 | Even so...
+0137 | What on earth was Komatsuri-san planning to do...?
+0138 | No, there was no use thinking too far ahead.
+0139 | For now, let's focus on the gravure shoot in front of us!

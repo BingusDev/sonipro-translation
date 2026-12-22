@@ -1,0 +1,144 @@
+@file main/12mainB015
+# Prefilled from 12mainP015 (reviewed reference route): 6 shared units. Do not change them.
+# TODO units to draft (122): 0000,0001,0002,0003,0004,0005,0006,0007,0008,0009,0010,0011,0012,0013,0014,0015,0016,0017,0018,0019,0020,0021,0022,0023,0024,0025,0026,0027,0028,0029,0030,0031,0032,0033,0034,0035,0036,0037,0038,0039,0040,0041,0042,0043,0044,0046,0047,0048,0049,0050,0051,0052,0053,0054,0055,0056,0057,0058,0059,0060,0061,0062,0063,0064,0065,0066,0067,0068,0069,0070,0071,0072,0073,0074,0075,0076,0077,0078,0079,0080,0081,0082,0083,0084,0085,0087,0089,0090,0091,0092,0093,0094,0095,0096,0097,0098,0099,0100,0101,0102,0103,0104,0105,0106,0107,0108,0109,0110,0111,0112,0113,0114,0115,0116,0117,0118,0119,0120,0121,0122,0123,0124
+# Black route, chapter 12. The office, before Bay Fest. The Producer has called Kurumi in; Sonico arrives just as the
+#   Bay Fest song (Wonderin' Night, per the game-song tag in 12mainB030/B050; title not spoken in full) comes in.
+#   A provocative rhythm, crisp cymbals at the end. Kurumi, reading the lyrics, startles them by calling it the best:
+#   the title shortens to ワンナイ ("wan" = woof) and there's a "like a dog" simile near the end (her dog motif).
+# Choice 0040-0041 (trust): "Steel yourself" / "Ask Kamijou-san". Both land on resolve (覚悟), Kurumi's word from
+#   09mainB020 and the island training. Sonico thanks Kurumi with a dog proverb; Kurumi wags her bangs: a bond.
+# Bay Fest briefing: seven stages, all running at once; Sonico is on the Potential Stage; the audience roams freely.
+#   Kurumi: don't overload yourself, that isn't what resolve means. Sonico asks her to help to the end.
+0000 | Good afternoon~!
+0001 | Yo.
+0002 | Ah, you're here too, Kamijou-san!
+0003 | This guy called me in.
+0004 | The Producer did...?
+0005 | Yeah, there was something I wanted to check. Your timing's perfect, Sonico-chan.
+0006 | Perfect... timing...?
+0007 | The song for Bay Fest just arrived.
+0008 | Eh, wah, really!?
+0009 | Yeah. Want to listen to it together?
+0010 | Yes! I'd love to!
+0011 | Mind if I listen too?
+0012 | Of course not.
+0013 | I played the freshly finished track right away.
+0014 | The song pouring from the speakers beat out a provocative rhythm.
+0015 | When the vocals came in, that rhythm hit even harder, pulling us deep into its world.
+0016 | Sonico-chan swayed along to the beat, listening intently.
+0017 | At last, the song ended on a crisp crash of cymbals.
+0018 | What an amazing song...
+0019 | Yeah. I explained what we're going for, and these lyrics came back... What do you think?
+0020 | Yes! I almost worry if I'm fit to sing it... but I want to give it my all!
+0021 | If I can sing it properly... I'm sure my feelings will reach everyone!
+0022 | Great. If you like it, Sonico-chan, then...
+0023 | Hey.
+0024 | Kamijou-san spoke up, looking over the lyrics.
+0025 | As the owner of Chaotic Rush, Kamijou-san had her own strong views on music.
+0026 | It wouldn't be strange if something didn't sit right with her.
+0027 | Ah... d-don't tell me, um... you didn't like it, Kamijou-san?
+0028 | That ain't it...
+0029 | Damn, this song's the best.
+0030 | Huh...?
+0031 | Wah!
+0032 | Such wholehearted praise caught me off guard.
+0033 | Even the title's the best. Ya can shorten it to "Wan-Nai." "Wan," like a dog's woof.
+0033 ! ワンナイ: short for Wonderin' Night (the song tag in 12mainB030/B050). ワン is a dog's "woof" in Japanese, hence Kurumi's delight (her dog motif; cf. "howlin'"/"Awoo?" in 03mainN030). "Like a bark" is a minimal gloss so the line makes sense; it sets up 0034 and Sonico's dog proverb in 0068.
+0034 | And that bit near the end, the "like a dog" line... I can't get enough of it.
+0035 | Th-thank you... I'll pass that on to the lyricist, too.
+0036 | Yeah, do that.
+0037 | Fufufu...
+0038 | It looked like Kamijou-san liked it too, so I could move on to the next topic with peace of mind.
+0039 | Well then, all that's left is...
+0040 | Steel yourself
+0041 | Ask Kamijou-san
+0042 | Steeling yourself, I guess.
+0043 | The song's decided, so all that's left is showing the audience the best stage we can.
+0044 | So let's do what needs doing, and do it right.
+0046 | It's all about resolve... right!
+0046 ! 覚悟 = "resolve", Kurumi's word since 09mainB020.
+0047 | Yeah. With that, you'll be fine.
+0048 | Kamijou-san nodded silently at my words, too.
+0049 | It looked like I'd gotten across what needed saying.
+0050 | Let's ask Kamijou-san.
+0051 | Hah? Me?
+0052 | I think you understand this better than I do, Kamijou-san.
+0053 | Ain't this the kinda thing that's better comin' from you?
+0054 | Maybe so, but...
+0055 | ...Eh, fine.
+0056 | Let's see. I'd say it's about doin' what ya gotta do, properly, and makin' up your mind.
+0057 | Y-yes!
+0058 | It's the resolve you talked about during the training, right!
+0059 | Yep, that's right.
+0060 | Leaving it to Kamijou-san had been the right call after all.
+0061 | .........Ah.
+0062 | U-um, I... Kamijou-san!
+0063 | Hah?
+0064 | Kamijou-san, I'm...
+0065 | ...so, so very grateful to you!
+0066 | S-so, um, wh-what they say is, um...
+0067 | Suddenly, Sonico-chan looked as if she'd made up her mind about something.
+0068 | F-feed a dog for three days, and it won't forget your kindness for three years!
+0068 ! 犬は三日飼えば三年恩を忘れぬ: a real proverb about a dog's loyalty, kept literal. Sonico is speaking to dog-like Kurumi (see 0071-0076).
+0069 | Why that proverb, of all things, right then...
+0070 | And why did she have to look so determined just to say it...
+0071 | My eyes drifted, naturally, to the top of Kamijou-san's head.
+0072 | ...She must have said it with this in mind.
+0072 ! The narrator glances at Kurumi's tail-like bangs (前髪, "or rather, tail" in 10mainB030).
+0073 | S-so, um, I'll be sure to repay this kindness...
+0074 | .........
+0075 | Kamijou-san didn't say a thing. She just...
+0076 | ...silently set her bangs wagging.
+0077 | K-Kamijou-san...?
+0078 | ...Sonico.
+0079 | Y-yes!
+0080 | You're startin' to get it, huh.
+0081 | I ain't gonna forget those words.
+0082 | ...Yes!
+0083 | Somehow, their bond had deepened when I least expected it. I was glad...
+0084 | Okay, there's not much time left before Bay Fest, so let's go over the plan.
+0085 | Yes, I'm counting on you!
+0087 | I have! I've gone to see shows there a few times!
+0089 | Yes, each one has its own name, um...
+0090 | The Elec Stage, the Heat Stage, the Magnet Stage, the Light Stage, and...
+0091 | The Potential Stage, the Heavy Stage and the Hard Sell Stage.
+0092 | Right. There are seven stages in all...
+0093 | ...and the shows on every stage run at the same time, the same way.
+0094 | Sonico's on the Potential Stage, right?
+0095 | That's right. Leave it to you to know right away, Kamijou-san.
+0096 | Well, sure.
+0097 | Do the stage names actually mean something?
+0098 | Yeah. Not all of them, though.
+0099 | The two with a clear purpose are the Heavy Stage and the Potential Stage.
+0100 | The Heavy is a pretty strict stage: only big-name veteran bands are allowed on it.
+0101 | The Potential is the stage for artists with a future ahead of them.
+0102 | I-I see.
+0103 | Course, some folks who look promisin' vanish right away, too.
+0104 | Wawa... I-I'll do my best...
+0105 | Yeah, go for it.
+0106 | By the way, Bay Fest has one big defining feature. Do you know what it is?
+0107 | A defining feature...?
+0108 | C'mon, if you've been a few times, you oughta know right off.
+0109 | Mumumu...
+0110 | Ah, is it that the audience can move freely between the stages during the shows!?
+0111 | Yep, exactly.
+0112 | Could be rough, havin' your listeners walk off while you're playin'.
+0113 | Then again, guess that's a valuable experience too.
+0114 | If they walk, it means your stage was no good.
+0115 | Well, to put it harshly, yes.
+0116 | So if I mess up...
+0117 | ...the audience might leave, right...
+0118 | That's about it.
+0119 | Uuuu~~... I-I'll have to try my very hardest so that doesn't happen...
+0120 | Hey, don't go puttin' too much pressure on yourself. That ain't what havin' resolve means.
+0121 | Yeah. Just do your best like you always do, the Sonico-chan way, and you'll be fine.
+0122 | U-understood!
+0123 | Kamijou-san... please, lend us your help all the way to the end!
+0124 | ...Yeah.
+# shared
+0045 | Yes!
+0086 | By the way, Sonico-chan, have you ever been to Bay Fest?
+0088 | Then you know it's split into several stages, right?
+0125 | There was hardly any time left before Bay Fest, but to make it a live with no regrets...
+0126 | Sonico-chan and I kept on planning.
+0127 | One sure step at a time, we worked out what the stage would be.

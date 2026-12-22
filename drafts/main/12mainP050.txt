@@ -1,0 +1,108 @@
+@file main/12mainP050
+# Pink route, chapter 12 (typhoon-diverted branch). Bay Fest day, the dressing room at the outdoor venue. The typhoon
+#   suddenly changed course; Sonico is more excited than nervous. "Maybe our wish reached the gods."
+# Hibiki bursts in ("Drive! Energy! Hibiki!"), followed by the President and Kitamura (still masked) to wish her well.
+#   Sonico promises a live they'll all enjoy; Hibiki fakes hurt at being left out, then screams with joy. The President
+#   makes a leering offer to "loosen up" Sonico's nerves again (rejected) and tells them to go look at the stage.
+# The vast venue is packed beyond capacity: the stages by the sea are closed and some overseas acts couldn't fly in.
+#   Sonico vows to send everyone home with "powerrr" as a souvenir, to reach Bellstar somewhere in the crowd.
+#   "＜１＞Spirits!＜１＞" She runs off; the ticket glows hot as never before. Continues in 12mainP060.
+0000 | At last, the day of Bay Fest had come.
+0001 | Shown to the dressing room, Sonico-chan and I were going over things one last time.
+0002 | Not that there was much left to do. We were well prepared.
+0003 | If anything, the point was to ease Sonico-chan's nerves.
+0004 | So, Sonico-chan, how are you feeling? Nervous?
+0005 | Ah, no, I mean, of course I'm nervous too, but, um...
+0006 | I feel like I'm just a teeny bit more excited than nervous.
+0007 | Good. Enjoying yourself is what matters most, Sonico-chan.
+0008 | Still... it's a good thing the typhoon turned away.
+0009 | Yes, it really is...!
+0010 | I was so worried my heart was pounding, but I heard it suddenly changed course...
+0011 | When I heard Mr. Typhoon's news, I let out a funny noise before I knew it!
+0011 ! 台風さん: Sonico's habit of adding さん to things ("Mr. Computer" in 08mainN010).
+0012 | Maybe our wish reached all the way to the gods.
+0013 | If that's true, I'll have to thank them a whole lot!
+0014 | Then let's put our gratitude into the live.
+0015 | That's what would make them happiest, I bet.
+0016 | Okay, got it!
+0017 | Good morning!
+0018 | K-Komatsuri-san?
+0019 | It's Hibiki Komatsuri, of "Drive! Energy! Hibiki!" fame!
+0019 ! やる気ッ、元気ッ、響ッ！: a riff on the stock slogan やる気・元気・いわき, with her own name as the punchline.
+0020 | Good morning, Komatsuri-san!
+0021 | Yes! I knew you'd be busy before the live, but I couldn't help myself and came!
+0022 | Not at all, I'm super happy you came, Komatsuri-san!
+0023 | Hehehe! I just knew you'd say that!
+0024 | However! I'm not the only one who's come to see you two!
+0025 | Huh?
+0026 | Pardon the intrusion~.
+0027 | Good morning.
+0028 | President! Manager! Good morning!
+0029 | It is a big stage. I hoped to have a word with you, however brief.
+0030 | Me, I just kind of felt like it.
+0031 | You're the only one winging it, President.
+0032 | Is there really anything left to say at this point? You both look all set to me.
+0033 | Just as the President said, big stage or not, Sonico-chan and I felt calm.
+0034 | We were heading into the live in the best possible shape.
+0035 | Well then, Sonico-chan, I'm expecting great things from your stage.
+0036 | I'm counting on you, Sonico.
+0037 | Yes, thank you so much!
+0038 | Thank you, President, and you too, Manager!
+0039 | I'll do my best to make it a wonderful live you can both enjoy!
+0040 | Do I not get to enjoy it...!?
+0041 | Wawa! N-no, that's not it! Of course I'll do my best so you can enjoy it too, Komatsuri-san!
+0042 | If everyone doesn't enjoy it with all they've got, I can't enjoy it either!
+0043 | Uoooooooooooooooooooooooooooh!!!\nYaaaaaaaaaaaaaaaaaaaaaaaay!!!
+0044 | Oh my, Sonico-chan? Aren't you starting to get a little nervous?
+0045 | Oh well, guess I'll just have to loosen you up again myself.
+0046 | Uweeeh!? N-no, um, I'm not n-nervous, so I'm f-fine, really!
+0047 | Honestly, it's right before the show. Please don't do anything weird.
+0048 | Yes, yes.
+0049 | By the way, have you seen the stage yet?
+0050 | Ah, no. Actually, not yet...
+0051 | Go take a look while you can. I bet you'll be amazed.
+0052 | Is there something surprising out there?
+0053 | Oh, and how.
+0054 | We still had time before she went on, so Sonico-chan and I decided to go see the stage.
+0055 | The President had sounded like she was hinting at something, but what on earth...
+0056 | Whoa...
+0057 | Waaah~...
+0058 | We both cried out in amazement.
+0059 | The enormous venue that filled our view was packed with people, right to every corner.
+0060 | Every one of them had come to see the shows.
+0061 | Th-that's a lot of people...
+0062 | Y-yes... It's my first time doing a live in front of this many people...
+0063 | Sonico-chan stared out at the audience, as if burning the sight into her memory.
+0064 | I'd been to Bay Fest before, but...
+0065 | Seeing the stage as a performer had a whole different kind of impact.
+0066 | No... even so... Weren't there too many people?
+0067 | Oh, right... Some of the stages are out of use, aren't they...?
+0068 | R-really?
+0069 | Yeah. I heard the stages closer to the sea were closed because of the typhoon.
+0070 | And... several overseas acts couldn't make it, because their flights were grounded.
+0071 | So some people changed their plans and came over here instead.
+0072 | Yeah. That's probably why it's this crowded.
+0073 | Hmm, so that means!
+0074 | I need to make it a stage that those people will enjoy too!
+0075 | Alllright! Now I'm even more fired up~!
+0076 | Every single one of all these people here! I'm going to send them home with powerrr!
+0077 | I'll make it such an amazing live that they can take it home as a souvenir!
+0078 | Yeah. If you do that, then I'm sure...
+0079 | You'll be able to get your feelings across to Bellstar, too, wherever she is in this crowd.
+0080 | Okay!
+0081 | You know what matters most for that, right?
+0082 | ＜１＞Spirits!＜１＞
+0083 | Putting spirits into my live, so it resonates in everyone's hearts!
+0084 | Well then, I'm off, Producer!
+0085 | As Sonico-chan dashed off, her back was brimming with strength.
+0086 | The way she looked, she was sure to be fine.
+0087 | Just as I was thinking that, I suddenly felt something odd against my chest.
+0088 | It was... the ticket.
+0089 | It was giving off heat and light, as if it couldn't wait for Sonico-chan's live.
+0090 | I'd never seen it react like this before.
+0091 | But... I was sure it would lead us to a wonderful future.
+0092 | After all, it was thanks to this ticket that I was here, like this, right now.
+0093 | Full of gratitude, I put the ticket away.
+0094 | Only a little longer until Sonico-chan's stage began.
+0095 | Bathed in the spotlight, Sonico-chan would become a true idol.
+0096 | That was all I was waiting for.

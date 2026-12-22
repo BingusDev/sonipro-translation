@@ -1,0 +1,206 @@
+@file main/11mainB020
+# Prefilled from 11mainP020 (reviewed reference route): 183 shared units. Do not change them.
+# TODO units to draft (14): 0000,0001,0002,0003,0004,0005,0006,0007,0008,0009,0010,0011,0012,0059
+# Black route, chapter 11. The office, shortly before Rock Castle. Unlike Pink (Sonico's own song), here the
+#   Producer brings her the Rock Castle song: a commissioned track, re-arranged into something electronic.
+#   She likes it and they settle on it. From 0013 on the scene is shared with Pink (advice choice, stage nerves,
+#   "win the showdown and become Top of Castle" clouds her face, then Bellstar's visit).
+# 0059 = Pink 0062 minus the 『』 brackets, so no quote marks here.
+0000 | Sonico-chan, the song for Rock Castle is ready.
+0001 | Whoa, really!? I've been looking forward to it so much!
+0002 | Want to give it a listen?
+0003 | Y-yes! Of course! Uuu~... My heart's pounding~!
+0004 | I started playing the recording right away.
+0005 | Ooh~... It has a really electronic feel...
+0006 | Yeah. We had the song they wrote for you arranged even further.
+0007 | Oh my! Now that you say that, I'm curious what it sounded like originally, too~!
+0008 | Sure, I'll play that for you later.
+0009 | So, how is it? What do you think of this song?
+0010 | I think it's good! I feel like the lyrics will be really nice to sing, too!
+0011 | ...Okay. Then let's go with this one.
+0012 | Okay! I'm in your hands!
+0059 | And then... let's win the showdown and become Top of Castle!
+# shared
+0013 | The song was decided, so all that was left was getting ready for the show.
+0014 | And the advice I could give her for that was...
+0015 | Practice a ton
+0016 | Mind your body
+0017 | Let's practice so much that there's no room left for nerves.
+0018 | Okay! I'll fire myself up with a big "Hiyaaah!"
+0019 | Yeah, you're all fired up.
+0020 | Practice matters, but look after your body too.
+0021 | Managing your health is part of the job too, right!
+0022 | Of course. So let's take good care of how you're feeling, too.
+0023 | Okay! Alllright! I'm going to manage my health properly~!
+0024 | Yeah, you're all fired up.
+0025 | Still, Sonico-chan seemed more wound up than usual, or rather...
+0026 | Somehow, she seemed a little on edge, too.
+0027 | Is there anything else you're worried about?
+0028 | Worried about? No, nothing in particular... I think... hmmm.
+0029 | ...Really?
+0030 | ......Uu.
+0031 | W-well... e-every now and then, I get these bad premonitions running through my head...
+0032 | Like, what if I forget the moves or the lyrics on stage, or what if I trip and fall...
+0033 | Or how the audience is going to react...
+0034 | Ah... I see.
+0035 | But maybe that's exactly what gives a stage, a live, its flavor.
+0036 | Its flavor...?
+0037 | You aim it all at the stage. Prep, worries, daydreams, feelings... You hold it all in, and in, storing it up...
+0038 | And the moment you step on stage, you let them all loose at once, riding that surge of emotion.
+0039 | And in that moment... you forget everything.
+0040 | Everything you'd stored up a second ago vanishes from your head in an instant.
+0041 | And before you know it, your body starts moving.
+0042 | Y-yes! I know exactly what you mean!
+0043 | You just focus on the song, on the dance, on the stage.
+0044 | And when you do everything you can with all your might, before you know it...
+0045 | The show's over, right?
+0046 | Yes, that's exactly it.
+0047 | So, um, I figured the only way to know how a live went is to ask other people.
+0048 | But... Producer, how did you know that?
+0049 | Hm... Ah. I used to be like that too, back then.
+0050 | Ah... r-right. Of course. You used to be...
+0051 | ...I-I'm so happy I get to share the same feeling as you, Producer.
+0052 | Haha, come on. That's a little embarrassing.
+0053 | B-but, if you still remember that feeling so clearly...
+0054 | That means it was super important to you, right?
+0055 | So, um, I don't think that feeling is anything to be embarrassed about.
+0056 | ...Yeah. Thanks.
+0057 | You might be anxious right now, Sonico-chan, but you'll be fine.
+0058 | Once you're on stage, you'll forget everything and cut loose.
+0060 | Y... yes! Win the showdown... a showdown...
+0061 | ...Huh?
+0062 | All of a sudden, Sonico-chan's face had clouded over.
+0063 | And just when her worries had seemed to vanish...
+0064 | Was something else still weighing on Sonico-chan?
+0065 | Ah...
+0066 | While I was thinking about that, someone seemed to have arrived.
+0067 | Sonico-chan's mood was bothering me, but I couldn't keep a visitor waiting.
+0068 | I got up and opened the door.
+0069 | Wha--!?
+0070 | The sound slipped out before I could stop it.
+0071 | Because the person who strolled calmly in through the open door was...
+0072 | Producer? What's wro--... Wh-what!?
+0073 | B-B-B-Bellstar-san!?
+0074 | Hello there. It's been a while, Sonico.
+0075 | ...How had it come to this?
+0076 | Sonico-chan and I were thrown into confusion.
+0077 | But some things were clear, even so.
+0078 | Bellstar was the enemy Sonico-chan had to beat.
+0079 | So this is what it's like inside.
+0080 | Which floor is the studio on?
+0081 | ...We rent our lesson studio and photo studio somewhere else.
+0082 | I see. Then even when inspiration strikes, you can't get straight to work.
+0083 | Well... I suppose so.
+0084 | We're not a big agency. We make do with what we've got.
+0085 | P-Producer.
+0086 | Huh?
+0087 | All we have to offer is barley tea...
+0088 | Well, if that's all we have, it can't be helped.
+0089 | But would barley tea even suit Bellstar-san's taste...?
+0090 | I-if it won't do, I can run out and buy something right away...
+0091 | Please, don't trouble yourself. Barley tea has a nice summery feel.
+0092 | Ah, um...! ...Th-that's... true.
+0093 | Oh, um, but, Bellstar-san, aren't you from overseas...?
+0094 | It's true that half my blood is Russian, but I was born and raised in this country.
+0095 | I'm Japanese, the same as you.
+0096 | I-is that so...!
+0097 | That's enough small talk.
+0098 | I said it bluntly on purpose, to keep her at arm's length.
+0099 | Why are you here?
+0100 | To see Sonico, of course.
+0101 | M-me?
+0102 | Do you have some business with her?
+0103 | Must I have some dull reason to call on a charming young lady?
+0104 | Wh-why, that's, um...! Wa-wawawa...
+0105 | Come to think of it, Bellstar had called Sonico charming on stage, too.
+0106 | ...But Bellstar Hoshikage was supposed to be cold toward her rivals.
+0107 | And yet, coming all this way to see her like this means...
+0108 | Bellstar-san. You don't see Sonico-chan as an enemy, do you?
+0109 | If so, she'll catch you off guard.
+0110 | Sonico-chan isn't who she used to be.
+0111 | P-Producer!?
+0112 | I could tell that just by looking in her eyes.
+0113 | I think of Sonico as my rival, too.
+0114 | Then why are you here?
+0115 | I'm surprised at myself.
+0116 | Genuine bewilderment showed on Bellstar's face.
+0117 | I never imagined I would come to feel so strongly for someone.
+0118 | Her dazzling smile is the sun itself. It gave me strength.
+0119 | What happened at the Summer Dream Fest was truly wonderful, too.
+0120 | And it made me certain.
+0121 | Certain that this girl is aiming for the same thing as me.
+0122 | B-Bellstar-san and I are... the same...?
+0123 | Yes--you must be seeing the same thing I am.
+0124 | I-I don't understand...
+0125 | You aren't aware of it yet. That's fine, for now.
+0126 | But you'll understand in time. Isn't that right... Producer-kun?
+0127 | ...What are you talking about?
+0128 | You're bound by fate too, aren't you?
+0129 | Fate...
+0130 | Without realizing it, I had gripped the ticket in my pocket.
+0131 | Heh, it seems that rings a bell.
+0132 | Well, then again, perhaps that's nothing more than an excuse.
+0133 | Whether you accept fate or defy it, in the end it all comes down to your own will.
+0134 | With that, Bellstar looked away from me.
+0135 | She calmly walked up to Sonico-chan's side and...
+0136 | Hawawa...!?
+0137 | ...touched her cheek with the palm of her hand.
+0138 | Beautiful... Yes, actually touching you is nothing like I imagined.
+0139 | The smoothness, the contours, the softness... like a work of art.
+0140 | Auu... u-um, I...!
+0141 | Heh, is this too much of a thrill for you?
+0142 | What are you doing? Please stop that!
+0143 | Otherwise, this ache of mine just won't stop.
+0144 | Your ache has nothing to do with this!
+0145 | Why are you so angry? All I've done so far is stroke her a little.
+0146 | ......
+0147 | Sonico-chan, whose cheek she'd stroked, kept her head down, trembling silently.
+0148 | Would you please leave? Sonico-chan doesn't like this.
+0149 | This is between Sonico and me, isn't it?
+0150 | No, it isn't. I'm Sonico-chan's producer. It's my responsibility to protect her.
+0151 | Hmm. I wonder if you're really qualified for that.
+0152 | Bellstar said it as if to provoke me, and just as I was about to raise my voice...
+0153 | P... please stop.
+0154 | Sonico-chan, who hadn't been able to get a single word out until then, spoke up.
+0155 | It's just like the Producer said.
+0156 | I... want you... to stop...
+0157 | ...I see.
+0158 | Well, very well. These things are best enjoyed a little at a time.
+0159 | Well then, Sonico. I'll leave it at this for today.
+0160 | Until we meet again at Rock Castle.
+0161 | Bellstar waved and turned on her heel... and then--
+0162 | U... um!
+0163 | Hm?
+0164 | Sonico-chan called out to stop Bellstar on her way out.
+0165 | Her face was more serious than I'd ever seen it.
+0166 | ...I-I've... always worked hard with you as my goal, Bellstar-san...
+0167 | With you as my goal, Bellstar-san... together with the Producer.
+0168 | Together, as hard as we could, we've been doing our lessons...
+0169 | B-but...
+0170 | So, at Rock Castle...
+0171 | Against you, B-b-Bellstar-san...
+0172 | I'm going to win.
+0173 | Sonico-chan...
+0174 | For her to say something like that on her own...
+0175 | Seeing how much Sonico-chan had grown, I felt something hot well up in my chest.
+0176 | But...
+0177 | Hmm. Now that's...
+0178 | ...Producer, are you really sure about this?
+0179 | Bellstar glared at me and said it coldly.
+0180 | Before I could ask what she meant...
+0181 | Bellstar had left the room.
+0182 | I turned her words over and over in my head.
+0183 | ...Are you really sure about this?
+0184 | Of course I'm sure. What Sonico-chan needs now is a victory over her rival, Bellstar.
+0185 | That's why I put Sonico-chan through that grueling special training, so she could win...
+0186 | ......
+0187 | Sonico-chan?
+0188 | Oh... ah, yes.
+0189 | A-are you okay?
+0190 | Y-yes. I'm okay... I think.
+0191 | I just got a little tense, that's all... Ehehe...
+0192 | I understood how tense Sonico-chan was.
+0193 | Normally, she isn't the type who could ever compete with someone to win or lose.
+0194 | ...That was the right thing to do, wasn't it?
+0195 | Yes. It was, Sonico-chan.
+0196 | Still amazed at how Sonico-chan had grown, I nodded, as if to convince myself.

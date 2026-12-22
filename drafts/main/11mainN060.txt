@@ -1,0 +1,67 @@
+@file main/11mainN060
+# Chapter 11 (common). Night after Rock Castle. The Producer wanted to reward Sonico but was too tired to think of anything;
+#   unusually, Sonico asked to go somewhere herself: the park where they first met (00mainN010), "to cool off".
+# Walking the waterside path, she looks back on everyone she has met (Hibiki, Kurumi, Myako-san, the President, George,
+#   Bellstar) and thanks him for everything. He tells her she has become beautiful: once shy and hiding her feelings, now she
+#   pulls him along. She says it's thanks to him, and wanted to thank him properly before Bay Fest.
+# They are glad they trusted each other. He jokes it sounds like a goodbye; she panics: it means "please keep taking care of me".
+0000 | Rock Castle was over, and I wanted to do something to reward Sonico-chan, but...
+0001 | Maybe I was tired after everything, because I couldn't think of a single good idea.
+0002 | Now, what to do...
+0003 | It's so cool at night~!
+0004 | Yeah. But it's rare for you to be the one who wants to go somewhere, Sonico-chan.
+0005 | Oh, h-huh, is it?
+0006 | And right after a live, too...
+0007 | W-well, um... it was really hot at the live, so I wanted to cool off a little... is all.
+0008 | Talking like that, Sonico-chan and I walked through the park.
+0009 | We weren't headed anywhere in particular.
+0010 | The sweltering heat of the day was gone from the waterside path, and a cool breeze passed between us.
+0011 | But... when I first met you here...
+0011 ! The park (公園) where they first met in 00mainN010 and held the guerrilla live (chapter 7).
+0012 | I never imagined things would turn out like this!
+0013 | Yeah. Same here.
+0014 | So many things have happened since that day.
+0015 | I met Komatsuri-san at JET RECORDS, Kamijou-san at Chaotic Rush, and Myako-san at Nyan Q...
+0016 | And of course, I met the President and George-san too... and Bellstar-san...
+0017 | All of this... is thanks to you, Producer!
+0018 | Haha, I feel bad. It seems like I've done nothing but cause you trouble, Sonico-chan.
+0019 | That's not true!
+0020 | I'm so, so... grateful to you, Producer.
+0021 | I've learned so much!
+0022 | I've discovered all kinds of new things!
+0023 | And more than anything, it's been so much fun!
+0024 | ...Yeah. Being with you has been fun for me too, Sonico-chan.
+0025 | Lots of lives... and getting lots of smiles... Ehehe.
+0026 | ...You've become beautiful, Sonico-chan.
+0026 ! きれいになった: "become beautiful" (in looks and in spirit); kept literal because she echoes the word.
+0027 | Huh...? Beautiful, you mean?
+0028 | Yeah. When we first met, you were shy and kept your feelings hidden deep inside...
+0029 | You seemed a lot less sure of yourself than you are now.
+0030 | Oh... maybe... that's true...
+0031 | But you're different now, Sonico-chan.
+0032 | You tell me your feelings clearly... These days, it's the other way around: you're pulling me along.
+0033 | And that makes you look so much more beautiful than when we first met, Sonico-chan.
+0034 | Ah... um... well...
+0035 | Th... thank you... very much...
+0036 | But, the reason I can do that...
+0037 | Is because it's you, Producer...
+0038 | So, if... by some chance... I really have become beautiful... then...
+0039 | Then I'm sure... it's thanks to you, Producer.
+0040 | Was I able... to help you, then?
+0041 | Yes!
+0042 | ...I wanted to thank you properly before Bay Fest.
+0043 | For bringing me this far... For helping me grow this much.
+0044 | For teaching me to face forward and keep going...
+0045 | I'm... so glad I believed in you, Producer.
+0046 | I'm glad I believed in you too, Sonico-chan.
+0047 | The two of us, gazing into each other's eyes...
+0048 | Maybe...
+0049 | Might have looked as though we were bound by a trust deeper than that of a producer and an idol.
+0050 | Somehow, the way this is going, it sounds like we're saying goodbye.
+0051 | Wawa, th-that's not what I meant...!
+0052 | Wh-what I mean is, please keep taking good care of me from now on!
+0053 | Yeah. Likewise, Sonico-chan.
+0054 | Let's work hard so Bay Fest is a success.
+0055 | ...Okay!
+0056 | And so, one hot, hot summer day came to an end...
+0057 | In the park of our memories, we took a good look at the road we'd walked together, and where it led.

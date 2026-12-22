@@ -1,0 +1,61 @@
+@file main/12mainB040
+# Prefilled from 12mainP040 (reviewed reference route): 12 shared units. Do not change them.
+# TODO units to draft (37): 0000,0001,0002,0003,0004,0005,0006,0007,0008,0009,0010,0011,0012,0013,0014,0015,0016,0017,0018,0019,0023,0026,0028,0029,0030,0035,0036,0037,0038,0039,0040,0041,0043,0044,0045,0046,0047
+# Black route, chapter 12 ending (typhoon branch, after 12mainB030). Sonico's set at the indoor Hard Sell Stage, a
+#   packed live house so hot the ceiling drips with condensation. In her alluring stage persona she promises to
+#   deliver "my love" (cf. 12mainB030), and the crowd demands an encore before the song is even over.
+# The wink: she finds the Producer in the crowd, points and winks, because of her promise to Kurumi (12mainN019 #0159,
+#   flashback 0027). Streamed worldwide, it will reach Bellstar. The ticket glows hot; its blank now bears a message that
+#   suits her (not shown). A scrap of a finished past became a ticket to a dream. He cheers with everyone to the end.
+# Shared lines with 12mainP040 kept word for word (0027 restored to a literal \n; the prefill had split it).
+0000 | The heat was so intense I was sweating just from watching.
+0001 | Drops were dripping from the live house ceiling.
+0002 | The heat and humidity were so high that condensation was forming.
+0003 | Everyone! More, even mooore!
+0004 | You can get even more fired up, can't youuu!?
+0005 | Even in these conditions, Sonico-chan up on stage hadn't changed one bit.
+0006 | If anything, she was becoming more alluring and more powerful.
+0007 | Fufufu, in that case~!
+0008 | My love!
+0009 | I'll deliver every last bit of it to youuu!
+0010 | Heedless of the dripping sweat, Sonico-chan sang with all the voice she had.
+0011 | She was a genuine idol, the real thing, worthy of that stage.
+0012 | The song had barely ended, yet calls for an encore were already surging up.
+0013 | As if they feared the stage might stop, even for a moment.
+0014 | Sonico-chan answered their voices at once.
+0015 | All right, the next one really is the last song...!
+0016 | So all of you can enjoy it to the fullest!
+0017 | I'm going all out, with everything I've gooot!
+0018 | The audience roared in response.
+0019 | The excitement was at its absolute peak.
+0023 | Fufu♪
+0026 | It was because of what she'd told Kamijou-san.
+0026 ! Her promise to Kurumi at Chaotic Rush (12mainN019 #0159), quoted in 0027.
+0028 | Maybe she really was.
+0029 | She had seized the heart of every single person in this audience and wasn't letting go.
+0030 | That was the charm, the power to convince, the presence that Sonico-chan now had.
+0035 | Suddenly, something in my breast pocket felt strange.
+0036 | ...Is it getting hot?
+0037 | The cause was the ticket.
+0038 | As if worked up by the live's atmosphere, it was glowing hot.
+0039 | Looking closely, I saw that a message had been engraved where the words had been missing.
+0040 | Words that suited the Sonico-chan up on that stage perfectly.
+0041 | Honestly, what a mysterious fate.
+0043 | There she was, on the stage, under the spotlight.
+0044 | Dreaming a dream that was truly there, still unfolding even now.
+0045 | Now that she'd started running, she would surely race on, as far as the road could go.
+0046 | It made me feel a little lonely, but what I should be doing right now was...
+0047 | I threw my arm in the air like the people around me, and turned my face toward the stage.
+# shared
+0020 | In that instant, Sonico-chan's eyes met mine...
+0021 | No, wait, that's ridiculous.
+0022 | In a venue packed this full, there's no way she could tell where I was...
+0024 | Sonico-chan pointed at me and winked. There was no mistaking it.
+0025 | She did it so naturally that the rest of the crowd probably didn't notice, but...
+0027 | --Because I'm... really watching\n--all of you!
+0031 | This scene was being streamed all over the world.
+0032 | What would Bellstar think when she saw it?
+0033 | Even if she wasn't here, Sonico-chan's feelings were sure to reach her.
+0034 | Carried on her song, carried on her dance. To anyone, however far away.
+0042 | A scrap of paper, once nothing but a fragment of a past that was over, had become a ticket to a dream.
+0048 | Until the live came to an end, I kept cheering for Sonico-chan.

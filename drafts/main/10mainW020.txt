@@ -1,0 +1,164 @@
+@file main/10mainW020
+# White route, chapter 10. The office, before a gravure shoot. The Producer has told Myako-san (Miyako) about the Bellstar
+#   problem (10mainN010: how to surpass her before Bay Fest). She has no easy answer; Sonico blames herself.
+# The President bursts in, delighted: she has booked Sonico as headliner of ＜２＞Rock Castle＜２＞ at a huge Rococo-style hall,
+#   and the second sheet reveals a double headliner with Bellstar Hoshikage, two weeks away. Sonico faints into "floaty" mode.
+# Sonico insists on going all out so Bellstar will acknowledge her. Miyako's idea: a stage even animals are won over by,
+#   via overnight special training (the White version of Hibiki's plan in 10mainP020).
+# Prefilled from 10mainP020 (reviewed reference route): 4 shared units. Do not change them.
+# TODO units to draft (147): 0001,0002,0004,0005,0006,0007,0008,0009,0010,0011,0012,0013,0014,0015,0016,0017,0018,0019,0020,0021,0022,0023,0024,0025,0026,0027,0028,0029,0030,0031,0032,0033,0034,0035,0036,0037,0038,0039,0040,0041,0042,0043,0044,0045,0046,0047,0048,0049,0050,0051,0052,0053,0054,0055,0056,0057,0058,0059,0060,0061,0062,0063,0064,0065,0066,0067,0068,0069,0070,0071,0072,0073,0074,0075,0076,0077,0078,0079,0080,0081,0082,0083,0085,0086,0087,0088,0089,0090,0091,0092,0093,0094,0095,0096,0097,0098,0099,0100,0101,0102,0103,0104,0105,0106,0107,0108,0109,0110,0111,0112,0113,0114,0115,0116,0117,0118,0119,0120,0121,0122,0123,0124,0125,0126,0127,0128,0129,0130,0131,0132,0133,0134,0135,0136,0137,0138,0139,0140,0141,0142,0143,0144,0145,0146,0147,0148,0149
+# shared
+0000 | We had a gravure shoot today, but we'd come to the office.
+0001 | Ara ara, so that's what happened~.
+0002 | It sounds like rather a difficult matter... I don't think I can give you an easy answer~.
+0003 | I suppose not...
+0004 | I-I'm sorry... It's all because I'm not good enough...
+0005 | That's not true. You're working really hard, Sonico-chan.
+0006 | That's right~?
+0007 | Sonico-san has so many wonderful qualities~.
+0008 | So the question is which of them to develop~.
+0009 | O-oh, I wouldn't say that...
+0010 | If anything, I'm sorry for bringing this up before the shoot, when you should be focusing on it.
+0011 | No, no, it's my problem too, after all, so it's totally fine!
+0012 | Still, this Bellstar-san must be quite amazing~.
+0013 | Yes... We've worked hard to get on equal footing with her.
+0014 | But she keeps working just as hard... and the gap isn't closing at all.
+0015 | If anything... it might even be widening.
+0016 | How should I put it... She's the real thing.
+0017 | Well, of course she's real~? She really does exist, after all~.
+0017 ! 本物 ("the real thing / genuine"): Miyako takes it literally as "she really exists". "real" carries both readings.
+0018 | Ah, no, of course she does, but...
+0019 | And of course, Sonico-san is right here too~.
+0020 | Just as Myako-san said...
+0021 | I believed Sonico-chan was the real thing too, just like Bellstar.
+0022 | So as long as I didn't get the producing wrong, she should be able to stand up to even Bellstar.
+0023 | What's this, what's this, a strategy meeting? Let me in on it too.
+0024 | President, good morning!
+0025 | Oh, Sakura-san, hello~.
+0026 | You're looking well too, Myako-san.
+0027 | Yes~, the shop's been doing good business lately. Maybe that's thanks to Sonico-san~.
+0028 | Well, for our part, we're getting free advertising at your shop, Myako-san.
+0029 | It's a case of mutual interests.
+0030 | Come to think of it, the President knew Myako-san...
+0031 | With her nose in all sorts of strange business, no wonder the President knew so many people.
+0032 | But you're looking well too, Sakura-san~.
+0033 | Fufufu... So you can tell?
+0034 | Yes, you look ever so happy~.
+0035 | Even I can tell that much... Actually, I have nothing but a bad feeling about this...
+0036 | I finally did it! I, Sakura Amagi, have made it happen!
+0037 | Um... made what happen?
+0038 | This! This, right here♪
+0039 | Wawawa!
+0040 | Well? Amazing, right?
+0041 | It's too close to read.
+0042 | I peeled off the paper she'd pressed against my face.
+0043 | Written on it was an event outline.
+0044 | "＜２＞Rock Castle＜２＞"...?
+0045 | Ara ara~, it looks like it's being held at a rather amazing place~.
+0046 | The venue was a huge concert hall in a Rococo-inspired style.
+0047 | It must hold quite a crowd, too.
+0048 | And we'll be performing at that event as the headliner!
+0049 | Wow~, President, that's amazing! I'll definitely come to see you!
+0050 | The event's date is... two weeks from now! I can't wait~!
+0051 | Look, you don't need to do such an obvious gag, okay?
+0051 ! 決まりきったボケ: Sonico's "boke" (playing dumb), assuming the President herself will perform.
+0052 | Why would I be performing in it? I'm not even an artist.
+0053 | The one performing is you, Sonico-chan.
+0054 | Huh? ...Okay.
+0055 | The headliner of this Rock Castle is... Sonico-chan, you!
+0056 | Wh-whaaaaaaaaat!?
+0057 | Mmm~~! That's my Sonico-chan, what a great reaction!
+0058 | That makes landing the job worth it!
+0059 | Wa-wawa, P-Producer, this is serious! We have to start practicing right away...!
+0060 | First, calm down, Sonico-chan.
+0061 | And President, if it was settled, you should've told us sooner!
+0062 | Oh, pipe down... I told you, the arrangements took time, didn't I?
+0063 | But that's Sakura-san for you~, landing a spot in such a big event~.
+0064 | Well, naturally~! But you know, this isn't the part that gave me trouble this time.
+0065 | Oh my~, is that so?
+0066 | That's right. The reason it took so long is written on the second page!
+0067 | The second page...?
+0068 | I hadn't noticed until the President said so, but there was indeed another sheet.
+0069 | It seemed to list the performers' names.
+0070 | At the very top, Sonico-chan... and then.
+0071 | ......Ah.
+0072 | There was Bellstar Hoshikage's name.
+0073 | Wait, this is...!?
+0074 | That's right, Sonico-chan isn't the only headliner!
+0075 | It's a double headliner: Super Sonico and Bellstar Hoshikage!
+0076 | Whaaat!?
+0077 | Ara ara~...
+0078 | Only when you stand in the same position can you tell who's better!
+0079 | B-but we only have two weeks for this!?
+0080 | If it were up to me, right now would be fine! What good are you without that kind of drive!?
+0081 | Even so, that's just...
+0082 | I've got everything properly set up! There's only one thing left to do: a head-on showdown!
+0083 | But... being told this out of nowhere puts you in a tough spot too, right, Sonico-chan?
+0084 | ......
+0085 | Sonico-chan?
+0086 | ...Sonico-chan!? Pull yourself together!
+0087 | Awahawa-awawaa~~...
+0088 | Even when I shook her, I couldn't get a proper answer.
+0089 | Maybe it was one shocking piece of news after another.
+0090 | Sonico-chan's mind seemed to have drifted far away!
+0091 | That's how it is, so do your best! I'm off to make the final arrangements.
+0092 | Huh, wait, President, we're not done talk--
+0093 | Without even hearing me out, the President dashed out of the room.
+0094 | Unbelievable...
+0095 | The time until we'd share a stage with Bellstar had gone from a month to two weeks... cut in half.
+0096 | Hau... I feel all floaty~...
+0097 | F-for now, I've got to bring Sonico-chan's mind back here...
+0098 | I-I'm so sorry...
+0099 | No, it was so sudden... It can't be helped.
+0100 | That's right~.
+0101 | But there are only two weeks left, so this time...
+0102 | I felt bad for the President, but this was far too sudden.
+0103 | There was no time to prepare, and no time to plan countermeasures.
+0104 | So we should put Bellstar out of our minds for now and focus on the live in front of us, like always.
+0105 | I knew that.
+0106 | But...
+0107 | Would our usual approach really work against Bellstar Hoshikage...?
+0108 | Producer...
+0109 | Sorry, I know I'm the one who has to make a firm decision, but...
+0110 | U-um... I...
+0111 | I'm sorry...
+0112 | ...Why are you the one apologizing, Sonico-chan?
+0113 | Um, I think I'm probably thinking the opposite of what you're thinking, Producer...
+0114 | Huh?
+0115 | Um... I... want to take it on with everything I've got.
+0116 | I know that at times like this, I should calmly think about what to do...
+0117 | I think I understand that... But!
+0118 | I don't want to show Bellstar-san a half-hearted stage!
+0119 | I want to show her that I'm working hard too... and, um, I want her to acknowledge me.
+0120 | Sonico-chan...
+0121 | ...It seemed I'd been about to make a mistake again.
+0122 | I-I'm sorry... I'm sure you're thinking something different, Producer, but...
+0123 | ...That's not so.
+0124 | No... sorry. You're not wrong.
+0124 ! 違ってはいないよ: he first denies it reflexively (0123), then admits her guess is right: he was leaning toward the cautious option.
+0125 | But honestly, I was torn.
+0126 | If we choose the path of fighting Bellstar, it'll surely put a burden on you, Sonico-chan.
+0127 | But if you, Sonico-chan, are telling me you choose that path...
+0128 | ...Let's go all the way, Sonico-chan!
+0129 | ...Yes!
+0130 | Ufufufu~, in that case, I have one good idea~.
+0131 | Huh? A good idea?
+0132 | Yes~. Sonico-san is very popular with animals, isn't she~?
+0133 | I was thinking maybe you could focus on that side of her~.
+0134 | In other words~, she just needs to put on a stage that even the animals are won over by~.
+0135 | I-I see...
+0136 | Bellstar's lives captivate people and feel wonderful precisely because they can be grasped rationally.
+0137 | So we just need a live that appeals to instinct... is that it?
+0138 | But isn't that something really difficult...?
+0139 | And so~, are your schedules free~?
+0140 | If it's all right with you~, why don't we stay overnight somewhere for special training~?
+0141 | Overnight?
+0142 | I'm fine with it, but...
+0143 | I-I'm fine too!
+0144 | Understood~. Then I'll go ahead and get things ready~.
+0145 | Myako-san said it with an even bigger smile than usual.
+0146 | Overnight special training.
+0147 | It was a tough schedule, but this was no time to complain.
+0148 | To build enough strength to beat Bellstar, we'd throw ourselves into the training with everything we had.
+0149 | ...That said, that was still a ways off.
+0150 | For now, let's focus on the gravure shoot in front of us!

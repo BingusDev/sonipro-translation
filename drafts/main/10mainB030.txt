@@ -1,0 +1,260 @@
+@file main/10mainB030
+# Black route, chapter 10. Kurumi's overnight training (set up in 10mainB020). Station, then a deserted island.
+# Sonico got Kitamura's reluctant OK; his message "I am always watching" chills the Producer (she reads it as kind).
+# On the island: no lodging, they sleep "wherever"; there "shouldn't" be dangerous animals. Kurumi's odd quiz (found bread,
+#   an apple tree: Sonico answers like a good girl; "a kind of charm"), smell training ("the smell of my own kind"),
+#   vocal drills: Kurumi's "demonstration" is a wolf howl, and something howls back (the Producer hopes not wolves).
+# Hours later it isn't clicking. Kurumi: Sonico is too kind and pure to change at the core; against Bellstar, a surface act
+#   won't do, so she tries a "last resort": "Sit." She hypnotizes Sonico with her wagging bangs (the "tail" of her dog hat,
+#   02mainN060) into a "loup-garou", an alluring, thrilling woman ("self-improvement"). Sonico wakes in sultry stage mode
+#   ("everyone's sweetheart") and starts the island live. Song picked at random (0241 = 10mainP030 #0186).
+# Shared with 10mainP030: 0055, 0059, 0069, 0241 (reviewed English, do not change).
+0000 | As Kamijou-san had told me on the phone the other day, Sonico-chan and I were at the station.
+0001 | She'd said we'd be taking a train, but she hadn't told us where we were going.
+0002 | Apparently she didn't want us bracing ourselves for anything, but that just made me more curious.
+0003 | It's like we're going on an overnight trip! I'm a little excited!
+0004 | Ah, of course I'll give the training everything I've got!
+0005 | But... ehehe, I just can't help it...
+0006 | I know how you feel.
+0007 | By the way, Sonico-chan, you did clear it properly, right?
+0008 | Of course!
+0009 | The Manager looked a little troubled, but I managed to get his permission!
+0010 | I-I see.
+0011 | I knew exactly how Kitamura-san felt.
+0012 | Even if we weren't alone, no manager could allow a man and a woman to stay overnight together.
+0013 | I had to show him I could be trusted and put Kitamura-san's mind at ease!
+0014 | Oh, that reminds me! The Manager asked me to pass on a message to you, Producer!
+0015 | Huh? From Kitamura-san?
+0016 | Yes~! Um, let's see...
+0017 | "I am always watching."
+0018 | ...is what he said!
+0019 | I'm sure he meant he's always watching over us!
+0020 | Uuu~~!! To repay the Manager's feelings...!
+0021 | I'll give it everything I've got!
+0022 | Huh, Producer? You look a bit pale. Are you all right?
+0023 | ...Yeah, I'll do my best too.
+0024 | Sonico-chan took it figuratively, but to me it meant Kitamura-san would be watching us, physically.
+0025 | I'll be extremely careful...
+0026 | Yo, I'm a little late.
+0027 | Wait, you look pale. You okay?
+0028 | We got trainin' ahead. If you ain't feelin' good, maybe you'd better not come.
+0029 | ...No, I have a feeling I'd get in trouble if I didn't go.
+0030 | Huh?
+0031 | I'm fine. I just need to be careful, that's all.
+0032 | Good morning, Kamijou-san!
+0033 | Sonico looks fine, at least. You got your resolve ready?
+0034 | Yes! Resolve: complete! I'm in your hands today!
+0035 | Heh, I'm lookin' forward to seein' how long that energy lasts.
+0036 | Led by Kamijou-san, we set off for the training site.
+0037 | I didn't know where we were going, but Kamijou-san's bangs kept wagging the whole way.
+0037 ! 前髪 (bangs) that sway like the "tail" on her dog-face hat (02mainN060; 0208 calls it a tail). "Wagging" carries the happy-dog hint for 0038.
+0038 | Maybe she'd been looking forward to today's training too...
+0039 | ...Or so I could tell myself, without a care, until a few hours earlier...
+0040 | Amaziiing~!
+0041 | Changing trains, then boarding a boat... we had come to an island I'd never seen before.
+0042 | It's like we've gone abroad~!
+0043 | A blue sea, sparkling in the shining sun.
+0044 | A pure white beach.
+0045 | A scene that just screamed "summer!" spread out before us.
+0046 | Yeah, it kind of feels... like we came here to play, not to train.
+0047 | Hey, hey, don't go slackin' off on me.
+0048 | Y-yes!
+0049 | Um, by the way, is there anywhere to stay around here...? It kind of looks like there's nothing but nature...
+0050 | 'Course there ain't. We didn't come here to have fun.
+0051 | Th-then where are we going to sleep?
+0052 | Wherever.
+0053 | Are you serious!?
+0054 | 'Course I am. We didn't come here to have fun.
+0055 | ......
+0056 | ...I never imagined we'd end up doing survival camping.
+0057 | What? Got a problem with that?
+0058 | Sonico's fine with it, right?
+0059 | Yes!
+0060 | Sonico-chan agreed happily.
+0061 | Aren't girls usually the ones who worry about this sort of thing...?
+0062 | ...All right, fine.
+0063 | Is there really no one here but us?
+0064 | Yeah, supposedly.
+0065 | What do you mean, "supposedly"?
+0066 | I don't know this island inside out. Can't say for sure.
+0067 | There aren't any animals that would hurt people... right...?
+0068 | There ain't... I think.
+0069 | ......
+0070 | I'll pray to the gods that nothing happens.
+0071 | All right, let's get started, then.
+0072 | Yes! I'm in your hands!
+0073 | First, I'm gonna give you a few questions. Answer 'em.
+0074 | Okay.
+0075 | One day, while out for a walk, you find a paper bag.
+0076 | Inside it is some delicious-looking bread.
+0077 | What do you do with the bread?
+0078 | ...Huh?
+0079 | Never mind, just answer however you feel like.
+0080 | O-okay... um, I'd look for the owner!
+0081 | I'm sure they'd be super sad that they dropped it!
+0082 | ...Good. Next, question two.
+0083 | As you walk along, you come across an apple tree.
+0084 | It's full of apples, and they all look delicious.
+0085 | So, what do you do?
+0086 | Um... somebody might have grown that tree, so I'd hold back and walk on by!
+0087 | ...Good. Perfect.
+0088 | R-really?
+0089 | Yup.
+0090 | Um... what was the point of those questions...?
+0091 | Don't sweat it. It's kinda like a good-luck charm.
+0092 | O-okay...
+0093 | All right, so first off...
+0094 | What are you feelin' right now?
+0095 | Feeling...
+0096 | Um, I feel the dazzling sunlight, and the nice sea breeze!
+0097 | That ain't it.
+0098 | Huh?
+0099 | If we're talkin' what you feel right now, it's gotta be smells, right?
+0100 | I-I see! In that case...!
+0101 | Sniff sniff... sniff sniff...
+0102 | Sniff sniff! ...Sniff sniff sniff...!
+0103 | Uuu... um... all I could smell... was the sea...
+0104 | Figures. But my nose is pickin' up other smells too.
+0105 | If I had to describe it... yeah, this is the smell of my own kind.
+0105 ! 仲間の匂い: "the smell of companions"; with the wolf howls that follow, "my own kind" keeps Kurumi's dog/wolf hint without spelling it out.
+0106 | Your... own kind?
+0107 | Yeah. Your smell's mixed in there too, by the way, Sonico.
+0108 | Ah, wawa...
+0109 | Well, I ain't sayin' you gotta sniff out that much, but you oughta pick up a bit more than that.
+0110 | I-I'm sorry...
+0111 | All right, next up is vocal practice.
+0112 | Y-yes!
+0113 | Nobody's here but us anyway, so go all out. For starters, let's hear you yell.
+0114 | Understood!
+0115 | ......Mm.
+0116 | Hhhhhh~~~...
+0117 | Hiiiyaaaaaaaaaaaaaah!!
+0118 | Knew it. Bein' in a band, you sure got a voice on you.
+0119 | But you can go further than that, can't ya?
+0120 | Y... yes.
+0121 | I did try my best, but... it's hard to go any further than that...
+0122 | All right, lemme show you how it's done.
+0123 | You will, Kamijou-san!? Please do!
+0124 | Kamijou-san, who never usually raised her voice, doing vocal practice. I was all ears myself.
+0125 | Here goes...
+0126 | Hhhhhhh~~~...
+0127 | Awoooooooooooooooooooooo!!
+0128 | So loud it made my ears ring.
+0129 | Actually, isn't this what you'd call a howl...?
+0130 | Huh?
+0131 | Wait, was it just me, or did something answer that howl just now...?
+0132 | *Cough, cough*... There. Been a while, but that'll do.
+0133 | Th-that's amazing, Kamijou-san! What a huge voice!
+0134 | Kamijou-san, do you do music or anything like that?
+0135 | Not really, no...
+0136 | Um... this might just be my imagination.
+0137 | But I feel like something somewhere answered your voice just now, Kamijou-san...
+0138 | Huh? What're you talkin' about?
+0139 | Um, could you do that one more time?
+0140 | ...Fine, whatever.
+0141 | Hhhhhhh~~~...
+0142 | Awoooooooooooooooooooooo!!
+0143 | Just like before, Kamijou-san's how-- voice echoed all around.
+0143 ! とおぼ……声: he starts to say 遠吠え (howl) and corrects himself to 声 (voice).
+0144 | I listened closely for a while, but nothing came back.
+0145 | ...Sorry, I guess I was mistaken.
+0146 | Huh? Well, whatever. All right, back to trainin'.
+0147 | Y-yes!
+0148 | The two of them went back to training.
+0149 | ...So it really was just my imagination.
+0150 | Of course. There's no way there'd be wolves in a place like th...
+0151 | ...Th-there aren't, right?
+0152 | A few hours later.
+0153 | ......
+0154 | ......S-
+0155 | ...Sorry...
+0156 | Things just weren't clicking, and the air started to grow heavy.
+0157 | ...Let's take a quick break.
+0158 | O-okay...
+0159 | Sonico-chan had shrunk right into herself.
+0160 | She definitely needed a change of pace.
+0161 | Kamijou-san, do you have a minute?
+0162 | Huh? You goin' somewhere?
+0163 | Sonico-chan, take a little break, okay?
+0164 | Okay...
+0165 | It doesn't seem to be clicking... What do you think the problem is?
+0166 | Well... let's see...
+0167 | I think Sonico's workin' hard.
+0168 | But, how do I put it... it ain't like you can change who she is at the core.
+0169 | At the core... huh.
+0170 | That girl's just too kind at heart. Too pure.
+0171 | So maybe there's a limit to producin' her in the direction you want.
+0172 | A surface act'd get by most of the time, I figure. But against Bellstar Hoshikage...
+0173 | ...I understood exactly what Kamijou-san was saying.
+0174 | But Sonico-chan and everyone around us had agreed to this, worked together, and made it this far.
+0175 | We couldn't change course now...!
+0176 | Easy, calm down. That's why, uh...
+0177 | I'm thinkin' of tryin' a last resort.
+0178 | A last resort...?
+0179 | Yeah. It just shelves the problem in front of us, so it might not fix anything in the end, but...
+0180 | Wh-what kind of method is it?
+0181 | ...Just watch.
+0182 | I didn't think there was any need to be so coy about it, though.
+0183 | Without explaining any further, Kamijou-san went back over to Sonico-chan.
+0184 | All right, Sonico. This is your last try.
+0185 | If this don't work... give up on beatin' Bellstar this time.
+0186 | ...Okay.
+0187 | Whether this'll work or not... honestly, even I don't know.
+0188 | Even so... will you trust me, and follow me?
+0189 | ...Yes!
+0190 | Sonico-chan didn't hesitate.
+0191 | To stand up to a rival like Bellstar, trust in your companions was absolutely essential.
+0192 | ...All right! Let's get started...!
+0193 | Kamijou-san seemed to have steeled her own resolve too, and slowly approached Sonico-chan.
+0194 | ...Okay, first...
+0195 | Sit.
+0195 ! おすわり: the command for a dog.
+0196 | O-okay...
+0197 | Without any resistance, Sonico-chan sat down right there.
+0198 | What on earth was about to begin...?
+0199 | All I could do was watch with bated breath.
+0200 | Then Kamijou-san brought her face close to Sonico-chan's.
+0201 | Closer and closer. So close they could feel each other's breath.
+0202 | Listen, Sonico. Look at these bangs.
+0203 | O-okay...
+0204 | ......
+0205 | ...Huh?
+0206 | Just look. Don't you dare take your eyes off 'em.
+0207 | O-okay...!
+0208 | Just as Kamijou-san said, Sonico-chan stared at her bangs... or rather, her tail.
+0209 | Good, keep lookin'... and picture 'em swingin' left and right.
+0210 | ...Mmn...
+0211 | Then her bangs slowly began to sway.
+0212 | ...Wait, she can move those at will!?
+0213 | How's that... they move just like you pictured, right...?
+0214 | Y... es...
+0215 | After a while of that...
+0216 | Sonico-chan's eyes gradually went all hazy and dreamy.
+0217 | Wait, is this...
+0218 | Now... you're gonna become a loup-garou...
+0218 ! ルーガルー: loup-garou, French for werewolf, kept as in the Japanese; 0219 explains it.
+0219 | A wolf in human skin...
+0220 | And you'll set yourself free... and become an alluring, thrilling woman...
+0220 ! 刺激的: same word family as the Black concept 刺激をお届けします ("Delivering a thrill to everyone"), hence "thrilling".
+0221 | Here we go...
+0222 | As if to seal it, Kamijou-san clapped her hands together once, loudly.
+0223 | Sonico-chan gave a single start, but now her head hung, and I couldn't see her face.
+0224 | Phew~...
+0225 | U-um, Kamijou-san, you look like you've just finished a job well done, but this is...
+0226 | Yup. Self-improvement.
+0226 ! 自己啓発: "self-development / self-help", her deadpan name for what is obviously hypnosis.
+0227 | No, that's not what I...
+0228 | Just as I was about to go on, Sonico-chan suddenly raised her head.
+0229 | Her eyes had a strangely fixed look to them...
+0230 | All right, Sonico. Show 'em what you've really got.
+0231 | Yes~...
+0232 | Fufufu... Sonico is everyone's sweetheart, so I'll hold you tight and make you crazy about me!
+0233 | And I'll give you all lots and lots of love!
+0234 | So listen to me rea~lly closely, okay?
+0235 | Sonico-chan was clearly not her usual self.
+0236 | What's more, she apparently meant to start the live just like this.
+0237 | Kamijou-san seemed satisfied, but...
+0238 | Well then~, here I gooo~!
+0239 | ...Admittedly, I was curious myself about what kind of live this would be.
+0240 | With anxiety and anticipation in my heart, I decided to watch over Sonico-chan's live.
+0241 | A Normal-difficulty song is picked at random: HAPPY☆LUCKY STAR!, Jyonetsu Rocket or Love & Peace+.

@@ -27,7 +27,7 @@
 0018 | What? No, nobody would ever drop out of that...
 0019 | Honestly... Don't you keep up with the news at all?
 0020 | What the President tossed over to me was this morning's paper.
-0021 | The headline was splashed across it in huge letters: "Mysterious Explosion at Idol's Live".
+0021 | The headline was splashed across it in huge letters: "Mysterious Explosion at Idol's Live."
 0022 | A blast at an eye-patched goth-loli idol's live. Likely the finale fireworks; the cause is under investigation...?
 0022 ! ゴスロリ = gothic lolita fashion; "goth-loli" is the usual English shorthand.
 0023 | The fire was only a small one, so there were no casualties...
@@ -48,7 +48,7 @@
 0037 | If we take first place in the fan vote, that is.
 0038 | W-wow, r-really!?
 0039 | The conditions are simple and clear.
-0040 | First, place in the top three of the fan vote, which runs until July 15, and make the "＜３＞final audition＜３＞".
+0040 | First, place in the top three of the fan vote, which runs until July 15, and make the "＜３＞final audition＜３＞."
 0041 | The final audition...!
 0042 | Then, only the one act chosen at that final audition...
 0043 | ...gets the honor of a ticket to Bay Fest.

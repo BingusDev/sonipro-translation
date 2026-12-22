@@ -1,0 +1,58 @@
+@file main/12mainP040
+# Pink route, chapter 12 ending (typhoon branch, after 12mainP030). Sonico's set at the indoor Hard Sell Stage, packed
+#   full. Huge applause and an unplanned encore; she launches it with "powerrr" and "spirits" and a "Hiyaaah!".
+# Mid-song she finds the Producer in the crowd, points and winks: he recalls her promise to Kurumi (12mainN019, the
+#   flashback 0025) that she watches every face. The show streams worldwide; even if Bellstar isn't there, it'll reach her.
+# The Ticket of Fate glows: the blank event name now bears words that suit Sonico (not shown). Tragedy avoided; his
+#   "scrap of a finished past" became a ticket to a dream. She'll accelerate beyond anyone's reach (First Astronomical
+#   Velocity motif). He pockets the ticket and cheers with everyone else until the end.
+0000 | Sonico-chan's stage came to an end.
+0001 | It was over in the blink of an eye.
+0002 | As Sonico-chan bowed, loud cheers and endless applause poured down on her.
+0003 | Under the spotlight, sweat glistening, Sonico-chan turned a smile on the audience that shone just as bright.
+0004 | Thank you all so, so much for today!
+0005 | Her words drew an even bigger cheer.
+0006 | Bowing again and again to the audience, Sonico-chan was an idol, through and through.
+0007 | The size of the venue didn't matter. If anything, a place this size had a sense of unity all its own.
+0008 | Right now, the audience's hearts and Sonico-chan's were one.
+0009 | From somewhere, calls for an encore rose up.
+0010 | An encore wasn't on the schedule, but Sonico-chan looked overjoyed.
+0011 | The staff in the wings gave her the signal, and Sonico-chan took the mic again and began to speak.
+0012 | ...Okay, you got it!
+0013 | Then, just one more song!
+0014 | This time it really, truly is the very last one, so I'm going all out~!
+0015 | So I can deliver powerrr to everyone! Making our spirits ring out as far as they'll go!
+0016 | Hiyaaaaaaaaaaaaaaah!!
+0017 | Her hand shot high into the air.
+0018 | In that instant, Sonico-chan's eyes met mine...
+0019 | No, wait, that's ridiculous.
+0020 | In a venue packed this full, there's no way she could tell where I was...
+0021 | Yay♪
+0022 | Sonico-chan pointed at me and winked. There was no mistaking it.
+0023 | She did it so naturally that the rest of the crowd probably didn't notice, but...
+0024 | All of a sudden, I remembered that talk with Kamijou-san.
+0025 | --Because I'm... really watching\n--all of you!
+0025 ! Flashback to Sonico's promise to Kurumi at Chaotic Rush (12mainN019 #0159); keep in step with that draft's wording.
+0026 | A wry smile escaped me.
+0027 | Sonico-chan was looking at each face in the crowd, one by one, and truly delivering her song to them.
+0028 | This scene was being streamed all over the world.
+0029 | What would Bellstar think when she saw it?
+0030 | Even if she wasn't here, Sonico-chan's feelings were sure to reach her.
+0031 | Carried on her song, carried on her dance. To anyone, however far away.
+0032 | As if in answer to the soaring live, the ticket was glowing against my chest.
+0033 | The ticket whose event name had been blank.
+0034 | Words that suited the Sonico-chan of today perfectly were now engraved there.
+0035 | It looked like I'd managed to avoid that thing called tragedy.
+0035 ! Callback to Muse's prophecy in 00mainN020: fail to bring people joy and "tragedy will surely follow".
+0036 | This ticket was where everything began.
+0037 | A scrap of paper, once nothing but a fragment of a past that was over, had become a ticket to a dream.
+0038 | I really had made my dream come true.
+0039 | Honestly... Sonico-chan is an amazing idol.
+0040 | She makes not just her audience happy, but even me.
+0041 | Sonico-chan has started running now, hasn't she?
+0042 | Toward the future ahead.
+0043 | I had a feeling she would keep accelerating, and someday race on at a speed no one could match.
+0043 ! Echoes the band name First Astronomical Velocity (the speed needed to reach orbit).
+0044 | But for now...
+0045 | I tucked the ticket into my breast pocket and threw my arm in the air like everyone else.
+0046 | Until the live came to an end, I kept cheering for Sonico-chan.

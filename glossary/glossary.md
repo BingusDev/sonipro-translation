@@ -76,7 +76,7 @@ Decisions are logged in `notes/decisions.md`. To change a term, edit it here and
 | サマードリームフェスティバル / サマードリームフェス | **Summer Dream Festival / Summer Dream Fest** | wave 3 | |
 | ４６４９ | **4649** | decided (bare name; a pun on yoroshiku, deliberately not glossed) | George's live house |
 | 縁日 | **shrine festival** | wave 3 | |
-| ロックキャッスル | **Rock Castle** | proposed | |
+| ロックキャッスル | **Rock Castle** | used (Aug 18 festival; top prize トップオブキャッスル = **Top of Castle**) | |
 | ポテンシャル／ヘビー／ハードセルステージ | **Potential / Heavy / Hard Sell Stage** | proposed | Festival stages. |
 | ミューズショップ | **Muse Shop** | in-game English (shop logo "MUSE SHOP") | |
 | ハコ | "venue", "the box" (live-house slang) | — | |

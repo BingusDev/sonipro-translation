@@ -1,0 +1,144 @@
+@file main/12mainB050
+# Prefilled from 12mainP050 (reviewed reference route): 32 shared units. Do not change them.
+# TODO units to draft (97): 0017,0018,0019,0020,0021,0022,0023,0024,0025,0026,0027,0028,0029,0030,0031,0032,0033,0034,0035,0036,0037,0038,0039,0040,0041,0042,0043,0044,0045,0046,0047,0048,0049,0050,0051,0052,0053,0054,0055,0056,0057,0058,0059,0060,0061,0062,0063,0064,0065,0066,0067,0068,0069,0070,0071,0072,0073,0074,0075,0076,0077,0078,0079,0080,0081,0082,0083,0084,0085,0086,0087,0088,0090,0091,0092,0093,0094,0095,0096,0097,0098,0103,0104,0105,0107,0108,0110,0111,0112,0113,0114,0115,0116,0117,0118,0126,0127
+# Black route, chapter 12. Bay Fest dressing room (typhoon diverted; 0000-0016 shared with Pink 12mainP050).
+# Kurumi arrives ("essential" to the live) and offers to do "it" right away: the hypnotic switch from 10mainB030.
+#   Sonico declines: she wants to do today's stage on her own strength, or her true feelings won't get across.
+#   Kurumi weighs her, sees she has steeled herself (腹をくくった; cf. the choice in 12mainB015), and agrees.
+# Thanks: the Producer and Sonico thank Kurumi; she's embarrassed ("Bay Fest ain't even over yet"). Sonico repeats her
+#   12mainN019 promise to find her in the crowd. The Producer reflects that today's live has that much meaning.
+# The crowd: the venue is packed past capacity (seaside stages closed, overseas acts grounded). Sonico: a live people can
+#   enjoy "even without Kamijou-san's help". "Go have fun!" (12mainN019 callback). The ticket glows. -> 12mainB060.
+0017 | Yes?
+0018 | 'Sup~.
+0019 | It was Kamijou-san who'd come to the dressing room.
+0020 | Right now, her presence was absolutely essential for the live.
+0021 | Sorry, am I a little late?
+0022 | No, no, not at all. Thank you for coming.
+0023 | Hello, Kamijou-san!
+0024 | Yo. Figured you'd be nervous, but guess not.
+0025 | Ah, no, I am nervous, but I'm more excited about doing the live...
+0026 | ...You've changed a lot in just a few days, huh.
+0027 | D-do you think so?
+0028 | Looks that way to me. Guess the guy over there did his job right.
+0029 | I just told her what I wanted to tell her.
+0030 | That's what doin' your job means.
+0031 | Okay, let's get it done right now, then, Sonico.
+0031 ! Kurumi means her pre-show "switch": the hypnosis from 10mainB030 that brings out the stage persona.
+0032 | U-um!
+0033 | Hm?
+0034 | Today's stage... I want to do my best on my own strength!
+0035 | Sonico-chan's sudden words took me by surprise.
+0036 | But Kamijou-san seemed even more surprised than I was.
+0037 | ...You sure about that? On a stage this big, you'd be goin' in cold.
+0038 | ...Yes!
+0039 | .........
+0040 | Kamijou-san looked straight at Sonico-chan.
+0041 | As if she were gauging what Sonico-chan really meant.
+0042 | Sonico-chan met that gaze head-on.
+0043 | There was no hesitation in her eyes.
+0044 | ...So you've steeled yourself, huh.
+0045 | Yes. Um, I'm sorry it took me so long.
+0046 | I really do have to do today's live properly, on my own strength.
+0047 | Otherwise, I don't think I could get my true feelings across...
+0048 | All right, I get it.
+0049 | If you're that set on it, then go ahead and do it on your own strength.
+0050 | Ah... yes! Thank you so much!
+0051 | But... I'm sorry. You came all this way, and then suddenly...
+0052 | I was plannin' to come either way, so don't sweat it.
+0053 | By the way, you seen the stage yet?
+0054 | Ah, actually, not yet...
+0055 | They showed us straight to the dressing room, so...
+0056 | Then ya better go take a look.
+0057 | ...Is there some kind of special setup on the stage?
+0058 | Nah, nothin' special.
+0059 | You just oughta see for yourself what Bay Fest is all about.
+0060 | She said it as if she were hinting at something, but...
+0061 | If Kamijou-san was recommending it, she must have had a good reason.
+0062 | Well then, we still have time, so let's go check it out.
+0063 | Yes, let's!
+0064 | What about you, Kamijou-san?
+0065 | I'm headin' out to the audience.
+0066 | I see...
+0067 | Um, thank you so much for everything. I'll make sure what you taught us doesn't go to waste.
+0068 | Um, thank you so, so much for teaching me so many things!
+0069 | What's with gettin' all formal on me all of a sudden...
+0070 | Bay Fest ain't even over yet. This ain't the time for that.
+0071 | That's true... But even so...
+0072 | Even so! I'm grateful to you, Kamijou-san. I wanted to tell you!
+0073 | Sonico-chan...
+0074 | At today's live, I'll show you I can put everything you taught me to use, Kamijou-san!
+0075 | Okay, okay, I get it, so get goin' already. Jeez, this is embarrassin'...
+0076 | U-um...
+0077 | What, there's more?
+0078 | I'll find you, Kamijou-san, I promise!
+0078 ! Repeats her promise from Chaotic Rush in 12mainN019 (#0158, same English).
+0079 | So, um... if you'd watch me... I'd be really happy.
+0080 | ...Yeah. Guess I'll at least watch from somewhere you can spot me easy, Sonico.
+0081 | I don't know why I ended up thanking her right then.
+0082 | Just as Kamijou-san said, it wasn't something to say before a live.
+0083 | And yet, before I knew it, the words had come out.
+0084 | If anything, I'd wanted to say it before Sonico-chan stepped onto this stage.
+0085 | That's how much today's live meant.
+0086 | Waaah...
+0087 | Beside me, Sonico-chan let out a cry of wonder.
+0088 | I knew exactly how she felt. I'd caught my breath, too.
+0090 | Every one of them had come to see the shows.
+0091 | Their faces were full of anticipation.
+0092 | That's right. They were eagerly waiting.
+0093 | For Sonico-chan's stage, which was about to begin.
+0094 | I knew lots of people come to Bay Fest, but...
+0095 | Seeing it like this... it's overwhelming...
+0096 | Yeah...
+0097 | Still, it felt like there were even more people than the Bay Fest crowds I usually saw...
+0098 | Oh, right... Some of the stages are out of use, aren't they...?
+0103 | Yeah. That's probably why it's this crowded.
+0104 | It's outdoors, so there's probably no exact count, but it had to be right at capacity.
+0105 | In that case!
+0107 | Alllright! I'm gonna give it my all~!
+0108 | Yeah. With that spirit, you'll be fine.
+0110 | ...A live everyone can enjoy without a worry, even without Kamijou-san's help!
+0111 | ＜１＞I'll pull it off, I promise!＜１＞
+0112 | Facing an audience this huge, Sonico-chan said it clearly.
+0113 | There was no hesitation in her. She was simply facing forward.
+0114 | So I decided to tell her just these words.
+0115 | Go have fun!
+0115 ! Callback to "Go have fun." in 12mainN019.
+0116 | Okay! Watch me, Producer!
+0117 | I watched Sonico-chan go, her back brimming with determination.
+0118 | The way she looked, she was sure to be fine.
+0126 | ...Now then, Sonico-chan.
+0127 | Give us a wonderful stage.
+# shared
+0000 | At last, the day of Bay Fest had come.
+0001 | Shown to the dressing room, Sonico-chan and I were going over things one last time.
+0002 | Not that there was much left to do. We were well prepared.
+0003 | If anything, the point was to ease Sonico-chan's nerves.
+0004 | So, Sonico-chan, how are you feeling? Nervous?
+0005 | Ah, no, I mean, of course I'm nervous too, but, um...
+0006 | I feel like I'm just a teeny bit more excited than nervous.
+0007 | Good. Enjoying yourself is what matters most, Sonico-chan.
+0008 | Still... it's a good thing the typhoon turned away.
+0009 | Yes, it really is...!
+0010 | I was so worried my heart was pounding, but I heard it suddenly changed course...
+0011 | When I heard Mr. Typhoon's news, I let out a funny noise before I knew it!
+0012 | Maybe our wish reached all the way to the gods.
+0013 | If that's true, I'll have to thank them a whole lot!
+0014 | Then let's put our gratitude into the live.
+0015 | That's what would make them happiest, I bet.
+0016 | Okay, got it!
+0089 | The enormous venue that filled our view was packed with people, right to every corner.
+0099 | R-really?
+0100 | Yeah. I heard the stages closer to the sea were closed because of the typhoon.
+0101 | And... several overseas acts couldn't make it, because their flights were grounded.
+0102 | So some people changed their plans and came over here instead.
+0106 | I need to make it a stage that those people will enjoy too!
+0109 | Okay!
+0119 | Just as I was thinking that, I suddenly felt something odd against my chest.
+0120 | It was... the ticket.
+0121 | It was giving off heat and light, as if it couldn't wait for Sonico-chan's live.
+0122 | I'd never seen it react like this before.
+0123 | But... I was sure it would lead us to a wonderful future.
+0124 | After all, it was thanks to this ticket that I was here, like this, right now.
+0125 | Full of gratitude, I put the ticket away.
+0128 | That was all I was waiting for.

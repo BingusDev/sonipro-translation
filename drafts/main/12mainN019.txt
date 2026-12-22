@@ -1,0 +1,424 @@
+@file main/12mainN019
+# Chapter 12 (common), the day before Bay Fest. A typhoon is in the forecast. Sonico has the day off,
+#   and the restless Producer wanders into JET RECORDS, where Hibiki has Sonico hiding (same reason: nerves).
+# Hibiki shoos them out together; Nyan Q (Miyako: "just be yourself"; Regulus dives into Sonico's clothes again);
+#   Chaotic Rush (Kurumi will come; tells the Producer there's something HE should be saying to her).
+# Dusk by the sea, with the Bay Fest stage in the distance: he asks who she sang for in the park when they met.
+#   "For myself." He wants her to sing for herself; she admits she was scared. He gives her a mic, the same model
+#   he used when he still chased his dream, shows her the Ticket of Fate; she insists it wasn't fate but the two
+#   of them. He asks her to use the mic on the Bay Fest stage: "Go have fun."
+# Night: the Muse Shop. Muse can't stop a typhoon; maybe the joy they've created can help.
+0000 | Phew...
+0001 | I'd come outside, but there was nothing to do.
+0002 | I'd even brought my work bag out of habit, though it wasn't as if I'd left anything unfinished.
+0003 | All I could do was suffer the restlessness spreading through my chest.
+0004 | I, at least, ought to be keeping calm, and yet...
+0005 | Just then, a news screen on the street caught my eye.
+0006 | It looked like the weather forecast... Apparently, a typhoon was approaching.
+0007 | I don't like the sound of that. If the typhoon hits us head-on, what'll happen to Bay Fest...?
+0008 | ...No good.
+0009 | We don't even know if the typhoon will make landfall yet. There's no point worrying about that now.
+0010 | ...For now, I'll just go somewhere.
+0011 | I let my feet carry me wherever they liked.
+0012 | Before I knew it, I'd come to JET RECORDS.
+0013 | I wanted to talk with Komatsuri-san, someone who could share this restlessness.
+0014 | Maybe, without even realizing it, that's what I'd been thinking.
+0015 | Well, if it isn't the Producer!
+0016 | What brings you here today!?
+0017 | Have you come to buy CDs!? Or have you come to sell off your rights to produce Sonico-san!?
+0018 | CDs aside, I certainly didn't come to sell Sonico-chan's rights.
+0019 | I see... I was sure you wanted to become the Colonel!
+0019 ! 大佐 "the Colonel": almost certainly Colonel Tom Parker, Elvis's manager, infamous for selling off the rights to Elvis's recordings (the "infamous deal" in 0020). Left vague, as in the Japanese.
+0020 | I have no intention of making any infamous deals.
+0021 | I took the day off work today, so I thought I'd drop by... Am I in the way?
+0022 | Not at all! Not in the least! If anything, you're welcome, most welcome!
+0023 | But it's finally tomorrow, isn't it!
+0024 | ...Yes.
+0025 | Oh? You don't seem very cheerful, though?
+0026 | Ah, no, well...
+0027 | It's embarrassing to admit, but I'm nervous...
+0028 | Ahh, I see!
+0029 | It certainly is a big stage! I understand getting nervous!
+0030 | To tell the truth, I'm a little nervous too! Or rather, my heart's pounding over how it'll all turn out!
+0031 | However! The one standing on that stage won't be me, or you! It's Sonico-san!
+0032 | ...That's true.
+0033 | Sonico-chan is the one going on stage. She must be fighting more pressure and worry than I am.
+0034 | .........
+0035 | Oho, now you've started worrying about Sonico-san!
+0036 | Then I have good news for you!
+0037 | Huh?
+0038 | Sonico-san! You can come out now!
+0039 | When Komatsuri-san called toward the back of the shop...
+0040 | H-hello, Producer!
+0041 | Sonico-chan!? Huh, what are you doing here...?
+0042 | She came in just a little before you did!
+0043 | W-well, I was given the day off, but I just couldn't settle down...
+0044 | I see...
+0045 | It seemed Sonico-chan had come here for the same reason I had.
+0046 | I'm sorry... You told me to get plenty of rest, and I went out anyway...
+0047 | No, it's finally almost here. I know exactly how restless you feel.
+0048 | Same goes for me.
+0049 | You too, Producer?
+0050 | Yeah, I just couldn't sit still. So I dropped by here.
+0051 | Oh, so that's what happened!
+0052 | My, my, I'm so popular it's a problem!
+0053 | Sorry, we just...
+0054 | Not at all! As long as you buy CDs or instruments, you're customers!
+0055 | Komatsuri-san said it with a big smile. It made me feel a little lighter.
+0056 | Komatsuri-san, will you be coming to Bay Fest?
+0057 | Of course! If I don't go, who will!?
+0058 | I'm already looking forward to seeing Sonico-san's stage, full of spirits!
+0059 | Sonico-san, please show us a wonderful stage!
+0060 | Y-yes... I-I'll do my best.
+0061 | Fufufu... I almost feel like I'm marrying off my own daughter!
+0062 | P-pardon...?
+0063 | Sonico-chan didn't seem to quite get what Komatsuri-san meant, but...
+0064 | Somehow, I understood.
+0065 | Maybe it's a feeling only those of us who've watched her from the very beginning can share.
+0066 | Now then! Hanging around a place like this won't clear your heads!
+0067 | Why don't the two of you just go out somewhere together!
+0068 | Huh, but what about you, Komatsuri-san...
+0069 | I have work, and above all!
+0070 | I'd only be in the way! So please, the two of you, go and enjoy yourselves!
+0071 | Wh-what's with that way of putting it...?
+0072 | Huh, um, well...
+0073 | Just go! The two of you!
+0074 | Practically kicked out, Sonico-chan and I left JET RECORDS.
+0075 | But we'd had nowhere in particular to go. We just wandered aimlessly around the station.
+0076 | Sonico-chan, is there anywhere you'd like to go?
+0077 | M-me?
+0078 | Yeah. Like Komatsuri-san said, I figured we might as well go somewhere together.
+0079 | Y-yes! Um, I'm really happy to go out with you, Producer, but...
+0080 | There isn't really anywhere in particular I want to go...
+0081 | I see...
+0082 | U-um, is there anywhere you'd like to go, Producer?
+0083 | Hmm... Let's see.
+0084 | Honestly, the place I'd want to go is wherever Sonico-chan would enjoy herself, but...
+0085 | There's no use dithering forever.
+0086 | ...All right!
+0087 | How about here?
+0088 | Wow, Nyan Q~!
+0089 | Here, you can play with the cats, eat some sweets, and make the most of your day off.
+0090 | ...Ah!
+0091 | U-um... I-I'm very, um, happy about it, but... um...
+0092 | Will you be able to enjoy yourself, Producer...?
+0093 | Yeah, of course. I don't dislike cats, and I can talk with Myako-san too.
+0094 | Did I hear my name~?
+0095 | Ah, Myako-san! Sorry to intrude!
+0096 | Please play with my little ones lots again today~.
+0097 | Okay! ...Well then!
+0098 | Sonico-chan nodded, glanced at me once, then rushed over to where all the cats were.
+0099 | Ufufu~, I'm glad she seems so cheerful~.
+0100 | Your live is coming up very soon, isn't it~?
+0101 | Yes. That's why I gave her the day off today, so she can rest up completely.
+0102 | I see~. Then please, make yourselves at home~.
+0103 | Thank you very much.
+0104 | Ara~, you don't look very well. Are you all right~?
+0105 | Ah, yes. ...Well, I'm just a little nervous.
+0106 | Ara ara~. If even the Producer is nervous, it must really be a big event~.
+0107 | Myako-san was right.
+0108 | The "Tokyo Bay Festival" is a goal for many artists. A dream, of sorts.
+0109 | ...Oh, that's right.
+0110 | Come to think of it... long ago, I once aimed to play there too.
+0111 | Sonico-chan playing Bay Fest might, in a roundabout way, make my dream come true.
+0112 | Mmmm~... The kitties are full of energy again today!
+0113 | Ara ara~, it seems they were happy to see you, Sonico-san~.
+0114 | Ehehe, I'm happy I got to see the kitties too♪
+0115 | ...Oh, so what were you two talking about?
+0116 | Why, tomorrow's live, of course~?
+0117 | Ufufu~, I don't know much about those sorts of things, but I'm planning to drop in~.
+0118 | I want to properly watch Sonico-san's big day~.
+0119 | Th-thank you very much!
+0120 | Um, I'll do my very best so I can live up to your expectations too, Myako-san.
+0121 | No, Sonico-san~, that's not it~.
+0122 | It's... not?
+0123 | You don't have to force yourself to try hard~.
+0124 | Just be yourself, Sonico-san, the way you always are~.
+0125 | Because that's the Sonico-san everyone wants to see~.
+0126 | Y... yes!
+0127 | Sonico-chan nodded firmly.
+0128 | I felt like a little more of the stiffness had left her face.
+0129 | The pressure and anxiety that come from people's expectations.
+0130 | It was as if the people she'd met were slowly loosening those tangled, knotted threads.
+0131 | You think so too, don't you, Regulus~?
+0132 | She said it to Regulus, who was at her feet.
+0133 | .........
+0134 | At her feet?
+0135 | Gyaaaaaaaaaah!!
+0136 | R-Regulus-chan got into my clothes agaaain!
+0137 | ...Figures.
+0138 | After peeling Regulus off Sonico-chan, we left Nyan Q.
+0139 | At this point, there was only one place left to go.
+0140 | Hey, we ain't open yet... Oh, it's you two.
+0141 | The next place Sonico-chan and I visited... was the rock bar, Chaotic Rush.
+0142 | Yo. Tomorrow's the big day, and you're out doin' this?
+0143 | We're all set. Leftover fatigue wouldn't be good, so I gave her the day off.
+0144 | I've been given a day off!
+0145 | Huh... You didn't have much time, either. You've done pretty good.
+0146 | Sonico-chan worked really hard.
+0147 | No, no, it's all thanks to the Producer's help!
+0148 | Right. Guess that means I can look forward to tomorrow.
+0149 | ...Th-that means...!
+0150 | Th-thank you so much! If you come, Kamijou-san, it'll be like having a hundred people on my side!
+0150 ! ひゃくにんりき = 百人力 ("the strength of a hundred"), written in childish hiragana.
+0151 | I-it ain't like that... I was plannin' to go anyway, that's all.
+0152 | Even so, just having you watch makes me... happy.
+0153 | Sayin' stuff like that won't get you nothin', y'know.
+0154 | Besides, it's an event where tens, hundreds of thousands of people come to watch.
+0155 | You probably won't even notice I'm there, will ya?
+0156 | Th-that's not true!
+0157 | Well, um, I can't say for absolute sure...
+0158 | ...No, for sure! I'll find you, Kamijou-san, I promise!
+0159 | Because I'm... really watching all of you!
+0160 | ...Well, go ahead and try, if you think you can.
+0161 | But if you get distracted by that and put on some half-baked live, I'll be seriously disappointed.
+0162 | Okay, I'll make sure that doesn't happen!
+0163 | As she answered Kamijou-san, Sonico-chan seemed more confident than usual.
+0164 | ...Heh. That's a good face you're makin'.
+0165 | Huh?
+0166 | Nothin'.
+0167 | C'mon, it's gonna get busy soon, so you two get lost.
+0168 | Huh, but we only just got here, so a little longer...
+0169 | Ain't there somewhere better you oughta be? Like checkin' out the venue?
+0170 | Besides...
+0171 | Then Kamijou-san pushed her face right up to mine.
+0172 | Ain't there somethin' you oughta be sayin' to her, more than me?
+0173 | Something I ought to say to her...?
+0174 | Before I could ask what she meant, Kamijou-san pulled away.
+0175 | I'm seriously lookin' forward to tomorrow.
+0176 | And so, just like at Komatsuri-san's, Sonico-chan and I got kicked out.
+0177 | Before I knew it, the sun had set.
+0178 | But... Kamijou-san's words.
+0179 | I felt like I couldn't go home until I'd done what she meant.
+0180 | So I decided to ask Sonico-chan to keep me company a little longer.
+0181 | Look, over there. That's tomorrow's stage.
+0182 | Wowww! You can tell even from this far away... It really is a super huge venue!
+0183 | An open space, visible far across the shore.
+0184 | The site of the "Tokyo Bay Festival."
+0185 | Cranes were still busily at work, probably on the finishing touches.
+0186 | They're... still getting it ready, even now.
+0187 | It's a huge event, after all.
+0188 | Failure isn't an option, so I'm sure they're double- and triple-checking everything.
+0189 | That's true...
+0190 | Mmm... I have to give it my all tomorrow, for those people's sake too.
+0191 | So much that they'll go around bragging, "I helped build that stage!"
+0192 | Yeah...
+0193 | Sonico-chan's words should have shown how fired up she was... yet for some reason, something felt off.
+0194 | It's not as if what Sonico-chan said was wrong.
+0195 | But...
+0196 | The words I ought to say to Sonico-chan right now.
+0197 | I quietly closed my eyes.
+0198 | The vision of that park where I first met Sonico-chan came back to me as if it were yesterday.
+0199 | ...Sonico-chan.
+0200 | Y... yes. ...Producer?
+0201 | Is something the matter...?
+0202 | When we first met, Sonico-chan... you were singing all by yourself in the park, weren't you?
+0203 | Even now, I can't forget how you looked back then, Sonico-chan. You were shining so brightly.
+0204 | Th... thank you... very much...
+0205 | Back then... who were you singing for, Sonico-chan?
+0205 ! Callback to the series question "What do you sing for?" (01mainN060) and Bellstar's "for whom you sing" (05mainN040). 0212-0213 echo Sonico's words in the park (00mainN010 0061, 0063).
+0206 | Huh...
+0207 | Wh-who I was singing... for?
+0208 | Yeah. All alone, not for anyone to hear... you were just singing, right?
+0209 | Y... yes.
+0210 | Why do you think that was...?
+0211 | Wh-why... you ask...
+0212 | W-well... the cherry blossoms were so pretty... the weather was nice... it was all warm and toasty...
+0213 | I thought, "What a nice day," and then... before I knew it, I was just singing, all on my own...
+0214 | Without anyone listening?
+0215 | Yes. I wasn't thinking about anyone listening, or anything like that...
+0216 | Then who was that song for?
+0217 | .........
+0218 | Maybe...
+0219 | Um...
+0220 | Maybe it was a song... for myself.
+0221 | Yeah. I think so too.
+0222 | Up to now, Sonico-chan, you've sung for all sorts of people.
+0223 | For the audience, of course... for the fans, for everyone cheering you on...
+0224 | ...There were times you sang with Bellstar in mind, too, weren't there?
+0225 | And for me too, your producer.
+0226 | But I think that very first song, Sonico-chan... was for yourself.
+0227 | .........
+0228 | A song not for someone else, but for yourself.
+0229 | I want to hear more of your songs like that, Sonico-chan. Much, much more.
+0230 | Of course, singing for someone isn't a bad thing. But...
+0231 | Getting angry when something's frustrating, crying when something's sad.
+0232 | And laughing when something makes you happy. That's the you I want to see.
+0233 | B-but... if I did that, everyone who's supported me up to now...
+0234 | I guarantee it.
+0235 | What the fans are hoping for is...
+0236 | You, Sonico-chan, shining on that stage, just as you are.
+0237 | If you sing a song for yourself, Sonico-chan... there's nothing more they could ask for.
+0238 | Producer...
+0239 | I...
+0240 | ...Thank you so much.
+0241 | ...Today, I heard so many kind words from everyone, and it made me really, really happy.
+0242 | That's the truth, and I'm so grateful I could never thank them enough...
+0243 | But...
+0244 | ...I really was scared.
+0245 | Like, if I mess up, maybe I'll never get to stand on a stage again...
+0246 | Nothing but awful thoughts kept running through my head...
+0247 | ...Yeah, I thought so.
+0248 | Because Sonico-chan is kind, and strong.
+0249 | For the sake of everyone's hopes, she's able to bottle up her own feelings.
+0250 | But there was no way she could put on a wonderful stage if she went up there feeling like that.
+0251 | Maybe it was conceited of me, but I wanted her to be honest with me, at least.
+0252 | You... noticed, didn't you, Producer?
+0253 | Of course. I'm your producer, Sonico-chan.
+0254 | So... just for now, it's okay to say what's bothering you.
+0255 | Ehehe... thank you very much.
+0256 | Taking everyone's strong feelings upon herself, she would step onto the stage.
+0257 | That's what it means to become an idol.
+0258 | Only she knows just how much pressure and strain she's under.
+0259 | But I can try my best to understand. And I can support her, too.
+0260 | Something I could do for Sonico-chan.
+0261 | Something that could encourage Sonico-chan.
+0262 | ...That's it.
+0263 | I remembered what was in my bag.
+0264 | It had stayed in my bag ever since that day, the day of the Summer Dream Festival.
+0265 | I'd been waiting for the right moment to give it to her.
+0266 | But... I'm glad it's now. Now is the right time.
+0267 | This might be strange timing, but...
+0268 | This is a gift for you, Sonico-chan.
+0269 | F-for me?
+0270 | Yeah. Go ahead and open it, if you like.
+0271 | At my words, Sonico-chan hesitantly opened the bag.
+0272 | Oh... is this a microphone...?
+0273 | Yeah. I wanted you to use it, Sonico-chan.
+0274 | This mic is the same model I used back when I still hadn't given up on my dream.
+0275 | Your dream...
+0276 | You might not like having a mic like that, but...
+0277 | That's not true at all! I'm super happy!
+0278 | Hearing you say that makes me happy too... I guess.
+0279 | Okay! Thank you so, so much!
+0280 | Getting something this wonderful... I don't know what to say...
+0281 | It's nothing that grand.
+0282 | It is grand! It's precious!
+0283 | Because... it's filled with your dream, Producer!
+0284 | ...And you're giving it to me...
+0285 | I'll make it my ＜１＞treasure＜１＞!
+0286 | ...Yeah. Thank you.
+0287 | You're not supposed to be the one saying thank you, Producer~.
+0288 | Those are words for me to say, since I'm the one who got the gift!
+0289 | ...
+0290 | ...That's not true.
+0291 | In that case, I've got every right to thank you too.
+0292 | Huh?
+0293 | ...You let me see the rest of my dream.
+0294 | How do I put it... I think you were destined to succeed, Sonico-chan.
+0295 | .........
+0296 | From my breast pocket, I took out the ticket I'd always kept so carefully.
+0297 | That's...
+0298 | It's a ticket. For a special event.
+0299 | A ticket...?
+0300 | That's right. Though the most important part, where it's for, is blank right now.
+0301 | It used to have my dream engraved on it.
+0301 ! His old ticket was for his band's last show (00mainN010); Muse's Ticket of Fate has no event name (00mainN020 0057).
+0302 | A dream...
+0303 | I've never told you this, but...
+0304 | This is the ticket that told us our fate.
+0305 | Thanks to this ticket, I got to produce you, Sonico-chan.
+0306 | ...Is that so?
+0307 | Whenever I was stuck, this ticket showed you and me, Sonico-chan, the path to take.
+0308 | Thanks to this ticket... I was able to come this far.
+0309 | ...Well, you probably won't believe me, though.
+0310 | ...I believe you.
+0311 | Huh...?
+0312 | I...!
+0313 | You, Producer...!
+0314 | I believe in you!
+0315 | ...Yeah.
+0316 | Meeting you, Sonico-chan...
+0317 | You brought me all the way here.
+0318 | I just rode along on your destiny, Sonico-chan.
+0319 | So, thank y--
+0320 | Producer!!
+0321 | ...Huh.
+0322 | That ticket must be super precious to you, right, Producer...!
+0323 | You never gave up on those feelings... you treasured them always, for so, so long, didn't you...!
+0324 | Because you cherished what's in your heart, and held on to it straight and true...!
+0324 ! Echoes the Producer's advice in 12mainN010 0043/0045 ("holding what's in your heart straight and true", "Cherish what's here").
+0325 | That's why! That's why Mr. Ticket... lent you a hand, isn't it...!
+0325 ! チケットさん: Sonico's さん habit for objects ("Mr. Computer", 08mainN010).
+0326 | You're the one who drew it to you, Producer!
+0327 | And besides... I...
+0328 | I understand that it's... fate-ful... and all...
+0328 ! うんめいてき written in hiragana: she stumbles over the word.
+0329 | But!
+0330 | But the reason I could come this far is thanks to you, Producer...!
+0331 | That's something between me and... and y-you, Producer...!
+0332 | I-I've always, the two of us together...!
+0333 | .........!
+0334 | ...Uuuuuuuu~...!
+0335 | Anyway... that's not it!! If it was just fate, then I absolutely won't believe it!
+0335 ! She refuses to believe it was fate alone ("決められた運命", 0339), not the Producer himself.
+0336 | .........
+0337 | .........I see.
+0338 | Sorry. You're right.
+0339 | It wasn't some fate decided for us.
+0340 | The ticket was only a helping hand.
+0341 | .........
+0342 | We made it this far by building it up day after day, you and me, Sonico-chan.
+0343 | That's right!
+0344 | That's right. This is the fruit of...
+0345 | ...my producing.
+0346 | Yes!
+0347 | Yes, what started it all, in the end...
+0348 | ...was my own unbending dream, wasn't it?
+0349 | ...Um, hey. Can I ask one thing?
+0350 | ...Yes?
+0351 | I know it's a lot to ask, but...
+0352 | Could you... use that mic on the Bay Fest stage?
+0353 | This mic...?
+0354 | It was the dream I never got to fulfill.
+0355 | Singing on the Bay Fest stage with that mic. I'd entrust that dream to Sonico-chan.
+0356 | Would you... do that for me?
+0357 | Y-yes! Of course!
+0358 | Thank you.
+0359 | Haha, am I allowed to be this happy? Two dreams coming true at once.
+0360 | Two?
+0361 | One is getting up on the Bay Fest stage with that mic.
+0362 | And the other is getting a girl I produced up on the Bay Fest stage.
+0363 | ...Hehe, the live hasn't even started yet. You shouldn't say things like that~.
+0364 | Yeah, you're right.
+0365 | Sonico-chan. You've already made two dreams come true.
+0366 | I'm sure you've made lots of other dreams come true too.
+0367 | Yes!
+0368 | To borrow everyone's words: I'll steel my resolve! Have confidence! And put my spirits into it!
+0368 ! The three coaches' keywords: Kurumi's 覚悟 "resolve" (Black, 09mainB020), Miyako's 自信 "confidence" (White, 09mainW020), Hibiki's スピリッツ "spirits" (Pink). Common scene, so all three appear on every route.
+0369 | A live that can send loooots of powerrr to everyone!
+0370 | And the live I want to do! I'll give it everything I've got!
+0371 | Yeah... go have fun.
+0372 | Not "do your best," but "go have fun." Those were the words I'd send Sonico-chan off with.
+0373 | The seaside, sinking into dusk.
+0374 | The Bay Fest stage, far in the distance.
+0375 | Her smile shone just as brightly as the sea, glittering in the evening light.
+0376 | I prayed I'd get to see that smile on the stage, too.
+0377 | After parting with Sonico-chan, I headed alone to a certain place.
+0378 | I hadn't told her, but there was one thing weighing on my mind.
+0379 | I thought you'd be coming around about now.
+0380 | If striking me will make you feel better, then go ahead and strike me!
+0380 ! Muse parodies a melodramatic "hit me if it makes you feel better" scene (0384: she always wanted to say it).
+0381 | But if you do, the curse of the Muse shall fall upon you!
+0382 | If you're prepared for that, then do it!
+0383 | ...What are you talking about?
+0384 | I've always wanted to say that, just once.
+0385 | But what brings you here on a night like this? If you want to shop, you could just come tomorrow.
+0386 | No, I'm not here to shop today... Actually, I came to ask a favor.
+0387 | It's about the weather, isn't it?
+0388 | So you knew.
+0389 | If the typhoon comes tomorrow... Bay Fest might be canceled.
+0390 | So, as a kind of insurance... I came to see Muse.
+0391 | Even if it's something human strength can't do anything about, maybe a god could.
+0392 | ...I'm sorry, but I can't help with something like that.
+0393 | Our power is meager. At most, we could make a single cloud disappear.
+0394 | Meddling with a natural phenomenon as massive as a typhoon is... all but impossible.
+0395 | I... see.
+0396 | I am so sorry...
+0397 | No, it's fine. I guess I just wanted to try the whole "pray to the gods" thing for once.
+0398 | Not at all. But... let me see. Joy is the source of our power.
+0399 | With all the joy and happiness you two have created so far, perhaps...
+0400 | The joy and happiness that we created.
+0401 | How much real power that has, I don't know.
+0402 | It all comes down to what we've done so far. Do all you can, then leave the rest to heaven.
+0403 | Anyway, all we can do is make it safely to tomorrow, and do everything we can.

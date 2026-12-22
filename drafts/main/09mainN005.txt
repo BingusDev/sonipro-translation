@@ -13,7 +13,7 @@
 0005 | Hm?
 0006 | The doorbell rang, and I went to answer it.
 0007 | What had arrived was a single envelope.
-0008 | It was addressed to our agency, all right, and on it in big letters were the words "＜２＞Summer Dream Festival＜２＞".
+0008 | It was addressed to our agency, all right, and on it in big letters were the words "＜２＞Summer Dream Festival＜２＞."
 0009 | I feel like I've heard that name somewhere before...
 0010 | Good afternoon~!
 0011 | Hi, Sonico-chan. It's hot today, huh.

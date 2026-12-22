@@ -1,0 +1,79 @@
+@file main/12mainN020
+# BAD END (chapter 12): the typhoon. Bay Fest day; Typhoon No. 16 makes landfall and Sonico waits at the office,
+#   stretching to keep calm. The Producer, who feels he has only been bluffing his way through, fears he'll snap.
+# Someone unexpected bursts in (Bellstar, as 0033 reveals). Cut to a week later: Bellstar took Sonico, and the
+#   Producer couldn't answer her criticism. The two now appear together everywhere; Muse's shop and the ticket
+#   are gone. He watches their joint replacement live as one more audience member and applauds until they leave.
+# Game-over scene; continuity does not carry forward (compare 04mainN040, 08mainN050, 09mainN050).
+0000 | Typhoon No. 16 has just made landfall in the Kanto region.
+0001 | Conditions are dangerous, so please be on full alert for sudden gusts and lightning.
+0002 | We just listened to the forecast in silence.
+0003 | Outside, as if mocking us, the rain was lashing down sideways.
+0004 | Our prayers hadn't been answered.
+0005 | Could a live even happen in the middle of this?
+0006 | Producer...
+0007 | What's going to happen with Bay Fest today...?
+0008 | Sonico-chan's face was clouded with worry.
+0009 | We don't know yet, but...
+0010 | The word "canceled" flashed through my mind.
+0011 | An outdoor live in this downpour...
+0012 | .........
+0013 | ...I'll go do some warm-ups, okay!
+0014 | She couldn't sit still, it seemed. Sonico-chan started some simple stretches she could do indoors.
+0015 | She didn't have to say it for me to know.
+0016 | She wants to stand on the Bay Fest stage.
+0017 | She can't bring herself to think, "We can just do it next year."
+0018 | After all, she'd been preparing for today all this time.
+0019 | I felt the same way.
+0020 | The President was all fired up, vowing to set up a replacement live another day if it was canceled, but...
+0021 | I knew I wasn't good enough, yet I'd kept producing Sonico-chan, bluffing my way through.
+0022 | If today fell through, I felt like my heart would snap, just like a thread...
+0023 | Suddenly, the door flew open.
+0024 | The one who came through the door was someone I never would have imagined...
+0025 | All I could hear was cheering.
+0026 | Everyone's stomping feet made a sound like the earth rumbling.
+0027 | Calls for an encore that never ended.
+0028 | The girl on stage answered them, and the cheers grew even louder and stronger.
+0029 | Left behind by all that heat, I stood there, staring blankly at the stage.
+0030 | Regret kept washing over me. Why had I come here?
+0031 | One week after Bay Fest. In just that much time, the President had arranged a replacement venue.
+0032 | But I no longer had the will to keep producing her.
+0033 | It all started when Bellstar came to the office and tried to take Sonico-chan away.
+0034 | Sonico-chan told me she wanted to keep being an idol with me as her producer.
+0035 | But... faced with Bellstar's criticism, all I could do was stay silent.
+0036 | I hadn't achieved the results to be worthy of producing Sonico-chan.
+0037 | After that, everything happened in a flash.
+0038 | TV appearances, magazine interviews, advertising posters.
+0039 | In every kind of media out there, Bellstar and Sonico-chan appeared together.
+0040 | It almost made me think that what happened at Rock Castle had been staged just for this.
+0041 | The two of them were one, in body and soul.
+0042 | There was no longer any need for me there.
+0043 | Sonico-chan and I were supposed to be bound together by fate, and yet...
+0044 | Desperate, I went to see Muse.
+0045 | But...
+0046 | I couldn't find her.
+0047 | No matter how hard I searched, that shop just wasn't there.
+0048 | Even the ticket, my only clue, had vanished somewhere before I knew it.
+0049 | As if nothing like it had ever existed in the first place.
+0050 | And so--
+0051 | All I could do now was watch the two of them side by side on stage, as one more face in the crowd.
+0052 | Everyone, here we gooo!
+0053 | Now! Behold the true Concordia!
+0054 | The two on stage smiled at the audience. Even at me.
+0055 | At everyone here, equally.
+0056 | Watching that, I tried to convince myself.
+0057 | That this was for the best.
+0058 | Regrets... yes, I had them.
+0059 | If I'd been more dependable, maybe it wouldn't have turned out like this.
+0060 | I'd found a shining diamond in the rough, and couldn't make the most of it.
+0060 ! 光る原石: echoes Bellstar's "a diamond in the rough... something in you that shines" (02mainN070 0076).
+0061 | I had to accept the consequences.
+0062 | Thank you so much, everyone~!
+0063 | I look forward to the day we meet again!
+0064 | Wrapped in thunderous applause, the crowd sorry to see them go, the two idols left the stage.
+0065 | I applauded too.
+0066 | Applauding an idol is only natural.
+0067 | Sonico-chan would surely be able to run on and on, as far as she could go.
+0068 | Just like Bellstar...
+0069 | I couldn't help her with that now, but with Bellstar there, she'd be fine.
+0070 | I kept on applauding, on and on, until the two of them were out of sight.

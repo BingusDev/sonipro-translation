@@ -233,3 +233,74 @@ Collected from the drafting agents' reports. ✅ marks items you have decided.
 - **Review, ch7–9 common part 1:** no meaning errors; 3 "Guerrilla Live" capitals lowered; 13 tone and polish fixes ✅
 - **White review:** no meaning errors; 2 British spellings fixed (spelling tool extended and re-run); 22 polish fixes; "Delivering loveliness" confirmed ✅
 - **Black review:** no errors. Kitamura's outburst confirmed as the same strength as the Japanese ✅. イケてる = "on fire" is correct here, because it means "on form", not "trendy" ✅. Black's polite-tail tough lines → "...I'll have you know." 24 fixes. White and Black shared lines synced; "agonizing" added to the spelling tool ✅
+
+## Wave 4a: Pink route, chapter 10 (10mainP020–050)
+- **Hibiki's motto やる気！元気！響！:** "Drive! Energy! Hibiki!" (P020/P030 #0015).
+- **おししょーさん / 師匠:** "Master-san" (Sonico) / "Master" (Hibiki).
+- **P030#0163, 放置プレイ:** "left hanging like some kinky game".
+- **P040#0028 and P050#0027, Hibiki's boasts:** kept literal ("I'm Sonico, shut up!" / "Music is the clothes you wear!"). They may be rock quotes nobody identified.
+- **P020#0060–0061, period-drama exchange:** "Approach, approach~!" / "A-as you command~~!"
+- **P030#0186, system box:** "A Normal-difficulty song is picked at random: ..." The same box in 10mainB030 must match.
+- **New terms:** Rock Castle (Aug 18, double headliner with Bellstar); "fishies"; Hibiki says "President Amagi".
+- **Continuity:** P040 and P050 are twins.
+
+## Wave 4a: chapters 10–12 common, part 1 (10mainN010 to 12mainN010)
+- **11N010#0033, トップオブキャッスル:** "Top of Castle" (without "the", like the katakana). The alternative is "Top of the Castle". ❓
+- **11N010#0006, the President's innuendo:** ひと夏の経験 / 大人の階段 = "climbed the stairs to adulthood".
+- **11N010#0027, 白黒はっきり:** "settle this in black and white" (the idiom; might read as a nod to the routes).
+- **12N010#0049, 著名なビックバンド:** "a famous big band" (kept vague).
+- **おつかれさまです as a greeting:** "Hello, President!"; as thanks to the Producer, "Good work today, Producer!".
+- **New terms:** Top of Castle ✅ glossary; special training; concept album; barley tea.
+- **Continuity:**
+  - 11N040 and 050 are twins.
+  - The Producer realizes Bellstar's moves match Sonico's (a major plot point).
+  - Bellstar's Concordia line: "a Concordia that shall never be woven".
+  - The Producer's past love and band regret (10N060).
+
+## Wave 4a: finale (12mainN019, 12mainN020, 13mainN010)
+- **019#0019/0020, Hibiki's 大佐:** "the Colonel" with "infamous deals". Almost certainly Colonel Tom Parker; kept vague under the Sid rule.
+- **019#0368, the three coaches' buzzwords:** 覚悟/自信/スピリッツ = "resolve / confidence / spirits".
+- **13N010#0112:** "a slightly plump girl", probably a Super Pochaco cameo, left unnamed.
+- **13N010#0095, またいつか:** "Again, someday--", echoing the prologue.
+- **New terms:** Mr. Ticket (チケットさん); Typhoon No. 16; ワンセグ = "her phone's TV".
+- **Continuity:** callbacks are matched to earlier English ("What do you sing for?", "warm and toasty", "diamond in the rough", "child of man", Concordia). The mic is the same model he used when chasing his own dream.
+
+## Wave 4a: Pink route, chapters 11–12 (11mainP020 to 12mainP060)
+- **11P020#0140:** the sound effect is the groping sound (胸をもむ), but the text says Bellstar touched Sonico's cheek. Translated as written, with a note.
+- **11P020#0181:** Bellstar says plain "Producer" here instead of "Producer-kun", read as colder.
+- **12P050#0019, Hibiki's motto:** the draft has "Drive! Pep! Hibiki!", but chapter 10 has "Drive! Energy! Hibiki!". ⏳ To be aligned in review.
+- **12P050#0031, 社長だけ適当ですね:** a teasing jab rendered with "President". "Boss" is possible. ❓
+- **12P015#0065, Bay Fest stage names:** Elec / Heat / Magnet / Light Stage (one-off).
+- **Continuity:**
+  - 12P030#0000–0018 copy 12mainN020 (the typhoon bad end).
+  - The 12P040 flashback matches the finale's wording.
+- **Pink ch10 review:** one error fixed (P020#0011 代弁 = "speaks people's true feelings"); Hibiki's boasts kept literal (no source found); 放置プレイ strength confirmed; 22 fixes, P040/P050 twins in step ✅
+- **Review, ch10–12 common part 1:** one error fixed (11N010#0027 白黒はっきり = "settle who's better", not "in black and white"); an accidental "a-nal" innuendo removed; the reveal confirmed clear; 30 fixes, twins in step ✅
+- **Finale review:** one error fixed (13N010#0027 "I'd made my dream come true... and yet"). Climax lines sharpened ("I believe in you!", "thank you for everything", the scouting line); "Meet again someday--" restored as the prologue echo; callbacks verified; 24 fixes ✅
+- **Pink ch11–12 review:** the motto is unified to "Drive! Energy! Hibiki!"; the cheek-touch scene is brought back to the source's level ("thrill", "smoothness"); "President" kept over "Boss" ("Boss" has never been used); 27 fixes ✅
+
+## Wave 4b: Black route, chapter 10 (10mainB020–040)
+- **B020#0020–0021, the dog and tiger-cub proverb puns:** adapted as "Dig up a bone or somethin'?" / "Bigger than a bone! More like I snatched a tiger cub from its den!"
+- **B020#0012–0014:** the President takes お疲れ様 literally ("You make it sound like I'm worn out!").
+- **B030#0218, ルーガルー:** "loup-garou"; the next line explains it.
+- **New terms:** loup-garou; "Resolve: complete!" (覚悟完了); 前髪 = "bangs" (also her hat's "tail").
+- **Continuity:** 10mainB050#0005+ is a twin of B040#0004+. ⏳ To be aligned after the other Black batch.
+
+## Wave 4b: White route, chapters 10–12 (10mainW020 to 12mainW060)
+- **12W050#0074, the katsu pun (勝つ / カツ):** glossed inside the line ("since 'katsu' also means 'win'"). The joke makes no sense without it. ❓ (The guide allows a gloss in this case.)
+- **12W050#0110:** Miyako says "Sonico-chan" instead of her usual "-san", kept as a warmer goodbye.
+- **12W015, Paradise☆Summer:** the chants are written as sung ("Paradise Summa~, nya-nyan-nya~").
+- **12W030#0072:** a box tagged as the Producer speaking but describing them leaving is kept as narration.
+- **Process:** the prefill tool split a multi-line English line; tool fixed ✅ and 12mainW040 repaired.
+
+## Wave 4b: Black route, chapters 10–12 part 2 (10mainB050 to 12mainB060)
+- **12B015#0033, ワンナイ (Wonderin' Night shortened; "wan" = woof):** "Ya can shorten it to 'Wan-Nai.' Like a bark." A minimal gloss. ❓
+- **10B050#0005+:** copied from twin 10mainB040 (to be kept in sync with tools/sync_pair.py).
+- **12B015#0000, お疲れさまです～ (as a greeting):** "Good afternoon~!"
+- **New terms:** "Mr. Wolf" (Kurumi's wolf hat); 付け焼刃 = "makeshift resolve"; 腹をくくる = "steel yourself".
+- **Black ch10 review:** no meaning errors. B040 and B050 twins had drifted (44 lines); synced from the reviewed B040 ✅. Tone fixes: "You don't matter here", "a little pleased", 覚悟 kept as "resolve". 15 fixes ✅
+- **White ch10–12 review:** one error fixed (10W020#0048: the subject must stay ambiguous for Sonico's gag); the katsu gloss is kept as necessary; Miyako's ちゃん confirmed; 23 fixes ✅
+- **Black ch10–12 part 2 review:** two errors fixed (B050#0049 そこまで言うなら = "if you're that set on it"; #0084 the thanks is now unambiguous). Black Sonico's polite tails restored. "Wan-Nai" gloss sharpened ("'Wan,' like a dog's woof"). 25 fixes ✅
+- **Final sync:** the last twin (07B060/070) and route (11B020) lines aligned. All 15 twin pairs and the P/W/B routes verified in sync ✅
+
+**Main story complete: 13,537/13,537 units, all independently reviewed.**

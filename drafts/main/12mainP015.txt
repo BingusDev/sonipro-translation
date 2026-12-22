@@ -1,0 +1,104 @@
+@file main/12mainP015
+# Pink route, chapter 12. The office, before Bay Fest. The Producer has called Hibiki in to check something; Sonico
+#   rushes in: she has finished the song for Bay Fest and is unusually confident about it. Driving cymbals, distorted
+#   guitar, a catchy melody with her own character; the chorus lyrics fit "this time" (getting her heart across,
+#   reaching Bellstar; see 12mainN010). Title not given. Hibiki: "good spirits".
+# Choice 0041-0042 (trust): "Feel it deeply" / "You're all set!" (he admits he got complacent).
+# Bay Fest briefing: several named stages; Sonico is on the Potential Stage (artists with a promising future). All stages
+#   run at once and the audience roams freely, so mistakes lose the crowd, but a good show can draw people in mid-set.
+#   Hibiki: since most people don't know Sonico yet, the format favours her. Sonico asks Hibiki to help to the end.
+0000 | Producer!
+0001 | What's got you rushing in like that?
+0002 | That's right! Energy is wonderful, but it would be terrible if you tripped in your hurry!
+0003 | S-sorry...
+0004 | Huh... ah, wawa! Komatsuri-san, you're here too!
+0005 | Yeah, there was something I wanted to check, so I asked her to come by the office.
+0006 | When called! No matter where it is, Hibiki Komatsuri appears! That's just how I am!
+0007 | So, what's got you in such a hurry?
+0008 | Ah, yes! Um... um...!
+0009 | The song is finished!
+0010 | The song... Oh, could it be the song for Bay Fest?
+0011 | Yes!
+0012 | Um, I really wanted you to hear it, Producer, so I hurried right over!
+0013 | Does that mean I can get my hopes up?
+0014 | Yes! This one is, how should I put it... I think I nailed it!
+0015 | She seemed truly confident.
+0016 | She was so different from usual that I was the one who started getting nervous.
+0017 | May I listen to it too!
+0018 | Yes! Of course! Please, Komatsuri-san, give it a listen too!
+0019 | Well then... here you go!
+0020 | I took the CD and carefully put it in the player, so as not to scratch it.
+0021 | A distorted guitar came in along with a punchy crash of cymbals.
+0022 | A catchy riff played, and a rush of speed and a pleasant freshness swept by.
+0023 | And then Sonico-chan's vocals.
+0024 | Amid the catchy melody, they gave off a strong character of their own.
+0025 | Listening to the song, I understood why Sonico-chan was so full of confidence.
+0026 | ...Yeah.
+0027 | It's a really good song...!
+0028 | It is... isn't it!?
+0029 | It's really easy to get into, and it brings out what makes you you, Sonico-chan.
+0030 | For a Bay Fest song, I think it's perfect.
+0031 | Indeed! This song has good spirits!
+0032 | Th-thank you so much!
+0033 | The lyrics in the chorus especially are perfect for this occasion.
+0034 | Yes, I thought really, really hard about them.
+0035 | About how I could get my heart across to everyone...
+0036 | And then I thought these words might be the right ones...
+0037 | Yeah. Different people can take lyrics all sorts of ways.
+0038 | But I think these will reach even Bellstar Hoshikage.
+0039 | Yes! I'm sure...!
+0040 | All right, the music's ready, so all that's left is...
+0041 | Feel it deeply
+0042 | You're all set!
+0043 | Hold on tight to your feelings.
+0044 | However good the song is, it'll go to waste if what you're trying to get across isn't solid.
+0045 | Okay!
+0046 | With a heart that won't bend... so I can really get my spirits across to everyone!
+0047 | Yeah, that's the spirit.
+0048 | You're all set now.
+0049 | Uweeh!? U-um...
+0050 | P-please wait! I haven't even practiced the song yet...
+0051 | And, um... I think this is when we should really keep our guard up!
+0052 | ...You're absolutely right.
+0053 | Sorry. Maybe I'd gotten a little complacent.
+0054 | Yeah, I'll be careful from now on.
+0055 | N-no, no!
+0056 | No, I'm the one who has to work even harder, so I can really be all set!
+0057 | What am I doing, letting my guard down?
+0058 | I need to get it together.
+0059 | Okay, we don't have much time, so let's start planning right away.
+0060 | Yes, I'm counting on you!
+0061 | By the way, Sonico-chan, have you ever been to Bay Fest?
+0062 | I have! I've gone to see shows there a few times...
+0063 | Then you know it's split into several stages, right?
+0064 | Yes, each one had its own name!
+0065 | The Elec Stage, the Heat Stage, the Magnet Stage, the Light Stage, and...
+0065 ! エレキ／ヒート／マグネット／ライトステージ: Elec / Heat / Magnet / Light Stage (only named here; not in the glossary).
+0066 | The Potential Stage! The Heavy Stage! And the Hard Sell Stage!
+0067 | Yes, exactly. And of those, the one Sonico-chan will be on is the Potential Stage.
+0068 | The Potential Stage is where up-and-coming artists with promising futures perform.
+0069 | Mm-hm! That suits Sonico-san perfectly!
+0070 | ...S-so I don't let everyone down... no.
+0071 | ...I have to work even harder than everyone is expecting!
+0072 | That's the spirit.
+0073 | And do you know what's special about Bay Fest?
+0074 | What's special about it?
+0075 | Yeah. All those stages we just listed run their shows at the same time.
+0076 | Ah, yes, I know that one!
+0077 | And meanwhile, the audience can move freely between the stages... ah.
+0078 | Right. So if mistakes keep piling up during the show...
+0079 | The audience might move on to another stage.
+0080 | ...B-but if that happens, wh-what should I do...?
+0081 | That won't happen to you now, Sonico-chan. Besides, the opposite can happen too.
+0082 | The opposite...?
+0083 | Yeah. Catch their interest with a good performance, and more and more people might gather mid-show.
+0084 | Ah... th-that's true!
+0085 | Right now, the people who don't know Sonico-san's charm yet are the overwhelming majority!
+0086 | Which means this kind of live is actually to your advantage, Sonico-san!
+0087 | W-well... I don't know how much I can do... but still.
+0088 | I want to make it a stage that everyone who watches will definitely be happy with!
+0089 | So... Komatsuri-san, please keep helping us all the way to the end!
+0090 | Yes! Of course!
+0091 | There was hardly any time left before Bay Fest, but to make it a live with no regrets...
+0092 | Sonico-chan and I kept on planning.
+0093 | One sure step at a time, we worked out what the stage would be.

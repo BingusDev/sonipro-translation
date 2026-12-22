@@ -14,7 +14,7 @@
 0006 | Okay!
 0007 | The owner did give us some instructions, actually.
 0008 | Ah, okay.
-0009 | Apparently they want something "＜３＞Pop＜３＞" and "＜３＞happening＜３＞".
+0009 | Apparently they want something "＜３＞Pop＜３＞" and "＜３＞happening＜３＞."
 0009 ! イケてる: dated-ish slang for "cool/hot". "Happening" keeps the slightly old-fashioned feel (cf. the Saturday Night Fever line at 0021).
 0010 | H-happening...?
 0011 | Yeah, a "happening" look.

@@ -1,0 +1,58 @@
+@file main/10mainB040
+# Black route, chapter 10. The island live (weaker-result version; twin 10mainB050 is the good result).
+# The Producer looks back: with Sonico's (hypnotized) character unstable, the live hit a serious accident. A dozen-plus
+#   gorillas burst from the jungle, drumming their chests. Kurumi stops him from halting the song ("Just shut up and watch").
+#   At the chorus they calm down and vanish. Sonico, absorbed in singing, noticed nothing.
+# After: Sonico is back to normal. Kurumi and the Producer, as "witnesses", insist "nothing happened". Sonico, puzzled,
+#   has gained a power Bellstar lacks: a voice that goes beyond "words" and wins over even animals.
+# 0004 onward should match 10mainB050 #0005 onward (identical Japanese); keep them in sync.
+0000 | Looking back on it now, the trouble that struck during this live was pretty dire.
+0001 | Sonico-chan's character was unstable, too. Looking back, I'm amazed we pulled through.
+0002 | Honestly, I don't know if it could objectively be called a success.
+0003 | But one thing was certain: we had averted a crisis.
+0004 | A little while after she started singing, something strange began happening around us.
+0005 | The first thing I heard was an odd sound, like something being beaten.
+0006 | At first I thought I was just imagining it.
+0007 | But right after that... with a rustle, a dark shape leapt out of the bushes in the forest.
+0008 | Gorillas.
+0009 | More than a dozen of them, in fact.
+0010 | I have no idea why such creatures were in a place like this.
+0011 | But there they were.
+0012 | And they were clearly worked up.
+0013 | They beat their chests over and over, as if to threaten us.
+0014 | Was Sonico-chan's song getting them excited...!?
+0015 | I tried to stop her, but Kamijou-san grabbed my shoulder.
+0016 | "Just shut up and watch." That's what her eyes were telling me.
+0017 | Shouldn't we stop the song right away and get out of there...?
+0018 | That thought crossed my mind too. But...
+0019 | I put my faith in what Kamijou-san was telling me.
+0020 | As the song reached the chorus, the gorillas' behavior changed.
+0021 | Should I say they were enchanted? Slowly, their excitement died down.
+0022 | By the time Sonico-chan's song ended, the gorillas had vanished back into the bushes.
+0023 | ...That is what happened during the live.
+0024 | Sonico-chan had been so focused on her singing that she didn't seem to notice a thing, though.
+0025 | What saved us from danger was her singing voice... or so I think.
+0026 | H-how was it...?
+0027 | Sonico-chan came back as her usual self.
+0028 | With the live over and her strength spent, she must have gone back to the usual Sonico-chan.
+0029 | ...Yeah, it was a shocking live, in a lot of ways.
+0030 | Sh-shocking...?
+0031 | It was amazing. A live that set my heart pounding and made all kinds of feelings come gushing out.
+0032 | Y-yes...?
+0033 | Good work.
+0034 | Y-yes, good work to you too, Kamijou-san!
+0035 | You proved it, all right.
+0036 | D-do you really think so...?
+0037 | Yeah. Me and the Producer here are your witnesses.
+0038 | That's right.
+0039 | D-did something happen during the live?
+0040 | You both seem kind of...
+0041 | Nah, nothin' happened. That's exactly why we can be your witnesses.
+0042 | Yes, that's exactly right.
+0043 | Thank you, Sonico-chan. This is all thanks to you.
+0044 | Yeah, this time I'd say that's the truth.
+0045 | Y-yes... thank you very much...?
+0046 | Of course, she didn't seem very convinced.
+0047 | But Sonico-chan had definitely gained something.
+0048 | A power Bellstar didn't have, one that could win over even animals.
+0049 | A singing voice all her own, one that went beyond "words."

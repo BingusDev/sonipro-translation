@@ -1,0 +1,67 @@
+@file main/10mainB050
+# Prefilled from 10mainP050 (reviewed reference route): 0 shared units. Do not change them.
+# TODO units to draft (51): 0000,0001,0002,0003,0004,0005,0006,0007,0008,0009,0010,0011,0012,0013,0014,0015,0016,0017,0018,0019,0020,0021,0022,0023,0024,0025,0026,0027,0028,0029,0030,0031,0032,0033,0034,0035,0036,0037,0038,0039,0040,0041,0042,0043,0044,0045,0046,0047,0048,0049,0050
+# Black route, chapter 10. The deserted island, Sonico's live after Kurumi's "last resort" (10mainB030: Kurumi
+#   hypnotized her into a "loup-garou", a seductive wolf in human skin). Good-result twin of 10mainB040.
+# 0000-0004: the live changes the air; like Bellstar, she builds a world in an instant. Then the real shock:
+#   a dozen-plus gorillas burst from the jungle, chest-beating; Kurumi stops the Producer from halting the song;
+#   at the chorus they calm down and vanish. Sonico, absorbed in singing, noticed nothing.
+# She comes back as her normal self; Kurumi and the Producer cover it up ("nothin' happened"), and she has gained
+#   a voice beyond "words" that even animals accept. Comic deadpan narration; parallel to Pink's whale live.
+# 0005 onward = 10mainB040 0004 onward, word for word (keep the two files in sync).
+0000 | The moment the live began, the air around us changed.
+0001 | That's right. The world itself had changed.
+0002 | Just like Bellstar, Sonico-chan built a whole world in an instant.
+0003 | That alone would have shown that Sonico-chan's special training had paid off, but...
+0004 | The truly astonishing thing happened after that...
+0005 | A little while after she started singing, something strange began happening around us.
+0006 | The first thing I heard was an odd sound, like something being beaten.
+0007 | At first I thought I was just imagining it.
+0008 | But right after that... with a rustle, a dark shape leapt out of the bushes in the forest.
+0009 | Gorillas.
+0010 | More than a dozen of them, in fact.
+0011 | I have no idea why such creatures were in a place like this.
+0012 | But there they were.
+0013 | And they were clearly worked up.
+0014 | They beat their chests over and over, as if to threaten us.
+0014 ! ドラミング = gorilla chest-beating ("drumming"), rendered descriptively.
+0015 | Was Sonico-chan's song getting them excited...!?
+0016 | I tried to stop her, but Kamijou-san grabbed my shoulder.
+0017 | "Just shut up and watch." That's what her eyes were telling me.
+0018 | Shouldn't we stop the song right away and get out of there...?
+0019 | That thought crossed my mind too. But...
+0020 | I put my faith in what Kamijou-san was telling me.
+0021 | As the song reached the chorus, the gorillas' behavior changed.
+0022 | Should I say they were enchanted? Slowly, their excitement died down.
+0023 | By the time Sonico-chan's song ended, the gorillas had vanished back into the bushes.
+0024 | ...That is what happened during the live.
+0025 | Sonico-chan had been so focused on her singing that she didn't seem to notice a thing, though.
+0026 | What saved us from danger was her singing voice... or so I think.
+0027 | H-how was it...?
+0028 | Sonico-chan came back as her usual self.
+0029 | With the live over and her strength spent, she must have gone back to the usual Sonico-chan.
+0029 ! The narration implies Kurumi's "loup-garou" hypnosis (10mainB030) wore off with the live.
+0030 | ...Yeah, it was a shocking live, in a lot of ways.
+0031 | Sh-shocking...?
+0032 | It was amazing. A live that set my heart pounding and made all kinds of feelings come gushing out.
+0033 | Y-yes...?
+0034 | Good work.
+0035 | Y-yes, good work to you too, Kamijou-san!
+0036 | You proved it, all right.
+0037 | D-do you really think so...?
+0038 | Yeah. Me and the Producer here are your witnesses.
+0039 | That's right.
+0040 | D-did something happen during the live?
+0041 | You both seem kind of...
+0042 | Nah, nothin' happened. That's exactly why we can be your witnesses.
+0042 ! Kurumi is covering up the gorillas: nothing (bad) happened, so they can vouch for what her song did.
+0043 | Yes, that's exactly right.
+0044 | Thank you, Sonico-chan. This is all thanks to you.
+0045 | Yeah, this time I'd say that's the truth.
+0046 | Y-yes... thank you very much...?
+0047 | Of course, she didn't seem very convinced.
+0048 | But Sonico-chan had definitely gained something.
+0049 | A power Bellstar didn't have, one that could win over even animals.
+0050 | A singing voice all her own, one that went beyond "words."
+# shared
+

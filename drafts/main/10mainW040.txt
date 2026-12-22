@@ -1,0 +1,46 @@
+@file main/10mainW040
+# White route, chapter 10. The island live (weaker result). Twin of 10mainW050: only 0000-0004 differ (040 #0005 onward
+#   = 050 #0004 onward, word for word). Not perfect, but she sang to the end; the Producer's heart is full.
+# White-specific: the live soothes all living things; squirrels and field mice gather silently at his feet and vanish
+#   into the bushes as the song ends. Sonico thanks Myako-san; Regulus "says" it was a nice song and Sonico seems to
+#   actually converse with the cat. Has she awakened a new ability? (The Pink equivalent is the whale live, 10mainP040.)
+# Prefilled from 10mainP040 (reviewed reference route): 0 shared units. Do not change them.
+# TODO units to draft (36): 0000,0001,0002,0003,0004,0005,0006,0007,0008,0009,0010,0011,0012,0013,0014,0015,0016,0017,0018,0019,0020,0021,0022,0023,0024,0025,0026,0027,0028,0029,0030,0031,0032,0033,0034,0035
+# shared
+0000 | Before I knew it, the live had begun.
+0001 | It was hard to call it perfect, but she managed to sing all the way to the end.
+0002 | As I breathed a sigh of relief that it had gone off safely...
+0003 | I realized my heart was full of happiness.
+0004 | The reason, of course, was Sonico-chan's live.
+0005 | A live that warmed you just by listening to it.
+0006 | When it was over, a pleasant sense of peace filled my whole body.
+0007 | And apparently, I wasn't the only one.
+0008 | I'd noticed it after the song began.
+0009 | A little while after Sonico-chan's live started, I sensed something.
+0010 | I looked around, but couldn't find anything.
+0011 | ...Just my imagination?
+0012 | Thinking that, I happened to glance down at my feet.
+0013 | What I'd sensed was even closer than that.
+0014 | At some point, small creatures like squirrels and field mice had gathered at my feet.
+0015 | They stood perfectly still at my feet, as if they hadn't even noticed me beside them, and then...
+0016 | the moment the song ended, they vanished into the bushes.
+0017 | Sure, Myako-san had talked about winning over the animals, but...
+0018 | Could Sonico-chan's singing really have drawn those animals in?
+0019 | ...H-how was it?
+0020 | Yeah, it was really good. A live like none before.
+0021 | A voice only you have, Sonico-chan... It soothes anyone listening... no, every living thing.
+0022 | It's no one's imitation; it's yours alone, Sonico-chan. Bellstar could never copy that.
+0023 | Th... thank you so much!
+0024 | That was a truly lovely live~!
+0025 | Y-yes! It's all thanks to you, Myako-san!
+0026 | Oh, I didn't do anything much~.
+0027 | Oh yes, Regulus says it was a nice song too~.
+0028 | Wawa, really!?
+0029 | Meow.
+0030 | Wow~! Thank you, Regulus-chan!
+0031 | Mrrow~.
+0032 | Yes! I'll be sure to keep that in mind from now on, too!
+0032 ! Sonico answers whatever Regulus "said" in its meow, as if she understood it; the Producer remarks on this next.
+0033 | ...Is it just me, or are Sonico-chan and Regulus actually having a conversation...?
+0034 | Maybe...
+0035 | she'd awakened to some new ability during this training...

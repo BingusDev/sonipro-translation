@@ -1,0 +1,126 @@
+@file main/12mainB030
+# Prefilled from 12mainP030 (reviewed reference route): 26 shared units. Do not change them.
+# TODO units to draft (86): 0019,0020,0021,0022,0023,0024,0025,0026,0027,0028,0029,0030,0031,0032,0033,0034,0035,0036,0037,0038,0039,0040,0041,0042,0043,0044,0045,0046,0047,0048,0049,0050,0051,0052,0053,0054,0055,0056,0057,0058,0059,0060,0061,0062,0063,0064,0065,0067,0068,0069,0070,0071,0072,0073,0074,0075,0076,0077,0078,0079,0080,0081,0082,0084,0085,0086,0087,0089,0090,0091,0092,0093,0094,0095,0096,0097,0098,0099,0100,0101,0102,0103,0104,0106,0110,0111
+# Black route, chapter 12. Bay Fest day, the office: Typhoon No. 16 has hit Kanto (0000-0018 shared with Pink/12mainN020).
+# Kurumi phones Sonico from somewhere outdoors in the storm: she can't come; "Mr. Wolf" (her wolf hat) blew away and
+#   she has to catch it; the call drops. Then the organizers call: the Potential Stage is canceled, but acts may play
+#   the indoor Hard Sell Stage. Without Kurumi, Sonico's stage "resolve" (her hypnotic switch from 10mainB030) was only
+#   makeshift; the Producer asks if she can do it alone. She can: "I'll deliver powerrr to everyone!"
+# Dressing room: on her own she slips into her seductive stage persona (lines echo 10mainB030's "everyone's sweetheart",
+#   "pour love"), promising love to the audience, Bellstar and the Producer. The ticket grows hot. Continues in 12mainB040.
+0019 | Huh? I'm getting a call from Kamijou-san...
+0020 | From Kamijou-san?
+0021 | Yes... excuse me a moment.
+0022 | Hello, this is Super Sonico. Yes... yes...
+0023 | ...Huh? You can't come? What do you mean...
+0024 | Huh? Mr. Wolf ran aw-- Hello?
+0025 | U-um, Kamijou-san, where are you right now?
+0026 | There's this really loud noise all around you...
+0027 | ...Hello? Hello!?
+0028 | Ah... the call dropped.
+0029 | Dropped... just like that?
+0030 | Yes...
+0031 | I think she might be outside. I could hear this really strong wind...
+0032 | Wait, Kamijou-san is outside in this typhoon?
+0033 | ...I think so, probably.
+0034 | And... I'm pretty sure she also said Mr. Wolf had run off.
+0035 | A wolf...?
+0036 | Yes... She said Mr. Wolf was flying off, and she had to catch him...
+0037 | A flying Mr. Wolf... Mumu...
+0038 | .........
+0039 | By "wolf," she probably means that hat of hers...
+0039 ! オオカミさん: Kurumi's wolf-head hat (called her "dog hat" in the 03mainN030 note). Sonico's "Mr. Wolf" matches "Mr. Typhoon"/"Mr. Ticket" elsewhere.
+0040 | Don't tell me the typhoon blew it away?
+0041 | Kamijou-san... I hope she's all right...
+0042 | Sh-she'll be fine, I'm sure.
+0043 | Besides, who knows what's going to happen on our end...
+0044 | You're getting a call, Producer... Is it Kamijou-san!?
+0045 | No... looks like it isn't.
+0046 | The number on the screen wasn't Kamijou-san's.
+0047 | For now, I'd better answer it.
+0048 | Yes... understood. Yes, goodbye.
+0049 | U-um, that call just now was...?
+0050 | Yeah, that was the Bay Fest organizers.
+0051 | ...I thought so.
+0052 | So, um, what's happening with Bay Fest...?
+0053 | We're short on time, so I'll give you the short version.
+0054 | Our live had been scheduled for the Potential Stage...
+0055 | ...but as we'd feared, the shows there had been canceled because of the typhoon.
+0056 | Apparently the outdoor venues were in no state to hold lives anymore.
+0057 | Even so, one stage had come through unscathed.
+0058 | The Hard Sell Stage, one of the few indoor venues this time.
+0059 | Acts who wanted to could perform there, but...
+0060 | Th-then, we can do our live there...!
+0061 | But Sonico-chan... Kamijou-san isn't here.
+0062 | ...Ah! Th-that's right...
+0063 | As things stood, the resolve that let Sonico-chan go up on stage was only a makeshift one.
+0063 ! 付け焼刃 (a hastily forged edge): the stage persona Kurumi drew out of her by hypnosis in 10mainB030.
+0064 | She needed Kamijou-san's help to do a live.
+0065 | But with her gone...
+0067 | .........
+0068 | ...What do you want to do, Sonico-chan?
+0069 | Without Kamijou-san here, are you confident you can go up on stage?
+0070 | This called for real resolve, not the makeshift kind Kamijou-san had given her.
+0071 | I'm sure Kamijou-san had known it would come to this someday, too.
+0072 | This stage would put Sonico-chan's true worth to the test.
+0073 | I... I...
+0074 | Sonico-chan lifted her downcast face.
+0075 | I want to stand on the Bay Fest stage!
+0076 | I want to stand in front of everyone with a smile... and share something fun with them!
+0077 | I'm sure some people have been looking forward to it! I want to do the live for them, too!
+0078 | Even without Kamijou-san... can you do it?
+0079 | I'll do it! I'll show you I can!
+0080 | With real resolve! I'll deliver powerrr to everyone, just you watch!
+0081 | In her eyes, I could clearly see the color of resolve.
+0082 | ...All right! Let's go, Sonico-chan!
+0084 | When we arrived at the venue, we were shown straight to the dressing room.
+0085 | It seemed there was hardly any time left before the live.
+0086 | We were told to stand by so she could go on stage at a moment's notice.
+0087 | Are you all set, Sonico-chan?
+0089 | Fufufu~...
+0090 | ...Today, too, I'm going to shower lots and lots of people with love, okay?
+0090 ! Her seductive stage persona from Kurumi's hypnosis (10mainB030: "everyone's sweetheart", "lots and lots of love"), now switched on without Kurumi.
+0091 | S-Sonico-chan?
+0092 | The audience, Bellstar-san... and then...
+0093 | Of course... you too, Producer♪
+0094 | I'll deliver so, so much love to you all!
+0095 | So please brace yourself~!
+0096 | Sonico-chan looked as if to say she was already all set.
+0097 | Even without Kamijou-san, she carried herself like someone standing on a stage.
+0098 | When had she learned to do this...?
+0099 | Well then, I'm off!
+0100 | Okay, good luck!
+0101 | With confident steps, Sonico-chan walked out of the dressing room.
+0102 | The way she looked, she was sure to put on a stage as wonderful as always...
+0103 | No, an even more wonderful one than ever.
+0104 | Suddenly, I felt something hot against my chest.
+0106 | It seemed to be on the verge of changing somehow.
+0110 | And it was sure to be a wonderful stage.
+0111 | I put the ticket back in my jacket and hurried to the seats, to become one of the crowd myself.
+# shared
+0000 | Typhoon No. 16 has just made landfall in the Kanto region.
+0001 | Conditions are dangerous, so please be on full alert for sudden gusts and lightning.
+0002 | We just listened to the forecast in silence.
+0003 | Outside, as if mocking us, the rain was lashing down sideways.
+0004 | Our prayers hadn't been answered.
+0005 | Could a live even happen in the middle of this?
+0006 | Producer...
+0007 | What's going to happen with Bay Fest today...?
+0008 | Sonico-chan's face was clouded with worry.
+0009 | We don't know yet, but...
+0010 | The word "canceled" flashed through my mind.
+0011 | An outdoor live in this downpour...
+0012 | .........
+0013 | ...I'll go do some warm-ups, okay!
+0014 | She couldn't sit still, it seemed. Sonico-chan started some simple stretches she could do indoors.
+0015 | She didn't have to say it for me to know.
+0016 | She wants to stand on the Bay Fest stage.
+0017 | She can't bring herself to think, "We can just do it next year."
+0018 | After all, she'd been preparing for today all this time.
+0066 | .........
+0083 | Yes!
+0088 | .........
+0105 | It was... the ticket.
+0107 | It was a precious good-luck charm.
+0108 | I thanked this ticket from the bottom of my heart for guiding us this far.
+0109 | The live was about to begin.

@@ -1,0 +1,131 @@
+@file main/10mainB020
+# Black route, chapter 10. The office, before a gravure shoot. The Producer has explained the Bellstar problem (10mainN010)
+#   to Kurumi and asks her advice; she has none ready and blames herself; Sonico insists she's grateful.
+# The President bursts in, thrilled: Sonico will headline ＜２＞Rock Castle＜２＞, a double headliner with Bellstar Hoshikage,
+#   on August 18, only two weeks away. Kurumi and the President call each other "Kurumi" / "Sakura". She sweeps out.
+# Kurumi: learn something Bellstar doesn't have; Bellstar charms with words and staging, so charm with something else.
+#   It comes down to Sonico's resolve (覚悟, the 09mainB020 theme). Sonico: yes. Overnight training next Sunday.
+# 0000, 0066-0068 and 0118-0119 are shared with 10mainP020/W020 (reviewed English, do not change).
+0000 | We had a gravure shoot today, but we'd come to the office.
+0001 | So, um, that's more or less the situation.
+0002 | Hmm... So that's where things stand right now, huh.
+0003 | Yes. So we're glad to be in Bay Fest, but there's something we need to do even more than that...
+0004 | I wanted to hear your opinion too, Kamijou-san, so I asked you to drop by the office before the shoot.
+0005 | Even so... if I could give advice on that so easy, I'd prob'ly have done it already.
+0006 | I-I'm sorry... it's, um, because I'm not good enough...
+0007 | Nah, that ain't it.
+0008 | I'm the useless one here, not bein' able to give you any decent advice.
+0009 | That's not true at all! I'm truly grateful to you, Kamijou-san...!
+0010 | Well, even so, there ain't much we can do till we come up with an answer.
+0011 | Oh, Kurumi, you're here too?
+0012 | Good work today, President.
+0013 | Good work!
+0014 | "Good work"? Like I'm all worn out or something!? I'm not tired one bit!
+0014 ! お疲れ様 (the all-purpose showbiz greeting, literally "you must be tired") / 私は疲れてなんかないわよ: she takes the greeting literally. "Good work today" + "worn out" keeps the misreading.
+0015 | If anything, something just happened that's so great it blew all my fatigue away!
+0016 | You're goin' full throttle right outta the gate, Sakura.
+0017 | Of course I am!
+0018 | Seeing the President and Kamijou-san on first-name terms, I could tell they were close, but...
+0019 | Somehow, side by side, those two make one heck of an impression...
+0020 | So what is it? Dig up a bone or somethin'?
+0020 ! 棒にでも当たったのか: from 犬も歩けば棒に当たる ("a dog that walks will run into a stick" = stumble onto luck), apt for dog-like Kurumi. Rendered as a dog finding a bone (= a lucky find).
+0021 | Not so much a bone! More like I snatched a tiger cub from its den!
+0021 ! 虎の子を得た: 虎の子 = a treasured prize; echoes 虎穴に入らずんば虎子を得ず (no venture, no cub). "Snatched a tiger cub from its den" keeps prize + daring and the animal one-upmanship.
+0022 | What on earth have you been up to?
+0023 | Do you wa~nt to kno~ow~?
+0024 | ...When you put it like that, honestly, I really don't want to hear it.
+0025 | President, you look like you're having so much fun!
+0026 | Of course I am, Sonico-chan!
+0027 | I've brought back some great news for you!
+0028 | For me?
+0029 | That's right, Sonico-chan! You're booked for this live!
+0030 | With that, the President slapped a sheet of paper down on the table.
+0031 | "＜２＞Rock Castle＜２＞"...?
+0032 | Wow, that's a super big venue, isn't it?
+0033 | Oh, she's gonna be in this?
+0034 | That's riiight!
+0035 | And what's more!
+0036 | She'll be performing as the headliner!
+0037 | Headliner... so she's the main act, huh.
+0038 | Oh... the... star...
+0039 | Whaaaaaaat!?
+0040 | M-me, the s... star of such a big event...!
+0041 | S-S-Sonico-chan, c-c-calm down...
+0042 | You calm down too.
+0043 | Fufufu, great reactions, you two!
+0044 | Reactions like that make all my running around worth it!
+0045 | Running around... wait, is that why you've seemed so busy? For this!?
+0046 | Half right, half wrong.
+0047 | What do you mean by...
+0048 | There's another sheet under that one, isn't there?
+0049 | Under it...?
+0050 | On it was Sonico-chan's name, and...
+0051 | ...Huh... this is...!
+0052 | ...Bellstar Hoshikage's, side by side.
+0053 | ...A double headliner!?
+0054 | That's right! Bellstar Hoshikage and Super Sonico, two headliners!
+0055 | Now that's a pretty bold move.
+0056 | Getting this through is what I was making the rounds for!
+0057 | B-but this is so sudden...
+0058 | It's not sudden at all. Sure, you'll stand on the same stage as Bellstar at Bay Fest.
+0059 | But this is different. Only in the same spot, in the same position, can you tell who's better!
+0060 | Who's better...
+0061 | What~? Not feeling confident~?
+0062 | It's not that I'm not... but when is this?
+0063 | It's on August 18, you know?
+0064 | That's only two weeks away!
+0065 | I've set the stage, so all that's left is to do it!
+0066 | Right, then, I have a meeting about this. Make sure you practice properly!
+0067 | The President laid down the law and left like a passing storm.
+0068 | ......
+0069 | So, what're you gonna do?
+0070 | What can we do... I think we've got no choice but to go for it.
+0071 | What's with that? You get to play a big stage, so be happier about it.
+0072 | That may be true, but... the time we had was short enough already, and now it's even shorter...
+0073 | It's just that somethin' you'd have to do someday got moved up, that's all.
+0074 | "Moved up, that's all"... Put into words, maybe so.
+0075 | But it's kind of a big deal, isn't it?
+0076 | We were supposed to have a month, and now it's been cut in half.
+0077 | Which means what we can do gets cut in half too.
+0078 | No use bitin' my head off about it.
+0079 | Ah, no, I didn't mean it like that... sorry.
+0080 | Maybe the President's sudden news had rattled me a little.
+0081 | K-Kamijou-san!
+0082 | Huh?
+0083 | I-I... um... I want to get through to Bellstar-san!
+0084 | Who I am now...
+0085 | Who we are now... I want her to really see it!
+0086 | I've worked hard with the Producer to make it this far!
+0087 | So, um... I'll work even harder, so could you please give me your guidance!?
+0088 | ...Even if you ask me like that...
+0089 | I'll think it through with you too, so, um, could you help us out somehow?
+0090 | I know, I know.
+0091 | Besides, how do I put it... to be blunt, it ain't like there's no way.
+0092 | Really!?
+0093 | Point is, you just gotta learn somethin' Bellstar ain't got.
+0094 | Something Bellstar-san... doesn't have?
+0095 | Yeah. Everybody's got their own personality. That's only natural, right?
+0096 | If Bellstar charms people with words and stagin'...
+0097 | Then we just gotta make it so you can charm 'em with somethin' else.
+0098 | But you can't just pick up something like that easily...
+0099 | So the rest comes down to Sonico's resolve.
+0100 | Now that there's less time, we gotta do a crash course. You might feel like you're gonna die.
+0101 | You still got the resolve to go through with it?
+0102 | Yes!
+0103 | Sonico-chan answered without hesitation.
+0104 | I could see a firm conviction in her: she wanted to beat Bellstar.
+0105 | ...Fine, fine.
+0106 | Then we're doin' overnight trainin'.
+0107 | Huh, a t-training camp? But I've got plans...
+0108 | You don't matter here.
+0109 | Sonico's made up her mind. She's the one who decides.
+0110 | ...Yes! I'll be fine!
+0111 | I'll talk it over with the Manager properly, and clear my schedule!
+0112 | Now you're gettin' it.
+0113 | ...All right. If that's what Sonico-chan wants, I'll go along with it.
+0114 | Yeah. Look forward to it.
+0115 | Kamijou-san seemed a little pleased.
+0116 | Maybe it was because she'd seen Sonico-chan's resolve for herself.
+0117 | Next Sunday... what on earth were we going to do?
+0118 | No, there was no use thinking too far ahead.
+0119 | For now, let's focus on the gravure shoot in front of us!

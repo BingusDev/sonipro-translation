@@ -1,0 +1,133 @@
+@file main/11mainN010
+# Chapter 11 opens (common). The office, daytime, after the deserted-island special training. The President summons the
+#   Producer and Sonico; she teases that they "climbed the stairs to adulthood" over the summer (he shuts it down).
+# News: the President has been chosen as a judge for Rock Castle (the big indoor live where Sonico and Bellstar are double
+#   headliners). No favoritism. Judges mean a contest, with assorted awards and one top prize, "Top of Castle".
+# The Producer spells it out: a direct showdown between Bellstar Hoshikage and Super Sonico. Sonico is simply excited to
+#   share a stage with Bellstar. Prep choices (heat / venue / dance). Sonico seems uneasy and finally asks if she really has
+#   to beat Bellstar. He insists: idols need the drive to compete and beat her, or her talent will be buried. She vows to win for him.
+0000 | Sonico-chan and I had been summoned to the office by the President.
+0001 | Honestly, the moment it's a summons from the President, I have nothing but a bad feeling about it...
+0002 | Oh, good, you're both here.
+0003 | Well, of course. It's a summons from the President. We'll show up.
+0004 | Hello, President!
+0005 | ...Huh. That's not a bad look on your faces.
+0006 | So, after one summer's experience, you two have taken that step into adulthood...
+0006 ! ひと夏の経験 / 大人の階段をのぼる: stock phrases (and song titles/lyrics) hinting at a first sexual experience; the President's innuendo kept.
+0007 | Could you please stop phrasing things in ways that invite misunderstanding?
+0008 | You don't have to hide it...
+0009 | There's nothing to hide. Nothing like that happened. Besides, we had our hands full.
+0010 | Hmm... Well, fine.
+0011 | But it was true that we hadn't seen the President since that special training.
+0012 | Maybe going through that training on the deserted island had changed us a little, too.
+0013 | So, why did you call us here?
+0014 | Oh, right, right. Things have gotten pretty interesting.
+0015 | Interesting?
+0016 | Yep, yep. Thing is, I've been chosen as one of the judges for Rock Castle.
+0017 | J-judges...!?
+0018 | You're one of the judges! Congratulations!
+0019 | But hearing about judges makes me just a little...
+0020 | ...It reminds me of the Bay Fest audition.
+0021 | Just so you know, I won't play favorites.
+0022 | If you two do badly, naturally I'll pick someone else.
+0023 | Y-yes! We'll compete fair and square, with our singing and dancing!
+0024 | Mm~, Sonico-chan. Well said. Whereas you...
+0025 | ..........
+0026 | Is there something you'd like to say?
+0027 | ...Sounds like this is going to settle who's better, once and for all...
+0027 ! 白黒はっきりつける = settle who's better once and for all; "black and white" is the idiom, not a route reference.
+0028 | Huh...? What do you...
+0029 | Exactly! Judges equal a contest!
+0030 | And naturally, the judges will hand out awards to the performers!
+0031 | Best Performance, Best Vocals... all sorts of awards with the same old names go to all and sundry, but...
+0032 | Among them, there's one top prize in a class of its own. Its name is...
+0033 | "＜３＞Top of Castle＜３＞."
+0033 ! トップオブキャッスル: Rock Castle's top prize; rendered "Top of Castle" (katakana has no "the"). New term.
+0034 | Ohh~! There's an award like that~...!
+0035 | Sonico-chan, this is no time to be impressed.
+0036 | ...Huh? Wh-why not?
+0037 | Oh my, you understand?
+0038 | Of course. Being judged means it isn't just an ordinary stage...
+0039 | On the same stage, both as headliners, it'll be decided clearly who's better.
+0040 | Ah...
+0041 | Right. In other words, Bellstar Hoshikage and Super Sonico.
+0042 | The two of them go head-to-head, and it'll be decided, really clearly, which one is better.
+0043 | ..........
+0044 | Well? Scared?
+0045 | ...Hmm, I'd be lying if I said I wasn't worried. But... right, Sonico-chan?
+0046 | Y-yes! Of course, part of me is nervous... but, I...
+0047 | But... um, how should I put it...
+0048 | I'm really, really looking forward to standing on the same stage as Bellstar-san!
+0049 | Geez, you're awfully relaxed.
+0050 | We've done what we needed to do.
+0051 | Hmm... So you're confident after all, one way or another.
+0052 | In that case, maybe I don't need to light a fire under you.
+0053 | The President left with a meaningful smile.
+0054 | But if it was going to be a direct showdown with Bellstar, there was no more time to waver.
+0055 | Sonico-chan. Let's get straight to it and go over our game plan.
+0056 | Y-yes!
+0057 | First of all, let's see...
+0058 | Ready for heat?
+0059 | Know the venue?
+0060 | Learn the dance
+0061 | Are you ready for the heat?
+0062 | It's indoors, so it might turn into a sauna in there.
+0063 | Y-yes. Well then, I'm thinking I'll bring some frozen drinks!
+0064 | Mm-hm, that'll keep you hydrated too. Good idea.
+0065 | Have you checked out the venue?
+0066 | It's indoors this time, but it's going to be your biggest stage yet.
+0067 | I remember it's a place that holds a super-duper... a huge crowd!
+0068 | The acoustics might be different too, so let's be careful.
+0069 | Okay!
+0070 | We still need to learn the dance from here on.
+0071 | Yes!
+0072 | I'll make sure to do my stretches too, so I don't move stiffly!
+0073 | Mm-hm, that's the spirit.
+0074 | And then, let's see...
+0075 | ..........
+0076 | Just then, I noticed Sonico-chan seemed restless.
+0077 | Was something bothering her?
+0078 | ...Bathroom?
+0079 | About Bellstar?
+0080 | Imagining it?
+0081 | ...Bathroom?
+0082 | ...Pardon?
+0083 | Ah, no, sorry. Never mind.
+0084 | What am I doing, asking a woman that?
+0085 | Besides, idols don't go to the bathroom in the first place.
+0085 ! The old idol myth that "idols don't go to the bathroom", said with a straight face.
+0086 | Is it about Bellstar?
+0087 | Huh? Did something happen with Bellstar-san?
+0088 | Ah, no... you just looked like something was on your mind.
+0089 | I-I'm sorry. It's not that I wasn't listening to you, Producer...
+0090 | Yeah, I know that, but...
+0091 | If something's bothering you, make sure you tell me, okay?
+0092 | O-okay.
+0093 | Maybe I'm imagining it.
+0094 | She probably just happened to look that way...
+0095 | ..........Mmm.
+0096 | ...No, I'm not imagining it.
+0097 | Maybe I should be the one to ask...
+0098 | U-um... actually, there's something I'd like to talk to you about...
+0099 | Something was on her mind after all; Sonico-chan asked with a solemn look.
+0100 | Um... do I... have to beat Bellstar-san...?
+0101 | Um... what do you mean by that?
+0102 | W-well... no, how should I put it?
+0103 | I do think spurring each other on is, um, important, but...
+0103 ! せっさたくま (切磋琢磨, mutual striving) written in hiragana, Sonico stumbling over a big word.
+0104 | It's just, I thought maybe it doesn't have to be quite so much like a contest...
+0105 | ...I understood how she felt.
+0106 | Sonico-chan was just happy to be standing on the same stage as Bellstar.
+0107 | But... as her producer, this was something I had to make clear.
+0108 | What Sonico-chan lacked right now was confidence as an idol...
+0109 | And for that, she needed a victory.
+0110 | Sonico-chan, the idol world isn't that easygoing.
+0111 | To shine like Bellstar Hoshikage, you need the drive to compete with her and beat her.
+0112 | If not, Sonico-chan, you'll be buried, even with talent equal to Bellstar's... no, greater.
+0113 | That would be... a tragedy.
+0114 | For your fans, for you, Sonico-chan, for Bellstar... and of course, for me.
+0115 | ..........
+0116 | Sonico-chan, please.
+0117 | ...All right!
+0118 | For your sake too, Producer... I'll beat Bellstar-san, you'll see!
+0119 | ...Thank you, Sonico-chan.
