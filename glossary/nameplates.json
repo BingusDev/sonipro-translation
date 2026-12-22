@@ -1,0 +1,35 @@
+{
+ "_doc": "Nameplate English by internal speaker key (scripts' ￥ lines). Display overrides (＠…) map via 'display'. The protagonist (○○○○○○) always shows the player's name and is never touched. A unit's own 'name' field wins over both.",
+ "speaker": {
+  "そに子": "Sonico",
+  "上条　胡桃": "Kurumi",
+  "小祭　響": "Hibiki",
+  "宮　美也子": "Miyako",
+  "天城　桜": "Sakura",
+  "星影ベルスタ": "Bellstar",
+  "マネージャー": "Manager",
+  "ミューズ": "Muse",
+  "クライアント女１": "Client",
+  "クライアント女２": "Client",
+  "クライアント女３": "Client",
+  "クライアント男１": "Client",
+  "クライアント男２": "Client",
+  "クライアント男３": "Client",
+  "ジョージ": "George",
+  "イベントＰ": "Event Producer",
+  "富士見　鈴": "Suzu",
+  "綿抜　フウリ": "Fuuri",
+  "レグルス": "Regulus",
+  "メイ": "May",
+  "子猫": "Kitten",
+  "司会": "MC",
+  "ニュース番組": "TV News",
+  "そに子・響": "Sonico & Hibiki"
+ },
+ "display": {
+  "？？？？？？": "???",
+  "？？？": "???",
+  "店員": "Clerk",
+  "　": "　"
+ }
+}

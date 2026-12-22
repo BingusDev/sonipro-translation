@@ -1,0 +1,96 @@
+@file main/00mainN010
+# Prologue, part 1: "出会い" (The Meeting), April 1.
+# The Producer (unvoiced, the player) has just clashed with the President again and is
+# moping under a blue sky. A gust steals his old band ticket; he chases it into a park full
+# of cherry blossoms and hears a girl with headphones singing: Sonico, not yet named.
+# Narration (地の文) = his inner voice, first person.
+0000 | Haaah......
+0001 | Sighing won't get anything started.
+0002 | I know that perfectly well, and yet the sighs just keep slipping out.
+0003 | I butted heads with the President again...
+0004 | In my head, I know the President is right.
+0005 | I get it, I really do... but when it comes to the artists, we always end up clashing.
+0006 | At this rate, I'm a failure as a ＜３＞producer＜３＞.
+0007 | Maybe if I'd never been in that band back in the day, it wouldn't keep turning out like this...
+0008 | What I pulled from my wallet was a beat-up, tattered ticket.
+0009 | The ticket to the last show I played, back when I still called myself a musician.
+0010 | Still carrying this around was proof that I hadn't really switched gears yet.
+0011 | I need to change the way I think.
+0012 | But how...?
+0013 | Is it really okay to change the way I work?
+0014 | Ah!
+0015 | A sudden, strong gust of wind tore the ticket right out of my hand.
+0016 | For a moment, I hesitated over whether to chase it.
+0017 | If the ticket just disappeared like this, maybe I could start thinking the way the President does.
+0018 | But...
+0019 | Before I knew it, I was already running after it.
+0020 | Phew, thank goodness. Safely recov--
+0021 @??? | ~♪
+0022 | Is that... someone singing?
+0023 | It's coming from over there.
+0024 @??? | ~♪
+0025 | Looks like that girl is the one singing...
+0026 | There was a girl there, wearing headphones.
+0027 @??? | ~♪
+0028 | She's cute.
+0029 | Surrounded by drifting cherry blossoms, she sang like she was having the time of her life.
+0030 | It almost looked like something out of a dream.
+0031 | And that voice... it was the kind of singing that made you feel more energetic just hearing it.
+0032 | ...Amazing.
+0033 | The word slipped out of me before I could stop it.
+0034 @??? | ~♪
+0035 | It's not that she's especially skilled. And yet, it really gets through to you.
+0036 | This girl must love singing so much she can hardly stand it.
+0037 | And she can put that into her voice and share it with everyone.
+0038 | Amazing...
+0039 | But to think a girl this cute has a voice like that...
+0040 @??? | Um, excuse me...?
+0041 | Huh...? Ah!
+0042 | Oh no! I've been staring at her this whole time!
+0043 | I-I have to say something...
+0044 | Um, so, what I mean is, uh...
+0045 | I-I'm totally in love!
+0045 ! 好きでした: he means her singing, but it sounds like a confession; she turns him down in 0048 before he explains in 0049.
+0046 @??? | Wh-whaaat!? Um, er, uhhh...
+0047 @??? | Th-thank you very much...
+0048 @??? | B-but, um... While I'm happy you feel that way...
+0049 | S-sorry, I meant your singing! I wanted to say it was wonderful...
+0050 @??? | Oh, so that's what you meant... Ehehe, you really surprised me.
+0051 | Even though I'd blurted out something so weird, the girl just smiled.
+0052 | That song just now was really wonderful... I couldn't help getting lost in it.
+0053 @??? | R-really?
+0054 @??? | It's a teeny bit embarrassing, but I'm so happy you liked it!
+0055 | No, really, it actually cheered me up. Thank you.
+0056 @??? | N-no, no! I'm just glad I could help!
+0057 | I barged in out of nowhere and she still answered me properly. What a nice girl.
+0058 | Do you always sing around here?
+0059 @??? | Oh, no. I actually have work today, but I had some time to spare, so I was taking a walk.
+0060 | Oh, so you just happened to be singing here?
+0061 @??? | Y-yes. The weather was so nice and it felt so good that I just couldn't help it...
+0062 | It really is a nice, pleasant day today.
+0063 @??? | It is! It's all warm and toasty, it makes you want to doze off~♪
+0064 | Yeah, yeah, I know what you mean.
+0065 @??? | Ah! But I've got work, so I need to get myself fired up!
+0066 | Work...
+0067 | Does that mean she's a professional after all?
+0068 | I'll try asking her.
+0069 | Um, what kind of work--
+0070 @??? | Ah!
+0071 @??? | Th-the time... Wah, wawawa!?
+0072 | Wh-what's wrong?
+0073 @??? | I-I'm so sorry! It's already time for my meeting...!
+0074 | Are you going to be late?
+0075 @??? | Y-yes! Um, er, uh, I'm sorry this is so sudden, but I have to go...
+0076 | O-oh, okay. I'm the one who should be sorry for keeping you.
+0077 @??? | Not at all! Thank you so much for listening to my song!
+0078 | Well then, take care.
+0079 @??? | Okay! I hope we meet again someday!
+0080 | "Meet again someday," huh...
+0081 | Those words made me so happy, I couldn't stop grinning.
+0082 | Wait, I didn't even get her name!
+0083 | Now I can't even look her up when I get home.
+0084 | Still... I had a feeling I'd meet her again somewhere.
+0085 | A girl I met in a park among the falling cherry blossoms, and a fateful reunion...
+0086 | Yeah right... that's just wishful thinking.
+0087 | --All right! I feel recharged, so let's start thinking about the next job!
+0088 | Feeling refreshed, I decided to head home.

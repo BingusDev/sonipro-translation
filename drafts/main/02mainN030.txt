@@ -1,0 +1,199 @@
+@file main/02mainN030
+# Week 2, Day Off continued: a stroll through town after ramen, then the Muse Shop.
+# Sonico is in a great mood and sings a silly made-up walking song; they chat about cooking
+#   (she's good at Japanese simmered dishes, learned from Grandma; bad at fish and macarons).
+# They split up to shop. The Muse ticket heats up, a gust blows it away (callback to the
+#   prologue), and the Producer chases it to a strange shop: the Muse Shop.
+# Muse is far less divine than in the dream: making tea, offering daifuku, doing RPG-shopkeeper
+#   bits. She competes with her sister Mel for Muse Gold (losers do party tricks). She signs
+#   him up by force. Muse: gentle and formal ("child of man"), but playful and naive here.
+0000 | After we finished eating, Sonico-chan and I naturally ended up taking a stroll through town.
+0001 | The weather's nice today. Just walking around feels great.
+0002 | Yes! The weather is wonderful, and it's so nice and warm!
+0003 | On days like this, just going for a walk makes me feel happy!
+0004 | Yeah, it really does.
+0005 | Hehe♪
+0006 | Sunny-sun, warm and toasty, a walky-walk kinda day~♪
+0006 ! Made-up nursery-style song: おひさまぽかぽか おさんぽびより ("warm sunshine, perfect day for a walk"), with bouncy rhythm.
+0007 | Sonico-chan seemed to be in a really good mood, and started singing a ＜１＞funny little song＜１＞.
+0008 | Watching her, I...
+0009 | Loves to sing
+0010 | She's adorable
+0011 | ...thought she must really love singing.
+0012 | She looked so happy singing, it reminded me of the first time I saw Sonico-chan.
+0013 | ...thought she looked adorable like that.
+0014 | It was like something off the cover of a magazine.
+0015 | Just watching her, I couldn't help smiling too.
+0016 | Walky-walk along, and then a kitty cat~...♪
+0017 | ......Ah.
+0018 | I-I-I'm so sorry! I j-just... um... it felt so nice...
+0019 | No, no, I'm glad you're having fun.
+0020 | Uuu... I started singing without thinking...
+0021 | Hahaha, don't worry about it. Seeing you having so much fun makes me glad I gave you the day off.
+0022 | O-okay...
+0023 | Come to think of it, Sonico-chan, you're a ＜１＞college student＜１＞, right? What do you usually do for meals?
+0024 | Um, usually I cook for myself, or eat at my grandma's restaurant.
+0024 ! おばあちゃんのお店 = the family izakaya, Tseppelin (not named yet here).
+0025 | Oh, I knew it, you're a good cook.
+0026 | Y-yes! Grandma has taught me things too, so I think I'm good at it!
+0027 | So what's your specialty?
+0028 | I can make most Japanese food, but I'm especially good at ＜１＞simmered dishes＜１＞!
+0028 ! 煮物 (nimono) = traditional home-style simmered dishes; very "grandma" cooking, which sets up choice 1.
+0029 | Oh, but I'm a little ＜１＞bad at＜１＞ preparing fish...
+0030 | I see. But being good at simmered dishes...
+0031 | Like a grandma
+0032 | A homemaker
+0033 | That's very grandma of you.
+0034 | Oh, yes! Grandma taught me all sorts of things, so maybe that's why it seems that way.
+0035 | You're a real grandma's girl, huh.
+0036 | Yes! Someday I want to be just like ＜１＞Grandma＜１＞, too!
+0037 | O-oh, I see...
+0038 | That sort of sounded like she wants to be an old lady, but Sonico-chan sure loves her grandma.
+0039 | You're quite the homemaker.
+0040 | Do you think so?
+0041 | Yeah. I mean, if I remember right, you're only...
+0042 | ＜１＞18＜１＞!
+0043 | Being able to make simmered dishes at your age is really something.
+0044 | It makes me happy to hear you say that!
+0045 | But if you're good at cooking, do you make sweets too? You said earlier you like macarons...
+0046 | Oh, yes! I do try making them, but, um... actually, they never quite turn out...
+0047 | Uuu... Making macarons is a deep art...
+0048 | Oh, really? I was hoping I'd get to try some macarons you made, Sonico-chan.
+0049 | Wawa... Um, I don't know how long it'll take until they're good enough for you to eat, Producer...
+0050 | I'll be looking forward to it.
+0051 | I-I'll do my best!
+0052 | Oh, right. I'm thinking of going to buy some knickknacks. What about you, Sonico-chan?
+0053 | Oh, then I'll come along too...
+0054 | ...Ah!
+0055 | N-no, actually, um, I just remembered there's something else I need to buy!
+0056 | I see. Then how about we meet up again later?
+0057 | Y-yes! Understood!
+0058 | If anything happens, call me right away.
+0059 | Okay!
+0060 | I'd only walked a little way after parting with Sonico-chan when I noticed the ticket getting warm.
+0061 | When I took it out, it was giving off a faint glow.
+0062 | Sonico-chan isn't even with me... Why is it doing this all of a sudden...?
+0063 | I looked around, but there didn't seem to be anything special...
+0064 | Wait, not again!!
+0065 | A sudden gust. The ticket was caught by the wind and blown away.
+0066 | W-wait!
+0067 | Finally caught up with it...
+0068 | Huh? Where is this...
+0069 | Before I knew it, I was somewhere I'd never seen before.
+0070 | The ticket I'd finally caught was shining even brighter than before.
+0071 | As if it were reacting to the shop right in front of me.
+0072 | From the outside, I couldn't even tell what kind of shop it was...
+0073 | ...Okay.
+0074 | Steeling myself, I opened the door and went inside.
+0075 | The instant I did, a wave of dizziness hit me.
+0076 | I felt as if my body were floating. I looked around in a panic, but the scenery had completely changed.
+0077 | What on earth is this place?
+0078 | It almost seems like it's not of this world...
+0079 | Oh my, you're here already?
+0080 | Huh? Wait, Muse...-san?
+0081 | It was the goddess who'd given me the ＜３＞Ticket of Fate＜３＞... Muse.
+0082 | Could you wait a sec? The tea's steeping just right.
+0083 | Uh, oh, sure.
+0084 | Oh, I have some sweets. Want some? Japanese or Western?
+0085 | Th-then Japanese, please.
+0086 | Oh, I just got some really good daifuku in!
+0086 ! 大福 = soft rice cake (mochi) filled with sweet bean paste.
+0087 | ...Wait, isn't this weird?
+0088 | Huh, is it?
+0089 | In the dream, she was wrapped in a divine aura and much more dignified...
+0090 | What troubles you, child of man? Well, for now, have some tea.
+0091 | Oh, thank you... Wait, this is weird, right!?
+0092 | Um, you're the one who gave me the ticket, aren't you?
+0093 | Yes, that's right. It seems you're putting the ticket to good use.
+0094 | Excuse me, but switching on the divine aura all of a sudden doesn't really...
+0095 | Wh-what is with this person...
+0096 | Then, let me change it up a little...
+0097 | Welcome to the Muse Shop! What're ya buyin'?
+0097 ! 0097 and 0099 parody the shopkeepers in Dragon Quest-style RPGs.
+0098 | Huh? What?
+0099 | You can't use that item unless you equip it, pal. Want to equip it here?
+0100 | I haven't even bought anything yet. ...And what is all this, anyway!
+0101 | What a complaining child of man...
+0102 | That's because you're goofing around too much...
+0103 | Fufufu, playing around really is fun.
+0104 | Glad to hear it... So, what is this place, anyway?
+0105 | This is the ＜２＞Muse Shop＜２＞.
+0106 | The Muse Shop?
+0107 | Yes. It is a sacred place where you can trade the points you earn by making people happy for goods.
+0108 | They are called ＜３＞Muse Gold＜３＞, and we compete for those points.
+0109 | Compete?
+0110 | Ah, I never told you, did I? I have sisters who are muses as well.
+0111 | We sisters compete over how much of people's happiness we can gather.
+0112 | Uh, okay...
+0113 | Isn't that just a sibling squabble?
+0114 | Hm, you just thought something rude, didn't you, human.
+0115 | N-no...
+0116 | You cannot understand the burden of fate that we muses carry as we compete, nor our suffering.
+0117 | R-right. It must be a fate that decides the course of the world...
+0118 | Whoever loses gets a penalty game.
+0119 | A penalty game?
+0120 | You're made to do a party trick in front of your sisters.
+0121 | Do you understand? How it feels to be forced into party tricks before sisters who rule the arts?
+0121 ! The Muses preside over the arts and learning (学芸を司る).
+0122 | Out of nowhere, they'll make outrageous demands like "Do an old shopkeeper guy!"...!
+0123 | So that's why you're such a natural performer.
+0124 | This time, I simply must get one over on that Mel.
+0125 | Mel?
+0126 | Could that be the name of Muse's sister?
+0127 | If they're competing, maybe there are other people who've been blessed besides me.
+0128 | If I lose, I will curse you for the rest of your life... You don't want to be cursed by a real goddess, do you?
+0129 | So, make good use of this shop.
+0130 | Now then, why don't you buy something right away?
+0131 | So she wants me to buy stuff because she wants points.
+0132 | I kind of feel like I'm being threatened, but if this helps me produce Sonico-chan...
+0133 | Maybe I'll try buying something simple.
+0134 | A fine attitude.
+0135 | ...Um, could you stop casually reading my mind?
+0136 | By the way, is this your first time using our shop?
+0137 | Well... yes.
+0138 | Become a member, and you can use our shop any time. Online shopping can't compete.
+0139 | Uh-huh...
+0140 | Oh my, you seem doubtful, child of man. But those who believe shall be saved.
+0141 | No, even if you say that...
+0142 | Forced override. Access circuit open... Membership registration complete.
+0143 | There. Now you can shop any time from the ＜３＞Management＜３＞ menu.
+0144 | Huh? Wait, what are you doing without asking...
+0145 | Thank you for becoming a member.
+0146 | For how to use our shop, please refer to the "User Guide" over there.
+0147 | Thank you for your patronage.
+0148 | We look forward to your next visit.
+0149 | Y-yes. Um, can I ask you one thing?
+0150 | What is it?
+0151 | Well... why me?
+0152 | Why would Muse choose me, a rookie producer with nothing special about him?
+0153 | I'd been wondering about it ever since the day I met Sonico-chan.
+0154 | Let's just say... it's because it's something only you can do.
+0155 | Something only I can do?
+0156 | Yes. Making everyone happy, and growing close to that girl... only you can do those things.
+0157 | That girl...
+0158 | She must mean Sonico-chan.
+0159 | I believe in you both. So walk the path you must walk, and do what you must do.
+0160 | Y-yes... I understand...
+0161 | Then, the blessing of Muse upon you. Until we meet again.
+0162 | When I came to, I'd left that strange space and was back in town.
+0163 | Was it... a dream?
+0164 | Muse sure gave a different impression than the first time I saw her...
+0165 | Writing it off as a daydream would be easiest.
+0166 | But... I could still clearly feel the purchase from the Muse Shop in my hand.
+0167 | This was undeniably real.
+0168 | In that case, I'd just have to trust Muse's words and use it for Sonico-chan...
+0169 | Ah...!
+0170 | I hurriedly checked my watch. Over an hour had passed without my noticing.
+0171 | I have to hurry back to Sonico-chan.
+0172 | Oh, Producer!
+0173 | S-sorry, Sonico-chan! I kept you waiting, didn't I...
+0174 | Not at all! I was looking around at all sorts of things too!
+0175 | Good, then... Did you get what you were after?
+0176 | Yes! Mission accomplished!
+0177 | Did you get yours, Producer?
+0178 | ...A lot happened. I ended up buying something I didn't plan to.
+0179 | O-oh, really? Then, um, the thing you meant to buy...
+0180 | Yeah, that can wait till next time. Anyway, I'm thinking we should head back to the office soon. Okay?
+0181 | Y-yes!
+0182 | What I actually bought was a gift for Sonico-chan...
+0183 | I'll give it to her once we get to the office.

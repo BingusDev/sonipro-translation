@@ -13,7 +13,8 @@
 5. **Speaker names are also lookup keys.** `￥天城　桜` may drive the nameplate, the voice and the face. We'll probably translate nameplates through the `＠Display` override or a name table rather than renaming the keys.
 6. **Baked-text images.** About 100–150 unique textures plus layouts. Re-encoding ETC1 loses some quality, and English labels must fit the art.
 7. **Song lyrics.** 46 bytes a line, and lyrics are timed to the singing. This is a style choice for you: translated, romaji, or both.
-8. **Coverage testing.** Branching choices, sub-events, mails and challenges are spread across a long calendar. We'll need save states, a script-coverage checklist, and possibly a debug flag to jump to scenes.
+8. **Choice length.** The game shows at most 15 characters per choice. That is enough for most choices but forces terse English (843 choices). A code patch to show 30 characters is a candidate for Phase 1.
+9. **Coverage testing.** Branching choices, sub-events, mails and challenges are spread across a long calendar. We'll need save states, a script-coverage checklist, and possibly a debug flag to jump to scenes.
 
 Low risk: the opening movie needs no change, the voice audio needs no subtitles, the LayeredFS layout is the same on Azahar and Luma, and no RomFS rebuild is needed.
 

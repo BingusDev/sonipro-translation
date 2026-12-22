@@ -15,7 +15,14 @@ Rules measured in-game (2026-12-22):
   * the number of ￥ boxes per file must not change (adding boxes -> Script Error)
   * lines per box may change; 3 lines fill the box
   * usable line width ~232 font px; advance = CWDH charWidth + 2
-  * half-width ',' renders blank -> substituted at build time (COMMA_SUB)
+  * half-width ',' renders blank; the full-width '，' renders as comma+space, so
+    ", " -> "，" at build time (game_text())
+  * half-width spaces next to a colour tag are dropped -> become full-width spaces
+  * '~' renders as a raised mark -> '～' ; '|' renders as a broken bar (avoid)
+  * choice options (・ lines): one line, max 15 characters shown (bottom-screen
+    buttons truncate); more than 30 bytes -> Script Error
+  * fine: letters digits . ' : ! ? - " ( ) ; & % ☆ ♪ ～ and the ＠Name nameplate
+    override (except the protagonist, whose plate always shows the player name)
 
 Repo files (translation/<dir>/<file>.json) hold only ids, a hash of the Japanese
 unit, and English. Japanese text and scene sheets stay in work/ (git-ignored).
@@ -31,7 +38,7 @@ sys.stdout.reconfigure(encoding="utf-8")
 SCRIPT_DIRS = ["script/main", "script/sub", "script/system", "script/99other"]
 MAX_WIDTH = 232
 MAX_LINES = 3
-COMMA_SUB = ","  # placeholder until the font gets a visible comma glyph
+CHOICE_MAX_CHARS = 15  # game shows at most 15 characters per choice; >30 bytes = Script Error
 TAG_RE = re.compile("＜[０-９]＞")
 
 # ---------------------------------------------------------------- parsing
@@ -74,6 +81,7 @@ def parse(lines):
     pending = None  # ('box', speaker) or ('choice', label)
     ctx = []
     branch = ""
+    head_idx = None
     i = 0
     n = len(lines)
     while i < n:
@@ -92,6 +100,7 @@ def parse(lines):
             continue
         if line.startswith("￥"):
             pending = ("box", line[1:])
+            head_idx = i
             i += 1
             continue
         if line.startswith("・"):
@@ -117,6 +126,7 @@ def parse(lines):
                 j += 1
             kind, head = pending if pending else ("other", "")
             units.append(dict(kind=kind, start=i, end=j, head=head, ctx=ctx[-12:], branch=branch,
+                              head_idx=head_idx if kind == "box" else None,
                               ja=[l.lstrip("\t") for l in lines[i:j]]))
             ctx = []
             if kind == "box":
@@ -198,6 +208,15 @@ def normalise(s):
     return s
 
 
+def game_text(s):
+    """English as the game must receive it (see in-game rules in the module doc)."""
+    s = s.replace(", ", "，").replace(",", "，")
+    s = s.replace("~", "～")
+    s = re.sub(r" (＜[０-９]＞)", "　\\1", s)
+    s = re.sub(r"(＜[０-９]＞) ", "\\1　", s)
+    return s
+
+
 def wrap(text, max_width=MAX_WIDTH):
     """Greedy word wrap honouring explicit newlines. Returns list of lines."""
     out = []
@@ -206,7 +225,7 @@ def wrap(text, max_width=MAX_WIDTH):
         line = ""
         for w in words:
             cand = w if not line else line + " " + w
-            if text_width(cand) <= max_width or not line:
+            if text_width(game_text(cand)) <= max_width or not line:
                 line = cand
             else:
                 out.append(line)
@@ -216,8 +235,7 @@ def wrap(text, max_width=MAX_WIDTH):
 
 
 def en_to_lines(en):
-    lines = wrap(normalise(en))
-    return [l.replace(",", COMMA_SUB) for l in lines]
+    return [game_text(l.rstrip()) for l in wrap(normalise(en))]
 
 
 # ---------------------------------------------------------------- commands
@@ -251,11 +269,40 @@ def cmd_extract(romfs, scenes_out, trans_out):
     print("units extracted:", total)
 
 
-def rebuild(path, en_by_id=None):
-    """Return new file bytes. en_by_id: {uid: english} (missing/empty -> keep Japanese)."""
+_PLATES = None
+
+
+def default_nameplate(head):
+    """English nameplate from glossary/nameplates.json, or None (protagonist / unknown)."""
+    global _PLATES
+    if _PLATES is None:
+        p = os.path.join(os.path.dirname(__file__), "..", "glossary", "nameplates.json")
+        _PLATES = json.load(open(p, encoding="utf-8"))
+    key, _narr, display = split_speaker(head)
+    if key.startswith("○○○○○○"):
+        return None
+    if display:
+        return _PLATES["display"].get(display)
+    return _PLATES["speaker"].get(key)
+
+
+def rebuild(path, en_by_id=None, name_by_id=None):
+    """Return new file bytes.
+    en_by_id:   {uid: english text}  (missing/empty -> keep Japanese)
+    name_by_id: {uid: english nameplate} -> written as the ＠display override on the
+                box's ￥ speaker line; the internal speaker key is never changed.
+                (The protagonist's plate always shows the player's name.)"""
     lines, eols = read_lines_eols(path)
+    lines = list(lines)
     units = parse(lines)
     stem = os.path.basename(path)[:-4]
+    for k, u in enumerate(units):
+        name = (name_by_id or {}).get(f"{stem}#{k:04d}")
+        if name is None and name_by_id is not None and u["kind"] == "box":
+            name = default_nameplate(u["head"])
+        if name and u["head_idx"] is not None:
+            key = lines[u["head_idx"]].split("＠")[0]
+            lines[u["head_idx"]] = key + "＠" + normalise(name)
     out = []
     pos = 0
     for k, u in enumerate(units):
@@ -287,12 +334,27 @@ def cmd_roundtrip(romfs):
     return bad == 0
 
 
-def load_translation(trans_dir, d, stem):
+def load_translation(trans_dir, d, stem, names=False):
     p = os.path.join(trans_dir, d, stem + ".json")
     if not os.path.exists(p):
-        return {}, {}
+        return ({}, {}, {}) if names else ({}, {})
     t = json.load(open(p, encoding="utf-8"))
-    return {u["id"]: u.get("en", "") for u in t["units"]}, {u["id"]: u["hash"] for u in t["units"]}
+    en = {u["id"]: u.get("en", "") for u in t["units"]}
+    hs = {u["id"]: u["hash"] for u in t["units"]}
+    if names:
+        return en, hs, {u["id"]: u["name"] for u in t["units"] if u.get("name")}
+    return en, hs
+
+
+_TERMS = None
+
+
+def terms():
+    global _TERMS
+    if _TERMS is None:
+        p = os.path.join(os.path.dirname(__file__), "..", "glossary", "terms.json")
+        _TERMS = json.load(open(p, encoding="utf-8"))["terms"] if os.path.exists(p) else {}
+    return _TERMS
 
 
 def check_file(path, en, hashes):
@@ -311,19 +373,25 @@ def check_file(path, en, hashes):
             normalise(e).encode("cp932")
         except UnicodeEncodeError as x:
             yield uid, f"character not encodable: {x.object[x.start:x.end]!r}"
+        if u["kind"] == "choice":
+            shown = TAG_RE.sub("", game_text(normalise(e)))
+            if "\n" in e or len(shown) > CHOICE_MAX_CHARS:
+                yield uid, f"choice is {len(shown)} chars (max {CHOICE_MAX_CHARS}, one line): {shown!r}"
+            continue
         ls = en_to_lines(e)
-        limit = MAX_LINES if u["kind"] == "box" else 1
-        if len(ls) > limit:
-            yield uid, f"{len(ls)} lines (max {limit})"
+        if len(ls) > MAX_LINES:
+            yield uid, f"{len(ls)} lines (max {MAX_LINES})"
         for l in ls:
             w = text_width(l)
             if w > MAX_WIDTH:
                 yield uid, f"line {w}px > {MAX_WIDTH}: {l!r}"
-        for bad in ('"', "(", ")", ";", "&", "%", "~", "|"):
-            if bad in e:
-                yield uid, f"untested character {bad!r}"
-        if re.search(r" ＜[０-９]＞|＜[０-９]＞ ", e):
-            yield uid, "half-width space next to a colour tag is dropped in-game"
+        if "|" in e:
+            yield uid, "'|' renders as a broken bar in-game"
+        ja = "".join(u["ja"])
+        low = e.lower()
+        for jp, forms in terms().items():
+            if jp in ja and not any(f.lower() in low for f in forms):
+                yield uid, f"glossary (soft): {jp} -> expected {' / '.join(forms)}"
     # structural: box count can't change by construction (one unit -> one block)
 
 
@@ -346,10 +414,10 @@ def cmd_build(romfs, trans_dir, out):
     tid = "00040000000FA600"
     n = 0
     for d, fn, path in iter_scripts(romfs):
-        en, _ = load_translation(trans_dir, d, fn[:-4])
-        if not any(en.values()):
+        en, _, names = load_translation(trans_dir, d, fn[:-4], names=True)
+        if not any(en.values()) and not names:
             continue
-        data = rebuild(path, en)
+        data = rebuild(path, en, names)
         for base in (f"azahar/{tid}/romfs", f"luma/titles/{tid}/romfs"):
             p = os.path.join(out, base, "script", d, fn)
             os.makedirs(os.path.dirname(p), exist_ok=True)

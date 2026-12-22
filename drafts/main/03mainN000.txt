@@ -1,0 +1,234 @@
+@file main/03mainN000
+# Week 3 opener. The office, then the new cat cafe Nyan Q, then the street outside.
+# Sonico shows the Producer Bellstar on a magazine cover; a Nyan Q flyer falls out of it.
+# The President pitches "Maracas Girl" (crude chest joke, kept cheeky) and orders them to visit the cafe.
+# At Nyan Q: Miyako Miya (dreamy, drawn-out "~", "Ara ara", "Ufufu") is buried in a pile of cats;
+#   Sonico mistakes her for a giant cat. Her cat-shaped apron "Corleonis" is "an aristocrat"; she
+#   "talks" to her cat May through a cat dance. Sonico hears her name as "Myako" (みゃーこ); the
+#   Producer calls her Myako-san from here on. Sonico calls cats にゃんこさん -> "kitty/kitties".
+# Choices 0016-0018: what kind of stage he pictures (White/Pink/Black). 0044-0045: trust.
+0000 | Producer! Please, look at this!
+0001 | What's got you so excited...?
+0002 | Hm? Isn't this Bellstar Hoshikage?
+0003 | Yes! She's on the cover of this week's fashion magazine!
+0004 | It's amazing! To think I stood on the same stage as someone like her...
+0005 | Awawawawawawa...!
+0006 | C-calm down, Sonico-chan.
+0007 | Y-yes...
+0008 | Besides, someday you'll have to become someone like this too, Sonico-chan.
+0009 | Like Bellstar-san...
+0010 | Uuu... I can't even imagine it yet...
+0011 | You can't? I can imagine it just fine.
+0012 | R-really!?
+0013 | Yeah.
+0014 | U-um, just so I know... what do you see?
+0015 | Well...
+0016 | Cute stage
+0017 | Upbeat stage
+0018 | Powerful stage
+0019 | I saw a really cute kind of stage.
+0020 | A cute stage...
+0021 | I saw a cheerful, upbeat kind of stage.
+0022 | An upbeat stage...
+0023 | I saw an amazingly powerful stage.
+0024 | A powerful stage...
+0025 | ...You really are something, Producer.
+0026 | You think so?
+0027 | But it's a problem if you can't imagine it too, Sonico-chan.
+0028 | Y-yes! I'll do my very best to get closer to that imagined me!
+0029 | Like Sonico-chan said, though, I still had no idea why Bellstar Hoshikage had been on that stage.
+0030 | Maybe she knows the owner, Kamijou-san, or something like that?
+0031 | As I flipped through the magazine wondering about it, a sheet of paper slipped out.
+0032 | When I picked it up, the words naturally caught my eye.
+0033 | "Healing Space ＜２＞Nyan Q＜２＞, Now Open"?
+0034 | Kitties?
+0035 | Looks like it's a flyer for a newly opened shop.
+0036 | Huh, a cat cafe.
+0037 | O-oh my!
+0038 | Apparently it just opened the other day.
+0039 | Cats... I really should tell Sonico-chan about this--
+0040 | ...Mm-hmm, mm-hmm.
+0041 | Whoa, Sonico-chan, you're so close!
+0042 | Waaah~... So many kitties~...!
+0043 | But Sonico-chan was glued to the flyer, and didn't seem to notice at all.
+0044 | Say she's close
+0045 | Leave her be
+0046 | ...Sonico-chan. If you want to read the flyer, here, take it.
+0047 | ...Huh?
+0048 | Wawa! I-I'm so-so-sorry!!
+0049 | Sonico-chan pulled away in a fluster.
+0050 | Here you go.
+0051 | Auu... I'm sorry... Whenever it's about kitties, I just...
+0052 | It can't be helped when it's something you love.
+0053 | Th-that's a relief to hear...
+0054 | She seems totally absorbed. It'd be a shame to interrupt.
+0055 | With that thought, I didn't say a word.
+0056 | I want to snuggle all that fluff~...
+0057 | Uuu~... Now I want to play with my kitties at home too...
+0058 | ...Maybe I'll buy my kitties a toy on the way home today~...
+0059 | Hafuuu~~...
+0060 | ...Hm?
+0061 | ...All done?
+0062 | Hawawawawa! I-I'm so sorry!!
+0063 | Wh-wah, gyaaaaah~!!
+0064 | Sonico-chan!?
+0065 | Auuu~~...
+0066 | Sonico-chan had jumped back so suddenly that she lost her balance and fell over.
+0067 | I should've said something sooner.
+0068 | Uuu... I-I'm sorry, um... I just got so carried away by the kitties...
+0069 | Don't worry about it. More importantly, are you okay?
+0070 | Y-yes, I'm okay...
+0071 | Oh, perfect timing. You're both here.
+0072 | Oh, President. Hello.
+0073 | Hello, President!
+0074 | Mm-hmm! Full of pep and looking good today, Sonico-chan!
+0075 | So, straight to business: for your outfits from now on, I'm thinking we go with this. What do you say?
+0076 | Hey, what are you deciding all on your own?
+0077 | Aww, what's wrong with it? Maracas Girl!
+0078 | Huh?
+0079 | By maracas, do you mean, um... the instrument you shake in your hands to make a sound...?
+0080 | Yep! But in your case, Sonico-chan, I'm having these custom-made.
+0081 | ...What are these things hanging down from the chest?
+0082 | Maracas.
+0083 | Like Sonico-chan just said, maracas are something you shake with your hands, you know?
+0084 | Nonsense! They rattle when shaken, so with chest and hands, Sonico-chan can play four at once!
+0085 | With four of them, she can pound out an insanely passionate Latin rhythm!
+0086 | That's right, we'd be fools not to use that big chest of hers!
+0087 | Hauuuu...
+0088 | Um, could you go a little easier on the blunt language?
+0089 | Then we'd be fools not to use those watermelons!
+0090 | ...Rejected, on both counts.
+0090 ! 二つの意味で却下: rejected both for the idea and for the wording. "Both counts" also nods at the pair.
+0091 | Whyyyyy not!?
+0092 | Like I said, she doesn't need some bizarre gimmick like that!
+0093 | Tch... Oh, fine.
+0094 | So what were you two talking about earlier?
+0095 | Oh, just that a cat cafe apparently opened by the station.
+0096 | Oh? Then I guess there's no need to explain.
+0097 | Huh?
+0098 | You two, go check it out!
+0099 | Wait, are you sure?
+0100 | Of course I am. In fact, consider it a presidential order!
+0101 | Um... okay.
+0102 | Well, that's settled. Have fun!
+0103 | And with that, the President left again.
+0104 | ...So, Sonico-ch--
+0105 | We get to go to the kitty cafe!?
+0106 | Y-yeah... It's the President's orders, after all.
+0107 | Th-then let's go right away!
+0108 | No need to rush, the cat cafe isn't going anywhere! Besides, running is dang--
+0109 | Wagyaaaaah!!
+0110 | Sonico-chan!?
+0111 | After that, soothing an overexcited Sonico-chan along the way, we headed to the cat cafe.
+0112 | So this is a cat cafe...
+0113 | Waaah!! Wowowow!!
+0114 | So many kitties!
+0115 | Sure are... Hm?
+0116 | Just then, the ticket in my pocket lit up.
+0117 | If it's glowing here... could something important be about to happen...?
+0118 | Producer, there's a place to wash your hands over there, so... um...?
+0119 | ...Wawaah! There's a super huge kitty over there!?
+0120 | Huh? Wait, what is that?
+0121 | There was a mountain of cats.
+0122 | And right in the middle of it was a ridiculously enormous cat.
+0123 | M-may I pet it...?
+0124 | Uh, maybe you'd better not...
+0125 | B-but, but! It's a kitty at a kitty cafe!
+0126 | Well, sure, but...
+0127 | Still, with something that size, I had to stop her. I doubted it would attack, but you never know.
+0128 | I wanted to ask the staff first, but no matter where I looked, I couldn't see anyone who worked there.
+0129 | I-I can't hold back anymore! Here I go!
+0130 | S-Sonico-chan!?
+0131 | Brushing off my attempt to stop her, Sonico-chan headed straight for the giant cat.
+0132 | Kittyyy~♪
+0133 | Kyaa!
+0134 | Fueh?
+0135 | Huh?
+0136 | The moment she touched that cat, I could have sworn I heard a human voice...
+0137 | And then, the big cat began to rise out of the cat pile, and...
+0138 | Oh my, are you customers~?
+0139 | Oh, y-yes...
+0140 | ...Ah! I-I'm terribly sorry! I thought it was a kitty and couldn't resist, and j-just went and touched...!
+0141 | Oh, do you mean this one?
+0142 | As she said it, she pointed at the cat on her apron--the one I'd taken for a big cat.
+0143 | This one is special, you see, and doesn't much care for being petted~.
+0144 | So I'm sorry~.
+0145 | No, I'm the one who should apologize... Oh, kitty, I didn't know...
+0146 | Yes, that's right~. This one is an aristocrat, you see, and very proud~.
+0147 | An aristocrat!?
+0148 | Yes, that's right~. That's why we're always together like this~.
+0149 | O-oh my... So that's how it is!
+0150 | Sonico-chan seemed deeply moved, but... that's just an apron shaped like a cat, right...?
+0151 | Still, it would be tactless to go out of my way to point that out.
+0152 | The lady who works here must be playing along with Sonico-chan.
+0153 | Oh, I'm sorry, I haven't introduced myself yet~.
+0154 | I run this cat cafe. My name is ＜２＞Miyako Miya＜２＞~.
+0155 | Myako-san?
+0155 ! みゃーこ: Sonico slurs "Miya Miyako" into the cat-like nickname Myako (みゃー = mew). Glossary: others call her "Myako".
+0156 | Ye~s.
+0157 | Oh, my name is Super Sonico!
+0158 | Sonico-san, then~.
+0159 | And this one here is called Corleonis~.
+0159 ! コルレオニス: Latin "Cor Leonis", heart of the lion (the star Regulus). Spelled Corleonis.
+0160 | Waah~, what a cool name!
+0161 | Fufufu, hearing that seems to have made this one happy too~.
+0162 | Wawa, the tail is swishing!
+0163 | No way... It must be Myako-san who...
+0164 | Hm? Did I do something~?
+0165 | Um... I mean, the tail moving... that was you, Myako-san...
+0166 | Hmm~?
+0167 | ...N-no... never mind...
+0168 | I felt some kind of silent pressure and found myself clamming up.
+0169 | Am I not allowed to point that out...?
+0170 | Meow.
+0171 | Oh my, May. What's the matter?
+0172 | Just then, one of the cats came and rubbed up against Myako-san's legs.
+0173 | Meow.
+0174 | Then the cat let out a cry, as if trying to tell her something.
+0175 | Ara ara...
+0176 | It looks like she has something she'd like to say. What could be wrong...?
+0177 | Hmm, there's no way to tell from just tha--
+0178 | Meow, meow.
+0179 | Suddenly, Myako-san began imitating a cat... no, dancing a dance modeled on a cat's movements.
+0180 | It was so sudden, I couldn't help staring, spellbound.
+0181 | Meow... Mew...
+0182 | Then, as if in response, the cat began to meow back.
+0183 | Mrrow?
+0184 | Meow~...
+0185 | Me-meow~...
+0186 | Meow~!
+0187 | Mew!
+0188 | Meow~!
+0189 | Purrrrr~~...♪
+0190 | Ara ara, it seems this morning's dried sardines weren't quite to her taste~.
+0191 | Wait, they're having an actual conversation with that dance?
+0192 | I told her I'd change things a little at the next meal, and now she's satisfied~.
+0193 | U-um... Were you just now having a conversation with the kitty...?
+0194 | Ara ara, you've caught me at an embarrassing moment~. Ufufu~.
+0195 | When I move like that, I can sort of tell what these little ones are trying to say~.
+0196 | O-oh my!!
+0197 | L-let me try too... Meow~ meow~♪
+0198 | Sonico-chan started copying Myako-san, but naturally, the cat just gave her a puzzled look.
+0199 | Auu... It's not working...
+0200 | That won't do at all~. You have to feel what a cat feels...
+0201 | Mm-hmm... That's very educational!
+0202 | Sonico-chan, what exactly are you studying...?
+0203 | Well then, please make yourselves at home.
+0204 | It's grooming time for these little ones, you see~.
+0205 | Come along now, May, Amelie, Chato, Teto. Over here~.
+0206 | With that, Myako-san went into the back of the shop, the cats she'd called trailing behind her.
+0207 | She barely called them, and the kitties followed her right away... That's amazing!
+0208 | Y-yeah.
+0209 | Personally, plenty of other things about her were bugging me...
+0210 | Meow~ meow~... Mmm~, it's hard...
+0211 | ...Hang in there, Sonico-chan.
+0212 | After playing with the cats for about another hour, Sonico-chan and I left the shop.
+0213 | That was so much fun!
+0214 | Y-yeah...
+0215 | After that, I saw Myako-san talking with the cats plenty more times.
+0216 | It really did look like they were talking, but there's no way that's possible... right?
+0217 | The owner was really nice, too. I want to go again!
+0218 | And next time, I'll succeed at having a conversation with the kitties!
+0219 | ...Yeah, let's go again soon.
+0220 | Okay!
+0221 | And that's how we spent the day enjoying the cat cafe to the fullest.

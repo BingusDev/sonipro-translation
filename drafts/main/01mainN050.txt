@@ -1,0 +1,68 @@
+@file main/01mainN050
+# Week 2 opener: first practice in the lesson studio. The Producer and Sonico.
+# Sonico is fired up ("Hiyaah!"). She explains her band, First Astronomical Velocity: a girls' three-piece,
+# Sonico on guitar and vocals, Suzu on bass, Fuuri on drums.
+# The song the Producer picked goes badly (she gets dizzy and falls), so they switch to her band's songs.
+# Choice: reassure her (Trust up) or a gloomy "can't be helped" (Trust down).
+# Ends by opening the manual to the Live tips (a Live tutorial follows).
+0000 | All right, Sonico-chan. Practice starts today.
+0001 | My first practice...! I'll do my best!!
+0002 | Yeah, looks like you're plenty fired up.
+0003 | Yes! I'm suuuper fired up! Hiyaaah!!
+0004 | Ha, hahaha... Just don't wear yourself out before we even start.
+0005 | She must really have been looking forward to it. Sonico-chan was full of energy.
+0006 | I was wondering about this the other day, too. This isn't your first time in a music studio, is it?
+0007 | I sometimes go in with everyone from my band, so it's not my first time!
+0008 | Right, right, you're in a band too, aren't you?
+0009 | Yes! It's called ＜１＞First Astronomical Velocity＜１＞!
+0010 | It was written in her profile, too, so I vaguely remembered it.
+0011 | Just out of curiosity, what part do you play, Sonico-chan?
+0012 | I'm on ＜１＞guitar and vocals＜１＞!
+0013 | Guitar and vocals... So that means you're a three-piece?
+0014 | Yes! We're a girls' three-piece band! ＜１＞Suzu-chan on bass＜１＞ and ＜１＞Fuuri-chan on drums＜１＞ are both girls.
+0015 | An all-girl band, huh. It sounds really lively and fun.
+0016 | Yes! Playing together is so much fun!
+0017 | That's why we always lose track of time and end up rushing to pack up...
+0018 | Ahaha, then we'd better make sure that doesn't happen today.
+0019 | Y-you're right. I'll be careful.
+0020 | Okay, let's go ahead and start practicing!
+0021 | Okay!
+0022 | I've got a song ready for today, too.
+0023 | Wawa, thank you so much!
+0024 | All right, practice starts now!
+0025 | ...Five minutes later.
+0026 | Hup, and, hoh! Wah! Gyaaaaaah~!
+0027 | S-Sonico-chan!?
+0028 | Awawawa~... Everything's spinning~...
+0029 | Once we actually started, Sonico-chan could barely move at all.
+0030 | She did just fine when I met her in the park and when I saw her at the office, so why...
+0031 | I-I'm sorry, Producer... Um, if you could give me a little more time, I'm sure I can manage...
+0032 | Hmm... I guess it's tough to hand you a song out of nowhere.
+0033 | Th-that's not true! It's the song you chose for me, Producer!
+0034 | But at this rate, it's not really practice...
+0035 | Hauu...
+0036 | Besides, if I push her too hard and she gets hurt, it'll all be for nothing.
+0037 | Okay, Sonico-chan. Let's use a song you usually listen to... no, one you play.
+0038 | One I play... You mean a First Astronomical Velocity song?
+0039 | Yeah. What do you think?
+0040 | B-but... then what about the song you chose for me, Producer...?
+0041 | That can wait until you're more used to things.
+0042 | O-okay... I'm sorry...
+0043 | Don't worry
+0043 ! Choice 1 = Trust up, choice 2 = Trust down.
+0044 | Sad. Oh well.
+0045 | It's fine, I'm not bothered by it.
+0046 | Getting used to things comes first, after all.
+0047 | ...O-okay! I'll do my best!
+0048 | It's sad, but it can't be helped.
+0049 | Hau... I'm really sorry...
+0050 | Oh no. I made her feel even worse. I need to be more careful how I say things.
+0051 | W-well, you know. We're only just getting started, so don't worry about it.
+0052 | O-okay...
+0053 | Um, so is it okay if I pick which one?
+0054 | Y-yes!
+0055 | Treat it like the real thing, and do your best.
+0056 | Okay! Thank you very much!
+0057 | Like I told Sonico-chan, we should go into practice with the same mindset as the real thing.
+0058 | I'm pretty sure the manual the President gave me also said how to liven up a Live.
+0059 | Live tips... Ah, this page!

@@ -121,17 +121,33 @@ See `notes/prior-work.md`.
    - In practice that is about 38–40 average English characters.
    - Overflowing text draws past the box. It does not crash the game.
    - The fit checker should allow **232 px**.
-5. **Characters:**
-   - These render fine: letters, digits, `. ' : ! ? -`, space, and full-width Ａ–Ｚ (same glyphs with wider spacing).
-   - **The half-width comma `,` renders as blank space.** It needs a font fix or a substitute glyph.
-   - Untested: `"`, `( )`, `;`, `&`, `%`, `~`, `|`.
+5. **Characters** (probe v7):
+   - These render fine: letters, digits, `. ' : ! ? - " ( ) ; & %`, `☆ ♪ ～`, space, and full-width Ａ–Ｚ (same glyphs with wider spacing).
+   - **The half-width comma `,` renders blank.** The full-width `，` renders as a comma followed by a space, so the builder turns ", " into "，".
+   - `~` renders as a small raised mark, so the builder uses `～`. `|` renders as a broken bar `¦`; avoid it.
 6. **Colour tags:** `＜１＞…＜１＞` red, `＜２＞` blue, `＜３＞` green.
-   - **Half-width spaces next to a tag are dropped** ("Tags ＜１＞one＜１＞ ＜２＞two…" renders as "Tagsonetwo…").
-   - Still to test: a full-width space, or a space inside the tag.
-7. **Nameplate:** `￥○○○○○○＠Producer` still showed the player's name.
-   - The `＠` override does not apply to the protagonist, or ASCII is ignored there.
-   - Still to test on another character.
-8. **Player name:**
+   - **A half-width space on either side of a tag, inside or outside, is dropped.** A full-width space survives, with a slightly wider gap.
+   - The builder converts spaces next to tags to full-width spaces.
+7. **Nameplates:**
+   - `￥Key＠English` shows the English on the plate. Verified with Sonico: `＠???` showed "???".
+   - The internal key stays Japanese. The protagonist's plate always shows the player's name and ignores `＠`.
+   - The builder writes a unit's `name` field as this override.
+8. **Choices (・ options), pilot 2026-12-22:**
+   - Shown on bottom-screen buttons.
+   - **At most 15 characters are shown.** "Focus on singing" was cut to "Focus on singin".
+   - **More than 30 bytes is a Script Error.** The original choices are at most 15 full-width characters (30 bytes).
+   - The game shuffles the order of the options.
+   - A code patch could raise the 15-character cap: 30 ASCII characters would still fit the button.
+9. **Box styles:** boxes with a character portrait at the left (`__icon`) are shifted right. Their usable width is about the same as normal boxes, and 3-line text fits.
+10. **Fast-forward:** holding R (Azahar key `w`) skips about 7 boxes per second. It stops at tutorial pages and choices.
+11. **Text found in other places during the pilot:**
+    - tutorial pop-ups (code.bin strings, e.g. ★会話心得１！)
+    - the unlock banner "メインメニューに「すれちがい通信」が解放" (code)
+    - the location banner (★公園)
+    - the chapter card "1st stage / すーぱーアイドル1年生!" (texture)
+    - the calendar 週前半 (texture; the original art misspells "CALENDER")
+    - the anti-piracy notice at boot (texture)
+12. **Player name:**
    - Name entry uses the system keyboard (Azahar shows a dialog, "up to 6 characters").
    - Latin input works in Azahar, and "[Test]で決定…" displays fine.
    - Not yet checked on real hardware.
@@ -172,3 +188,20 @@ See `notes/prior-work.md`.
   - marine-biology college student, guitar and vocals in First Astronomical Velocity
   - her family runs the izakaya 「つぇっぺりん」
   - her cats are シュー, ちゃー, なると and あじたま
+
+## Translation workflow (pilot, 2026-12-22)
+1. `tools/sheet.py work/scenes/<dir>/<file>.json > work/sheets/<file>.txt` builds a readable scene sheet: Japanese, the speaker, voice flag, expressions and motions, background and music, and choice branches.
+2. Draft the whole scene in `drafts/<dir>/<file>.txt` (`id | English`, `id ! note`, `id @Name | …`). Drafts are English only and are committed.
+3. `tools/fill.py drafts/...` writes the draft into `translation/<dir>/<file>.json`.
+4. `tools/scripts.py check` enforces fit (3 lines, 232 px) and glossary terms.
+5. `tools/sheet.py <scene> <translation> > work/sheets/<file>.review.txt` pairs Japanese and English. An independent reviewer agent checks meaning and tone against it.
+6. `tools/scripts.py build` builds the LayeredFS patch. Nameplates come automatically from `glossary/nameplates.json`; "？？？" plates become "???".
+
+The pilot covered 550 units (00mainN010, 00mainN020, 01mainN010).
+
+## Fixed-record text tables (tools/bintext.py, 2026-12-22)
+- **Coverage:** 33 tables, 1,857 text fields. Round-trip is byte-identical.
+  - Costume and accessory files (`textbin/*text.bin`): name field 32 bytes, description 88 bytes, with `\n` line breaks. The original descriptions use up to 81 bytes.
+  - Staff credits (`textbin/staffname*.bin`, two copies): 267 entries each, 64-byte field.
+  - Lyrics (`lyrics/cdNN_lyrics.bin`): 46-byte field. Arranged versions repeat the same lyrics.
+- **Not yet measured:** on-screen width for item descriptions and lyric lines. Only byte limits are enforced so far.

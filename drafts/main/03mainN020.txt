@@ -1,0 +1,48 @@
+@file main/03mainN020
+# Week 3, the office, after voice training. The Producer wants a new song for the Chaotic Rush live.
+# Choice 0012-0014: what style he has in mind (White ballad / Pink pop / Black rock). Then Sonico
+#   timidly asks to use a song of her own choosing, one "filled with so many feelings" (red tag;
+#   the song is not named here). He loves it and agrees.
+# Sonico vows to be like Bellstar at the next live, and thanks him in stiff, formal set phrases
+#   (ごしどうごべんたつ, written childishly in hiragana). Ends with her charging back into practice.
+0000 | Good work on the voice training, Sonico-chan.
+0001 | Okay, thank you for today!
+0002 | Ah, ah, hmm... But I wanted to train a little longer!
+0003 | Sure, sure. But that'll have to wait until after we talk.
+0004 | Talk...?
+0005 | Yeah. Actually, I'm thinking we go with a new song for the next live.
+0006 | A new song...
+0007 | ...I'm sure you can do it, Sonico-chan. How about it?
+0008 | ...Okay! Understood! I'll give it my all!
+0009 | Great. So I was wondering what kind of song we should do.
+0010 | Oh, so that's what you wanted to talk about!
+0011 | For now, what I have in mind is...
+0012 | Like a ballad
+0013 | Bright pop
+0014 | Powerful rock
+0015 | Something kind of like a ballad, I think.
+0016 | Something bright and poppy, I think.
+0017 | Something rock and powerful, I think.
+0018 | U-um!
+0019 | Hm?
+0020 | Well, um... I don't know if it's okay for me to say this, but... um...
+0021 | Th-there's a song I'd really like us to use, if possible...
+0022 | A song you want to use?
+0023 | Y-yes! Um, only if that's all right with you, Producer...
+0024 | With that, Sonico-chan let me hear the song.
+0025 | U-um, I've been thinking that when the big moment came, I'd like to sing this song...
+0026 | It's, um, a song ＜１＞filled with so many feelings＜１＞, so... um... if we're adding one, I'd really love it to be this one...
+0027 | Would that... be no good?
+0028 | ...Not at all. It's a really great song.
+0029 | Really?
+0030 | Of course. All right, we'll go with this one next.
+0031 | U-um, um, I'm sorry for being so selfish...
+0032 | No, no. Honestly, it helps me a lot when you speak up like that, so keep it coming.
+0033 | ...Okay, thank you so much!
+0034 | Um, at the next live, I... I'll do my best to be like Bellstar-san!
+0035 | So, um, I humbly ask for your continued guidance and encouragement!
+0035 ! ごしどうごべんたつのほど: a stiff formal set phrase, written in hiragana as if she's reciting it.
+0036 | Okay, then let's get back to the lesson.
+0037 | Okay! I'll give it my all!
+0038 | Uuu~~~~...!!
+0039 | Hiyaaah!!

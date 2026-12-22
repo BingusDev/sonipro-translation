@@ -1,0 +1,122 @@
+@file main/03mainN010
+# Week 3, the office. The Producer has just told Sonico about her next live at Chaotic Rush.
+# The President barges in, mimics Sonico ("I'll do my best!"), and reveals Kurumi has made Sonico
+#   the closing act (トリ = headliner, the headliner slot Bellstar had last time).
+# While Sonico takes a call from Kitamura, the President gets serious: how will he sell her?
+#   He insists Sonico is best as herself; she threatens "Wind Chime Girl" (風鈴ガール) if he fails.
+# Then Sonico asks how to approach the live. Choices: White/Pink/Black appeal (0068-0070),
+#   Live/Gravure focus (0079-0080), small talk (0092-0093, trust).
+0000 | That's about the gist of it, I think?
+0001 | I passed on to Sonico-chan what the President had told me.
+0002 | Okay! A live at Chaotic Rush!
+0003 | Yeah. I bet this time some people will be coming just to see you, Sonico-chan.
+0004 | Auu... I-I'll do my best!
+0005 | I'll do my best!
+0006 | Hey, I wasn't talking to you.
+0007 | Auu... I'm sorry...
+0008 | No, not you, Sonico-chan! I meant the President!
+0009 | Producer, that's so mean! And after you said I was precious to you!
+0009 ! The President is doing an impression of Sonico (polite, flustered).
+0010 | Sonico-chan would never say that.
+0011 | What, you could play along a little more, couldn't you?
+0012 | And anyway, please don't just barge in out of nowhere.
+0013 | Yes, yes, I'm sooo sorry.
+0014 | Anyway, about that live: Sonico-chan's closing the show, so get ready.
+0015 | Huh?
+0016 | Ehh!? C-closing the show... you mean I'm the headliner!?
+0017 | Yup. Looks like Kurumi took a real shine to you, Sonico-chan.
+0018 | Apparently she shuffled the order at the last minute to make you the headliner~.
+0019 | Th-then I'm in the same spot as Bellstar-san... Awawa, wh-what should I do!? Producer!
+0020 | What should you do... Just do your best like always, and you'll be fine.
+0021 | Y-yes...
+0022 | Still, it didn't look to me like Kamijou-san liked Sonico-chan all that much...
+0023 | Eh, really? She was obviously all excited, wasn't she?
+0024 | Excited...
+0025 | She sure was when she talked to me~?
+0026 | I-I see...
+0027 | Wah! Oh, I-I'm sorry!
+0028 | Oh, it's a call from my manager...
+0029 | That's unusual. Something urgent, maybe?
+0030 | Yes... I'm sorry, please excuse me for a moment...
+0031 | So, people are starting to think more of her... What's your plan from here?
+0032 | My plan...? We'll keep working hard.
+0033 | Well, obviously. Beyond just working hard, have you thought about how you're going to sell her?
+0034 | How I'm going to sell her?
+0035 | From the President's tone, I could tell right away this was a serious talk.
+0036 | But realistically, what else is there besides working hard?
+0037 | How to put it... What kind of idol you want her to be, that sort of thing. You have some idea, right?
+0038 | Well, I guess hinting isn't very clear.
+0039 | Shouldn't you think about giving Sonico-chan some kind of character gimmick?
+0040 | I understand what you're getting at, President.
+0041 | But Sonico-chan is most charming just as she is, and I think that matters most.
+0042 | Honestly... Oh, fine.
+0043 | If you fail again doing it your way, I'll just take Sonico-chan and raise her myself.
+0044 | We'll be... fine.
+0045 | Once she's mine, I've already decided she'll be Wind Chime Girl next.
+0045 ! 風鈴ガール: next in her line of novelty gimmicks (Tambourine Girl, Maracas Girl).
+0046 | ...Another one of those gags?
+0047 | A gag!? It's not a gag! I'm dead serious!
+0048 | That's what makes it even worse...
+0049 | Well, that's that. Knock yourself out!
+0050 | And with just that, the President walked out.
+0051 | As if trading places with her, Sonico-chan came back.
+0052 | I'm sorry! Thank you for waiting...! ...Huh, where's the President...?
+0053 | She took off somewhere right as you came back, Sonico-chan.
+0054 | I see... It's a shame I didn't get to talk with her much...
+0055 | Well, as you've seen, she's a fickle person who's hard to pin down. I'm sure you'll see her again soon.
+0056 | Y-yes, you're right!
+0057 | So, was everything okay with Kitamura-san's call?
+0058 | Oh, yes! He just wanted to confirm my schedule, so there wasn't any problem.
+0059 | Sorry to make you worry!
+0060 | Glad to hear it.
+0061 | .........
+0062 | ...Um.
+0063 | About what the President was saying...
+0064 | I-is it really all right for someone like me to suddenly close the show...?
+0065 | Kamijou-san asked for it herself, so you don't need to worry.
+0066 | D-do you think so...
+0067 | Um, Producer, how do you think I should approach this live?
+0068 | Show cuteness
+0069 | Show energy
+0070 | Show strength
+0071 | Let's play up how cute you are.
+0072 | Play up my cuteness...
+0073 | Let's show off your energy.
+0074 | Show off my energy...
+0075 | Let's show off your strength.
+0076 | Show off my strength...
+0077 | Y-yes, understood!
+0078 | And also...
+0079 | Focus on songs
+0080 | Mind your dance
+0081 | I'd like you to focus on your singing, after all.
+0082 | The singing too... right!
+0083 | You should be careful with your dancing.
+0084 | The dancing too... right!
+0085 | But there really are so many things I need to be careful about... Mmmuu...
+0086 | Well, don't get too hung up on what I say. If it keeps you from focusing on the live, it'll all be for nothing.
+0087 | Y-yes... Mmmmm...
+0088 | And there you go, overthinking it the moment I say that, Sonico-chan.
+0089 | ...Ah!? I-I'm sorry...
+0090 | I'm kind of worried about her.
+0091 | Maybe I should make some small talk to take her mind off things.
+0092 | Cat cafe chat
+0093 | Bellstar chat
+0094 | Oh right, when should we go to that cat cafe again?
+0095 | Oh, Nyan Q! Uuu~, if I could, I'd want to go right this minute!
+0096 | Th-that might be jumping the gun a little.
+0097 | R-right! Um, then, whenever it's convenient for you, Producer!
+0098 | Then I'll invite you when a good time comes up.
+0099 | Th-thank you! I'd absolutely love that!
+0100 | Looks like I managed to lift her mood.
+0101 | Oh yeah, about that magazine with Bellstar Hoshikage on the cover...
+0102 | Bellstar-san... Mmmuu...
+0103 | Bellstar-san... That's right, I have to put on a stage like Bellstar-san's...
+0104 | Uhh...
+0105 | Right. Of course bringing up Bellstar Hoshikage would make Sonico-chan even more self-conscious.
+0106 | Sh-should I start practicing right this minute after all!?
+0107 | Practice is important, but there's no point rushing it.
+0108 | Y-you think so...
+0109 | For now, let's take it one step at a time.
+0110 | Okay! Understood!
+0111 | That's the spirit. Keep it up.

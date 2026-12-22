@@ -1,0 +1,78 @@
+@file main/01mainN080
+# Night-blossom park, walking Sonico home after the lesson (follows 01mainN060/070).
+# The Producer's stomach growls; he buys a snack-stand treat as a little celebration, despite Kitamura's
+# "come straight home" rule. Yakisoba for Sonico, takoyaki for him.
+# Choice: offer her a takoyaki (Trust up; he considerately uses the clean toothpick, she shares her yakisoba).
+# The blossoms are nearly over: he says falling petals are just the start of the next season, like them,
+# and hopes their flower will bloom forever. Sonico: "Always in full bloom!"
+0000 | Whoa, I'm getting kind of hungry.
+0001 | Aren't you hungry, Sonico-chan?
+0002 | A-actually, just a little...
+0003 | All right, there's a snack stand over there. Let's grab a little something.
+0004 | But, um... my manager told me to come straight home without stopping anywhere...
+0005 | It's not like we're going into a restaurant or anything. Something like this is fine.
+0006 | B-but...
+0007 | Think of it as a little celebration from me. Wait on that bench for a sec.
+0008 | I bought some light snacks at the stand and went back to Sonico-chan.
+0009 | Here, this is for you.
+0010 | Wow, yakisoba!
+0010 ! Yakisoba (fried noodles) and takoyaki (octopus balls) kept as-is: common festival/stand food.
+0011 | Uuu... B-but... even though I know I shouldn't, I can't resist this smell...!
+0012 | Hahaha, it's fine. I'll explain it to Kitamura-san myself.
+0013 | R-really!? In that case, I'll gratefully dig in!
+0014 | B-but what about you, Producer...?
+0015 | I've got these.
+0016 | Oh, takoyaki!
+0017 | Yep. Okay, let's eat!
+0018 | Okay!
+0019 | ...The rich, savory sauce filled my mouth.
+0020 | Yeah, that's good.
+0021 | Nom♪
+0022 | Mmm...! The yakisoba's delicious too!
+0023 | Somehow, eating this kind of food outside makes it taste even better than usual!
+0024 | Yeah, yeah, I know what you mean.
+0025 | Maybe it was the spring weather, but somehow I felt really at peace.
+0026 | Munch... Mmm, this is good.
+0027 | The takoyaki looks super delicious too!
+0028 | Want one?
+0028 ! Choice 1 = Trust up, choice 2 = no change.
+0029 | Yeah, it's good
+0030 | Would you like one?
+0031 | Wawa, are you sure?
+0032 | Go on, go on.
+0033 | Sonico-chan might not mind, but she's a young woman. Just in case, I gave her the unused toothpick.
+0034 | Th-then, um... thank you for the food!
+0034 ! いただきます / ごちそうさま (0046, 0047) rendered as "Thank you for the food/meal".
+0035 | Nom... Mmmm, the takoyaki's delicious too!
+0036 | Right?
+0037 | U-um... here! Have some yakisoba, too!
+0038 | Oh, thanks.
+0039 | I eat the yakisoba Sonico-chan offered me, using the spare pair of chopsticks.
+0039 ! Spoken by the Producer without the narration tag, but reads as narration; kept present tense.
+0040 | ...Yeah, the yakisoba's pretty good too.
+0041 | Yes! It's super tasty♪
+0042 | Yeah, it's good.
+0043 | Your yakisoba looks good too, Sonico-chan.
+0044 | Yes! It's sooo delicious!
+0045 | Doing stuff like that, we finished eating in no time.
+0046 | Thank you for the meal!
+0047 | That hit the spot. Well, shall we go?
+0048 | Okay!
+0049 | Cherry blossom season is almost over, so today might be our last walk under the blossoms like this.
+0050 | That's right. When I met you, Producer, they'd only just started blooming...
+0051 | It went by in a flash, huh.
+0052 | ...it makes me a tiny bit sad.
+0053 | Yeah...
+0054 | Yes...
+0055 | Oh, but I think there's another way to see it.
+0056 | Huh?
+0057 | The blossoms fall, but the trees don't die. They're just getting ready for the next season.
+0058 | So you could say this is where it all begins, right?
+0059 | From here... you mean?
+0060 | Yeah. Just like us.
+0061 | That's... true!
+0062 | And when our flower blooms... I want it to stay in bloom forever, not fall like the cherry blossoms.
+0063 | Y-yes! Always and forever, in full bloom!
+0064 | Yeah, exactly.
+0065 | After that, chatting about nothing in particular, I walked Sonico-chan all the way home.
+0066 | Thanks to that little snack on the way, I felt like Sonico-chan and I had gotten a bit closer.

@@ -1,0 +1,15 @@
+{
+ "file": "textbin/dlctext.bin",
+ "units": [
+  {
+   "id": "dlctext#0000.name",
+   "hash": "e988ec9eeaf7",
+   "en": ""
+  },
+  {
+   "id": "dlctext#0000.desc",
+   "hash": "f20a6edb1aff",
+   "en": ""
+  }
+ ]
+}

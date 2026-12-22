@@ -1,0 +1,110 @@
+{
+ "file": "lyrics/cd12_lyrics.bin",
+ "units": [
+  {
+   "id": "cd12_lyrics#0000.text",
+   "hash": "e329081fb12e",
+   "en": ""
+  },
+  {
+   "id": "cd12_lyrics#0001.text",
+   "hash": "c67b9535e2e5",
+   "en": ""
+  },
+  {
+   "id": "cd12_lyrics#0003.text",
+   "hash": "b0856be88f70",
+   "en": ""
+  },
+  {
+   "id": "cd12_lyrics#0005.text",
+   "hash": "4b58bb142288",
+   "en": ""
+  },
+  {
+   "id": "cd12_lyrics#0006.text",
+   "hash": "a222ae0ca218",
+   "en": ""
+  },
+  {
+   "id": "cd12_lyrics#0007.text",
+   "hash": "d6f5d1ba76f4",
+   "en": ""
+  },
+  {
+   "id": "cd12_lyrics#0009.text",
+   "hash": "ff9f14ca0a0b",
+   "en": ""
+  },
+  {
+   "id": "cd12_lyrics#0010.text",
+   "hash": "7fe23616c677",
+   "en": ""
+  },
+  {
+   "id": "cd12_lyrics#0011.text",
+   "hash": "1b992afd6f7d",
+   "en": ""
+  },
+  {
+   "id": "cd12_lyrics#0012.text",
+   "hash": "4d57f072acac",
+   "en": ""
+  },
+  {
+   "id": "cd12_lyrics#0013.text",
+   "hash": "0a58295d5a78",
+   "en": ""
+  },
+  {
+   "id": "cd12_lyrics#0014.text",
+   "hash": "0f602fc1accc",
+   "en": ""
+  },
+  {
+   "id": "cd12_lyrics#0015.text",
+   "hash": "3ee1f6d9ff25",
+   "en": ""
+  },
+  {
+   "id": "cd12_lyrics#0016.text",
+   "hash": "60210f069245",
+   "en": ""
+  },
+  {
+   "id": "cd12_lyrics#0017.text",
+   "hash": "5f82aa3dd921",
+   "en": ""
+  },
+  {
+   "id": "cd12_lyrics#0018.text",
+   "hash": "1d90b018ce30",
+   "en": ""
+  },
+  {
+   "id": "cd12_lyrics#0019.text",
+   "hash": "fc0199c0ed3e",
+   "en": ""
+  },
+  {
+   "id": "cd12_lyrics#0021.text",
+   "hash": "3accb2fa5cfd",
+   "en": ""
+  },
+  {
+   "id": "cd12_lyrics#0023.text",
+   "hash": "0698094eda4b",
+   "en": ""
+  },
+  {
+   "id": "cd12_lyrics#0025.text",
+   "hash": "e2ef9a51d9b0",
+   "en": ""
+  },
+  {
+   "id": "cd12_lyrics#0027.text",
+   "hash": "22006e90bec2",
+   "en": ""
+  }
+ ]
+}

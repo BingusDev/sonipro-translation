@@ -1,0 +1,117 @@
+@file main/02mainN020
+# Week 2: the first Day Off. The office in the daytime; Sonico and the Producer only.
+# Sonico arrives raring to work; the Producer announces a Day Off after her part-time job.
+# She's relieved he's resting too (she's been worried he overworks), then catches him
+#   thinking about work anyway, so he decides they should get out of the office.
+# Lunch talk: her favourite food is macarons (she'd eat them as a meal), then ramen,
+#   especially chashu ramen; she doesn't approve of tsukemen. He offers to treat her.
+# Mood: light, warm, slice-of-life. Sonico polite and earnest; the Producer gentle.
+0000 | When I got to the office, Sonico-chan was already there waiting.
+0001 | Good morning, Producer!
+0002 | You look full of energy again today, Sonico-chan.
+0003 | Yes! I'm totally, completely full of energy!
+0004 | So, what kind of work do we have today?
+0005 | Today is...
+0006 | Y-yes!
+0007 | ...a day off.
+0008 | ...Huh?
+0009 | You worked so hard at that part-time job the other day, so today is a ＜３＞Day Off＜３＞.
+0010 | Whaaat!? B-but I'm a newcomer, so I think I should be working even harder...
+0011 | Yeah, that's exactly right. So today, let's work hard at resting.
+0012 | Being motivated is great, and I know you're giving it your all.
+0013 | But you have to make sure you take proper breaks, too.
+0014 | Y-yes...
+0015 | B-but, um...
+0016 | Hm?
+0017 | Producer, um... are you taking the day off today, too...?
+0018 | Huh, me?
+0019 | Y-yes...
+0020 | ...Yeah, I'm off too.
+0021 | R-really!? I'm so glad...!
+0022 | Truth is, um... you've been working so hard, Producer, and it may be odd for me to say, but I was worried.
+0023 | You always seem to be racking your brain... and I've felt terribly sorry about it...
+0024 | But if we're both taking the day off, I feel a little better!
+0025 | Please get plenty of rest too, Producer!
+0026 | Y-yeah...
+0027 | Hmm, so that's how I looked to her...
+0028 | Maybe Sonico-chan is right, and I really should take a break?
+0029 | But thinking about what's ahead, there's still so much I need to check and look into...
+0030 | Producer? U-um...
+0031 | Hm?
+0032 | Um, you're not thinking about work, are you...?
+0033 | Sh-she's right... Sonico-chan has me there.
+0034 | Sorry, sorry. At this rate, I'm in no position to lecture you, Sonico-chan.
+0035 | N-no, no. But I really do understand how you feel...
+0036 | At this rate, neither Sonico-chan nor I will ever get away from work.
+0037 | ...Okay, let's go out.
+0038 | Huh?
+0039 | The problem must be that we're at the office.
+0040 | I-I see!
+0041 | Sonico-chan, is there anywhere you'd like to go?
+0042 | Huh, m-me?
+0043 | Yeah.
+0044 | U-um... uuuh... Somewhere I'd like to go... Somewhere I'd like to go... Hmmm...
+0045 | B-being asked so suddenly puts me in kind of a tough spot...
+0046 | Just out of curiosity, Producer, is there anywhere you'd like to go?
+0047 | Huh, me? Let me think...
+0048 | Nothing really
+0049 | Maybe shopping
+0050 | Nothing in particular... I guess.
+0051 | O-oh, I see...
+0052 | Well, we can decide where to go once we're outside. Let's do that.
+0053 | O-okay!
+0054 | I think I'd like to go shopping.
+0055 | Ooh, shopping!
+0056 | Yeah, though it's just for knickknacks and stuff...
+0057 | Oh, then maybe I have some things to buy too!
+0058 | Though even when I say that, once I'm at the store I forget, and end up buying stuff I never planned to.
+0059 | I know what you mean!
+0060 | I'll go out to buy detergent, and somehow end up buying clothes... and forget the thing I went for!
+0061 | Yeah, if we go shopping today, we'll have to be careful that doesn't happen.
+0062 | Yes! I'll be careful too!
+0063 | Oh, that's right. Sonico-chan, are you hungry at all?
+0064 | Hungry...?
+0065 | Yeah, it's just about lunchtime. Want to get something to eat?
+0066 | Y-yes! If that's all right with you, Producer, I'm hungry too, so I'll come!
+0067 | By the way, what's your favorite food?
+0068 | My favorite food is ＜１＞macarons＜１＞!
+0069 | Huh, macarons.
+0070 | Crisp outside, fluffy inside... so rich, yet a sip of tea just washes the flavor away...
+0071 | How do I put it... I just love them so much♪
+0072 | I see.
+0073 | Producer, don't you like macarons?
+0074 | Not a big fan
+0075 | I love them!
+0076 | I wouldn't say I love them.
+0077 | O-oh, I see...
+0078 | I don't dislike them, though.
+0079 | Th-then next time, I'll buy you some macarons I recommend, so please try them!
+0080 | Then you'll come to love macarons too, Producer!
+0081 | O-okay, got it.
+0082 | I love them.
+0083 | Really!?
+0084 | Yeah, I've got a real weakness for sweets, so of course I love macarons.
+0085 | Then next time, I'll bring you some macarons I recommend, so please, please try them!
+0086 | Sure, I'm looking forward to it.
+0087 | Still, macarons probably don't count as a meal.
+0088 | D-don't they? I think macarons can work as a meal too!
+0089 | O-oh, okay. But if you could tell me something else you like that's more of a meal, that'd help.
+0090 | More of a meal... Oh, in that case, I love ramen too!
+0091 | Ramen, huh? That's perfect for lunch! Do you have a favorite flavor?
+0092 | It's not so much a flavor, but I'm especially crazy about ＜１＞chashu ramen＜１＞...
+0092 ! チャーシューメン = ramen topped with slices of chashu pork (her cat Shu is named after chashu).
+0093 | Chashu ramen... Is there a good place for that around here?
+0094 | B-but it doesn't have to be something I like...
+0095 | Then how about a tsukemen place? Dipping ramen?
+0095 ! つけ麺 = "dipping ramen": cold noodles dipped into a separate bowl of concentrated broth.
+0096 | Oh, that's, um, well...
+0097 | I figured if she liked ramen, she'd like that too, but Sonico-chan's reaction was lukewarm.
+0098 | Huh, don't you like it?
+0099 | N-no, it's not that I don't, but...
+0100 | Th-the thing is... the way the flavor slowly fades just isn't very ramen-like... or something... auu...
+0101 | ...Sonico-chan apparently doesn't approve of ＜１＞tsukemen＜１＞.
+0102 | Okay, let's just go to a regular ramen shop. You worked hard at that job, so today's my treat.
+0102 ! The Japanese says 昨日 (yesterday) for the part-time job, contradicting 0009 (この間, "the other day"); kept vague.
+0103 | Whaaat! B-but, um, I'd feel so bad about that...!
+0104 | Don't worry, don't worry.
+0105 | Taking the apologetic Sonico-chan along, I headed out of the office.

@@ -1,0 +1,143 @@
+{
+ "_doc": "Glossary terms the checker enforces: if the Japanese unit contains a key, the English should contain one of the listed forms (case-insensitive). Source of truth for wording is glossary.md. Soft warnings only: a scene may legitimately rephrase (e.g. a pronoun instead of a name).",
+ "terms": {
+  "そに子": [
+   "Sonico",
+   "Nico"
+  ],
+  "天城": [
+   "Amagi",
+   "Sakura"
+  ],
+  "上条": [
+   "Kamijou",
+   "Kurumi"
+  ],
+  "胡桃": [
+   "Kurumi"
+  ],
+  "小祭": [
+   "Komatsuri",
+   "Hibiki"
+  ],
+  "美也子": [
+   "Miyako"
+  ],
+  "みゃーこ": [
+   "Myako"
+  ],
+  "ベルスタ": [
+   "Bellstar"
+  ],
+  "北村": [
+   "Kitamura"
+  ],
+  "富士見": [
+   "Fujimi",
+   "Suzu"
+  ],
+  "フウリ": [
+   "Fuuri"
+  ],
+  "ジョージ": [
+   "George"
+  ],
+  "ミューズゴールド": [
+   "Muse Gold"
+  ],
+  "ミューズチケット": [
+   "Muse Ticket"
+  ],
+  "ミューズショップ": [
+   "Muse Shop"
+  ],
+  "ミューズ": [
+   "Muse"
+  ],
+  "メル": [
+   "Mel"
+  ],
+  "ラピュタ": [
+   "Laputa Productions"
+  ],
+  "第一宇宙速度": [
+   "First Astronomical Velocity"
+  ],
+  "ＪＥＴ　ＲＥＣＯＲＤＳ": [
+   "JET RECORDS"
+  ],
+  "カオティックラッシュ": [
+   "Chaotic Rush"
+  ],
+  "にゃんＱ": [
+   "Nyan Q"
+  ],
+  "つぇっぺりん": [
+   "Tseppelin"
+  ],
+  "吉祥寺": [
+   "Kichijoji"
+  ],
+  "湾フェス": [
+   "Bay Fest",
+   "Tokyo Bay Festival"
+  ],
+  "東京湾フェスティバル": [
+   "Tokyo Bay Festival"
+  ],
+  "ロックキャッスル": [
+   "Rock Castle"
+  ],
+  "ポテンシャルステージ": [
+   "Potential Stage"
+  ],
+  "グラビア": [
+   "gravure"
+  ],
+  "ゲリラライブ": [
+   "Guerrilla Live"
+  ],
+  "カラフルポイント": [
+   "Colorful Point"
+  ],
+  "情熱ロケット": [
+   "Jyonetsu Rocket"
+  ],
+  "初恋フラッシュライト": [
+   "Hatsukoi Flashlight"
+  ],
+  "吉祥寺スーパーソニック": [
+   "Kichijoji Supersonic"
+  ],
+  "進め、BLUE STAR": [
+   "Susume, BLUE STAR"
+  ],
+  "なみだ": [
+   "Namida",
+   "tear"
+  ],
+  "ドリーム☆アゲイン": [
+   "Dream☆Again"
+  ],
+  "パラダイス☆サマー": [
+   "Paradise☆Summer"
+  ],
+  "ミュージックファイター": [
+   "Music Fighter"
+  ],
+  "ラン・ハイ": [
+   "Run High"
+  ],
+  "スリル": [
+   "Thrill",
+   "thrill"
+  ],
+  "社長": [
+   "President",
+   "Boss"
+  ],
+  "運命のチケット": [
+   "Ticket of Fate"
+  ]
+ }
+}

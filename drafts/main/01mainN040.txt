@@ -1,0 +1,199 @@
+@file main/01mainN040
+# Week 1, Saturday night: Sonico's welcome party at the office, then the walk home through the park.
+# The President is blind drunk (slurred speech); Kitamura, also tipsy, cheers her on ("Love and Peace!").
+# Kitamura asks the Producer to walk Sonico home (her cats are hungry). Night cherry blossoms in the park
+# where they first met (prologue). The Producer confesses his insecurity; Sonico thanks him for choosing her.
+# Choices: what he's thinking (Trust up/down), then a getting-to-know-you topic: music, or her measurements.
+# He reveals he played guitar in a rock band that broke up. Ends with the studio key: practice starts tomorrow.
+0000 | A few hours after I got to the office.
+0001 | The place had already turned into an absolute disaster zone.
+0002 | Lishen up! Shomeday I'm gonna be the toppp of thish whole industhry!
+0002 ! 社長 is slurring drunk (わらし, ぎょーかい, ろっぷ). Slur kept light so it stays readable.
+0003 | Yeah! That's our President!
+0004 | An' I'm gonna take ober the worl'!
+0005 | Taking over the world... You're thinking big again...!
+0006 | Love! Aaand... Peeeace!!
+0006 ! ラブアンドピース: the phrase, not the song title Love & Peace+. Kept as "Love and Peace".
+0007 | Love and Peeeace!!
+0008 | None of that is love and peace at all. Besides, the President's so drunk I can't understand a word.
+0009 | Kitamura-san... How can he follow her?
+0010 | Love and Peace!!
+0011 | You look like you're having fun, Sonico-chan.
+0012 | Yes! Thank you so much for throwing me such a fun welcome party!
+0013 | Well, I'm glad to hear it.
+0014 | And thank you for coming, Producer, even though it was your day off!
+0015 | No, if anything, I'm sorry I didn't think of it.
+0016 | I really should have been the one to suggest it...
+0017 | N-no, no! Just knowing you all wanted to welcome me like this is more than enough!
+0018 | Oh, would you like something to drink too, Producer?
+0019 | No, I've had plenty, really.
+0020 | Are you sure?
+0021 | Yeah. Besides, I have a feeling those two would get mad if I took their booze...
+0022 | Oh, and you're on juice, Sonico-chan, so don't worry about it.
+0023 | As I chatted with Sonico-chan, the President kept getting louder, and Kitamura-san kept egging her on.
+0024 | In its own way, that's what a pro looks like... I couldn't help being impressed.
+0025 | What a pro looks like... huh.
+0026 | U-um, is something wrong?
+0027 | Oh, sorry, sorry. It's nothing.
+0028 | Can I really produce Sonico-chan properly, as a pro...?
+0029 | I can't tell Sonico-chan I'm worried about something like that.
+0030 | Were you busy after all...?
+0031 | No, it's not that.
+0032 | Oh, Sonico-chan, are you okay on time?
+0033 | Time... Ah, it's already this late...!
+0034 | Before we knew it, it had gotten really late.
+0035 | I need to get home soon... Um, my kitties must be getting hungry...
+0036 | Hauu... I should've left out enough food for them...
+0037 | Um...
+0038 | Just then, Kitamura-san spoke to me, for some reason in a hushed voice.
+0039 | I'm terribly sorry to ask this of you, but would you mind seeing Sonico home?
+0040 | Huh?
+0041 | I-I'll be fine! I can walk home from here...
+0042 | Ohhh~... Kitamura-saaan~~?
+0043 | As you can see, the President is in this state... I don't think I can slip away.
+0044 | I see...
+0045 | Understood. And, um... sorry about all this.
+0046 | No, no, this is an important part of the job, too~. Hahaha.
+0047 | I'll let the President know~.
+0048 | Okay, thank you. Let's go, then, Sonico-chan.
+0049 | B-but... um, I really can get home by myself...
+0050 | It's fine. It's on my way home anyway.
+0051 | Even as I said that, I'd have to come back to the office after dropping her off.
+0052 | I couldn't leave the President in this state entirely to Kitamura-san.
+0053 | At any rate, Sonico-chan and I left the office together.
+0054 | I'm sorry for making you go out of your way to walk me home.
+0055 | Did you have fun at your welcome party today?
+0056 | Y-yes, I had a wonderful time.
+0057 | Nothing in the world could replace Sonico-chan's smile as she nodded.
+0058 | I should thank the President later too, for coming up with the idea.
+0059 | So this park is on your way home, huh.
+0060 | Yes, that's right.
+0061 | Wow~, the cherry blossoms are pretty at night, too!
+0062 | Come to think of it, this was where I first met Sonico-chan.
+0063 | I never imagined I'd be walking here again with Sonico-chan, just the two of us.
+0064 | When I think about it like that, maybe fate really does exist...
+0065 | Walking through the park amid falling petals, I couldn't help thinking like I was in a TV drama.
+0066 | Is something the matter?
+0067 | Yeah.
+0068 | We met here
+0068 ! Choice 1 = Trust up, choice 2 = Trust down.
+0069 | Dinner plans
+0070 | I was just remembering that this park is where I first met you, Sonico-chan.
+0071 | That's right~!
+0072 | Back then, you said we'd meet again, Sonico-chan. Remember?
+0073 | Y-yes! But, umm...
+0074 | I was in such a hurry then... I never thought I'd really get to see you again.
+0075 | B-but I was so happy to see you again! Because what I said then didn't turn out to be a lie.
+0076 | Haha, that's true.
+0077 | I was just thinking about what to make for dinner tomorrow.
+0078 | For some reason, saying what I was really thinking felt embarrassing, so that's what came out.
+0079 | O-oh, I see... I-I got the wrong idea...
+0080 | Huh?
+0081 | I-I was sure you were thinking about when we met here...
+0082 | Oh... r-right. Yeah, I remember that too.
+0083 | I-I'm sorry. I got such a silly idea...
+0084 | No, not at all.
+0085 | Oh no, I should've just been honest.
+0086 | But... I'm sorry, Sonico-chan. You ended up with a rookie like me as your producer.
+0087 | Maybe it was the spell of the cherry blossoms at night.
+0088 | My true feelings slipped right out of my mouth.
+0089 | N-no, no! I'm really grateful to be given work!
+0090 | A-and besides...
+0091 | Um...
+0092 | Hm?
+0093 | When you said you wanted to be the one to produce me, Producer... it made me really happy.
+0094 | I've wanted to thank you ever since then, but it took me so long...
+0095 | I'm sorry...
+0096 | Sonico-chan...
+0097 | When I took on the job of producing Sonico-chan, I had no confidence that I could bring out her potential.
+0098 | My heart was full of worry that I'd just been acting on my own selfish whim.
+0099 | But Sonico-chan had approved of what I did.
+0100 | Just knowing that, it felt like all my doubts cleared away at once.
+0101 | I should be the one thanking you for coming to our agency, Sonico-chan.
+0102 | No, I should be thanking you!
+0103 | ......
+0104 | ......
+0105 | ...Haha.
+0106 | ...Fufu♪
+0107 | We'd ended up thanking each other back and forth, and it felt so funny that we couldn't help laughing.
+0108 | That's right. I have to give it my all.
+0109 | And to do that, I need to understand Sonico-chan better.
+0110 | Now, what should we talk about?
+0111 | Ask about music
+0112 | Body stats
+0113 | By the way, you love music, right, Sonico-chan?
+0114 | Y-yes!
+0115 | Is there any genre you especially like?
+0116 | Let's see~, I love music in general, but I especially love ＜１＞rock＜１＞!
+0117 | What Sonico-chan just said is really important.
+0118 | --Info about the hobbies, likes and dislikes of the girl you produce should be noted in her ＜３＞Profile＜３＞!
+0119 | Yes, I'm sure that was in the manual the President gave me.
+0120 | So you like rock, huh. From your looks, I'd have guessed you'd be more into pop or classical...
+0121 | Ehehe... Everyone tells me that...
+0122 | But you're you, Sonico-chan.
+0123 | Besides, I like rock music too.
+0124 | Wawa, really?
+0125 | Yeah. Actually, I used to be in a rock band.
+0126 | We never made it big, so we broke up, though...
+0127 | I see... Um, if you don't mind me asking, what part did you play?
+0128 | Guitar.
+0129 | You were a guitarist!
+0130 | Yeah, though I only pick it up now and then these days.
+0131 | I do still keep a guitar at home.
+0132 | We broke up, but I still love that kind of thing. Before I knew it, I'd switched to the producing side.
+0133 | Oops, sorry, sorry. No point in talking about myself.
+0134 | N-no, no! I don't know anything about you yet, Producer...
+0135 | So, um, I'd be really happy if you'd tell me all sorts of things from now on!
+0136 | ...Thanks.
+0137 | That's right. From here on, trust between us is going to matter.
+0138 | You can't suddenly trust someone you don't know.
+0139 | From now on, we have to get to know each other.
+0140 | Come to think of it, there's something I haven't asked yet.
+0141 | Oh, yes! What is it?
+0142 | Um, how tall are you, Sonico-chan?
+0143 | Okay, I'm ＜１＞158 cm＜１＞!
+0144 | What Sonico-chan just said is really important.
+0145 | --Info about the hobbies, likes and dislikes of the girl you produce should be noted in her ＜３＞Profile＜３＞!
+0146 | Yes, I'm sure that was in the manual the President gave me.
+0147 | 158 cm, got it... But you're shorter than I thought. I figured you'd be taller...
+0148 | Uuu... I want to be taller, but it's just not working out...
+0149 | I even drink lots of milk and everything...
+0150 | O-oh, I see.
+0151 | The nutrients are probably going somewhere else...
+0151 ! Innuendo kept: the "nutrients" went to her chest.
+0152 | Oh, right, could you tell me your three sizes, too?
+0153 | Hau... My three sizes?
+0154 | Yeah. As your producer, I really need to know that sort of thing.
+0155 | Hau... Th-that's true, but... it's still embarrassing...
+0156 | To be honest, I already know Sonico-chan's three sizes from the profile Kitamura-san gave me.
+0157 | But I really do need to confirm this kind of thing properly.
+0158 | And definitely not in a sexual-harassment kind of way!
+0159 | U-um... f-from the top, I think it's ＜１＞90＜１＞, ＜１＞57＜１＞, ＜１＞87＜１＞...
+0160 | Okay, thanks.
+0161 | People ask for my three sizes a lot, so I know I should get used to it, but... uuu, I just can't...
+0162 | I bet... Okay, then, this is the last question.
+0163 | Y-yes...
+0164 | Your weight?
+0165 | U-uuu... that's, um...
+0166 | I-I'm sorry! My manager told me to answer that my weight is ＜１＞a secret＜１＞...
+0167 | O-oh, I see...
+0168 | The agency told her to say that...?
+0169 | Could it be that Sonico-chan weighs more than I think...?
+0170 | Wawa, wh-when you stare at me like that, it's kind of embarrassing...
+0171 | Oh, that's right. I still haven't told you something important.
+0172 | Huh? Something important?
+0173 | Yeah. The President said we can start practicing now, so I borrowed the key to the studio.
+0174 | The studio! So that means we're finally starting real practice!
+0175 | Yeah. Let's work hard starting tomorrow.
+0176 | Th-that's right... If I could, I'd love to start right now, though...
+0177 | I know how you feel, but it's this late, so...
+0178 | Uuu~... B-but I have to practice more and more, so I can live up to everyone's hopes...
+0179 | More haste, less speed.
+0179 ! 急がば回れ ("more haste, less speed") rendered with the English proverb.
+0180 | Hau... You're right. I can't wait for tomorrow!
+0181 | Yeah, that's the spirit. So get a good rest tonight and be ready for tomorrow.
+0182 | Yes! I'm in your hands again tomorrow!
+0183 | Yeah. Same here, Sonico-chan.
+0184 | The welcome party was over, and starting tomorrow, practice would finally begin for real.
+0185 | Sonico-chan was happy that I'd said I would be her producer.
+0186 | From here on, I need to put even more into this.

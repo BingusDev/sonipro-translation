@@ -1,0 +1,615 @@
+{
+ "file": "textbin/shoestext.bin",
+ "units": [
+  {
+   "id": "shoestext#0000.name",
+   "hash": "583066c0e658",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0000.desc",
+   "hash": "583066c0e658",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0001.name",
+   "hash": "d8c9713ab71d",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0001.desc",
+   "hash": "2f37a1ea4c00",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0002.name",
+   "hash": "a1fed3843da5",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0002.desc",
+   "hash": "2f37a1ea4c00",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0003.name",
+   "hash": "452b6e32296a",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0003.desc",
+   "hash": "2f37a1ea4c00",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0004.name",
+   "hash": "67d6a0c6a7d4",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0004.desc",
+   "hash": "2f37a1ea4c00",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0005.name",
+   "hash": "67d6a0c6a7d4",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0005.desc",
+   "hash": "2f37a1ea4c00",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0006.name",
+   "hash": "696e11ec5f90",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0006.desc",
+   "hash": "1afdd7223093",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0007.name",
+   "hash": "9bbe7d5f2ec8",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0007.desc",
+   "hash": "1afdd7223093",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0008.name",
+   "hash": "1c1e6f2a6f2e",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0008.desc",
+   "hash": "1afdd7223093",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0009.name",
+   "hash": "9f5c1876db17",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0009.desc",
+   "hash": "1afdd7223093",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0010.name",
+   "hash": "9f5c1876db17",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0010.desc",
+   "hash": "1afdd7223093",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0011.name",
+   "hash": "a55cb7332cad",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0011.desc",
+   "hash": "86f58003dfc6",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0012.name",
+   "hash": "493a86b4bf9a",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0012.desc",
+   "hash": "86f58003dfc6",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0013.name",
+   "hash": "168ab1ded91f",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0013.desc",
+   "hash": "86f58003dfc6",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0014.name",
+   "hash": "0d173a967bd5",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0014.desc",
+   "hash": "86f58003dfc6",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0015.name",
+   "hash": "b33f658cf666",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0015.desc",
+   "hash": "86f58003dfc6",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0016.name",
+   "hash": "fa72df4c5d24",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0016.desc",
+   "hash": "91dd5a970c29",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0017.name",
+   "hash": "28ac101646cf",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0017.desc",
+   "hash": "91dd5a970c29",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0018.name",
+   "hash": "7d5c53c3ad50",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0018.desc",
+   "hash": "91dd5a970c29",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0019.name",
+   "hash": "a3f5cd8bc5a7",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0019.desc",
+   "hash": "91dd5a970c29",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0020.name",
+   "hash": "fb420fc70ba9",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0020.desc",
+   "hash": "91dd5a970c29",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0021.name",
+   "hash": "697ff2c570ad",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0021.desc",
+   "hash": "5fac45779717",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0022.name",
+   "hash": "279f5cfc162c",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0022.desc",
+   "hash": "5fac45779717",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0023.name",
+   "hash": "6aa95988824b",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0023.desc",
+   "hash": "5fac45779717",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0024.name",
+   "hash": "0950b2e4649c",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0024.desc",
+   "hash": "5fac45779717",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0025.name",
+   "hash": "b8c4c381de43",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0025.desc",
+   "hash": "5fac45779717",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0026.name",
+   "hash": "85ace702c8fb",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0026.desc",
+   "hash": "89e5f6733da0",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0027.name",
+   "hash": "38adb12a5250",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0027.desc",
+   "hash": "89e5f6733da0",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0028.name",
+   "hash": "fa778282139d",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0028.desc",
+   "hash": "89e5f6733da0",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0029.name",
+   "hash": "85198d913020",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0029.desc",
+   "hash": "89e5f6733da0",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0030.name",
+   "hash": "db85f2d12220",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0030.desc",
+   "hash": "89e5f6733da0",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0031.name",
+   "hash": "17aa56e85abc",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0031.desc",
+   "hash": "77b2d5e17a7a",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0032.name",
+   "hash": "29d8db7f0644",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0032.desc",
+   "hash": "77b2d5e17a7a",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0033.name",
+   "hash": "4d8f3a98feea",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0033.desc",
+   "hash": "77b2d5e17a7a",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0034.name",
+   "hash": "823bf75d9efc",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0034.desc",
+   "hash": "77b2d5e17a7a",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0035.name",
+   "hash": "823bf75d9efc",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0035.desc",
+   "hash": "77b2d5e17a7a",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0036.name",
+   "hash": "74390fd353d4",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0036.desc",
+   "hash": "d6cd105ceaf9",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0037.name",
+   "hash": "b22a8848d28d",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0037.desc",
+   "hash": "d6cd105ceaf9",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0038.name",
+   "hash": "8b035ce7f333",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0038.desc",
+   "hash": "d6cd105ceaf9",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0039.name",
+   "hash": "4ecc3b0cdf6b",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0039.desc",
+   "hash": "d6cd105ceaf9",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0040.name",
+   "hash": "4ecc3b0cdf6b",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0040.desc",
+   "hash": "d6cd105ceaf9",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0041.name",
+   "hash": "671a31ce5858",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0041.desc",
+   "hash": "e0489da28ebd",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0042.name",
+   "hash": "e0ff022ed37c",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0042.desc",
+   "hash": "e0489da28ebd",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0043.name",
+   "hash": "f6d6f638eca2",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0043.desc",
+   "hash": "e0489da28ebd",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0044.name",
+   "hash": "d0efbd53407f",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0044.desc",
+   "hash": "e0489da28ebd",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0045.name",
+   "hash": "f05d12652ca1",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0045.desc",
+   "hash": "e0489da28ebd",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0046.name",
+   "hash": "c9ed11302ee4",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0046.desc",
+   "hash": "e4f0eae3f5dc",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0047.name",
+   "hash": "19a94be3d89e",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0047.desc",
+   "hash": "e4f0eae3f5dc",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0048.name",
+   "hash": "0d7cf5742fd6",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0048.desc",
+   "hash": "e4f0eae3f5dc",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0049.name",
+   "hash": "b74590f5e547",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0049.desc",
+   "hash": "15779b2db1cf",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0050.name",
+   "hash": "b74590f5e547",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0050.desc",
+   "hash": "15779b2db1cf",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0051.name",
+   "hash": "b78193c5136a",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0051.desc",
+   "hash": "4689969ce185",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0052.name",
+   "hash": "6794fe2b74ac",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0052.desc",
+   "hash": "4689969ce185",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0053.name",
+   "hash": "fc06446c1a48",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0053.desc",
+   "hash": "4689969ce185",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0054.name",
+   "hash": "2dea7bc98c71",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0054.desc",
+   "hash": "206f6d6ee599",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0055.name",
+   "hash": "2dea7bc98c71",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0055.desc",
+   "hash": "206f6d6ee599",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0056.name",
+   "hash": "e3dec4d78c51",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0056.desc",
+   "hash": "7a68411f9560",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0057.name",
+   "hash": "a7f3979a78c3",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0057.desc",
+   "hash": "7a68411f9560",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0058.name",
+   "hash": "e7e6d765bd5d",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0058.desc",
+   "hash": "7a68411f9560",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0059.name",
+   "hash": "de8b2a76de04",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0059.desc",
+   "hash": "7a68411f9560",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0060.name",
+   "hash": "de8b2a76de04",
+   "en": ""
+  },
+  {
+   "id": "shoestext#0060.desc",
+   "hash": "7a68411f9560",
+   "en": ""
+  }
+ ]
+}

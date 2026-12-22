@@ -1,0 +1,206 @@
+@file main/02mainN010
+# Week 2, first job. The office, then the instrument & CD shop JET RECORDS.
+# The President announces Sonico's "first job offer": a plain part-time job as a shop clerk.
+# The Producer is suspicious (after tambourines and castanets), but Sonico badly wants to do it.
+# At the shop the ticket glows (Muse's sign of an important encounter). Hibiki Komatsuri,
+#   the hyperactive clerk (plate "Clerk" until she gives her name in 0132), mistakes them for
+#   customers, then interrogates Sonico about her bust. Hibiki: loud, "!" on nearly every line,
+#   calls herself ワタクシ (polite "I"), says "Sonico-san".
+# Sonico: earnest, flustered. The Producer: straight man to everyone.
+0000 | Okay, you two, eyes on meee! Your President has some happy news!
+0001 | O-oh my!
+0002 | Producer, it sounds like the President has some very happy news for us!
+0003 | ...Sonico-chan, here's something you should remember.
+0004 | Hweh?
+0005 | Whenever the President calls something "happy" or "good news," it's a sign that trouble is coming.
+0006 | Wh-whaaat! I-is that so!?
+0007 | If you think what makes the President happy will make us happy, you're dead wrong!
+0008 | Well, that's not entirely wrong.
+0009 | E-even so! It doesn't change the fact that something is about to happen!
+0010 | Sonico-chan... I'm really glad I volunteered to be your producer.
+0011 | If I'd left you to the President, things would definitely have turned out crazy.
+0012 | U-um, so, President... What exactly is the happy news...?
+0013 | A job offer!
+0014 | Whaaat!? We're getting a job already?
+0015 | Why would I tell such a pointless lie?
+0016 | That may be true, but...
+0017 | That job... It's something Sonico-chan can actually do, right?
+0018 | Hey, hey, hey, aren't you being a little too suspicious?
+0019 | Well, everything you've pitched so far, President, has been tambourines and castanets.
+0020 | What? If that's what you want, just say so!
+0021 | Next up, I've got a theme called "Triangle Girl," and...
+0022 | No, I'd appreciate it if it wasn't something like that.
+0023 | Yeah, yeah, fine... Honestly, you're such a bore...
+0024 | U-um, so what kind of job is it really?
+0025 | See? You should learn from Sonico-chan's pure heart.
+0026 | I'd love to talk back, but then we'd never get anywhere. I'll hold it in...
+0027 | The job is at a CD shop.
+0028 | A CD shop...
+0029 | As a campaign girl?
+0030 | ...Working part-time.
+0031 | ...Huh?
+0032 | Like I said, she'll serve customers at a CD shop. Customer service, in other words. Paid hourly, naturally.
+0033 | I seeee. A part-time job as a shop clerk!
+0034 | I'll give it everything I've got!
+0035 | Sonico-chan seemed plenty motivated, but something about this didn't sit right with me.
+0036 | It's not like there's an event or anything. It's just a part-time sales clerk job.
+0037 | ......
+0038 | What? It's a normal job, isn't it?
+0039 | It sure is... A shockingly normal job.
+0040 | Scoff at part-time work, and part-time work will make you cry! That's common sense these days!
+0040 ! Twist on the proverb "Laugh at one yen and you'll cry over one yen" (don't scorn small things).
+0041 | O-oh my!
+0042 | Smiles for the customers. Displays that put goods in many hands. The joy of a sale.
+0043 | Customer service is, in a word... moving!
+0044 | Before you can move other people, Sonico-chan, you have to move yourself!
+0045 | Move myself...
+0046 | I see! I understand!
+0047 | Mm-hm, good answer. Well then, the details are written here, so take it from there!
+0048 | As usual, her wild handwriting danced across the page. Let's see...?
+0049 | ...Well, it's a royal decree from the President, so I'll do it.
+0050 | Stop grumbling...
+0051 | Fine, this time you can head straight to the CD shop, but from now on, think for yourself and act on it!
+0052 | Do a proper job of it!
+0053 | Yes, understood.
+0054 | Thank you very much, President!
+0055 | Having said her piece, the President breezed right out of the office.
+0056 | ...This is suspicious.
+0057 | I have a feeling I'm being tricked again.
+0058 | Um, Sonico-chan.
+0059 | Y-yes! I'm already mentally prepared...
+0060 | No, you don't have to force yourself.
+0061 | Even if the President says so, as a producer I can't just let Sonico-chan be some part-timer...
+0062 | ......
+0063 | Sonico-chan? What's wrong?
+0064 | Um... Does that mean we'll be turning down this job...?
+0065 | As she asked, Sonico-chan's face looked terribly sad.
+0066 | Do you... want to do it?
+0067 | Oh, well... um...
+0068 | It's a job we were offered, after all, so I'd like to give it a try, but...
+0069 | But for a girl who wants to be an idol, there must be better jobs...
+0070 | Would that be... no good?
+0071 | ...I see.
+0072 | For Sonico-chan right now, this is an important job: the very first offer she's ever had.
+0073 | Let's give it a try.
+0074 | Really!?
+0075 | Greeting customers with a smile is important, after all.
+0076 | Y-yes! I'll do my very, very best!
+0077 | I've done promo visits to music shops before, but this is my first time actually serving customers!
+0077 ! 営業 here = going round shops to promote (as a band), as opposed to 接客 (serving customers).
+0078 | I always thought I'd like to try it someday!
+0079 | Mm-hm. But there's just one thing I want you to be careful about.
+0080 | Yes! What is it?
+0081 | It's this.
+0082 | Save your voice
+0083 | Don't overdo it
+0084 | Don't push your voice too hard.
+0085 | Singing is part of your job too, Sonico-chan, so take care of your throat.
+0086 | Understood!
+0087 | Okay, let's tell the President, then head over to the shop.
+0088 | Okay!
+0089 | Don't push yourself too hard physically.
+0090 | You're a girl, after all, so be careful not to get hurt.
+0091 | Understood!
+0092 | Okay, let's tell the President, then head over to the shop.
+0093 | Okay!
+0094 | Hmm, this seems to be the place, but...
+0095 | Wow! They have so many CDs and instruments!
+0096 | Suddenly, the ticket began to glow.
+0097 | If it's glowing here, does that mean something important is about to happen...?
+0098 | But in a place like this?
+0099 | Welcome! Is this your first visit to ＜２＞JET RECORDS＜２＞!?
+0100 | Wawa!
+0101 | Are you looking for CDs!? Or instruments!? Or perhaps DVDs!?
+0102 | N-no, it's not that, you see...
+0103 | Wait, aren't you Sonico-chan from First Astronomical Velocity?
+0104 | Huh, you know my--
+0105 | You're indie right now, so maybe you're not famous, but of course I keep tabs on you!
+0106 | Th-thank you very m--
+0107 | Which means you're here for an instrument! Excellent! If it's guitars you want...
+0108 | We stock a wide range, from odd-shaped guitars to extended-range ones!
+0108 ! 変形ギター = unusually shaped guitars (Flying V etc.); 多弦ギター = 7/8-string guitars.
+0109 | O-oh my!
+0110 | We don't have many vintage pieces, but we do carry them, so you're all set!
+0111 | Ooh... I'd love to try it and hear what it sounds like...!
+0112 | Just between us, I recently got my hands on a suuuper rare guitar...
+0113 | O-oh, really?
+0114 | ...played by a guy in, you know, THE band behind the grunge boom!
+0114 ! "曰くがあったりなかったり" = a dubious "maybe-maybe-not" provenance; she's hyping it. The band is an unnamed Nirvana nod.
+0115 | N-no way...!
+0116 | ...Hey, Sonico-chan. Let's stay calm.
+0117 | ...Ah!? I-I'm sorry...
+0118 | Hey, hey, mister! Don't get in the way of business!
+0119 | No, how should I put it... We didn't come here as customers...
+0120 | Hmm! Are you saying you're just window-shopping!?
+0121 | Then browse to your heart's content and be on your way!
+0122 | Wawa, what a big-hearted clerk!
+0123 | Um, can we talk seriously now?
+0124 | Yes?
+0125 | I think you were told about this, but we're here because she's starting a part-time job here today.
+0126 | Ahh, now that you mention it, we did get word of that!
+0127 | This is our promising rookie, your new part-timer. You seem to know her, but let her say hello... Sonico-chan?
+0128 | Y-yes!
+0129 | My name is Super Sonico! I'll be doing my best today!
+0130 | Ohh, so that's it! You should've said so sooner! You're a sneaky one, aren't you!
+0131 | It wasn't a matter of being sneaky--I just never got a chance to say it.
+0132 | Oops! I'm in charge of this floor, and my name is ＜２＞Hibiki Komatsuri＜２＞! Pleased to meet you!
+0133 | By the way, Sonico-san!
+0134 | Y-yes! Wh-what is it?
+0135 | How did you get so big?
+0136 | ...Huh? You mean my height? But I'm not really that tall...
+0137 | No, no, of course I don't mean that! I mean your chest!
+0138 | Hawa! Th-those, um... I really, um... d-don't know why...
+0139 | That can't possibly be true!!
+0140 | Hyau...!
+0141 | What you ate, what exercise you did, how you spend your days, where you start washing in the bath!
+0142 | Hi-hieee...
+0143 | U-um, Komatsuri-san, you're scaring Sonico-chan, so please, um, calm down a little.
+0144 | Oops, my apologies. I was just too curious. Sorry, Sonico-san...
+0145 | N-no, I'm fine...
+0146 | Good to hear! Then I'll give you an apron, so come this way, please!
+0147 | Wait, waaaaaah~!!
+0148 | This time she grabbed Sonico-chan and dragged her into the back before I could stop her.
+0149 | What a ball of pure momentum.
+0150 | I hope Sonico-chan doesn't pick up her habits.
+0151 | Then again... maybe I'd like to see that version of Sonico-chan?
+0152 | Thank you for your hard work! Let's call it a day!
+0153 | O-okaaay...
+0154 | Good work today, Sonico-chan.
+0155 | Good work to you toooo~. It was over in a flash.
+0156 | Sonico-chan, you had a different kind of charm today, working up a sweat.
+0157 | R-really? I was completely overwhelmed...
+0158 | Not at all. Thanks to you, Sonico-chan, the store was overflowing with all sorts of things.
+0159 | Ooh... All sorts of things~? What sorts of things was it overflowing with?
+0160 | Pheromones?
+0161 | Customer smiles
+0162 | If I had to pick one... pheromones, I guess.
+0163 | Phe-pheromones...? Um... When you say pheromones...
+0164 | Well, how should I put it... a charm that draws men in, I guess?
+0165 | D-draws men in... That's a little embarrassing...
+0166 | Every man in the store had his eyes on you, Sonico-chan.
+0167 | Uuu... I didn't notice at all...
+0168 | Well, getting everyone's attention is a good thing. I think it was good practice.
+0169 | Y-yes! Th-thank you very much...
+0170 | The customers' smiles, of course.
+0171 | Smiles...
+0172 | I-is that really true!?
+0173 | Of course. I guarantee it.
+0174 | Your hard work, Sonico-chan, brightened up the store and made it a nice place for the customers.
+0175 | If that's true, I'm really, really happy!
+0176 | Mm-hm, you did a great job.
+0177 | Y-yes! Thank you so much!
+0178 | So, Sonico-chan, how was it for you?
+0179 | W-well, at first I did get a little flustered, but...
+0180 | Little by little I got used to it, and... it was so much fun!
+0181 | Since it was work, I wondered if maybe enjoying it so much wasn't very good, but...
+0182 | B-but! I realized that smiling and doing my very best is important, both for me and for everyone else!
+0183 | Because I really think making someone happy is a wonderful thing...
+0184 | Yes, Sonico-san is absolutely right!
+0185 | Oh, thank you so much too, Komatsuri-san!
+0186 | Not at all! If anything, you were the ones who helped us out!
+0187 | Thanks for all your hard work today!
+0188 | Y-yes! Thank you for all your hard work too!
+0189 | ......
+0190 | Super Sonico-chan, was it!
+0191 | Not quite the image I had from First Astronomical Velocity... but this works too!
+0192 | I've got you memorized now!

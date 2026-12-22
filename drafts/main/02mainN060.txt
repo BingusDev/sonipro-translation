@@ -1,0 +1,180 @@
+@file main/02mainN060
+# Week 2, show day: a small live house ("the box"), before opening. The Producer and Sonico (stage outfit).
+# Nervous small talk about her FIVE cats: Cha, Shu, Men, Ajitama, Naruto (cha-shu-men = chashu ramen).
+# Choice 0031/0032: he tries to calm her; either way he turns out to be the most nervous one and she
+#   bursts out laughing. Face branch: he flubs いつも通り twice ("like alwaysh").
+# 0079+: Kurumi Kamijou (plate ??? until 0097), owner of the venue. Rough tomboy speech (アタシ, ちげぇよ).
+#   Dog-face hat; its "tail" wags when she's pleased. Calls the President plain "Sakura".
+# 0128-0129 are flagged as Producer speech but read as narration; drafted as present-tense narration.
+# Ends with a pre-show checklist; he checks the President's manual (tutorial follows).
+0000 | So this is where we're doing the show today...
+0001 | It wasn't open yet, and with just the staff and us inside, the place felt big.
+0002 | So this is where I'll be singing...
+0003 | Uuu... I wonder if I can do it right...
+0004 | You don't need to be so nervous. You've practiced plenty to get to today!
+0005 | Y-yes... It's okay... it's okay...
+0006 | I practiced a lot... and I've stood on a stage before, too...
+0007 | That's right.
+0008 | A-and today I psyched myself up and ate a big meal, too!
+0009 | Uh-huh...
+0010 | And I played with the kitties a whole lot, too...
+0011 | Oh, that's right, you have cats, don't you?
+0012 | She'd mentioned that at the welcome party, too.
+0013 | Ah, yes! I have five of them, actually...
+0014 | ...Five?
+0015 | Yes! And I gave them all proper names: ＜１＞Cha＜１＞, ＜１＞Shu＜１＞, ＜１＞Men＜１＞, ＜１＞Ajitama＜１＞ and ＜１＞Naruto＜１＞!
+0015 ! Cha + Shu + Men = chashumen (chashu-pork ramen); ajitama = seasoned egg, naruto = fishcake. Japanese spells シュウ here; glossary "Shu". Glossary lists four cats; this scene has a fifth, メン "Men".
+0016 | Cha-shu-men, egg, fishcake... Ramen names. Very fitting for a ramen lover like Sonico-chan.
+0017 | Ehehe, the kitties were super lively today too... so I ended up going all out with them from the morning!
+0018 | I see. The weather was nice today, so maybe the cats were in a good mood, too.
+0019 | It seems so! They love their cat teasers, but lately they've gotten a little bored of them...
+0020 | So right now I'm developing a new toy, and lately I've been doing a lot of arts-and-crafts kind of things...
+0021 | But when I watch the kitties play, all that hard work just flies away. They're sooo cute!
+0022 | Haha, you really love cats, don't you, Sonico-chan?
+0023 | Yes! ＜１＞I love them!＜１＞
+0024 | ...Oh, talking about the kitties made me feel a little less nervous...
+0025 | Maybe chatting really does take your mind off your nerves.
+0026 | It seems so! Thank you for chatting with me!
+0027 | No, no, it was nothing. Besides, it was a fun story.
+0028 | Also, there's something I need to tell you, Sonico-chan.
+0029 | Y-yes, what is it?
+0030 | It's this...
+0031 | Look at my face
+0032 | Look at my hand
+0033 | Here, look at my face.
+0034 | Your face, Producer?
+0035 | O-okay!
+0036 | Hmmm...
+0037 | ......
+0038 | Hmmm...?
+0039 | ...Well?
+0040 | U-um... what do you mean?
+0041 | Truth is, I'm super nervous.
+0042 | Eeh! Y-you're nervous, Producer?
+0043 | It just doesn't show on my face.
+0044 | Y-you really did look the same as always...
+0045 | So, basically, what matters is staying calm.
+0046 | So today, just do it like alwaysh...
+0046 ! いちゅもどうり = いつも通り flubbed (he's so nervous he slurs it). Rendered as a slurred "alwaysh"; repeated identically in 0048.
+0047 | ...Huh?
+0048 | Ahem. So, today, just do it like alwaysh...
+0049 | I tried to say something cool, but my nerves made me trip over my tongue. At the same spot, twice.
+0050 | There I was preaching calm, and I was anything but calm myself...
+0051 | Look at my hand.
+0052 | My hand?
+0053 | See? My fingertips are trembling.
+0054 | Wawa, they're trembling like crazy!
+0055 | Now look at my legs. They're shaking like jelly, and there's no audience yet!
+0056 | And I just went to the bathroom, but I already need to go again!
+0057 | Um, um...
+0058 | I can say it for sure! Right now, the most nervous person here is, for some reason, me!
+0059 | So, how do I put it... you'll be fine, Sonico-chan!
+0060 | ......
+0061 | Sonico-chan didn't react to what I said. She just stared at me blankly.
+0062 | Uh-oh... Did I just make her think I'm hopeless...?
+0063 | ...Kh, nn... nn, pfft!
+0064 | ...Huh?
+0065 | ...Ah... Awawa, I-I'm sorry!
+0066 | I-I was trying really, really hard to hold it in, but I couldn't take it... and, um...
+0067 | I l-laughed...!
+0068 | Whaaat!?
+0069 | I'm really sorry!
+0070 | I just never imagined you'd be the nervous one, Producer...
+0071 | Well, yeah, I guess not...
+0072 | I-I'm sorry...
+0073 | No, I don't mind.
+0074 | More importantly, it looks like your nerves have settled down a lot, Sonico-chan.
+0075 | Y-yes! I'm totally fine now!
+0076 | Seeing Sonico-chan's relaxed face, I breathed a sigh of relief...
+0077 | ...Huh?
+0078 | The ticket in my pocket is glowing?
+0079 | ...So who're you guys?
+0080 | Wah!?
+0081 | Before I knew it, a girl was standing right beside us.
+0082 | ...I asked who you are.
+0083 | Ah, hello... This is Sonico-chan. She's performing here today.
+0084 | Y-yes!
+0085 | Nice to meet you! I'm Super Sonico, and I'll be performing today! Thank you so much for inviting me!
+0086 | I, um, look forward to working with you today!
+0087 | Um, so, by any chance, are you the headliner?
+0088 | ...Hah?
+0089 | G-guess not... Then, um, are you on the tech crew or something...?
+0090 | Ah? Wrong. Keep talkin' nonsense and I'll feed ya to the dog, got it?
+0091 | S-sorry...
+0092 | Wh-what's with this girl? She's seriously scary.
+0093 | And feed me to the dog... the one on her hat?
+0094 | Um, then...?
+0095 | ...The owner.
+0096 | ...Huh?
+0097 | ...I'm the owner. ＜２＞Kurumi Kamijou＜２＞.
+0098 | O-oh, I see... Sorry about that...
+0099 | Ah? Got a problem with me bein' the owner?
+0100 | N-no! ...So that's why you're wearing such rock-style clothes...
+0101 | This girl is the owner... She looks young, but maybe she's actually a lot older than she seems...
+0102 | She has a really unique air about her.
+0103 | Um... thank you for always taking care of our President.
+0104 | ...President? Oh, you mean Sakura.
+0105 | She called our President just "Sakura"! And she's definitely younger than her!
+0106 | She's scary, but kind of amazing!
+0107 | So I'll take ya on, 'cause I got no choice, but...
+0108 | I keep tellin' her, my place was never a stage for idols and that kinda thing.
+0109 | R-right, of course...
+0110 | I-I'm sorry...
+0111 | So, Sonico-chan, was it?
+0112 | Y-yes.
+0113 | You're in a band too, right? What kinda band?
+0114 | Y-yes, it's called First Astronomical Velocity...
+0115 | First Astronomical Velocity, huh...
+0116 | A band an idol plays in... Bet it's just a buncha people who can't even play their instruments, right?
+0117 | Wh-what is she saying out of nowhere!?
+0118 | That was pure prejudice talking, and I couldn't help getting annoyed.
+0119 | Being told something like that, Sonico-chan must be hurt...
+0120 | U-um...!
+0121 | ...Ah?
+0122 | Um... First Astronomical Velocity really does play our own instruments. We're a rock band.
+0123 | S-so, um... please... don't talk about us so badly...
+0124 | ...You seriously play rock?
+0125 | Y-yes! In our own way... we're seriously playing rock!
+0126 | ......
+0127 | Auu...
+0128 | Kamijou-san stares hard at Sonico-chan.
+0129 | Sonico-chan glares... er, gazes back, refusing to lose to that look, but her eyes are teary.
+0130 | ......
+0131 | That was when I noticed something starting to move on Kamijou-san's head.
+0132 | Is that... a dog's tail? It's wagging like crazy...
+0133 | Well, if that's how it is, fine.
+0134 | Then show me that on stage today.
+0135 | Huh?
+0136 | Anyway, that's that.
+0137 | Kamijou-san left, the tail on her hat swishing.
+0138 | She talked rough, but the way that tail wagged, she was just like a happy dog.
+0139 | Th-that made me so nervous...
+0140 | Y-yeah...
+0141 | She talked really rough and seemed scary, but...
+0142 | But that hat was sooo cute! I wonder where they sell it...?
+0143 | ...Do they even sell those?
+0144 | ...In the end, we couldn't ask Kamijou-san who the headliner was, either.
+0145 | Th-that's right...
+0146 | Oh well. The show's about to start, so there's no point worrying about it.
+0147 | Right now, let's focus on your show, Sonico-chan.
+0148 | Yes! Understood!
+0149 | How's your throat?
+0150 | Perfect!
+0151 | Body moving okay?
+0152 | I-I'll do my best!
+0153 | Nerves?
+0154 | Um, I'm still nervous!
+0155 | Haha, you're honest.
+0156 | I-I'm sorry...
+0157 | I'm still nervous too. I'm nervous, but... I'm even more excited.
+0158 | I can't wait to see what you'll show us up on that stage, Sonico-chan.
+0159 | Producer...
+0160 | You practiced so hard for this day, Sonico-chan. I can't help but have high hopes.
+0161 | ...Yes!
+0162 | ...Nnnnnn.
+0163 | Nnnnnnnnnn...!!
+0164 | S-Sonico-chan?
+0165 | I'm going to give it everything I've got!
+0166 | I'll definitely, absolutely live up to your support, Producer!
+0167 | The real show had finally arrived: live, on stage. Just in case, I'd better check the President's manual again.
+0168 | How to get the crowd going at a live show... Ah, it's this page!

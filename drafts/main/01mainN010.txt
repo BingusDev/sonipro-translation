@@ -1,0 +1,380 @@
+@file main/01mainN010
+# Week 1, first half: "プロデューススタート" (Start Producing). The office of Laputa Productions.
+# Sakura Amagi (the President): bossy, theatrical, full of absurd "next big thing" ideas
+#   (Tambourine Girl). Casual feminine speech (わよ/わね). Teases the Producer, a "greenhorn".
+# The Producer: polite (です/ます) to the President but snarky (tsukkomi to her boke).
+# Kitamura (the Manager): Sonico's manager, very formal keigo, protective. Makes his entrance
+#   wearing a hannya (demon) mask and holding a tambourine. "首輪" (collar) runs on from the
+#   President's stray-cat joke.
+# Sonico: earnest, very polite, flustered (あうぅ, はぅっ). Becomes "Sonico-chan" in 0090.
+# Plates: the President shows ??? in 0002 only; the Manager shows ??? in 0048.
+0000 | Good morniiing!
+0001 | Like always, I walked into my workplace--the office of ＜２＞Laputa Productions＜２＞.
+0002 | Hey, good morning!
+0003 | Full of energy again today, aren't you, ＜２＞President＜２＞?
+0004 | Naturally. Pull an all-nighter cooking up a project, and you'll be pretty wired too.
+0005 | You pulled another all-nighter making a project we can't use?
+0006 | Hah! Judge that AFTER you've read the plan, formed the group, put out a song and counted the crowd!
+0007 | President, by then it'll be too late.
+0008 | For the record, I've already decided on the next theme.
+0009 | ...Huh, again?
+0010 | What's with that blatantly disappointed tone?
+0011 | Well, it's going to be something weird again, isn't it?
+0012 | Hah! I don't need to hear that from a greenhorn like you!
+0013 | That may be true, but...
+0014 | The next theme... is the tambourine!
+0015 | The next worldwide craze will be the tambourine! Tambourines, I tell you! I call it... Tambourine Girl!
+0016 | Just as I thought. Another one of the President's usual wild ideas...
+0017 | Tambourines? I guess they're lively, but...
+0018 | Right? Even her costume will be made entirely of tambourines.
+0019 | ...Do we really need to go that far?
+0020 | Being cute alone isn't enough, is it?
+0021 | Well, that's true, but...
+0022 | The days when cute was enough are over! Now it's all about what personality you give them!
+0023 | So that's our next theme, settled.
+0024 | And I've already picked our Tambourine Girl.
+0025 | You're doing it yourself, President?
+0026 | Of course not! I mean I already went and scouted someone.
+0027 | Y-you're serious?
+0028 | If that's true, the poor girl might be in for a world of trouble...
+0029 | And she can actually sing pretty well, too.
+0030 | So she's some kind of artist?
+0031 | Exactly! And on top of that she's cute, so she's perfect!
+0032 | ...Where did you even find a girl like that?
+0033 | Huh? I found her wandering around nearby.
+0034 | What, like some stray cat? Come on, be serious.
+0035 | Of course she's not a stray. She had a collar and everything.
+0036 | A collar... Don't tell me the punchline is that you really picked up a cat?
+0037 | Ooh, I like that. A cat that sings and dances. I can feel a new craze coming.
+0038 | Your sense of trends is kinda dated...
+0039 | Enjoy saying that while you still can.
+0040 | Come on in!
+0041 | The moment the President called out, my chest grew faintly warm.
+0042 | What is this...?
+0043 | I reached into my breast pocket for the source of the heat, and out came that ticket.
+0044 | It was slowly glowing... almost like it was reacting to something...
+0045 @??? | Y-yes, excuse me!
+0046 | That voice snapped me back to my senses.
+0047 | Th-that voice... I'm sure I've heard it before...!
+0048 | How do you do.
+0049 | It's not her!?
+0050 | Not her at all--it's a hannya demon mask! Wh-who is this person!?
+0051 | A hannya mask with a tambourine!? What a bizarre combo! Also, terrifying!
+0052 | I am her manager. My name is ＜２＞Kitamura＜２＞.
+0053 | Her manager...?
+0054 | I was told that Laputa Productions has kindly agreed to produce our agency's artist.
+0055 | I have come today to express my gratitude and to introduce myself.
+0056 | Oh, I see. So that's what this is...
+0057 | And this here is her collar, Kitamura-san.
+0058 | You introduced Kitamura-san first on purpose, didn't you, President...
+0059 | So, then, the artist you scouted, President, is...
+0060 | Ah, my apologies. Allow me to make the introductions.
+0061 | With that, Kitamura-san stepped a little to the side.
+0062 | And standing behind him was--
+0063 @??? | Um, n-nice to meet you!
+0064 | Wait, so it really was you!
+0065 @??? | Huh? Ah, you're the one from the park!
+0066 | I never thought I'd actually see her again. And besides...
+0067 | You remembered me?
+0068 @??? | Of course! Thank you so much for that day!
+0069 | No, no, if anything, I'm the one who should be thanking you.
+0070 | Who wouldn't want to say thanks after an eyeful of those knockers?
+0071 | Don't just barge in with something weird like that, President!
+0072 @??? | Ah......auuu.
+0073 | I never said anything like that, okay? That's just the President talking!
+0074 | Thanks to the President's joke, our touching reunion was totally ruined...
+0075 | ...I trust you will take very good care of her?
+0076 | Worse, now Kitamura-san is angry!
+0077 | Sc-scary...
+0078 | L-leave it to me. I won't do anything to damage your artist's image!
+0079 | A-and you don't need to worry about it, okay?
+0080 @??? | No, no, I'm totally fine!
+0081 | Anyway. So you two already know each other?
+0082 | Oh, no. Actually, I don't know her name.
+0083 | We parted ways before I could ask...
+0084 @??? | Oh, that's right... How terribly rude of me...
+0085 @??? | I'll be working here starting today. My name is ＜２＞Super Sonico＜２＞!
+0086 | Super Sonico-chan?
+0087 | Yes!
+0088 | Um, I'll do my very best, so I look forward to working with you!
+0089 | Okay, got it. Is it all right if I call you Sonico-chan? Or would you prefer Sonico-san?
+0090 | Oh, um, Sonico-chan, please!
+0091 | Um, and I'm--
+0092 | And I'm the President of Laputa Productions, ＜２＞Sakura Amagi＜２＞. "President" is fine.
+0093 | Okay, President! I look forward to working with you from now on!
+0094 | Now then, let's get right down to business...
+0095 | Uh, excuse me. I haven't introduced myself yet.
+0096 | You don't need to, do you? I'm the one producing her.
+0097 | Then why'd you introduce yourself!?
+0098 | Just to brag.
+0099 | What are you, a kid!?
+0100 | Sonico-chan, you don't particularly want to know, do you?
+0101 | N-no, um, if it's all right, I'd like to hear...
+0102 | Aah, she's just as kind as she looks...
+0103 | Fine, have it your way. Go on, then. Make it snappy.
+0104 | Ah, okay. I'm working here as a producer. My name is ＜２＞○○○○○○＜２＞.
+0105 | I'm still pretty low on the totem pole, but nice to meet you, Sonico-chan.
+0106 | Y-yes! It's a pleasure to meet you!
+0107 | Now then, here you go!
+0108 | Huh? Is this... a tambourine?
+0109 | You're still going on about that!? Wait, was that really all connected!?
+0110 | Of course it was.
+0111 | Sure, Sonico-chan is cute, and her singing might have a spark to it.
+0112 | But still, that alone doesn't make a personality!
+0113 | U-um! I can play the guitar, if that helps...
+0114 | Too weak!
+0115 | Auu... Is it really...?
+0116 | Instantly shot down, Sonico-chan's shoulders drooped.
+0117 | Okay, take it away!
+0118 | Huh, um...
+0119 | Sonico-chan, if you don't want to do this, you can say no, you know?
+0120 | ...I-I'll do my best!
+0121 | With that, Sonico-chan started beating out a rhythm on the tambourine.
+0122 | Tan, tan, tam-bou-rine♪ Tan-tan-ta-tam-bourine♪
+0123 | That's not how you use a tambourine~~~!!
+0124 | Hau! I-I'm so sorry...
+0125 | Like this--use your palms and the soles of your feet!
+0126 | Y-yes!
+0127 | That part--don't hit it, slip your hand through the ring!
+0128 | H-hiyaaaaa!!
+0129 | Yes! That's the spirit, Sonico-chan!
+0130 | The President is totally into it, and Sonico-chan seems to be having fun.
+0131 | But...
+0132 | Bigger! Fiercer!
+0133 | Okay! Bigger! Fiercer!
+0134 | Now! Tan, tan, tambourine!
+0135 | Tan, tan, tambourine...!
+0136 | Not enough! There's nowhere near enough tambourine-ness!
+0137 | Think about how the tambourine feels!
+0138 | H-how Mr. Tambourine feels...?
+0139 | Better yet, become the tambourine!
+0140 | M-me... become Mr. Tambourine...? Uuu...
+0141 | Now! Tan-tan-ta-ta-tan, tambourine!
+0142 | Tan-tan-ta-ta-tan... tambourine...?
+0143 | Tambourii-ine! I am, I am, a tambourii-ine!
+0144 | Tambourii-ine? I am, I am, a tambourii-ine?
+0145 | Good! Very good! My eye for talent was right all along!
+0146 | Keep this up, and you'll be the idol world's number one Tambourine Girl...
+0147 | President!
+0148 | Wh... what?
+0149 | Oops. Seeing Sonico-chan so troubled, I couldn't help speaking up...
+0150 | Well? If you have something to say, spit it out!
+0151 | Um, isn't that something anyone could do, not just Sonico-chan!?
+0152 | Huh? What are you talking about! Then what's Sonico-chan's selling point supposed to be?
+0153 | I-I don't know! But she doesn't need some crazy gimmick slapped on her...
+0154 | What's wrong with slapping one on!
+0155 | B-but that's not what I mean...
+0156 | So what, then?
+0157 | So, um...
+0158 | Come on, hurry up! We don't have time for--
+0159 | P-please, let me handle producing her!
+0160 | ............Huh?
+0161 | Um... ever since I saw Sonico-chan in the park, I've been thinking...
+0162 | That I'd love to produce a girl like her!
+0163 | As if I could leave her to you.
+0164 | Please, I'm begging you!
+0165 | Then let me ask you. How exactly do you plan to sell Sonico-chan?
+0166 | W-well...
+0167 | Th-that's it! Sonico-chan is a really good singer, so we focus on letting people really listen to her music...
+0168 | So you can fail all over again?
+0169 | B-but...! I really think that's exactly where Sonico-chan's charm is!
+0170 | If we add something on top, it'll just chip away at what makes Sonico-chan great!
+0171 | Sigh... You're being unusually stubborn about this.
+0172 | Fine.
+0173 | Then let's have Sonico-chan decide!
+0174 | M-me...?
+0175 | You're on my side, aren't you, Sonico-chan?
+0176 | Um, er, well. About that...
+0177 | Or could it be! You'd abandon me for a guy like this!?
+0178 | H-hauuu... Th-that's not...
+0179 | Sonico-chan was clearly at a loss.
+0180 | Deep down, she can't really want to be a Tambourine Girl either.
+0181 | But she's up against the President...
+0182 | Uuuuu......
+0183 | I-I'm sorry! I can't possibly be the one to choose...!
+0184 | Sigh. Well, I suppose it can't be helped.
+0185 | All right then, Kitamura-san. You choose.
+0186 | Pardon? Me?
+0187 | Yes. Right now, you're the one who knows Sonico-chan best.
+0188 | ............Indeed.
+0189 | Now, hurry up and choose me!
+0190 | .........
+0191 | You understand, don't you? How much more the President can do to promote her.
+0192 | .........
+0193 | Kitamura-san had gone silent.
+0194 | I couldn't tell what he was thinking under that mask.
+0195 | .........
+0196 | Ugh, come on! If you won't answer, I'll just decide myself...
+0197 | This is only my personal opinion.
+0198 | Kitamura-san finally spoke up.
+0199 | I would like to choose him.
+0200 | Huh?
+0201 | Hey! Why this rookie!?
+0202 | Of course, your proposal was very appealing, President. However...
+0203 | I, too, believe that Sonico has her own good qualities.
+0204 | Kitamura-san...
+0205 | Grrrrrrr!!
+0206 | Hmph, if you insist, fine! Let's see these "good qualities" of hers, then!
+0207 | So that means...?
+0208 | You'll be the one producing Sonico-chan!
+0209 | Y-yes! I'll do my very best!
+0210 | But! If you fail, I'm taking her back!
+0211 | U... understood!
+0212 | Do you, really? Keep a close eye on Sonico-chan's ＜３＞Status＜３＞ and ＜３＞Profile＜３＞!
+0213 | I-I understand...
+0214 | And managing your time is a producer's most basic duty! Do you have a management tool?
+0215 | Uh, um, I think...
+0216 | No need to check now. Talking with Sonico-chan comes first. You're a producer--get it together!
+0217 | Y-yes!
+0218 | Honestly, I'm worried whether you'll manage at all...
+0219 | The basics of being a producer are all written here, so read it carefully later.
+0220 | It covers all the fundamentals, from managing your time to how to approach live practice.
+0221 | H-heavy... Th-there's this much...?
+0222 | Of course there is! And this is the short version! Go through every page!
+0223 | Y-yes! I'll do my best!
+0224 | Now then, Kitamura-san, let's work out a plan together...
+0225 | Yes. Certainly.
+0226 | With that, the President left the room with Kitamura-san.
+0227 | Phew...
+0228 | A sigh slipped out of me.
+0229 | I couldn't stand watching Sonico-chan bang that tambourine, so I said I'd produce her myself.
+0230 | But can I really do this? I just failed last time, too.
+0231 | This is a big responsibility...
+0232 | U... um...
+0233 | Oh, what is it, Sonico-chan?
+0234 | I might end up causing you all sorts of trouble, but... I look forward to working with you!
+0235 | --Producer!
+0236 | That's right. I'm Sonico-chan's producer.
+0237 | We're both still new at this, but I'm the one who has to lead her.
+0238 | Ahem. Well then, Sonico-chan, let me give you a quick rundown of what's ahead.
+0239 | Y-yes! I humbly ask for your guidance and encouragement!
+0240 | Um, so, what exactly will we be doing from now on?
+0241 | Sonico-chan, it sounds like you do lots of things, but this is your first time doing idol-type work, right?
+0242 | Y-yes! So, um, I don't know if I'll do it well, but I'm going to try my very best!
+0243 | Singing should be fine since you're in a band, but what about dancing?
+0244 | N-now that you mention it, I'm not all that confident...
+0245 | I see...
+0246 | Her profile didn't mention any dance experience.
+0247 | But that should be fixable with practice.
+0248 | If there's going to be a problem, it's...
+0249 | Just out of curiosity, what made you want to do idol work?
+0250 | W-well, my manager said it would be a good experience for me... so I decided to give it a try...
+0251 | So it's not like you said you wanted to do it yourself?
+0252 | Y-yes... B-but it's not that I'm not motivated! I mean, I really do want to try it too, so...
+0253 | Uuu... How do I put it...
+0254 | Oh, no, no. You don't need to think that hard about it. I just wanted to check that part first, that's all.
+0255 | S-sorry...
+0256 | Maybe she felt bad about not answering well, because Sonico-chan shrank into herself.
+0257 | Judging by her answers, she doesn't have a dishonest bone in her body.
+0258 | She's always earnest and sincere.
+0259 | Sorry, maybe I threw too many questions at you at once.
+0260 | N-no, no, not at all!
+0261 | Let's see, so you're a college student, Sonico-chan.
+0262 | Y-yes!
+0263 | So you'd be an idol who's still in college. Maybe a brainy-idol angle?
+0264 | Wawa, b-but, um, I'm not really all that smart, so that might end up disappointing everyone...
+0265 | It's fine. Titles like that are mostly just for show.
+0266 | Is that so? B-but still, it would feel like I was lying to everyone...
+0267 | If that's how you feel, Sonico-chan, let's skip that angle.
+0268 | S-sorry...
+0269 | By the way, Sonico-chan, how would you like to be produced?
+0270 | How... would I like it?
+0271 | Uuu-mm... hmm? Uuuuuu...
+0272 | Oops. I went and handed my own job over to Sonico-chan.
+0273 | But I really do want to respect what Sonico-chan wants...
+0274 | Still, I have to make the call here, as a producer.
+0275 | Then I remembered the "basics" the President forced me to read. They said something like...
+0276 | R-right. For example...
+0277 | Singing first
+0278 | Visuals too
+0279 | Maybe focusing on singing is the way to go for you, Sonico-chan?
+0280 | Oh, okay! Got it!
+0281 | To show lots of people the real Sonico-chan, we could also focus on visuals.
+0282 | Visuals... you mean?
+0283 | Would you be okay with swimsuits and stuff?
+0284 | Ah... y-yes.
+0285 | Um, I work part-time as a gravure model, so, um, I think it'll... be fine!
+0286 | I see. Then let's consider that direction too.
+0287 | Okay, next question.
+0288 | Okay!
+0289 | Are you the funny one, or the straight man?
+0289 ! ボケとツッコミ: manzai comedy roles. Localised as "the funny one" (boke) vs "the straight man" (tsukkomi). The joke in 0312-0318 is that her attempt at a straight-man retort is itself a gag.
+0290 | Okay! Let's see now...
+0291 | ...Huh?
+0292 | Sonico-chan looked puzzled. I get it. I totally get how she feels.
+0293 | Right. But this is actually a pretty important question.
+0294 | Mostly for the sake of my own sanity, but...
+0295 | Hmm... I wonder...
+0296 | Um, I've never really thought about that kind of thing...
+0297 | Um, if you don't mind, I'd kinda like to hear which you think I am, Producer!
+0298 | Th-this one decides if she trusts me. The President warned me about this... What do I say...?
+0299 | Okay, keeping that in mind, I'll go with...
+0300 | Straight man!
+0301 | Funny one...?
+0302 | I hope you're... the straight man. Uuugh...
+0303 | Awawa!? T-tears are coming out of your eyes, Producer! A-are you okay!?
+0304 | How do I put this... Everyone around me is a goofball just waiting to be called out.
+0305 | To the point where I want to yell, "Why do you all just do whatever you want!?"
+0306 | I-is that so...
+0307 | So if you were the straight man, Sonico-chan, I thought maybe I could take it a little easier.
+0308 | Producer...
+0309 | Um, in that case, I'll do my best and, um... go with being the straight man!
+0310 | Thanks, I appreciate it. I'm counting on you.
+0311 | Never mind me, though--show that kind of spirit in your work too, okay?
+0312 | Oh, g-get outta here!
+0313 | Huh?
+0314 | I-I'm sorry!
+0315 | I'm not used to doing comebacks yet...
+0316 | It seems Sonico-chan was trying her best in her own way, but...
+0317 | H-how was that!?
+0318 | Sonico-chan looks happy with it, but that was totally a goofball move...!?
+0319 | But I can't say that to Sonico-chan when she looks so happy...!!
+0320 | Th-that was a great comeback, Sonico-chan.
+0321 | Really!? Thank you so much!
+0322 | I'll keep doing my best from now on!
+0323 | Y-yeah...
+0324 | If you're asking whether you're the funny one or the straight man... I think you're the funny one.
+0325 | Th-the funny one... me?
+0326 | More like the one everyone teases, I guess. Your reactions are fun to watch.
+0327 | Wh-whether I should be happy about that, um, is kind of hard to say... uuu...
+0328 | Sorry, sorry. But a character like that can be a real weapon, so let's make the most of it.
+0329 | Y-yes! I'll do my best!
+0330 | Not that I know how she'll do her best at it...
+0331 | Yeah. Do your best, Sonico-chan.
+0332 | Y-yes!
+0333 | Then, just one last thing.
+0334 | Could you show me what you can do, Sonico-chan?
+0335 | What I can do...?
+0336 | Yeah. Just think of it as... live practice, I guess.
+0337 | We headed to the ＜２＞practice studio＜２＞, which is separate from the office.
+0338 | H-here?
+0339 | It might be a little cramped... can you do it?
+0340 | Got it! I'll give it a try!
+0341 | You can pick whatever song you like, Sonico-chan. Let me hear it however you want.
+0342 | Y-yes. Thank you very much.
+0343 | This should tell me whether my plan for producing her is the right one.
+0344 | ...But can I really produce her?
+0345 | I talked big in front of the President, but I'm still worried...
+0346 | While I was lost in thought, Sonico-chan began getting ready.
+0347 | U-um, how was that...?
+0348 | I couldn't even answer Sonico-chan. I just stood there, dumbfounded.
+0349 | The moment she started singing, the world changed.
+0350 | The ordinary studio suddenly felt like it had turned into a stage.
+0351 | I could still feel the afterglow in my whole body.
+0352 | What is it about her voice that reaches so deep into my heart?
+0353 | I-I'm sorry, I still have a long way to go...
+0354 | ...So the feeling I had that day really was the real thing.
+0355 | Huh?
+0356 | You're amazing, Sonico-chan!
+0357 | Wawa, wh-what is?
+0358 | You're the real deal!
+0359 | Not like me. Real talent.
+0360 | She definitely has it.
+0361 | Your singing moved me. I want to give it everything I've got to bring your songs to everyone!
+0362 | So I want you to come along with me!
+0363 | Y-yes!
+0364 | Her sense for music is beyond anything I expected.
+0365 | The fateful encounter Muse talked about... Now I was sure she meant this girl.
+0366 | I'm counting on you from here on, Sonico-chan!
+0367 | I'm counting on you too, Producer!
+0368 | Sonico-chan's energetic voice rang out through the studio.

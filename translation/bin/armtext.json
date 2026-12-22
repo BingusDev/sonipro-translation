@@ -1,0 +1,515 @@
+{
+ "file": "textbin/armtext.bin",
+ "units": [
+  {
+   "id": "armtext#0000.name",
+   "hash": "583066c0e658",
+   "en": ""
+  },
+  {
+   "id": "armtext#0000.desc",
+   "hash": "583066c0e658",
+   "en": ""
+  },
+  {
+   "id": "armtext#0001.name",
+   "hash": "482f556964b1",
+   "en": ""
+  },
+  {
+   "id": "armtext#0001.desc",
+   "hash": "1e5671ccab94",
+   "en": ""
+  },
+  {
+   "id": "armtext#0002.name",
+   "hash": "d1616cd74d75",
+   "en": ""
+  },
+  {
+   "id": "armtext#0002.desc",
+   "hash": "1e5671ccab94",
+   "en": ""
+  },
+  {
+   "id": "armtext#0003.name",
+   "hash": "61097ecf84b8",
+   "en": ""
+  },
+  {
+   "id": "armtext#0003.desc",
+   "hash": "1e5671ccab94",
+   "en": ""
+  },
+  {
+   "id": "armtext#0004.name",
+   "hash": "a13c1f8d0647",
+   "en": ""
+  },
+  {
+   "id": "armtext#0004.desc",
+   "hash": "1e5671ccab94",
+   "en": ""
+  },
+  {
+   "id": "armtext#0005.name",
+   "hash": "975e896f4f2a",
+   "en": ""
+  },
+  {
+   "id": "armtext#0005.desc",
+   "hash": "1e5671ccab94",
+   "en": ""
+  },
+  {
+   "id": "armtext#0006.name",
+   "hash": "a0c7c051834c",
+   "en": ""
+  },
+  {
+   "id": "armtext#0006.desc",
+   "hash": "274a342db4aa",
+   "en": ""
+  },
+  {
+   "id": "armtext#0007.name",
+   "hash": "8802e8817d00",
+   "en": ""
+  },
+  {
+   "id": "armtext#0007.desc",
+   "hash": "274a342db4aa",
+   "en": ""
+  },
+  {
+   "id": "armtext#0008.name",
+   "hash": "0fb4eca649f0",
+   "en": ""
+  },
+  {
+   "id": "armtext#0008.desc",
+   "hash": "274a342db4aa",
+   "en": ""
+  },
+  {
+   "id": "armtext#0009.name",
+   "hash": "03a9f54fde65",
+   "en": ""
+  },
+  {
+   "id": "armtext#0009.desc",
+   "hash": "274a342db4aa",
+   "en": ""
+  },
+  {
+   "id": "armtext#0010.name",
+   "hash": "ac88e7fed5c0",
+   "en": ""
+  },
+  {
+   "id": "armtext#0010.desc",
+   "hash": "274a342db4aa",
+   "en": ""
+  },
+  {
+   "id": "armtext#0011.name",
+   "hash": "7a337b2ad397",
+   "en": ""
+  },
+  {
+   "id": "armtext#0011.desc",
+   "hash": "9631c246adf3",
+   "en": ""
+  },
+  {
+   "id": "armtext#0012.name",
+   "hash": "ed05442c252f",
+   "en": ""
+  },
+  {
+   "id": "armtext#0012.desc",
+   "hash": "9631c246adf3",
+   "en": ""
+  },
+  {
+   "id": "armtext#0013.name",
+   "hash": "101cd15cfc82",
+   "en": ""
+  },
+  {
+   "id": "armtext#0013.desc",
+   "hash": "9631c246adf3",
+   "en": ""
+  },
+  {
+   "id": "armtext#0014.name",
+   "hash": "8d74ac53b599",
+   "en": ""
+  },
+  {
+   "id": "armtext#0014.desc",
+   "hash": "9631c246adf3",
+   "en": ""
+  },
+  {
+   "id": "armtext#0015.name",
+   "hash": "8d74ac53b599",
+   "en": ""
+  },
+  {
+   "id": "armtext#0015.desc",
+   "hash": "9631c246adf3",
+   "en": ""
+  },
+  {
+   "id": "armtext#0016.name",
+   "hash": "38e2de46c2d1",
+   "en": ""
+  },
+  {
+   "id": "armtext#0016.desc",
+   "hash": "b13c2018f009",
+   "en": ""
+  },
+  {
+   "id": "armtext#0017.name",
+   "hash": "9b5fa2a3540f",
+   "en": ""
+  },
+  {
+   "id": "armtext#0017.desc",
+   "hash": "b13c2018f009",
+   "en": ""
+  },
+  {
+   "id": "armtext#0018.name",
+   "hash": "2df1a02e6784",
+   "en": ""
+  },
+  {
+   "id": "armtext#0018.desc",
+   "hash": "b13c2018f009",
+   "en": ""
+  },
+  {
+   "id": "armtext#0019.name",
+   "hash": "1102dd58a829",
+   "en": ""
+  },
+  {
+   "id": "armtext#0019.desc",
+   "hash": "b13c2018f009",
+   "en": ""
+  },
+  {
+   "id": "armtext#0020.name",
+   "hash": "1102dd58a829",
+   "en": ""
+  },
+  {
+   "id": "armtext#0020.desc",
+   "hash": "b13c2018f009",
+   "en": ""
+  },
+  {
+   "id": "armtext#0021.name",
+   "hash": "9684d5b12618",
+   "en": ""
+  },
+  {
+   "id": "armtext#0021.desc",
+   "hash": "042b2b39cf38",
+   "en": ""
+  },
+  {
+   "id": "armtext#0022.name",
+   "hash": "d1ccab622f06",
+   "en": ""
+  },
+  {
+   "id": "armtext#0022.desc",
+   "hash": "042b2b39cf38",
+   "en": ""
+  },
+  {
+   "id": "armtext#0023.name",
+   "hash": "bb9cb2c878ab",
+   "en": ""
+  },
+  {
+   "id": "armtext#0023.desc",
+   "hash": "042b2b39cf38",
+   "en": ""
+  },
+  {
+   "id": "armtext#0024.name",
+   "hash": "af9461e24b1c",
+   "en": ""
+  },
+  {
+   "id": "armtext#0024.desc",
+   "hash": "d7905c145466",
+   "en": ""
+  },
+  {
+   "id": "armtext#0025.name",
+   "hash": "af9461e24b1c",
+   "en": ""
+  },
+  {
+   "id": "armtext#0025.desc",
+   "hash": "d7905c145466",
+   "en": ""
+  },
+  {
+   "id": "armtext#0026.name",
+   "hash": "d06a72d4f1f7",
+   "en": ""
+  },
+  {
+   "id": "armtext#0026.desc",
+   "hash": "c256c7fa7858",
+   "en": ""
+  },
+  {
+   "id": "armtext#0027.name",
+   "hash": "17a449aa86cd",
+   "en": ""
+  },
+  {
+   "id": "armtext#0027.desc",
+   "hash": "c256c7fa7858",
+   "en": ""
+  },
+  {
+   "id": "armtext#0028.name",
+   "hash": "99b33a82e35d",
+   "en": ""
+  },
+  {
+   "id": "armtext#0028.desc",
+   "hash": "c256c7fa7858",
+   "en": ""
+  },
+  {
+   "id": "armtext#0029.name",
+   "hash": "e1c0b89597c1",
+   "en": ""
+  },
+  {
+   "id": "armtext#0029.desc",
+   "hash": "c256c7fa7858",
+   "en": ""
+  },
+  {
+   "id": "armtext#0030.name",
+   "hash": "2563767c875d",
+   "en": ""
+  },
+  {
+   "id": "armtext#0030.desc",
+   "hash": "c256c7fa7858",
+   "en": ""
+  },
+  {
+   "id": "armtext#0031.name",
+   "hash": "656beca8c4c5",
+   "en": ""
+  },
+  {
+   "id": "armtext#0031.desc",
+   "hash": "b7377a59b2e8",
+   "en": ""
+  },
+  {
+   "id": "armtext#0032.name",
+   "hash": "d7d11380761d",
+   "en": ""
+  },
+  {
+   "id": "armtext#0032.desc",
+   "hash": "b7377a59b2e8",
+   "en": ""
+  },
+  {
+   "id": "armtext#0033.name",
+   "hash": "8390d3191731",
+   "en": ""
+  },
+  {
+   "id": "armtext#0033.desc",
+   "hash": "b7377a59b2e8",
+   "en": ""
+  },
+  {
+   "id": "armtext#0034.name",
+   "hash": "b1c08797043b",
+   "en": ""
+  },
+  {
+   "id": "armtext#0034.desc",
+   "hash": "b7377a59b2e8",
+   "en": ""
+  },
+  {
+   "id": "armtext#0035.name",
+   "hash": "b1c08797043b",
+   "en": ""
+  },
+  {
+   "id": "armtext#0035.desc",
+   "hash": "b7377a59b2e8",
+   "en": ""
+  },
+  {
+   "id": "armtext#0036.name",
+   "hash": "044668793169",
+   "en": ""
+  },
+  {
+   "id": "armtext#0036.desc",
+   "hash": "86ab7c187fd7",
+   "en": ""
+  },
+  {
+   "id": "armtext#0037.name",
+   "hash": "6f41568d50cc",
+   "en": ""
+  },
+  {
+   "id": "armtext#0037.desc",
+   "hash": "86ab7c187fd7",
+   "en": ""
+  },
+  {
+   "id": "armtext#0038.name",
+   "hash": "b0d6c131d07b",
+   "en": ""
+  },
+  {
+   "id": "armtext#0038.desc",
+   "hash": "86ab7c187fd7",
+   "en": ""
+  },
+  {
+   "id": "armtext#0039.name",
+   "hash": "a34ec7c2b0e7",
+   "en": ""
+  },
+  {
+   "id": "armtext#0039.desc",
+   "hash": "86ab7c187fd7",
+   "en": ""
+  },
+  {
+   "id": "armtext#0040.name",
+   "hash": "18695ef067d1",
+   "en": ""
+  },
+  {
+   "id": "armtext#0040.desc",
+   "hash": "86ab7c187fd7",
+   "en": ""
+  },
+  {
+   "id": "armtext#0041.name",
+   "hash": "a1e365edb7ec",
+   "en": ""
+  },
+  {
+   "id": "armtext#0041.desc",
+   "hash": "5cc9b1590940",
+   "en": ""
+  },
+  {
+   "id": "armtext#0042.name",
+   "hash": "4ee480f7c538",
+   "en": ""
+  },
+  {
+   "id": "armtext#0042.desc",
+   "hash": "5cc9b1590940",
+   "en": ""
+  },
+  {
+   "id": "armtext#0043.name",
+   "hash": "3221ed03ccdc",
+   "en": ""
+  },
+  {
+   "id": "armtext#0043.desc",
+   "hash": "5cc9b1590940",
+   "en": ""
+  },
+  {
+   "id": "armtext#0044.name",
+   "hash": "ef154890c1c6",
+   "en": ""
+  },
+  {
+   "id": "armtext#0044.desc",
+   "hash": "5cc9b1590940",
+   "en": ""
+  },
+  {
+   "id": "armtext#0045.name",
+   "hash": "ef154890c1c6",
+   "en": ""
+  },
+  {
+   "id": "armtext#0045.desc",
+   "hash": "5cc9b1590940",
+   "en": ""
+  },
+  {
+   "id": "armtext#0046.name",
+   "hash": "2c2d6583858d",
+   "en": ""
+  },
+  {
+   "id": "armtext#0046.desc",
+   "hash": "63760993b64e",
+   "en": ""
+  },
+  {
+   "id": "armtext#0047.name",
+   "hash": "e4ebb45e8b2a",
+   "en": ""
+  },
+  {
+   "id": "armtext#0047.desc",
+   "hash": "63760993b64e",
+   "en": ""
+  },
+  {
+   "id": "armtext#0048.name",
+   "hash": "66cc91f2f536",
+   "en": ""
+  },
+  {
+   "id": "armtext#0048.desc",
+   "hash": "63760993b64e",
+   "en": ""
+  },
+  {
+   "id": "armtext#0049.name",
+   "hash": "1809f0979e81",
+   "en": ""
+  },
+  {
+   "id": "armtext#0049.desc",
+   "hash": "206f6d6ee599",
+   "en": ""
+  },
+  {
+   "id": "armtext#0050.name",
+   "hash": "1809f0979e81",
+   "en": ""
+  },
+  {
+   "id": "armtext#0050.desc",
+   "hash": "206f6d6ee599",
+   "en": ""
+  }
+ ]
+}

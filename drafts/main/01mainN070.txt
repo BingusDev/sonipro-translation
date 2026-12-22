@@ -1,0 +1,37 @@
+@file main/01mainN070
+# Variant of 01mainN060 (after the first lesson, better result): she danced well, better reflexes than expected.
+# Lesson studio, then the night-blossom park. He asks what she sings for; she can't put it into words yet.
+# Shared lines are worded identically to 01mainN060.
+0000 | And so, our first lesson came to an end.
+0001 | Good work, Sonico-chan.
+0002 | Y-yes, thank you for your hard work!
+0003 | Um, Producer, how was today?
+0004 | Yeah, it was really good. I'd never have guessed it was your first time.
+0005 | R-really!?
+0006 | Sonico-chan had danced really well, far better than you'd expect from a first session.
+0007 | Apparently she was more athletic than I'd thought.
+0008 | But because she was still so rough around the edges, it also felt like she didn't have a set direction yet.
+0009 | Deciding which way to develop her skills is my job as her producer.
+0010 | Uuu~, but I have to work even harder from now on, don't I?
+0011 | Sonico-chan has plenty of drive, and the future's anything but dark.
+0012 | If there's just one thing that bothers me...
+0013 | Hey, Sonico-chan.
+0014 | Yes?
+0015 | Sonico-chan, um... you don't hate what you're doing now, do you?
+0016 | Wh-what brought this on all of a sudden...?
+0017 | Well, um... it's just been on my mind.
+0018 | Has it? But, um, I don't hate it or anything, not at all...
+0019 | Then that's good, but... I just suddenly wondered, Sonico-chan, what you're singing for.
+0020 | What I'm singing... for?
+0021 | ...But what you do now isn't your band.
+0022 | So I was wondering what you're looking toward when you sing.
+0023 | Uuu~... That might be a really hard question...
+0024 | Right now, um... I'm just desperately trying my best, and, um... I don't really know anything for sure.
+0025 | But I'd like to reach people with my feelings in a different way than with my band.
+0026 | I see. Of course. You've only just started, after all.
+0027 | Um, I'm sorry I can't put it into proper words...
+0028 | No, that's plenty for now.
+0029 | Even so, someday she'll run into a wall that hard work alone can't get her past.
+0030 | When that day comes, what she sings for... that reason will surely give her strength.
+0031 | Until then, as her producer, I'll support her every step of the way.
+0032 | That's what I swore to myself.

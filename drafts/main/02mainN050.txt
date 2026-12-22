@@ -1,0 +1,143 @@
+@file main/02mainN050
+# Week 2: the first Live is announced. The office; the President, then Kitamura, then Sonico alone.
+# The President lands Sonico an opening slot at a weekend show in a rock bar run by an
+#   acquaintance of hers; the headliner is "fairly well known" and kept secret. She wants the
+#   Producer and Sonico to talk to the owner themselves ("learn a thing or two").
+# Kitamura (still in his hannya mask) silently appears mid-conversation, as usual.
+# Sonico is nervous about going on stage alone without her band. Choices: Live/Gravure
+#   relaxation tip, then a White/Pink/Black type choice on how to approach the show.
+0000 | I've called you both here today for one reason! Your next job is set!
+0001 | O-oh my! Is that true, President!?
+0002 | So, what weird job is it this time?
+0003 | Oh, should you be saying that? It's a Live, you know? Serious work? Shall I turn it down?
+0004 | Wawa, P-Producer...
+0005 | ...I'm sorry, President.
+0006 | Mm-hm, as long as you understand!
+0007 | Grr... She only brings in serious work once in a blue moon...
+0008 | U-um, so, this Live...?
+0009 | Mm-hm, Sonico-chan, you're so cute and sweet, you're just lovely!
+0010 | Someone I know runs a rock bar with regular weekend shows, and they've invited you as a guest.
+0011 | Not the headliner. More like, well, an opening act.
+0012 | Not the headliner?
+0013 | Sonico-chan's an idol who's only just starting out.
+0014 | Be grateful they invited you at all.
+0015 | Y-yes! Thank you very much!
+0016 | Well, maybe being an opening act is actually better for now.
+0017 | Working our way up step by step is probably better for Sonico-chan, too...
+0018 | Anyway, the headliner's a fairly well-known girl, so don't be rude.
+0019 | Who is it?
+0020 | That's a surprise for when you get there!
+0021 | Uuu... I-I'm getting kind of nervous.
+0022 | It's okay, Sonico-chan. There probably won't be that many people. Relax, relax.
+0023 | Y-yes! Re-laaax... re-laaax...
+0024 | Now, as for the venue...
+0025 | The venue is a small one, but its location appears to be quite decent.
+0026 | I see... So maybe there'll be more people than I thought...
+0027 | ......
+0028 | Wait, Kitamura-san!?
+0029 | Yes?
+0030 | Y-you were here all along...
+0031 | Well, I am Sonico's manager.
+0032 | Is there some problem with my being here?
+0033 | N-no, not at all...
+0034 | I think anyone would jump if a hannya suddenly popped up beside them...
+0034 ! 般若 = his hannya (demon) mask from 01mainN010.
+0035 | Now, I understand she's been invited to appear in this Live...
+0036 | Y-yes, it seems so. Though I only just heard about it myself...
+0037 | I humbly ask that you take good care of Sonico.
+0038 | Yes, I intend to do everything I can.
+0039 | Then go beyond everything you can!
+0040 | O-okay, I get it...
+0041 | Oh, and I know the owner of the venue this time, so give them my regards.
+0042 | Sure, but... in that case, shouldn't you come along too, President?
+0043 | I've got other business. Besides, it means something if you two do the talking.
+0044 | Huh, does it?
+0045 | Of course. Let them teach you a thing or two.
+0046 | Understood.
+0047 | So, I'm counting on you, same as always~.
+0048 | With that, the President went off into another room with Kitamura-san.
+0049 | Hafuuu...
+0050 | Oh, you look nice and relaxed, Sonico-chan.
+0051 | Ah!? I-I'm sorry...
+0052 | It's better than being all tensed up.
+0053 | But I guess the pressure's different from playing with your band?
+0054 | Y-yes. Normally we all go up on stage together, but this time I'll be up there by myself...
+0055 | Uuu... Thinking about it like that, I'm getting nervous...
+0056 | Oh, I know. At times like this...
+0057 | Deep breaths
+0058 | Try stretching
+0059 | You should take some deep breaths.
+0060 | Y-yes! Understood!
+0061 | Sss... Haa...
+0062 | Sssss... Haaaa...
+0063 | ...Phew.
+0064 | I feel like I've calmed down a little...
+0065 | Yeah, it might be good to do that before the show too.
+0066 | If your breathing gets shallow during the show, you won't be able to sing.
+0067 | Y-yes! Understood!
+0068 | You should do some stretches.
+0069 | O-okay...
+0070 | Hup...
+0071 | Nnnnnn...!
+0072 | ...Haa.
+0073 | Uuuuuu...!
+0074 | ...Haa.
+0075 | Nnkuh... uuuuuu~!
+0076 | Hafuuu...
+0077 | Stretching was my idea, but watching Sonico-chan do it felt like witnessing something incredible.
+0078 | ...Maybe it's better if I don't watch too much.
+0079 | Hweh? Why is that?
+0080 | No, well, how do I put it... You really are something, Sonico-chan.
+0081 | Huh...? Am I?
+0082 | So, are you feeling a bit calmer?
+0083 | Oh, yes! Maybe because I moved around, my body feels all loosened up!
+0084 | Mm-hm, good to hear.
+0085 | From now on, whenever I get nervous, I'll try stretching!
+0086 | Yeah, I think that's good. But you'd better do it somewhere people can't see you.
+0087 | Y-yes, of course! If there are lots of people around, I'd just get in the way...
+0088 | Thank you for pointing that out, Producer!
+0089 | That's not what I meant, but I'll leave it at that.
+0090 | To some eyes, it'd be way too racy...
+0091 | You're amazing, Producer! Thanks to you, I feel like my nerves are all gone!
+0092 | No, no, I didn't do anything.
+0093 | Besides, the real nerves are still to come.
+0094 | Th-that's right... Uuu... I have to do my best!
+0095 | B-but how can I do it well...?
+0096 | Sonico-chan looked anxious. As her producer, I should probably give her a word of advice.
+0097 | How could she do it well?
+0098 | Fail on purpose
+0099 | Same as always
+0100 | Rile the crowd
+0101 | Maybe try messing up right at the start.
+0102 | Messing up...?
+0103 | Yeah. I figure that way, you'd stop worrying and just go for it.
+0104 | I-I see! But messing up on purpose sounds really, really hard...
+0105 | It can be something simple. Like forgetting to switch on your mic.
+0106 | U-understood!
+0107 | Just be yourself, same as always.
+0108 | Don't try too hard. If you can stay natural, I'm sure you'll be fine.
+0109 | I-I see! Same as always...
+0110 | Same as always...?
+0111 | ...Once you start thinking about it, it's probably already too late.
+0112 | Wawa, you're right! Uuu... This is going to take a lot of effort...
+0113 | Maybe so.
+0114 | Oh, but thank you for the advice!
+0115 | Maybe try egging on the crowd right off the bat.
+0116 | Egging them on...?
+0117 | Yeah. If you say something like "You'd better listen up!", it might get things going.
+0118 | Eeeh... But wouldn't it be rude to say something like that right away...?
+0119 | Not at all. It's a Live, so I think that kind of thing is normal.
+0120 | U-understood! I'll give it a try!
+0121 | Um... p-please listen to my song!
+0122 | No, it should be "listen up," not "please."
+0123 | L-listen up... t-to my song...!
+0124 | ...Uuu... This might be kind of hard...
+0125 | Maybe so, but let's do our best.
+0126 | O-okay...
+0127 | Well, shall we head over to the studio?
+0128 | Y-yes!
+0129 | Um, for my first Live with you, Producer, I'll give it absolutely everything I've got!
+0130 | Yeah. With that spirit, I'm sure it'll be a success.
+0131 | Now the lessons for the Live begin.
+0132 | I still have lots of worries, but with Sonico-chan, I feel like we can go anywhere, as high as we want.
+0133 | From here on, I'll do everything I can to make Super Sonico a success as an idol.

@@ -1,0 +1,38 @@
+@file main/01mainN060
+# After the first lesson: the lesson studio, then the night-blossom park on the way home.
+# The Producer praises her first effort but privately thinks her rough skills lack a direction (his job to set).
+# In the park he asks what she sings for. Sonico can't put it into words yet: she wants to reach people
+# with her feelings in a different way than with her band. Quiet, sincere mood.
+# He vows to support her until the day that reason becomes her strength. (Theme: "what do you sing for?")
+0000 | And so, our first lesson came to an end.
+0001 | Good work, Sonico-chan.
+0002 | Y-yes, thank you for your hard work!
+0003 | Um, Producer, how was today?
+0004 | Yeah, not bad. Pretty good for a first try, I'd say.
+0005 | R-really!?
+0006 | It honestly wasn't bad. For the first session, it was plenty.
+0007 | But because she was still so rough around the edges, it also felt like she didn't have a set direction yet.
+0008 | Deciding which way to develop her skills is my job as her producer.
+0009 | Uuu~, but I have to work even harder from now on, don't I?
+0010 | Sonico-chan has plenty of drive, and the future's anything but dark.
+0011 | If there's just one thing that bothers me...
+0012 | Hey, Sonico-chan.
+0013 | Yes?
+0014 | Sonico-chan, um... you don't hate what you're doing now, do you?
+0015 | Wh-what brought this on all of a sudden...?
+0016 | Well, um... it's just been on my mind.
+0017 | Has it? But, um, I don't hate it or anything, not at all...
+0018 | Then that's good, but... I just suddenly wondered, Sonico-chan, what you're singing for.
+0019 | What I'm singing... for?
+0020 | ...But what you do now isn't your band.
+0021 | So I was wondering what you're looking toward when you sing.
+0022 | Uuu~... That might be a really hard question...
+0023 | Right now, um... I'm just desperately trying my best, and, um... I don't really know anything for sure.
+0024 | But I'd like to reach people with my feelings in a different way than with my band.
+0025 | I see. Of course. You've only just started, after all.
+0026 | Um, I'm sorry I can't put it into proper words...
+0027 | No, that's plenty for now.
+0028 | Even so, someday she'll run into a wall that hard work alone can't get her past.
+0029 | When that day comes, what she sings for... that reason will surely give her strength.
+0030 | Until then, as her producer, I'll support her every step of the way.
+0031 | That's what I swore to myself.

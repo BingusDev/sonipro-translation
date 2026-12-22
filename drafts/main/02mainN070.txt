@@ -1,0 +1,144 @@
+@file main/02mainN070
+# Week 2, after Sonico's opening set, same live house. OUTCOME: so-so show (02mainN080 is the
+#   good-result twin; from 0019 on the two files are identical and the drafts match line for line).
+# The Producer and Sonico; then the headliner turns out to be Bellstar Hoshikage, a famous rising idol.
+# Bellstar: princely, theatrical, uses 私 and calls Sonico plain "Sonico", the Producer キミ / "Producer-kun".
+#   She declares Sonico her "fate" and invites her to join her; dismisses the Producer.
+# Sonico refuses: she's decided to work hard with her Producer. Bellstar: "let's see what you're made of."
+# 0012-0013 are flagged as Producer speech but read as narration (third-person "her").
+0000 | I-it's ooover...
+0001 | Good work, Sonico-chan.
+0002 | Y-yes, good work to you too!
+0003 | Once the show ended, Sonico-chan came down from the stage to me in the audience.
+0004 | There stood the usual Sonico-chan. It felt strange to think she'd been up on that stage moments ago.
+0005 | U-um, how was it...?
+0006 | Yeah, I think you did it just like in practice.
+0007 | R-really?
+0008 | Of course. Here, take a look around.
+0009 | Huh?
+0010 | ...Oh.
+0011 | Sonico-chan finally noticed the glances being stolen her way.
+0012 | At first, people here might not have even known your name.
+0013 | But now, everyone in this venue knows your singing voice, Sonico-chan.
+0014 | U-um, well...
+0015 | It makes me happy, but it's kind of embarrassing, too...
+0016 | You're going to get more and more famous, so you can't be saying things like that.
+0017 | The audience's reaction was still pretty lukewarm, but...
+0018 | Sonico-chan had given that show everything she had. I guess this was what she could do right now.
+0019 | Fweh!?
+0020 | Huh?
+0021 | Suddenly, the lights went out.
+0022 | Sonico-chan's turn was over, and I'd felt like we could finally catch our breath, but...
+0023 | The main act was still to come.
+0024 | But... who was the headliner, anyway?
+0025 | ......
+0026 | .........
+0027 | The show didn't start for a long while.
+0028 | Was it part of the act, or some kind of trouble?
+0029 | The audience was just starting to murmur.
+0030 | ...Huh?
+0031 | In the darkness, my pocket had started to glow.
+0032 | Could it be... the ＜３＞Ticket of Fate＜３＞ is reacting?
+0033 | Oh, the headliner's come out!
+0034 | ...Huh. Isn't that...
+0035 | ＜２＞Bellstar Hoshikage＜２＞...?
+0036 | No, that's ridiculous.
+0037 | There was no way Bellstar Hoshikage would be in a place like this.
+0038 | Bellstar... Hoshikage-san...?
+0039 | Apparently Sonico-chan didn't know who she was.
+0040 | Just as I opened my mouth to explain...
+0041 | Bellstar Hoshikage's performance began.
+0042 | The crowd, murmuring until that moment, fell silent. All I could hear were gasps.
+0043 | I'd seen Bellstar Hoshikage plenty of times.
+0044 | In magazines, on TV, in ads and on posters...
+0045 | But this was my first time seeing her in person.
+0046 | How? Why...? Even those questions were swept away.
+0047 | I could feel a sensation I'd never known before racing through my whole body.
+0048 | Bellstar Hoshikage, up there on that stage, was "the real deal."
+0049 | Before I knew it, the last song had ended.
+0050 | .........Wow.
+0051 | That was amazing, huh, Sonico-chan?
+0052 | .........
+0053 | Sonico-chan?
+0054 | .........Huh? Producer?
+0055 | It seemed Sonico-chan had been just as captivated by the stage as I was.
+0056 | Sonico-chan. That was Bellstar Hoshikage.
+0057 | A talented new idol everyone's watching. People even say her success is already guaranteed.
+0058 | She's... a new idol?
+0059 | Right. You could say she's your rival, I guess.
+0060 | Awawa! A-a rival!? No way! I still have so, so much training to do...
+0061 | --Right now, my heart trembles with emotion.
+0062 | As if to cut off our conversation, Bellstar began speaking from the stage.
+0063 | Fate.
+0064 | I have always believed in that word, and I was prepared for it to come at any moment.
+0065 | And that moment is today.
+0066 | I have met the one who is meant to walk beside me. What else could you call this, if not fate?
+0067 | That person is the girl standing right there--Super Sonico.
+0068 | ...Excuse me?
+0069 | Fweh?
+0070 | Suddenly singled out with such theatrical lines, Sonico-chan and I were stunned.
+0071 | I thought I'd misheard, but Bellstar Hoshikage stepped off the stage and came right up to Sonico-chan.
+0072 | Maybe the people around us took it for part of the entertainment, because they watched in silence.
+0073 | That was a splendid performance you showed me.
+0074 | If I hadn't had a show to give, I might have swept you into my arms right then and there.
+0075 | ...Huh? .........Eeeh!?
+0076 | You are still a diamond in the rough, but there is certainly something in you that shines.
+0077 | Come with me, and I'm sure that shine will only grow brighter.
+0078 | U-um, well... awawawawa...!!
+0079 | You're cute when you're flustered, too.
+0080 | W-wait, hold on a second.
+0081 | Would the peanut gallery kindly stay out of this?
+0081 ! 外野 = outsiders / bystanders; "peanut gallery" keeps her haughty tone, and the Producer's retort echoes it.
+0082 | I'm not the peanut gallery! I'm Sonico-chan's producer!
+0083 | Oh? You are?
+0084 | Bellstar looked me over from head to toe.
+0085 | Her aura was so overwhelming that just having her look at me made me shrink.
+0086 | ...No good.
+0087 | Huh? No good? What's no good?
+0088 | I can't trust you to produce Sonico.
+0089 | At Bellstar's words, the blood rushed to my head.
+0090 | Now wait just a minute! Even coming from you, I can't let that slide!
+0091 | I'm her producer! Please apologize!
+0092 | Then tell me, right here and now: how will you produce Sonico, Producer?
+0092 ! Bellstar says プロデューサーさん here (mocking politeness) but プロデューサーくん in 0120. Glossary: さん -> plain "Producer".
+0093 | ......!!
+0094 | I wanted to argue back against Bellstar, but I couldn't.
+0095 | How exactly was I supposed to produce Sonico-chan?
+0096 | I'd done nothing but agonize over it, and I still didn't have an answer.
+0097 | Come, Sonico. Come with me. Then you'll surely shine even brighter than you do now.
+0098 | ......
+0099 | What's the matter, Sonico?
+0100 | U-um, I...
+0101 | I d-don't know how I should answer, but... um...
+0102 | Just be honest. Where you are now is beneath you, after all.
+0103 | Words that could even come across as arrogant.
+0104 | But coming from Bellstar Hoshikage, they were convincing.
+0105 | Whether you take this hand or not--is up to you.
+0106 | I...
+0107 | Come, Sonico!
+0108 | --I'm sorry!
+0109 | What did you say?
+0110 | U-um, I'm happy you'd say that, but... I've decided to do my best with my Producer...
+0110 ! Sonico speaking about the Producer to a third party: "my Producer" (also 0112, 0114).
+0111 | Even though coming with me means success?
+0112 | E-even so, I decided to do my best with my Producer.
+0113 | I-I know there are still lots of things I'm lacking... but I want to work even harder from now on.
+0114 | Um... together with my Producer, the two of us.
+0115 | ...I see.
+0116 | So that is the path you choose.
+0117 | Yes!
+0118 | Good grief. What could be so charming about this producer...
+0119 | ......!
+0120 | Well, fine. In that case, Producer-kun, let's see what you're made of.
+0121 | I look forward to the day we meet again, you two!
+0122 | The curtain fell, almost anticlimactically.
+0123 | Saying little, Bellstar Hoshikage tossed easy thanks to the crowd and vanished backstage.
+0124 | I could feel the glares of Bellstar's fans stabbing into us, but...
+0125 | Producer!
+0126 | Yeah.
+0127 | Together, let's show Bellstar Hoshikage that the choice we made today wasn't a mistake.
+0128 | Yes!
+0129 | Bellstar Hoshikage, the talented new idol.
+0130 | Right now, her flawless performance just leaves us overwhelmed.
+0131 | But Sonico-chan and I can surely create a stage like that someday.
+0132 | That's what I believe.

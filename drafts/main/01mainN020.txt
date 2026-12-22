@@ -1,0 +1,208 @@
+@file main/01mainN020
+# Week 1: the first job, promo photos. Office (day), then the photo studio.
+# The Producer and Sonico; the President barges in with a "Miharusu bra" idea (castanets as a bikini top).
+# Kitamura appears silently (hannya rage SE) when the Producer jokes about filming her bath.
+# Choices: photo direction (gravure / artist), appeal point (body / smile), and type (White/Pink/Black).
+# Tone: light comedy. The Producer is a nervous rookie; Sonico is earnest and eager to help.
+# The manual's gravure tutorial plays between 0106 and 0107; the shoot itself between 0190 and 0191.
+0000 | Morning, Sonico-chan. Let's have a good day today, too.
+0001 | Yes! I look forward to working with you again today!
+0002 | Today's job isn't singing or anything. It's promo photos...
+0003 | Um, if I remember right, those are the photos you use to pitch me to all sorts of companies!
+0004 | Exactly. Let's make them good ones, so we can land some work.
+0005 | Yes! I'll give it everything I've got!
+0006 | So, as for what the promo photos will actually look like...
+0007 | We're going big and bold!
+0008 | Hyah!?
+0009 | P-President!? How long have you been there!?
+0010 | Since ancient times, the President has dwelt in darkness, blah blah, yadda yadda.
+0011 | If you're going to get bored halfway through, please don't bother explaining.
+0012 | Anyway! It'd be a waste not to use Sonico-chan's proportions for something like this.
+0013 | And so, here you go.
+0014 | Y-yes!
+0015 | The President handed Sonico-chan something.
+0016 | Oh, these are castanets!
+0017 | Technically, they're "Miharusu" school castanets. You know how to use them, right?
+0017 ! ミハルス (Miharusu): the red-and-blue castanets used in Japanese schools. Named once, then used as-is for the "Miharusu bra" gag.
+0018 | I do! Um, you go like this...
+0019 | Hold it.
+0020 | Yes?
+0021 | That's not it. Like this. Like this.
+0022 | With that, the President opened the Miharusu up and pressed it to Sonico-chan's chest.
+0023 | Wh-whaaa!? B-but aren't these, um, something you clap to make a sound...?
+0024 | What's the point of using them the normal way!? That's so boring!
+0025 | You cover your chest with just these! And then, look! Isn't it perfect!?
+0026 | The Miharusu bra is the trend right now!
+0027 | B-but...
+0028 | And the red and blue colors are the best. Those deep colors on fair skin are irresistible.
+0029 | ...Like I keep telling you, President, we're not giving her that kind of gimmick.
+0030 | More to the point, what is she trying to make Sonico-chan do?
+0031 | Awww...
+0032 | But be honest. You think it's good, don't you?
+0033 | ...I do not.
+0034 | See! You just pictured it and thought "not bad," didn't you!?
+0035 | D-do you really think so...?
+0036 | No, no, I really didn't!
+0037 | Anyway, unless I, her producer, say "yes," you're not doing whatever you please!
+0038 | Tch, spoilsport.
+0039 | Oh, fine. The shoot's at ＜２＞Photo Studio Chameleon＜２＞, like usual. You know where it is?
+0040 | Yes. No problem.
+0041 | Oh, right. The secrets of gravure shoots are in the manual I gave you, so read up on them.
+0042 | Understood.
+0043 | ...And whatever you do, don't go shooting nothing but her boobs.
+0044 | ...I'm not you, President. I wouldn't do that.
+0045 | If it were me, I'd shoot every inch of her, obviously! If you think her chest is all she has, you're dead wrong!!
+0046 | Haah...
+0047 | Well, whatever. So that's the deal. I'll leave the rest to you!
+0048 | It happens every time, but she really is a wild one...
+0049 | No point worrying about the President. Anyway, let's go, Sonico-chan.
+0050 | U-um!
+0051 | Hm?
+0052 | Wh-what the President was saying just now, um...
+0053 | Oh, don't worry about the Miharusu.
+0054 | N-no, it's, um, it's true that I, um, do gravure and things like that...
+0055 | So if it's swimsuits or something... um, I think that would be okay!
+0056 | So, um, which way do you think is better, Producer...?
+0057 | Hmm.
+0058 | Swimsuits, huh...
+0059 | She probably wants to know whether we should shoot it gravure-style.
+0060 | Which way would be better?
+0061 | Gravure-style
+0062 | Artist-style
+0063 | I guess we should use what you've got.
+0064 | What I've... got?
+0065 | Yeah. I think gravure can be a real weapon for you.
+0066 | Oh, but of course, if you don't want to, Sonico-chan, we'll just do regular photos, okay?
+0067 | Huh... oh, um, well!
+0068 | I-I'll do my best!
+0069 | Well, let's talk it over properly and decide that sort of thing as we go.
+0070 | Y-yes! I'm in your hands!
+0071 | All right, let's head over to the studio.
+0072 | Okay!
+0073 | Hmm, I think the more natural side of you would be better.
+0074 | My natural side...?
+0075 | Right. Not something staged. I think your charm, Sonico-chan, is in how natural you are.
+0076 | So let's do a follow-you-everywhere shoot, Sonico-chan.
+0076 ! 密着取材: "embedded/follow-along coverage", a TV documentary format. Rendered "follow-you-everywhere shoot".
+0077 | Wawa, a follow-me-everywhere shoot!
+0078 | That sounds like something a real celebrity would do!
+0079 | From good morning to good night, I'll shoot your whole day nonstop, Sonico-chan!
+0080 | D-does that mean... even my sleeping face...?
+0081 | Of course! And naturally your bath time, too...
+0082 | Huh?
+0083 | Like I said, your ba--
+0084 | ......!
+0085 | Ack!
+0086 | Oh no. Before I knew it, Kitamura-san was...
+0087 | J-just kidding! It was a joke, a joke.
+0088 | Huh, a joke?
+0089 | Hauu~... Y-you really startled me...
+0090 | My sleeping face would be kind of embarrassing, after all...
+0091 | ......
+0092 | Ph-phew... Looks like Kitamura-san's anger has died down.
+0093 | F-from now on, I'll be more careful about what I say...
+0094 | S-so, Sonico-chan, shall we head to the studio?
+0095 | Yes! I'm in your hands again today!
+0096 | Wow... What a lovely studio!
+0097 | Yeah, our agency uses it a lot.
+0098 | I'm glad you don't seem too nervous, though.
+0099 | Um, I think it's because I've done shoots before!
+0100 | Experience really is a strength, huh.
+0101 | I was really nervous at first... but now I think I've gotten a little used to it!
+0102 | Uh-huh.
+0103 | Then, partly as a review, let me explain what we'll be doing here.
+0104 | Yes! Please do!
+0105 | I opened the manual the President gave me and looked for the section on gravure.
+0106 | The secret to a good gravure shoot... Ah, looks like it's on this page.
+0107 | That's about it. Any questions?
+0108 | Um... I think I'm okay!
+0109 | Okay, then I'd like to get right into the shoot, but... do you have any ideas for what you want?
+0110 | Wh-when you put it that way... uuu... it's really hard...
+0111 | Don't hold back. Besides, if you don't tell me what you want, I might end up taking weird photos.
+0112 | It could be, say, your selling points. Something like that?
+0113 | S-selling points, you mean?
+0114 | Right. Your selling points. For example...
+0115 | Your body
+0116 | A sunny smile
+0117 | That body of yours, I'd say.
+0118 | ......!?
+0119 | Th-that's, um...
+0120 | A woman's lovely figure really does catch the eye.
+0121 | Not in a dirty way. I mean from the standpoint of the beauty of its curves.
+0122 | Y-yes, um, that's true, but...
+0123 | Uhehehehe. You've got a nice chest there, Sonico-chan.
+0124 | Wuehhh!?
+0125 | ...Just kidding.
+0126 | Huh?
+0127 | This is where you're allowed to get mad and yell, "You pervy producer!"
+0128 | Huh? Um...?
+0129 | Like, "You're supposed to produce me as an artist, and that's all you look at?"
+0130 | But I couldn't say something so rude...
+0131 | I figured a big WHACK! and an "Owww!" might help loosen up the nerves. My nerves, that is.
+0132 | Look. My hands have been shaking this whole time.
+0133 | Oh...
+0134 | Well, if it didn't work, it can't be helped. I'll face the shoot with a healthy amount of nerves.
+0135 | Ahaha. I'm not even the one being photographed, so why am I this nervous?
+0136 | Ah, um... well...
+0137 | Then again, between a producer and the person he produces, she probably can't do something like that.
+0137 ! "he" for the Producer follows glossary §1 (僕). The narrator means Sonico can't slap her producer.
+0138 | U-um!
+0139 | But just then, Sonico-chan spoke up, as if she'd made up her mind about something.
+0140 | M-may I, um, give you a WHACK now?
+0141 | Huh?
+0142 | Th-that is, only if it's okay with you, Producer... I-if I can be of help!
+0143 | Really? Then, um... I guess I'll take you up on that.
+0144 | Y-yes!
+0145 | H-here I go, then!
+0146 | Nn~mmm~mmmm~...!
+0147 | H-hiyaaaaa!!
+0148 | Pat.
+0149 | Her battle cry was full of energy, but her hand wasn't. It only made a tiny little sound.
+0150 | I-I'm sorry! That was the best I could do...
+0151 | It didn't hurt one bit, and it wasn't what I'd had in mind, but somehow I felt a little less nervous.
+0152 | A smile so bright it could outshine the sun, I'd say.
+0153 | My smile...?
+0154 | Yeah. Your smile really is wonderful, Sonico-chan.
+0155 | Wh-when you say that, it makes me really happy!
+0156 | Yes, yes, that's it. That's exactly what we need.
+0157 | Y-yes! Thank you so much!
+0158 | It'd be great if you could keep that expression during the shoot. Think you can?
+0159 | Y-yes! I'll give it everything I've got!
+0160 | Good, that's a great answer.
+0161 | U-um, just out of curiosity...
+0162 | Hm?
+0163 | Is there any particular look you'd like, Producer?
+0164 | This... is a question about my policy as a producer. Um, I think the President told me about this, too...
+0165 | Let me think...
+0166 | Elegant lady
+0167 | Peppy, like you
+0168 | Bold and fierce
+0169 | I think an elegant, young-lady sort of look would be nice.
+0170 | L-like a young lady...
+0171 | I was thinking something graceful and cute.
+0172 | Y-yes, understood.
+0173 | I think a peppy look, just like you, Sonico-chan.
+0174 | You know, kind of like, "Hiyaah!"
+0175 | Y-yes! A peppy look! I'll do my best!
+0176 | Uuu~~... Hiyaaah!!
+0177 | Yeah, I think that spirit's just right.
+0178 | I think a positive, strong-willed look.
+0179 | Strong-willed...?
+0180 | Yeah, like you're glaring someone down.
+0181 | G-glaring... Mmmmh...
+0182 | Th-this is pretty tough...!
+0183 | Hang in there, Sonico-chan!
+0184 | Y-yes...!
+0185 | Okay, then, let's go ahead with the shoot.
+0186 | Ah, okay.
+0187 | Everyone on staff, I'll be giving directions for the shoot, so please take care of the photography.
+0188 | Thank you very much for having me!
+0189 | Okay, it's finally time for the real shoot. I'm pretty sure this was in the manual too...
+0190 | I flipped through and found the section right away. The secrets to taking attractive photos, huh...
+0191 | Good work today.
+0192 | Yes, thank you for your hard work.
+0193 | And so, our first shoot came to an end.
+0194 | ...Okay, let's head home.
+0195 | Okay! Thank you so much for today!
+0196 | I can't say I captured Sonico-chan's charm perfectly yet.
+0197 | From here on, I need to build up more experience as a producer, too.

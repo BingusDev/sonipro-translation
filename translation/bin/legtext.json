@@ -1,0 +1,165 @@
+{
+ "file": "textbin/legtext.bin",
+ "units": [
+  {
+   "id": "legtext#0000.name",
+   "hash": "583066c0e658",
+   "en": ""
+  },
+  {
+   "id": "legtext#0000.desc",
+   "hash": "583066c0e658",
+   "en": ""
+  },
+  {
+   "id": "legtext#0001.name",
+   "hash": "8b5c31461586",
+   "en": ""
+  },
+  {
+   "id": "legtext#0001.desc",
+   "hash": "7e588c34a35b",
+   "en": ""
+  },
+  {
+   "id": "legtext#0002.name",
+   "hash": "f6401be0d519",
+   "en": ""
+  },
+  {
+   "id": "legtext#0002.desc",
+   "hash": "7e588c34a35b",
+   "en": ""
+  },
+  {
+   "id": "legtext#0003.name",
+   "hash": "a58d45ee2e62",
+   "en": ""
+  },
+  {
+   "id": "legtext#0003.desc",
+   "hash": "7e588c34a35b",
+   "en": ""
+  },
+  {
+   "id": "legtext#0004.name",
+   "hash": "02b9fe2b3d43",
+   "en": ""
+  },
+  {
+   "id": "legtext#0004.desc",
+   "hash": "7e588c34a35b",
+   "en": ""
+  },
+  {
+   "id": "legtext#0005.name",
+   "hash": "95fef8b04089",
+   "en": ""
+  },
+  {
+   "id": "legtext#0005.desc",
+   "hash": "7e588c34a35b",
+   "en": ""
+  },
+  {
+   "id": "legtext#0006.name",
+   "hash": "0ddc7341e98c",
+   "en": ""
+  },
+  {
+   "id": "legtext#0006.desc",
+   "hash": "4519cbc86d28",
+   "en": ""
+  },
+  {
+   "id": "legtext#0007.name",
+   "hash": "2b0408501dca",
+   "en": ""
+  },
+  {
+   "id": "legtext#0007.desc",
+   "hash": "4519cbc86d28",
+   "en": ""
+  },
+  {
+   "id": "legtext#0008.name",
+   "hash": "436ab30c4db3",
+   "en": ""
+  },
+  {
+   "id": "legtext#0008.desc",
+   "hash": "4519cbc86d28",
+   "en": ""
+  },
+  {
+   "id": "legtext#0009.name",
+   "hash": "67cb8571587d",
+   "en": ""
+  },
+  {
+   "id": "legtext#0009.desc",
+   "hash": "4519cbc86d28",
+   "en": ""
+  },
+  {
+   "id": "legtext#0010.name",
+   "hash": "67cb8571587d",
+   "en": ""
+  },
+  {
+   "id": "legtext#0010.desc",
+   "hash": "4519cbc86d28",
+   "en": ""
+  },
+  {
+   "id": "legtext#0011.name",
+   "hash": "ee5842ece9a1",
+   "en": ""
+  },
+  {
+   "id": "legtext#0011.desc",
+   "hash": "0a53e687eb3d",
+   "en": ""
+  },
+  {
+   "id": "legtext#0012.name",
+   "hash": "8a445ca3d053",
+   "en": ""
+  },
+  {
+   "id": "legtext#0012.desc",
+   "hash": "0a53e687eb3d",
+   "en": ""
+  },
+  {
+   "id": "legtext#0013.name",
+   "hash": "a4e1f3624c6d",
+   "en": ""
+  },
+  {
+   "id": "legtext#0013.desc",
+   "hash": "0a53e687eb3d",
+   "en": ""
+  },
+  {
+   "id": "legtext#0014.name",
+   "hash": "2e403577d947",
+   "en": ""
+  },
+  {
+   "id": "legtext#0014.desc",
+   "hash": "ba9e01e69f52",
+   "en": ""
+  },
+  {
+   "id": "legtext#0015.name",
+   "hash": "2e403577d947",
+   "en": ""
+  },
+  {
+   "id": "legtext#0015.desc",
+   "hash": "ba9e01e69f52",
+   "en": ""
+  }
+ ]
+}

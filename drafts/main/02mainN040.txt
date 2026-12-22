@@ -1,0 +1,78 @@
+@file main/02mainN040
+# Week 2, end of the Day Off. Back at the empty office (the President is out).
+# Payoff of 02mainN020: Sonico's "something else to buy" was a mountain of her recommended
+#   macarons for the Producer (Trust choice). They eat together; she sings a little macaron song.
+# He gives her the Gift he bought at the Muse Shop (tutorial lead-in: the manual covers
+#   how to give gifts). She's overjoyed. Mood: warm, cosy, a little comic.
+0000 | We got back to the office, but the President seemed to be out somewhere, and nobody was there.
+0001 | Oh, make yourself at home.
+0002 | O-okay.
+0003 | Is tea okay for you, Sonico-chan?
+0004 | Oh, then let me make it...
+0005 | It's fine, it's fine. Though it's just the cheap stuff, sorry...
+0006 | N-not at all...
+0007 | Let's see, it'd be nice if we had some snacks to go with it...
+0008 | U-um!
+0009 | Hm?
+0010 | Actually, um, I bought some sweets that would be just right. Would you like to have those?
+0011 | Huh, are you sure?
+0012 | Yes! That's what I bought them for.
+0013 | Then I'll gladly take you up on that.
+0014 | When I came back to Sonico-chan with the tea, several boxes were already sitting on the desk.
+0015 | So that's what you went off to buy?
+0016 | Yes, well, it's...
+0017 | Macarons!
+0018 | Ooh!
+0019 | And macarons!!
+0020 | Oh...?
+0021 | And more macarons!!
+0022 | Huh, these are all macarons!?
+0023 | Yes! These are the macarons I recommended to you earlier, Producer!
+0024 | I bought lots of them so you could really enjoy them to your heart's content!
+0025 | Y-yeah. Um, how do I put this...
+0026 | Thank you!
+0027 | That's too many
+0028 | Thank you, Sonico-chan.
+0029 | I may not be able to eat all of them, but I'll gladly have some.
+0030 | Okay! You've done so much for me, Producer!
+0031 | Then let's eat them together.
+0032 | Huh? B-but these are the macarons I bought for you, Producer...
+0033 | No, come on. I think they'll taste better if we eat them together.
+0034 | D-do you think so!
+0035 | Isn't this a few too many...?
+0036 | Auu... I guess it is...
+0037 | Y-yeah... But, um, thank you. It makes me happy.
+0038 | I'm glad you said that, but...
+0039 | For now, let's eat them together.
+0040 | But these are what I bought for you, Producer...
+0041 | There are so many of them. Don't worry about it, let's eat them together.
+0042 | O-okay.
+0043 | I took one out of the bag and popped it in my mouth.
+0044 | A light, crisp texture. A rich blueberry flavor filled my mouth.
+0045 | Mm, these really are good.
+0046 | R-really!? I'm so glad.
+0047 | Then... I'll take you up on your kind offer... and have one too...
+0048 | ...Mmmmmm! The macarons from this place really are the best!
+0049 | Yeah. I can see why you'd get hooked on these.
+0050 | Yes♪
+0051 | Ma~carons♪ So fluffy-wuffy, crispy-crunchy♪
+0052 | Mmm... I'm so happy...
+0053 | Wondering how I could repay Sonico-chan, I remembered what I'd bought at the Muse Shop.
+0054 | That's it. If I gave her that as a gift to say thanks...
+0055 | But Sonico-chan's an idol... so I should probably be careful about how I give it to her.
+0056 | Th-that's right. I'm sure the manual had some solid advice on how to give gifts, too!
+0057 | Oh, right. Here, this is for you, to say thanks for the macarons.
+0058 | Huh?
+0059 | Whaaat! But, um, I'm always the one being taken care of by you, Producer...
+0060 | Keeping you smiling is part of a producer's job too, Sonico-chan.
+0061 | I'd be happy if you'd accept it.
+0062 | O-okay... Th-then I'll humbly accept it!
+0063 | Haha, you don't have to be so formal.
+0064 | Go on, open it.
+0065 | O-okay... My heart's pounding...
+0066 | Wow...!
+0067 | A-am I really allowed to have this?
+0068 | Yeah, please, if you like it.
+0069 | I-I'm, um, so happy... I don't know what to say... Thank you so much!
+0070 | Sonico-chan hugged the gift tight, like it was precious to her. It looked like she was happy with it.
+0071 | And so, I got to spend a fun day with Sonico-chan.

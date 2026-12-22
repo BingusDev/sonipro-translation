@@ -1,0 +1,135 @@
+{
+ "file": "lyrics/cd17_lyrics.bin",
+ "units": [
+  {
+   "id": "cd17_lyrics#0000.text",
+   "hash": "40d73153f750",
+   "en": ""
+  },
+  {
+   "id": "cd17_lyrics#0002.text",
+   "hash": "04a702247550",
+   "en": ""
+  },
+  {
+   "id": "cd17_lyrics#0004.text",
+   "hash": "26220e9a78e6",
+   "en": ""
+  },
+  {
+   "id": "cd17_lyrics#0005.text",
+   "hash": "965cc137dd9b",
+   "en": ""
+  },
+  {
+   "id": "cd17_lyrics#0006.text",
+   "hash": "2fee9dd3de8a",
+   "en": ""
+  },
+  {
+   "id": "cd17_lyrics#0007.text",
+   "hash": "0ad3acf2062f",
+   "en": ""
+  },
+  {
+   "id": "cd17_lyrics#0008.text",
+   "hash": "1eb790844767",
+   "en": ""
+  },
+  {
+   "id": "cd17_lyrics#0009.text",
+   "hash": "39a64c9c75df",
+   "en": ""
+  },
+  {
+   "id": "cd17_lyrics#0011.text",
+   "hash": "836dd013feea",
+   "en": ""
+  },
+  {
+   "id": "cd17_lyrics#0013.text",
+   "hash": "2c6235f78e21",
+   "en": ""
+  },
+  {
+   "id": "cd17_lyrics#0015.text",
+   "hash": "9c46725fa5bc",
+   "en": ""
+  },
+  {
+   "id": "cd17_lyrics#0016.text",
+   "hash": "ad0dffa5786f",
+   "en": ""
+  },
+  {
+   "id": "cd17_lyrics#0018.text",
+   "hash": "e0e083880fbf",
+   "en": ""
+  },
+  {
+   "id": "cd17_lyrics#0019.text",
+   "hash": "9a6d14ca7a32",
+   "en": ""
+  },
+  {
+   "id": "cd17_lyrics#0020.text",
+   "hash": "b7f53b1ec2f2",
+   "en": ""
+  },
+  {
+   "id": "cd17_lyrics#0021.text",
+   "hash": "e5bf485095bb",
+   "en": ""
+  },
+  {
+   "id": "cd17_lyrics#0022.text",
+   "hash": "7094da46c287",
+   "en": ""
+  },
+  {
+   "id": "cd17_lyrics#0023.text",
+   "hash": "8ffa1ec322c8",
+   "en": ""
+  },
+  {
+   "id": "cd17_lyrics#0025.text",
+   "hash": "2fee9dd3de8a",
+   "en": ""
+  },
+  {
+   "id": "cd17_lyrics#0026.text",
+   "hash": "0ad3acf2062f",
+   "en": ""
+  },
+  {
+   "id": "cd17_lyrics#0027.text",
+   "hash": "c43001d8c6c3",
+   "en": ""
+  },
+  {
+   "id": "cd17_lyrics#0028.text",
+   "hash": "1e9b93839825",
+   "en": ""
+  },
+  {
+   "id": "cd17_lyrics#0029.text",
+   "hash": "39a64c9c75df",
+   "en": ""
+  },
+  {
+   "id": "cd17_lyrics#0031.text",
+   "hash": "836dd013feea",
+   "en": ""
+  },
+  {
+   "id": "cd17_lyrics#0033.text",
+   "hash": "b807688e0d5f",
+   "en": ""
+  },
+  {
+   "id": "cd17_lyrics#0035.text",
+   "hash": "95e44c97f484",
+   "en": ""
+  }
+ ]
+}

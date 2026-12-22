@@ -1,0 +1,114 @@
+@file main/02mainN090
+# Week 2, the night of the first show: a small two-person after-party at an American-style diner
+#   the Producer sometimes visits with the President. Sonico back in her everyday clothes.
+# Choice 0014/0015: recommend meat (she's starving, big Trust gain) or "something light so you don't
+#   gain weight" (faux pas: she sinks into ordering a salad; he fakes over-ordering so she'll eat).
+# Then Sonico gushes about how the show felt (applause still ringing in her ears, warmth spreading).
+# Choice 0086/0087 (Live / Gravure): praise her voice or her dancing.
+# Mood: warm, relieved, a little goofy.
+0000 | A lot had happened, but one way or another, the show was over without a hitch.
+0001 | So the two of us decided to hold a modest little after-party.
+0002 | Good work today, Sonico-chan.
+0003 | Y-yes! Good work to you too!
+0004 | I'd really like to throw something bigger, but this will have to do for today. Sorry.
+0005 | N-no, no! Just having you do this for me is more than enough!
+0006 | And the inside of this place is so cute... Thank you so much for bringing me somewhere so lovely!
+0007 | Glad you like it, Sonico-chan. I come here with the President, but it's your first time, so I was worried.
+0008 | I love places like this!
+0009 | Haha, that's good to hear. Order whatever you like.
+0010 | Y-yes!
+0011 | Uuu~, everything looks so delicious...
+0012 | Oh, if you have any recommendations, Producer, could you tell me?
+0013 | Mine? Let's see.
+0014 | Meat, for sure
+0015 | Low-cal, maybe?
+0016 | Meat dishes are the way to go, I think.
+0017 | Th-they certainly are huge, and they look super delicious!
+0018 | To get back the energy you used at the show, how about something hearty, like a steak?
+0019 | Mmmm... th-then, I'll take you up on that...
+0020 | We placed our order, and after a short wait, the food arrived.
+0021 | Waaah! It's sooo huge!
+0022 | Don't hold back. Dig in.
+0023 | Y-yes! A-actually, um... I moved around quite a lot at the show... so I'm starving...
+0024 | I figured. All right, let's eat our fill.
+0025 | Yes! Then... let's eat!
+0026 | Munch munch... Mmmmm!! It's delicious!
+0027 | I was hungry too, so my fork never stopped moving, and I polished off my plate in no time.
+0028 | Was it good?
+0029 | Yes! It was super delicious!
+0030 | Maybe something lighter, so you don't put on weight...
+0031 | Auh...
+0032 | That's, um... that might be true, but...
+0033 | ...Ah...
+0034 | U-um! ...Do I... look fat...!?
+0035 | Th-that's not what I meant, okay?
+0036 | Oh no. Talking to a girl about her figure is obviously taboo.
+0037 | Th-that's right, you must be tired from the show, so maybe something filling...
+0038 | N-no... I'll have a salad...
+0039 | I'd totally gotten Sonico-chan down.
+0040 | I have to do something...
+0041 | Meanwhile, our order arrived.
+0042 | At this point, there was only one thing to do.
+0043 | Sonico-chan, um, could I ask you a favor?
+0044 | Yes...
+0045 | Um, could you eat half of this for me?
+0046 | Huh?
+0047 | Truth is, I kind of ordered too much... I'm really sorry, but could you help me eat it?
+0048 | B-but if I eat it... my tummy...
+0048 ! おにくが = "the flab (meat) will..." Sonico won't finish the sentence; she's thinking of her tummy.
+0049 | You moved around so much today, and you're still young, Sonico-chan. You'll be fine.
+0050 | A-are you really sure?
+0051 | Yeah, please.
+0052 | Th-then, I'll take you up on that...
+0053 | Munch munch... I-it's delicious!
+0054 | Good, good. Glad to hear it.
+0055 | W-well, um, actually, since I moved around a lot at the show... I was pretty hungry...
+0056 | O-oh, I see...
+0057 | ...I should have noticed sooner. She'd held back because I brought up her figure...
+0058 | ...Sorry, Sonico-chan.
+0059 | Huh?
+0060 | Ah, no, no, it's nothing.
+0061 | After that, Sonico-chan ate heartily and seemed satisfied.
+0062 | Thank you for the meal!
+0063 | Ahh, I'm stuffed.
+0064 | Somehow it makes you want to just kick back and relax, huh?
+0065 | Yes~...
+0066 | Come to think of it, with everything that happened, I never really asked what you thought of the show.
+0067 | How was it? Our first live show?
+0067 ! 初のライブ: her first show with the Producer (she has played band shows before), hence "our".
+0068 | Um... well, how should I put it... It was over in a flash...
+0069 | Yeah, I figured.
+0070 | Yes... I'd practiced so much, and before it started I was so nervous I didn't know what to do...
+0071 | But once I was on stage, I got completely absorbed, and it felt like it was over before I knew it.
+0072 | But the feeling is still with me, sort of... When I close my eyes, I can still hear it.
+0073 | Deep in my ears... all the applause, and the cheers everyone gave me...
+0074 | Uh-huh.
+0075 | And it's still in my body... and in my heart, too.
+0076 | The heat inside that place, and something warm that touched my heart...
+0077 | It made me all warm inside, and it slowly spread all through me...
+0078 | Live shows really are amazing!
+0079 | Sonico-chan's eyes sparkled as she talked.
+0080 | Seeing that, I felt sure the show had been a success.
+0081 | Sounds like you had a wonderful time.
+0082 | Yes! It was just so much fun... everything went whooshing right by!
+0083 | But, but, it was like... time got all squished together, or something like that!
+0083 ! ぎょーしゅくされたじかん = 凝縮された時間 "condensed time", said in childish hiragana; rendered in simple words.
+0084 | ...Ah! I-I'm s-s-sorry! I've been doing all the talking...
+0085 | S-so, um, how was it for you, Producer?
+0086 | Great vocals!
+0087 | Great dancing!
+0088 | Your voice sounded really great.
+0089 | Um... was I singing well?
+0090 | Yeah, I was completely entranced.
+0091 | Wawa, th-thank you so much...
+0092 | That was some really great dancing.
+0093 | Um... was I dancing well?
+0094 | You were cute, and it looked really good.
+0095 | H-hearing you say that is a little embarrassing, but... th-thank you so much!
+0096 | And you looked like you were having so much fun.
+0097 | That's what left the biggest impression on me, I think.
+0098 | It was so very you, Sonico-chan. It was great.
+0099 | Y-yes!
+0100 | Let's keep it up next time, too.
+0101 | Yes!
+0102 | And so, with new resolve in our hearts, the night of our first show came to an end.

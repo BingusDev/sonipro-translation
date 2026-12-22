@@ -1,0 +1,117 @@
+@file main/03mainN015
+# Week 3, a photo studio, then the office. Shooting photos for the flyer of Sonico's headline
+#   live at Chaotic Rush. The Producer wants a "Pop" and "Powerful" image (gravure themes, green tags).
+# Sonico uses a photo of Bellstar as a reference; her "cool" pose comes out cute instead.
+# Back at the office he reviews the photo data and finds a test shot of Sonico pulling a face that
+#   looks like the mouth "Sid" always makes (シド; identity unclear, see note at 0061).
+# Choices: Live/Gravure (0017-0018); delete the funny photo or not (0073-0074, trust).
+#   Branch 2: Sonico insists it was a stifled sneeze, and begs him to delete it.
+0000 | Okay, today let's shoot the photos for the flyer.
+0001 | The flyer...?
+0002 | Yeah. A flyer is a handout with all the details, the kind they pass around at lives...
+0003 | ...So you'll be making a handout for me, you mean?
+0004 | Yeah. You're the headliner this time, Sonico-chan.
+0005 | Let's get some good photos and do our best to get everyone to come.
+0006 | Okay! I'll give it my all!
+0007 | I'm good at handing out flyers too, so just tell me what you need!
+0008 | Oh, no, we'll have other people hand them out, so it's fine.
+0009 | Uuu~... But, um, it's a flyer for my live, too...
+0010 | Ah, no, no, of course there are other performers too, so it's everyone's live, but...!
+0011 | Awawa, s-so, um, I want to do my best for everyone else too, I mean, um, uh...!
+0012 | Ahaha, no need to panic like that.
+0013 | So, as for what kind of photo...
+0014 | This time I want you to emphasize a "＜３＞Pop＜３＞" and "＜３＞Powerful＜３＞" image.
+0015 | Uuu... How can I get that image across well?
+0016 | Hmm, let's see.
+0017 | A singing pose
+0018 | Whole-body pose
+0019 | I'd like a shot of you singing.
+0020 | Me singing?
+0021 | Um, in that case... mmm...
+0022 | L-like this, maybe?
+0023 | That's very Sonico-chan, and it's nice, but... more like a singer belting it out would be better.
+0024 | O-okay! I'm not sure I can do it well, but... I'll give it a try!
+0025 | Let's try a pose that uses your whole body.
+0026 | My whole body...?
+0027 | Yeah. You've got a really great figure, Sonico-chan. Let's make the most of it.
+0028 | Th-that's embarrassing, but... okay!
+0029 | Mmmu, in that case...
+0030 | As she said that, Sonico-chan stared hard at a piece of paper she'd taken out.
+0031 | Sonico-chan, what's that?
+0032 | Oh, yes! I thought maybe if I used Bellstar-san's photo as a reference, I could come up with something nice!
+0033 | With that, Sonico-chan showed me the paper she was holding.
+0034 | Sure enough, it was a picture of Bellstar Hoshikage.
+0035 | Waah... She really is so cool and wonderful...
+0036 | Yeah, she sure is.
+0037 | In the past, just seeing her photo wouldn't have made me feel much of anything...
+0038 | But once you'd seen that stage, a single shot was enough to bring the memory flooding back.
+0039 | Hmmm... Something like... this?
+0040 | ...Pfft, ahaha. That's more on the cute side.
+0041 | O-oh my!? Uuu... it really is hard...
+0042 | Still, I think that was very Sonico-chan, and it looked good.
+0043 | Really!?
+0044 | Yeah, maybe we could even use that one for the flyer.
+0045 | Ehh! P-please let me try a few more things...!
+0046 | It's fine, we've still got plenty of studio time. Let's take it slow.
+0047 | Ah, okay! Thank you so much!
+0048 | The shoot wrapped up without a hitch, and Sonico-chan and I came back to the office.
+0049 | Okay, that takes care of the flyer prep...
+0050 | They gave me the image data to check, so I might as well look through it now.
+0051 | I opened up the computer right away and went through the images one by one.
+0052 | Mm-hmm... looking good. If anything, it'll be hard to choose.
+0053 | ...Hm?
+0054 | Suddenly, a photo of Sonico-chan came up, apparently taken before the gravure shoot started.
+0055 | Looks like the photographer sent along the test shots too.
+0056 | There's probably no need to check these, but...
+0057 | Even so, Sonico-chan looked so cute, completely relaxed in front of the camera, that I kept looking.
+0058 | Wait, what's this?
+0059 | Then one shot stopped me. At a glance it looked like a duck face, but... something was off...
+0060 | I feel like I've seen it somewhere...
+0061 | Oh, it's Sid.
+0061 ! シド: appears only in this scene. Probably Sid Vicious (his trademark sneer is "mocking", 0064), but unconfirmed. Kept as plain "Sid".
+0062 | It was the shape Sid's mouth always makes.
+0063 | ...Is she doing an impression?
+0064 | Not a good one... The real one looks mocking, but Sonico-chan's just looks like a funny face...
+0065 | A cute funny face, of course.
+0066 | Should I show her this, or not...?
+0067 | U-um...
+0068 | Wha, Sonico-chan!?
+0069 | Oh, I-I'm sorry... I didn't mean to startle you...
+0070 | Ah, no, sorry, sorry. I was just looking at the flyer photos.
+0071 | Oh, I see! U-um, if it's all right, could I see them too?
+0072 | Sure, no problem. Just a sec.
+0073 | Delete that pic
+0074 | Leave it be
+0075 | Before handing it over to Sonico-chan, I discreetly deleted that photo.
+0076 | Here you go.
+0077 | Thank you so much~!
+0078 | Mmm~, but still, looking at photos of myself like this...
+0079 | ...is a teeny bit embarrassing.
+0080 | Oh, really?
+0081 | Y-yes... I know I need to get used to it, but... it's really hard...
+0082 | I see. But I think you came out really cute.
+0083 | U-um, well, hearing you say that makes me happy!
+0084 | ...It's not worth deleting.
+0085 | With that thought, I left it as it was and handed it to Sonico-chan.
+0086 | Here you go.
+0087 | Thank you so much!
+0088 | Wow, looking at them all like this, we really took a lot~.
+0089 | We sure did.
+0090 | Mm-hmm... Oh, huh? Is this... from before the shoot started?
+0091 | Yeah, looks like it.
+0092 | Wawa, I had no idea they'd already started shooting...
+0093 | Uuu... I hope I wasn't making a weird face... Wait, ah!?
+0094 | Oh, that one. So that's a Sid impression after all?
+0095 | N-n-n-no it's not! Th-that's, um, I felt a sneeze coming, and I was trying to hold it in, and I made this face...!
+0096 | Oh. So that's what it was.
+0097 | Th-th-th-that's right!
+0098 | A-and, um, er, this one... could you please delete it...!!
+0099 | Huh? But it's kind of cute in its own way...
+0100 | P-please, Producer!
+0101 | O-okay...
+0102 | Hau... They got me at such an embarrassing moment...
+0103 | ...Looks like deleting it would have been the right call.
+0104 | Oh, if you like, pick out some candidates too, Sonico-chan.
+0105 | You mean... photos for the flyer?
+0106 | Yeah. Just pick the ones you think would bring people in, Sonico-chan.
+0107 | ...O-okay, got it!

@@ -1,0 +1,955 @@
+{
+ "file": "textbin/costext.bin",
+ "units": [
+  {
+   "id": "costext#0000.name",
+   "hash": "49c378fa017a",
+   "en": ""
+  },
+  {
+   "id": "costext#0000.desc",
+   "hash": "1ae6182fec1b",
+   "en": ""
+  },
+  {
+   "id": "costext#0001.name",
+   "hash": "6ed3c0c1d1ff",
+   "en": ""
+  },
+  {
+   "id": "costext#0001.desc",
+   "hash": "42172373ad23",
+   "en": ""
+  },
+  {
+   "id": "costext#0002.name",
+   "hash": "cf5456d92efd",
+   "en": ""
+  },
+  {
+   "id": "costext#0002.desc",
+   "hash": "5f82981fb8cb",
+   "en": ""
+  },
+  {
+   "id": "costext#0003.name",
+   "hash": "9cbf61219850",
+   "en": ""
+  },
+  {
+   "id": "costext#0003.desc",
+   "hash": "5f82981fb8cb",
+   "en": ""
+  },
+  {
+   "id": "costext#0004.name",
+   "hash": "9cc76fae5740",
+   "en": ""
+  },
+  {
+   "id": "costext#0004.desc",
+   "hash": "5f82981fb8cb",
+   "en": ""
+  },
+  {
+   "id": "costext#0005.name",
+   "hash": "8f851e9943eb",
+   "en": ""
+  },
+  {
+   "id": "costext#0005.desc",
+   "hash": "1470fc55908e",
+   "en": ""
+  },
+  {
+   "id": "costext#0006.name",
+   "hash": "b7a52341c78a",
+   "en": ""
+  },
+  {
+   "id": "costext#0006.desc",
+   "hash": "acb2f4847680",
+   "en": ""
+  },
+  {
+   "id": "costext#0007.name",
+   "hash": "40267102d557",
+   "en": ""
+  },
+  {
+   "id": "costext#0007.desc",
+   "hash": "21f43d0664ef",
+   "en": ""
+  },
+  {
+   "id": "costext#0008.name",
+   "hash": "2897ca1aadc8",
+   "en": ""
+  },
+  {
+   "id": "costext#0008.desc",
+   "hash": "21f43d0664ef",
+   "en": ""
+  },
+  {
+   "id": "costext#0009.name",
+   "hash": "b3a4fd59a697",
+   "en": ""
+  },
+  {
+   "id": "costext#0009.desc",
+   "hash": "21f43d0664ef",
+   "en": ""
+  },
+  {
+   "id": "costext#0010.name",
+   "hash": "fe403751914b",
+   "en": ""
+  },
+  {
+   "id": "costext#0010.desc",
+   "hash": "c1b1740e6346",
+   "en": ""
+  },
+  {
+   "id": "costext#0011.name",
+   "hash": "e7c5eb441c44",
+   "en": ""
+  },
+  {
+   "id": "costext#0011.desc",
+   "hash": "c1b1740e6346",
+   "en": ""
+  },
+  {
+   "id": "costext#0012.name",
+   "hash": "faf581804e87",
+   "en": ""
+  },
+  {
+   "id": "costext#0012.desc",
+   "hash": "c1b1740e6346",
+   "en": ""
+  },
+  {
+   "id": "costext#0013.name",
+   "hash": "4d070b0c7397",
+   "en": ""
+  },
+  {
+   "id": "costext#0013.desc",
+   "hash": "c1b1740e6346",
+   "en": ""
+  },
+  {
+   "id": "costext#0014.name",
+   "hash": "188c7c95ba4a",
+   "en": ""
+  },
+  {
+   "id": "costext#0014.desc",
+   "hash": "c1b1740e6346",
+   "en": ""
+  },
+  {
+   "id": "costext#0015.name",
+   "hash": "113044a612de",
+   "en": ""
+  },
+  {
+   "id": "costext#0015.desc",
+   "hash": "a4bf4354597f",
+   "en": ""
+  },
+  {
+   "id": "costext#0016.name",
+   "hash": "bbee8cd9d666",
+   "en": ""
+  },
+  {
+   "id": "costext#0016.desc",
+   "hash": "a4bf4354597f",
+   "en": ""
+  },
+  {
+   "id": "costext#0017.name",
+   "hash": "63b5724cedbe",
+   "en": ""
+  },
+  {
+   "id": "costext#0017.desc",
+   "hash": "a4bf4354597f",
+   "en": ""
+  },
+  {
+   "id": "costext#0018.name",
+   "hash": "13ae772f6599",
+   "en": ""
+  },
+  {
+   "id": "costext#0018.desc",
+   "hash": "a4bf4354597f",
+   "en": ""
+  },
+  {
+   "id": "costext#0019.name",
+   "hash": "7970a9cfba0e",
+   "en": ""
+  },
+  {
+   "id": "costext#0019.desc",
+   "hash": "a4bf4354597f",
+   "en": ""
+  },
+  {
+   "id": "costext#0020.name",
+   "hash": "8f2ed0b004f1",
+   "en": ""
+  },
+  {
+   "id": "costext#0020.desc",
+   "hash": "349e700d3fce",
+   "en": ""
+  },
+  {
+   "id": "costext#0021.name",
+   "hash": "df3e389ac8ee",
+   "en": ""
+  },
+  {
+   "id": "costext#0021.desc",
+   "hash": "349e700d3fce",
+   "en": ""
+  },
+  {
+   "id": "costext#0022.name",
+   "hash": "b506f3ecd46f",
+   "en": ""
+  },
+  {
+   "id": "costext#0022.desc",
+   "hash": "349e700d3fce",
+   "en": ""
+  },
+  {
+   "id": "costext#0023.name",
+   "hash": "eec22ac8eeba",
+   "en": ""
+  },
+  {
+   "id": "costext#0023.desc",
+   "hash": "349e700d3fce",
+   "en": ""
+  },
+  {
+   "id": "costext#0024.name",
+   "hash": "eec22ac8eeba",
+   "en": ""
+  },
+  {
+   "id": "costext#0024.desc",
+   "hash": "349e700d3fce",
+   "en": ""
+  },
+  {
+   "id": "costext#0025.name",
+   "hash": "7735aba81974",
+   "en": ""
+  },
+  {
+   "id": "costext#0025.desc",
+   "hash": "9b5285cbddcd",
+   "en": ""
+  },
+  {
+   "id": "costext#0026.name",
+   "hash": "406146f8b19b",
+   "en": ""
+  },
+  {
+   "id": "costext#0026.desc",
+   "hash": "9b5285cbddcd",
+   "en": ""
+  },
+  {
+   "id": "costext#0027.name",
+   "hash": "40ab11ea2571",
+   "en": ""
+  },
+  {
+   "id": "costext#0027.desc",
+   "hash": "9b5285cbddcd",
+   "en": ""
+  },
+  {
+   "id": "costext#0028.name",
+   "hash": "4cf1dcf11e76",
+   "en": ""
+  },
+  {
+   "id": "costext#0028.desc",
+   "hash": "9b5285cbddcd",
+   "en": ""
+  },
+  {
+   "id": "costext#0029.name",
+   "hash": "4cf1dcf11e76",
+   "en": ""
+  },
+  {
+   "id": "costext#0029.desc",
+   "hash": "9b5285cbddcd",
+   "en": ""
+  },
+  {
+   "id": "costext#0030.name",
+   "hash": "ada146285902",
+   "en": ""
+  },
+  {
+   "id": "costext#0030.desc",
+   "hash": "3c3b4118c769",
+   "en": ""
+  },
+  {
+   "id": "costext#0031.name",
+   "hash": "63a717c448b6",
+   "en": ""
+  },
+  {
+   "id": "costext#0031.desc",
+   "hash": "3c3b4118c769",
+   "en": ""
+  },
+  {
+   "id": "costext#0032.name",
+   "hash": "c4a3f5e3966d",
+   "en": ""
+  },
+  {
+   "id": "costext#0032.desc",
+   "hash": "3c3b4118c769",
+   "en": ""
+  },
+  {
+   "id": "costext#0033.name",
+   "hash": "32df6f99bb4c",
+   "en": ""
+  },
+  {
+   "id": "costext#0033.desc",
+   "hash": "3c3b4118c769",
+   "en": ""
+  },
+  {
+   "id": "costext#0034.name",
+   "hash": "50b7bb2c77e1",
+   "en": ""
+  },
+  {
+   "id": "costext#0034.desc",
+   "hash": "3c3b4118c769",
+   "en": ""
+  },
+  {
+   "id": "costext#0035.name",
+   "hash": "1aeeb392d8b2",
+   "en": ""
+  },
+  {
+   "id": "costext#0035.desc",
+   "hash": "28527c5b74ad",
+   "en": ""
+  },
+  {
+   "id": "costext#0036.name",
+   "hash": "05cb40ffddba",
+   "en": ""
+  },
+  {
+   "id": "costext#0036.desc",
+   "hash": "28527c5b74ad",
+   "en": ""
+  },
+  {
+   "id": "costext#0037.name",
+   "hash": "199a307ee5e4",
+   "en": ""
+  },
+  {
+   "id": "costext#0037.desc",
+   "hash": "28527c5b74ad",
+   "en": ""
+  },
+  {
+   "id": "costext#0038.name",
+   "hash": "eec75c809438",
+   "en": ""
+  },
+  {
+   "id": "costext#0038.desc",
+   "hash": "28527c5b74ad",
+   "en": ""
+  },
+  {
+   "id": "costext#0039.name",
+   "hash": "08d866b2365f",
+   "en": ""
+  },
+  {
+   "id": "costext#0039.desc",
+   "hash": "28527c5b74ad",
+   "en": ""
+  },
+  {
+   "id": "costext#0040.name",
+   "hash": "992896bff95e",
+   "en": ""
+  },
+  {
+   "id": "costext#0040.desc",
+   "hash": "a1f72b631598",
+   "en": ""
+  },
+  {
+   "id": "costext#0041.name",
+   "hash": "b166a97fcc14",
+   "en": ""
+  },
+  {
+   "id": "costext#0041.desc",
+   "hash": "a1f72b631598",
+   "en": ""
+  },
+  {
+   "id": "costext#0042.name",
+   "hash": "8cdb9c72db1e",
+   "en": ""
+  },
+  {
+   "id": "costext#0042.desc",
+   "hash": "a1f72b631598",
+   "en": ""
+  },
+  {
+   "id": "costext#0043.name",
+   "hash": "f17634ae3400",
+   "en": ""
+  },
+  {
+   "id": "costext#0043.desc",
+   "hash": "a1f72b631598",
+   "en": ""
+  },
+  {
+   "id": "costext#0044.name",
+   "hash": "8b8126a2641a",
+   "en": ""
+  },
+  {
+   "id": "costext#0044.desc",
+   "hash": "a1f72b631598",
+   "en": ""
+  },
+  {
+   "id": "costext#0045.name",
+   "hash": "74283990582b",
+   "en": ""
+  },
+  {
+   "id": "costext#0045.desc",
+   "hash": "a922701e8238",
+   "en": ""
+  },
+  {
+   "id": "costext#0046.name",
+   "hash": "8290a6b77d9c",
+   "en": ""
+  },
+  {
+   "id": "costext#0046.desc",
+   "hash": "a922701e8238",
+   "en": ""
+  },
+  {
+   "id": "costext#0047.name",
+   "hash": "fb3df9692933",
+   "en": ""
+  },
+  {
+   "id": "costext#0047.desc",
+   "hash": "a922701e8238",
+   "en": ""
+  },
+  {
+   "id": "costext#0048.name",
+   "hash": "cef8ef5b77a5",
+   "en": ""
+  },
+  {
+   "id": "costext#0048.desc",
+   "hash": "a922701e8238",
+   "en": ""
+  },
+  {
+   "id": "costext#0049.name",
+   "hash": "6d9028590579",
+   "en": ""
+  },
+  {
+   "id": "costext#0049.desc",
+   "hash": "a922701e8238",
+   "en": ""
+  },
+  {
+   "id": "costext#0050.name",
+   "hash": "53ddfdc6a175",
+   "en": ""
+  },
+  {
+   "id": "costext#0050.desc",
+   "hash": "77b351322e9c",
+   "en": ""
+  },
+  {
+   "id": "costext#0051.name",
+   "hash": "b91d47467bf3",
+   "en": ""
+  },
+  {
+   "id": "costext#0051.desc",
+   "hash": "77b351322e9c",
+   "en": ""
+  },
+  {
+   "id": "costext#0052.name",
+   "hash": "623bea015b7a",
+   "en": ""
+  },
+  {
+   "id": "costext#0052.desc",
+   "hash": "77b351322e9c",
+   "en": ""
+  },
+  {
+   "id": "costext#0053.name",
+   "hash": "4cbcfc11465d",
+   "en": ""
+  },
+  {
+   "id": "costext#0053.desc",
+   "hash": "77b351322e9c",
+   "en": ""
+  },
+  {
+   "id": "costext#0054.name",
+   "hash": "385947794b64",
+   "en": ""
+  },
+  {
+   "id": "costext#0054.desc",
+   "hash": "77b351322e9c",
+   "en": ""
+  },
+  {
+   "id": "costext#0055.name",
+   "hash": "6381fd1e5b75",
+   "en": ""
+  },
+  {
+   "id": "costext#0055.desc",
+   "hash": "7d66ac308bf8",
+   "en": ""
+  },
+  {
+   "id": "costext#0056.name",
+   "hash": "710c034d6dda",
+   "en": ""
+  },
+  {
+   "id": "costext#0056.desc",
+   "hash": "7d66ac308bf8",
+   "en": ""
+  },
+  {
+   "id": "costext#0057.name",
+   "hash": "8dfc023edd5f",
+   "en": ""
+  },
+  {
+   "id": "costext#0057.desc",
+   "hash": "7d66ac308bf8",
+   "en": ""
+  },
+  {
+   "id": "costext#0058.name",
+   "hash": "8df730c3a383",
+   "en": ""
+  },
+  {
+   "id": "costext#0058.desc",
+   "hash": "7d66ac308bf8",
+   "en": ""
+  },
+  {
+   "id": "costext#0059.name",
+   "hash": "8df730c3a383",
+   "en": ""
+  },
+  {
+   "id": "costext#0059.desc",
+   "hash": "7d66ac308bf8",
+   "en": ""
+  },
+  {
+   "id": "costext#0060.name",
+   "hash": "2f471afa3b7d",
+   "en": ""
+  },
+  {
+   "id": "costext#0060.desc",
+   "hash": "e49e48377409",
+   "en": ""
+  },
+  {
+   "id": "costext#0061.name",
+   "hash": "1ee5a145d277",
+   "en": ""
+  },
+  {
+   "id": "costext#0061.desc",
+   "hash": "e49e48377409",
+   "en": ""
+  },
+  {
+   "id": "costext#0062.name",
+   "hash": "b118acc5504b",
+   "en": ""
+  },
+  {
+   "id": "costext#0062.desc",
+   "hash": "e49e48377409",
+   "en": ""
+  },
+  {
+   "id": "costext#0063.name",
+   "hash": "10de9207b5eb",
+   "en": ""
+  },
+  {
+   "id": "costext#0063.desc",
+   "hash": "e49e48377409",
+   "en": ""
+  },
+  {
+   "id": "costext#0064.name",
+   "hash": "10de9207b5eb",
+   "en": ""
+  },
+  {
+   "id": "costext#0064.desc",
+   "hash": "e49e48377409",
+   "en": ""
+  },
+  {
+   "id": "costext#0065.name",
+   "hash": "51ce2ddf8afd",
+   "en": ""
+  },
+  {
+   "id": "costext#0065.desc",
+   "hash": "83dac3c3c152",
+   "en": ""
+  },
+  {
+   "id": "costext#0066.name",
+   "hash": "1d1ad985b6a4",
+   "en": ""
+  },
+  {
+   "id": "costext#0066.desc",
+   "hash": "83dac3c3c152",
+   "en": ""
+  },
+  {
+   "id": "costext#0067.name",
+   "hash": "7f9868c13408",
+   "en": ""
+  },
+  {
+   "id": "costext#0067.desc",
+   "hash": "83dac3c3c152",
+   "en": ""
+  },
+  {
+   "id": "costext#0068.name",
+   "hash": "ba88a21e2938",
+   "en": ""
+  },
+  {
+   "id": "costext#0068.desc",
+   "hash": "83dac3c3c152",
+   "en": ""
+  },
+  {
+   "id": "costext#0069.name",
+   "hash": "ba88a21e2938",
+   "en": ""
+  },
+  {
+   "id": "costext#0069.desc",
+   "hash": "83dac3c3c152",
+   "en": ""
+  },
+  {
+   "id": "costext#0070.name",
+   "hash": "3899c9ed1f50",
+   "en": ""
+  },
+  {
+   "id": "costext#0070.desc",
+   "hash": "4689969ce185",
+   "en": ""
+  },
+  {
+   "id": "costext#0071.name",
+   "hash": "d29075cc9710",
+   "en": ""
+  },
+  {
+   "id": "costext#0071.desc",
+   "hash": "4689969ce185",
+   "en": ""
+  },
+  {
+   "id": "costext#0072.name",
+   "hash": "61163675c826",
+   "en": ""
+  },
+  {
+   "id": "costext#0072.desc",
+   "hash": "4689969ce185",
+   "en": ""
+  },
+  {
+   "id": "costext#0073.name",
+   "hash": "ee97d74de201",
+   "en": ""
+  },
+  {
+   "id": "costext#0073.desc",
+   "hash": "59bcf078b06f",
+   "en": ""
+  },
+  {
+   "id": "costext#0074.name",
+   "hash": "ee97d74de201",
+   "en": ""
+  },
+  {
+   "id": "costext#0074.desc",
+   "hash": "59bcf078b06f",
+   "en": ""
+  },
+  {
+   "id": "costext#0075.name",
+   "hash": "8687f684fe9d",
+   "en": ""
+  },
+  {
+   "id": "costext#0075.desc",
+   "hash": "0f81482ebfe4",
+   "en": ""
+  },
+  {
+   "id": "costext#0076.name",
+   "hash": "2773fafd6872",
+   "en": ""
+  },
+  {
+   "id": "costext#0076.desc",
+   "hash": "0f81482ebfe4",
+   "en": ""
+  },
+  {
+   "id": "costext#0077.name",
+   "hash": "fabd76c8382f",
+   "en": ""
+  },
+  {
+   "id": "costext#0077.desc",
+   "hash": "0f81482ebfe4",
+   "en": ""
+  },
+  {
+   "id": "costext#0078.name",
+   "hash": "235654707b72",
+   "en": ""
+  },
+  {
+   "id": "costext#0078.desc",
+   "hash": "0f81482ebfe4",
+   "en": ""
+  },
+  {
+   "id": "costext#0079.name",
+   "hash": "235654707b72",
+   "en": ""
+  },
+  {
+   "id": "costext#0079.desc",
+   "hash": "0f81482ebfe4",
+   "en": ""
+  },
+  {
+   "id": "costext#0080.name",
+   "hash": "b25f4b4bb12c",
+   "en": ""
+  },
+  {
+   "id": "costext#0080.desc",
+   "hash": "5fda3fee48f0",
+   "en": ""
+  },
+  {
+   "id": "costext#0081.name",
+   "hash": "755f9e0d10ef",
+   "en": ""
+  },
+  {
+   "id": "costext#0081.desc",
+   "hash": "5fda3fee48f0",
+   "en": ""
+  },
+  {
+   "id": "costext#0082.name",
+   "hash": "c4f89c8ece0b",
+   "en": ""
+  },
+  {
+   "id": "costext#0082.desc",
+   "hash": "5fda3fee48f0",
+   "en": ""
+  },
+  {
+   "id": "costext#0083.name",
+   "hash": "b7abc3568c42",
+   "en": ""
+  },
+  {
+   "id": "costext#0083.desc",
+   "hash": "5fda3fee48f0",
+   "en": ""
+  },
+  {
+   "id": "costext#0084.name",
+   "hash": "b7abc3568c42",
+   "en": ""
+  },
+  {
+   "id": "costext#0084.desc",
+   "hash": "5fda3fee48f0",
+   "en": ""
+  },
+  {
+   "id": "costext#0085.name",
+   "hash": "628098f58f24",
+   "en": ""
+  },
+  {
+   "id": "costext#0085.desc",
+   "hash": "62d4838b397f",
+   "en": ""
+  },
+  {
+   "id": "costext#0086.name",
+   "hash": "a87a2386cc3a",
+   "en": ""
+  },
+  {
+   "id": "costext#0086.desc",
+   "hash": "62d4838b397f",
+   "en": ""
+  },
+  {
+   "id": "costext#0087.name",
+   "hash": "b04048d6001b",
+   "en": ""
+  },
+  {
+   "id": "costext#0087.desc",
+   "hash": "62d4838b397f",
+   "en": ""
+  },
+  {
+   "id": "costext#0088.name",
+   "hash": "17732123b6d4",
+   "en": ""
+  },
+  {
+   "id": "costext#0088.desc",
+   "hash": "62d4838b397f",
+   "en": ""
+  },
+  {
+   "id": "costext#0089.name",
+   "hash": "17732123b6d4",
+   "en": ""
+  },
+  {
+   "id": "costext#0089.desc",
+   "hash": "62d4838b397f",
+   "en": ""
+  },
+  {
+   "id": "costext#0090.name",
+   "hash": "740b7c5a5b5e",
+   "en": ""
+  },
+  {
+   "id": "costext#0090.desc",
+   "hash": "fb811ac5db00",
+   "en": ""
+  },
+  {
+   "id": "costext#0091.name",
+   "hash": "72fc23f8cae2",
+   "en": ""
+  },
+  {
+   "id": "costext#0091.desc",
+   "hash": "fb811ac5db00",
+   "en": ""
+  },
+  {
+   "id": "costext#0092.name",
+   "hash": "2f79d7211020",
+   "en": ""
+  },
+  {
+   "id": "costext#0092.desc",
+   "hash": "fb811ac5db00",
+   "en": ""
+  },
+  {
+   "id": "costext#0093.name",
+   "hash": "7c702a0dd552",
+   "en": ""
+  },
+  {
+   "id": "costext#0093.desc",
+   "hash": "fb811ac5db00",
+   "en": ""
+  },
+  {
+   "id": "costext#0094.name",
+   "hash": "7c702a0dd552",
+   "en": ""
+  },
+  {
+   "id": "costext#0094.desc",
+   "hash": "fb811ac5db00",
+   "en": ""
+  }
+ ]
+}

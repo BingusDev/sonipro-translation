@@ -1,0 +1,120 @@
+{
+ "file": "lyrics/cd10_lyrics.bin",
+ "units": [
+  {
+   "id": "cd10_lyrics#0000.text",
+   "hash": "1a7a6950c9c6",
+   "en": ""
+  },
+  {
+   "id": "cd10_lyrics#0001.text",
+   "hash": "e40f870ec5a2",
+   "en": ""
+  },
+  {
+   "id": "cd10_lyrics#0003.text",
+   "hash": "9ed2f105dcaa",
+   "en": ""
+  },
+  {
+   "id": "cd10_lyrics#0004.text",
+   "hash": "39b21e0be0cf",
+   "en": ""
+  },
+  {
+   "id": "cd10_lyrics#0005.text",
+   "hash": "796bfea20109",
+   "en": ""
+  },
+  {
+   "id": "cd10_lyrics#0007.text",
+   "hash": "37d1a8abde6c",
+   "en": ""
+  },
+  {
+   "id": "cd10_lyrics#0008.text",
+   "hash": "d67eca8d06e2",
+   "en": ""
+  },
+  {
+   "id": "cd10_lyrics#0009.text",
+   "hash": "a1d48cf9578e",
+   "en": ""
+  },
+  {
+   "id": "cd10_lyrics#0010.text",
+   "hash": "5ac7800277e3",
+   "en": ""
+  },
+  {
+   "id": "cd10_lyrics#0011.text",
+   "hash": "002b414f5104",
+   "en": ""
+  },
+  {
+   "id": "cd10_lyrics#0012.text",
+   "hash": "e069b59f290b",
+   "en": ""
+  },
+  {
+   "id": "cd10_lyrics#0013.text",
+   "hash": "abad2c3ef922",
+   "en": ""
+  },
+  {
+   "id": "cd10_lyrics#0014.text",
+   "hash": "e069b59f290b",
+   "en": ""
+  },
+  {
+   "id": "cd10_lyrics#0015.text",
+   "hash": "002b414f5104",
+   "en": ""
+  },
+  {
+   "id": "cd10_lyrics#0016.text",
+   "hash": "e069b59f290b",
+   "en": ""
+  },
+  {
+   "id": "cd10_lyrics#0017.text",
+   "hash": "e2622c975275",
+   "en": ""
+  },
+  {
+   "id": "cd10_lyrics#0018.text",
+   "hash": "002b414f5104",
+   "en": ""
+  },
+  {
+   "id": "cd10_lyrics#0019.text",
+   "hash": "e069b59f290b",
+   "en": ""
+  },
+  {
+   "id": "cd10_lyrics#0020.text",
+   "hash": "abad2c3ef922",
+   "en": ""
+  },
+  {
+   "id": "cd10_lyrics#0021.text",
+   "hash": "e069b59f290b",
+   "en": ""
+  },
+  {
+   "id": "cd10_lyrics#0022.text",
+   "hash": "002b414f5104",
+   "en": ""
+  },
+  {
+   "id": "cd10_lyrics#0023.text",
+   "hash": "e069b59f290b",
+   "en": ""
+  },
+  {
+   "id": "cd10_lyrics#0024.text",
+   "hash": "cc95cad4c7b3",
+   "en": ""
+  }
+ ]
+}

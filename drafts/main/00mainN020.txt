@@ -1,0 +1,99 @@
+@file main/00mainN020
+# Prologue, part 2: that night at home. The Producer drifts off thinking about the singing
+# girl, and dreams of Muse, goddess of music, in her shop. She gives him the "Ticket of Fate"
+# and warns that he and "her" will share success and failure alike. He wakes up holding the
+# changed ticket.
+# Muse: gentle, formal, a little grand; smiles (ふふっ). Unnamed (???) until she introduces herself in 0029.
+# ○○○○○○ in her lines is the player's name (the game substitutes it).
+0000 | If I were the one producing that girl, what would I do...?
+0001 | .........
+0002 | No, no, that's not it.
+0003 | The question isn't how I'd produce her.
+0004 | I was supposed to be figuring out what to do about my own work from here on.
+0005 | Still, she made such an impression that I caught myself thinking about it anyway.
+0006 | I'd love to hear that voice one more time...
+0007 | Thinking back on her, I realized I'd picked up the ticket again.
+0008 | If the wind hadn't blown this away, I never would have met her...
+0009 | Maybe this ticket will lead me to her again... Yeah, right.
+0010 | But if I close my eyes, I can hear that voice again...
+0011 | ...Huh? What did her voice sound like?
+0012 | It made such an impression, but I just can't bring it back...
+0013 | I thought I'd remember it right away if I closed my eyes...
+0014 | .........
+0015 | ...I have... to remember...
+0016 | .........
+0017 | .........
+0018 @??? | --○○○○○○.
+0019 | ...Mm, huh?
+0020 @??? | --○○○○○○.
+0021 | A gentle voice was calling my name.
+0022 | Whose voice is that? It's so beautiful.
+0023 | Slowly, I opened my eyes.
+0024 | An unfamiliar sight spread out before me.
+0025 | Where on earth am I...?
+0026 @??? | Hehe. It seems you've woken up.
+0027 | The next thing I saw was a beautiful woman.
+0028 | Huh? Wh-who are you...?
+0029 | My name is ＜２＞Muse＜２＞.
+0030 | Muse... as in the goddess of music?
+0031 | That's right. To be precise, I also preside over poetry, dance, stories, the stars, and more.
+0032 | Muse said it with a hint of pride.
+0033 | But hearing something like that out of nowhere...
+0034 | Goddesses can't possibly exist. Or so I'd think, but...
+0035 | Somehow I couldn't believe the woman in front of me--Muse--was lying.
+0036 | Listen well. There is something I must tell you.
+0037 | Something you have to tell me...?
+0038 | You are about to have a fateful encounter, one that will shape the rest of your life.
+0039 | Y-you can't just spring that on me...
+0040 | When events come to pass, they do so without warning.
+0041 | Even so, it's too sudden. I don't know what I'm supposed to do...
+0042 | Trust your instincts, and trust your heart that loves music.
+0043 | My heart that loves music...
+0044 | Fate will surely smile upon you.
+0045 | I set out to make it and failed... Do I even have the right to love music anymore?
+0046 | B-but I'm already past all that...
+0047 | Believe in yourself.
+0048 | You are the one I have chosen.
+0049 | I didn't even know who she really was, and yet her words were that convincing.
+0050 | There's something strangely captivating about her...
+0051 | I understand your unease.
+0052 | So--I shall bestow this upon you.
+0053 | Suddenly, something shining appeared right in front of me.
+0054 | Hesitantly, I reached out for it.
+0055 | What's this...?
+0056 | In my hand was a single slip of paper.
+0057 | At first glance it looked like some kind of ticket, but the name of the event was missing.
+0058 | This will make your destiny unshakable and bring good fortune to many people--
+0059 | It is the ＜３＞Ticket of Fate＜３＞.
+0060 | The ＜３＞Ticket of Fate＜３＞...?
+0061 | That ticket will help guide you to your fateful encounter.
+0062 | A fateful encounter, huh...
+0063 | However.
+0064 | Should you fail to use it well and be unable to bring joy to people...
+0065 | Tragedy will surely follow.
+0066 | That was her pronouncement.
+0067 | Her words made me catch my breath.
+0068 | When that ticket glows hot...
+0069 | That will be the moment of destiny for you and for her.
+0070 | Her... You mean, me and some girl?
+0071 | Success and failure--triumph and defeat--you two shall taste them together.
+0072 | No way...
+0073 | If I make a mistake, that girl of destiny will be unhappy too...?
+0074 | Well then, may my blessing be upon you. Hehe.
+0075 | Hold on... You can't just drop all that on me out of nowhere!
+0076 | I shouted it with everything I had, but the world was already changing.
+0077 | I pray that your destiny brings happiness to many people--
+0078 | Wait--!
+0079 | Wait... huh?
+0080 | I was in my room. Same as always.
+0081 | So everything just now was a dream...?
+0082 | ...Well, obviously. Goddesses, girls of destiny...
+0083 | Oh, right, I fell asleep still clutching the ticket...
+0084 | H-huh?
+0085 | I-it's changed...
+0086 | This isn't the one I had before. This is the one Muse gave me...
+0087 | So that wasn't a dream after all?
+0088 | So this thing will be what brings me good luck... or bad luck...?
+0089 | ...Haha, no way. That can't be right.
+0090 | A strange feeling lingered in my body, but I shook it off and went to sleep.
+0091 | This time, I didn't meet Muse in my dreams.

@@ -1,0 +1,75 @@
+@file main/02mainN055
+# Week 2: the office, right after the President booked Sonico as the opening act at a rock bar's weekend show.
+# Present: the Producer and Sonico. Lesson pep talk before the show.
+# Choice 0005-0007 (White / Pink / Black): how to play the opening slot. Black's "Steal the show!"
+#   leads into 食う ("eat" = upstage) -> Sonico's puzzled "E-eat them?" (kept literal in the branch line).
+# The headliner is still a secret; the Producer jokes it might be a top star and panics her.
+# Ends on his speech: nobody will know her songs, but they'll be her fans by the end. Earnest, warm.
+0000 | Let's finally start your lessons for the live show, Sonico-chan.
+0001 | Y-yes!
+0002 | Um, so, from what the President said, I'll be the opening act... What should I be careful about?
+0003 | Hmm, let's see.
+0004 | Being the opening act means going on before the headliner and getting the crowd warmed up, but...
+0005 | Keep it low-key
+0006 | Don't get tense
+0007 | Steal the show!
+0008 | Keep it low-key, like an opening act should.
+0009 | Low-key... yes.
+0010 | Warming up the room is part of the job, but mind the crowd's stamina so they're ready for the main show.
+0011 | Y-yes! Understood!
+0012 | Just don't get too nervous, okay?
+0013 | Y-yes!
+0014 | All you have to do is give it your best in your own way, Sonico-chan.
+0015 | Understood!
+0016 | Go out there like you're going to eat the headliner alive.
+0016 ! メインを食う = "eat the headliner" (upstage them). Kept "eat" so Sonico's く、くう？ ("E-eat?") still works; the choice text uses "Steal the show!" for length.
+0017 | E-eat them?
+0018 | Yeah. Forget about being the opening act. Let's get the crowd as fired up as we possibly can.
+0019 | Y-yes! Understood!
+0020 | Yeah, just go at it with lots of energy.
+0021 | Y-yes! When you say "with energy"...
+0022 | Do you mean like, "Hiyaaah!"... that kind of feeling?
+0023 | Yeah, I think that's about right.
+0024 | Understood! I'll do my best!
+0025 | Other than that... it's also important not to let yourself get overwhelmed.
+0026 | Not get overwhelmed...
+0027 | Yeah. You can't let the crowd's energy or the mood in the room swallow you up.
+0028 | Y-yes...
+0029 | I-I tend to get carried along by that sort of thing... or, um, swallowed up by it a lot... so I'll be extra careful!
+0030 | Is that so? Then I guess it was a good thing I brought it up.
+0031 | Hau... I'm sorry...
+0032 | No, it's nothing to apologize for.
+0033 | Anyway, I've said a lot, but the main goal is to get the place fired up.
+0034 | Y-yes! The goal is to get the place fired up... I won't forget!
+0035 | Still, I really wonder who the headliner is.
+0036 | Depending on who it was, the way we'd warm up the crowd might have to change, too.
+0037 | In the end, we hadn't managed to get it out of the President.
+0038 | I wonder what kind of person they are...?
+0039 | Maybe it'll be someone like a total top star...
+0040 | Wawa, i-if that's true, then...
+0041 | ...Awawawawa!
+0042 | Wh-what should I do, Producer...!?
+0043 | I-I don't know how I could go on stage before someone like that...
+0044 | U-uuu... My heart's already pounding...
+0045 | Ah, sorry, sorry. I said something that made you nervous for no reason.
+0046 | N-no...! ...Hauuu...
+0047 | But listen, Sonico-chan. There's just one thing I want you to keep in mind.
+0048 | Y-yes...
+0049 | Since you're the opening act, hardly anyone at this show will be there to see you, Sonico-chan.
+0050 | ......
+0051 | That's the kind of stage you'll have to stand on this time, Sonico-chan.
+0052 | You'll have to sing in front of people who don't know you, Sonico-chan.
+0053 | Everyone who's famous now went down that same road. There's no way around it.
+0054 | Yes...
+0055 | So let's show the audience just how amazing Super Sonico is.
+0056 | When you step on stage, not one person in front of you will know your songs, Sonico-chan.
+0057 | But by the time it's over, they'll all be Sonico-chan fans.
+0058 | Let's make it that kind of show, and show them all what you've got.
+0059 | Producer...
+0060 | You have what it takes to do that. That's exactly why I wanted to produce you, Sonico-chan.
+0061 | ...Yes!
+0062 | Understood! I'll do my best so everyone will notice me!
+0063 | So I can put on an amazing show that everyone will remember!
+0064 | Yeah, that's the spirit.
+0065 | Let's give it our all, Sonico-chan.
+0066 | Yes! Thank you so much!
