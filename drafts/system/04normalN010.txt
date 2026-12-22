@@ -1,0 +1,4 @@
+@file system/04normalN010
+# Office, morning greeting (after week 4). Bright.
+0000 | Producer! Good morning!
+0001 | I look forward to working with you today, too!

@@ -1,0 +1,11 @@
+@file system/04llessonN010
+# Office, day. Start of live practice (after week 4). Fired up.
+0000 | Sonico-chan, today is live practice.
+0001 | Understood! I'll do my very best in the lesson!
+0002 | Ooh, you're bursting with motivation.
+0003 | I want to give everyone even more power!
+0004 | I'm all fired up to put on that kind of show!
+0005 | ...Besides, I still need lots and lots and lots more practice to be like Bellstar-san!
+0006 | All right, I hear you. Then for you, Sonico-chan, today's lesson menu is...
+0007 | Okay! Roger that!
+0008 | Then I'll give it my all!

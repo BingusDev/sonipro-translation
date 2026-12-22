@@ -1,0 +1,33 @@
+@file system/03preB010
+# Office, day. Week 3, sign of Black. Same as 03preP010, but Sonico feeds him vodka.
+0000 | Good morning!
+0001 | I look forward to working with you today, t-- Huh?
+0002 | H-hey, Sonico-chan. Morning...
+0003 | Producer, what's the matter? You look absolutely exhausted...!
+0004 | W-well, the truth is... the President made me keep drinking with her all last night.
+0005 | Ugh... My head still hurts...
+0006 | O-oh my! Th-this is terrible! Producer, could you please wait here a moment!?
+0007 | Hm? Sonico-chan, where are you... Owowow!
+0008 | She didn't even hear me call out. She'd already run out of the room.
+0009 | I would have gone after her, but I was so hung over that I couldn't even stand up.
+0010 | So I just slowly closed my eyes...
+0011 | Producer? Producer!
+0012 | Mm... mmm, mm... Sonico-chan? Are you... back...?
+0013 | Yes! Um, if you'd like, please have this!
+0014 | Mm... oh, sure...
+0015 | With my eyes still closed, I slowly took whatever was touching my lips into my mouth.
+0016 | Pfah!? Kah! Kahak, kahak, kahak!
+0017 | Wh-wh-wh-what!? Sonico-chan, what on earth is this!?
+0018 | U-um... I believe it's vodka.
+0019 | I knew it!? I mean, where did you even get that!?
+0020 | From the cabinet in the President's office. She said to use this in case of emergency!
+0021 | I-in case of emergency...
+0022 | I do get the logic of "hair of the dog." And my hangover nausea really has been blown clean away.
+0023 | But isn't vodka taking it a bit too far?
+0024 | B-but...
+0025 | I had a feeling that you were looking for something with a real kick to it, Producer!
+0026 | Oh! C-could it be... that I was mistaken...?
+0027 | Huh? N-no, maybe I was looking for that... I guess.
+0028 | Come to think of it, maybe I have wanted Sonico-chan to be edgy... or rather, aggressive, lately...
+0029 | ...Anyway, my hangover's gone, so come on, let's get started on today's schedule!
+0030 | Okay! I look forward to working with you!

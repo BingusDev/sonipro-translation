@@ -1,0 +1,12 @@
+@file system/04glessonN060
+# Office, day. After a gravure lesson, average result (variant). She takes his praise the wrong way and gets fired up.
+0000 | Thank you for today!
+0001 | Yeah, not bad. You're getting better and better.
+0002 | Oh... Really...!
+0003 | Yeah, how should I put it? It's hard to explain in words, but...
+0004 | It feels like you're becoming more idol-like.
+0005 | I-I see...
+0006 | In other words, I'm still no match for a real idol!
+0007 | Huh? No, that's not what I me--
+0008 | In other words, Bellstar-san is even more...
+0009 | Understood! I'll work harder and harder so I can become a full-fledged idol soon!

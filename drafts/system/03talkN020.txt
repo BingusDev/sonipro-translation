@@ -1,0 +1,13 @@
+@file system/03talkN020
+# Office, day. Small talk: working through Golden Week.
+0000 | Sorry for making you work through Golden Week, too.
+0001 | N-no! It's because I'm not good enough yet! I'm still nowhere near Bellstar-san...
+0002 | And I haven't been much help to you either, Producer...
+0003 | That's not true at all, though...
+0004 | But don't you want to go on a trip or something? Sorry you can't take a long vacation.
+0005 | Oh no, please don't apologize!
+0006 | I'm having fun doing my work, so I'm all right!
+0007 | And although I can't go very far...
+0008 | My friends Suzu-chan and Fuuri-chan and I do go "Hiyah!" and run off to a hot spring sometimes!
+0009 | Okay, I see. I'm glad you're getting to unwind, too. You have good friends.
+0010 | Yes!

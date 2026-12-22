@@ -1,0 +1,11 @@
+@file system/04glessonN020
+# Office, day. Start of a gravure lesson (variant). She enjoys becoming a different self.
+0000 | All right, today is a gravure lesson.
+0001 | Okay! What theme shall we go with today!
+0002 | Whoa, Sonico-chan. You're really motivated.
+0003 | Yes... The truth is, bit by bit, I've started being able to enjoy my work lately!
+0004 | Having my picture taken with all sorts of themes is, how should I put it...
+0005 | I feel like I can become someone a little different from my usual self!
+0006 | Yeah, that's a great attitude. Then here's an assignment for you, Sonico-chan...
+0007 | Understood!
+0008 | I'll give it everything I've got!

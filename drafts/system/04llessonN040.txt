@@ -1,0 +1,10 @@
+@file system/04llessonN040
+# Office, day. After live practice, great result (variant). Still full of energy.
+0000 | Thank you for today~!
+0001 | Good work... though you don't look worn out at all.
+0002 | I'm still overflowing with power!
+0003 | Ahahaha... At this rate, you'll make it through the summer just fine.
+0004 | Yes! I love summer!
+0005 | Somehow I feel like I'm getting power from the sunlight!
+0006 | Yeah, then the summer shows will be no problem, either.
+0007 | Yes! Leave it to me!

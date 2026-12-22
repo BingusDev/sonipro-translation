@@ -1,0 +1,37 @@
+@file system/04preW010
+# Office, day. Week 4, sign of White. Same as 04preP010, but she buys a girls' fashion magazine.
+0000 | Good morning!
+0001 | Good morning, Sonico-chan.
+0002 | Wawa, P-Producer!? Wh-why are you kneeling on the floor in the doorway...!
+0003 | Well, I let the President's magazines run out. My punishment is to kneel until you come, Sonico-chan.
+0004 | Stocking magazines isn't what I work here for... but I'm at the bottom of the ladder, so oh well.
+0005 | Producer... You poor thing...
+0006 | Now that you're here, Sonico-chan, I'm done kneeling. Well then, off to buy a magazine...
+0007 | Ow-ow-ow-ow-ow!!
+0008 | A-are! Are you all right!?
+0009 | Y-yeah... My legs just fell asleep, that's all...
+0010 | Auu... Producer...
+0011 | ......Oh.
+0012 | ...U-um, if there's anything I can do, please don't hesitate to tell me!
+0013 | Well, I guess all we can do is wait for the numbness to go away...
+0014 | Th-then, um...
+0015 | U-um! I'll go and buy the magazine for you, Producer!
+0016 | Huh? Sonico-chan? No, you don't have to do that...!
+0017 | ...And she's gone. But what kind of magazine is she going to... Owowowowow!
+0018 | I-I'm back!
+0019 | Welcome back. Thanks for going out of your way to buy it.
+0020 | Oh, not at all! Producer, are your legs all right?
+0021 | Look, good as new!
+0022 | By the way, what kind of magazine did you buy, Sonico-chan?
+0023 | Oh, yes! I bought this one!
+0024 | Th-this is...!
+0025 | A girls' fashion magazine...!
+0026 | Y-yes...
+0027 | Hmm, I don't get many chances to read these. Looking at one like this is kind of refreshing.
+0028 | But why did you pick this one?
+0029 | Um...
+0030 | I thought that maybe you'd like me to be much, much cuter, Producer!
+0031 | I-I see...
+0032 | Idols do need to be cute and lovable, so I feel like Sonico-chan's choice is right on target...
+0033 | U-um, so, what should I do today?
+0034 | Oh, right. Today's schedule is...

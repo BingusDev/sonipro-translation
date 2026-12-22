@@ -1,0 +1,54 @@
+@file system/02preP010
+# Office, day. Week 2, sign of Pink. He skipped breakfast after overtime; Sonico buys him a steamed bun, and it squirts him in the face.
+0000 | Good morning, Producer!
+0001 | G... good morning, Sonico-chan.
+0002 | Producer, is something the matter? Are you feeling unwell, by any chance?
+0003 | Huh? No, not especially.
+0004 | I-is that so? But somehow you look a little pale...
+0005 | No, I'm perfectly fine, see! Same as I always am...
+0005 ! His stomach growls right after this line.
+0006 | W-was that just now... your stomach growling, Producer?
+0007 | Ahaha... The truth is, the President had me work overtime yesterday. So I overslept and missed breakfast.
+0008 | Th-that won't do at all! Breakfast is the source of your energy for the day!
+0009 | U-um! If something from the convenience store is all right, I'll go and buy it!
+0010 | No, that's okay. I couldn't make you run errands for me, Sonico-chan...
+0011 | Not at all! You're always taking such good care of me, Producer!
+0012 | O-oh, yeah? Well then, maybe I'll take you up on that.
+0013 | With that, I handed Sonico-chan some money.
+0014 | Okay! What would you like?
+0015 | Let's see...
+0016 | She leaned forward to look at me, and my eyes were drawn to her face, and to her chest...
+0017 | ...? Producer?
+0018 | They sell... steamed buns, right? Any flavor you like is fine. Could you get me one?
+0018 ! Joke: 中華まん comes to mind because of what he was looking at.
+0019 | Oh, okay! Got it!
+0020 | Well then, I'm off!
+0021 | With that, Sonico-chan dashed out of the office.
+0022 | Now then, I'll make her some tea while she's out.
+0023 | I'm back!
+0024 | Oh, welcome back, Sonico-chan. That was quick.
+0025 | Yes! Here is the item you ordered, sir!
+0025 ! She plays shop clerk (ご注文のお品物).
+0026 | Yeah, thank you.
+0027 | I firmly took the steamed bun Sonico-chan held out to me.
+0028 | Mmm. I'm hungry, sure, but it really does look warm and tasty...
+0029 | Well then, thank you for the food!
+0030 | Chomp.
+0031 | Whoa! Hot!! Hot hot hot hot hot!!
+0032 | P-Producer!? Wawawawawa, th-there's meat juice all over your face!
+0033 | Th-this is terrible! I'll bring you a towel right away!
+0034 | I never thought it would turn out like this... I'm truly, truly sorry!
+0035 | No, I'm okay. It wasn't hot enough to burn me.
+0036 | But if only I hadn't bought the "Squirt! Juice Bursts Right Out Xiaolongbao Bun"...!
+0037 | No, it's my fault for not telling you what flavor.
+0038 | Just out of curiosity, though, why this bun in particular?
+0039 | W-well, that's...
+0040 | I had a feeling that what you wanted from me, Producer, was energy that just bursts right out!
+0041 | Oh... I see.
+0042 | Talking with her just now, I noticed that Sonico-chan has started to take on a sort of color, a change.
+0043 | Yes, if I had to name that color, it would be "＜３＞Pink＜３＞," I suppose.
+0044 | Now that she mentions it, maybe I have been asking Sonico-chan to be lively and active lately.
+0045 | Producer, I'm truly sorry about earlier!
+0046 | Don't worry, don't worry.
+0047 | Now that I've got some food in me, let's move on to today's schedule.
+0048 | O-okay!

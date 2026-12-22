@@ -63,3 +63,10 @@ Newest at the bottom. Each entry is dated and notes who decided.
   - イメージガール stays "image girl". ウォシュレット stays "Washlet".
   - The President's crude lines stay as crude as the Japanese ("part of the fun").
   - The "Vocanoid" CD reference (01presentN110) is not recognized; it stays a literal translation, listed as unidentified.
+- **2026-12-22, user (system batch 2 questions):**
+  - さすがプロデューサーさんです has no single standard version; it can vary as long as the message and feelings are accurate.
+  - "A Buddha in hell" (01GticketN340) stays literal.
+  - 01LticketN230#0004 goes back to the plain "that's not right". Lesson: don't add content to make a joke land.
+- **2026-12-22:** system batch 3 drafted and independently reviewed: the chapter 2-4 office scenes (`02*`, `03*`, `04*` in `script/system`; 42 scripts).
+  - 594 boxes; two reviewers read every box. Checker: 0 problems. 15,165/31,509 units done.
+  - Next: the chapter 5 and 6 system scripts, then chapter 7.

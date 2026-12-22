@@ -1,0 +1,7 @@
+@file system/04glessonN050
+# Office, day. After a gravure lesson, average result.
+0000 | H-how did I do...?
+0001 | Yeah, not bad. You're starting to look the part of a gravure idol.
+0002 | At this rate, it may not be long before we get gravure photos we could proudly show anyone.
+0003 | Th-thank you very much!
+0004 | To get to that point, I have to practice even harder...!

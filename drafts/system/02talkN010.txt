@@ -1,0 +1,15 @@
+@file system/02talkN010
+# Office, day. Small talk: April 12, Gagarin and Suzu.
+0000 | This is a bit sudden, Producer, but do you know what day April 12 is?
+0001 | Hm? What could it be? April 12... 4-1-2...?
+0002 | Yo-i-ni... "yoi niku"... Good Meat Day?
+0002 ! Number pun: 4-1-2 = yo-i-ni(ku), よいにく "good meat".
+0003 | Um, I'm afraid that's not it!
+0004 | April 12 is, believe it or not, "World Space Travel Day"!
+0005 | It's the day Mr. Gagarin became the first human ever to reach space!
+0006 | O-oh, so that's what it is.
+0007 | You're in a band called "First Astronomical Velocity," so do you know a lot about space, too?
+0008 | Um, actually... I learned this from our band's leader, Suzu-chan!
+0009 | When something catches Suzu-chan's interest, she gets completely absorbed in it...
+0010 | Huh, I see.
+0011 | Hmm, as her producer, maybe I really should know a little about Sonico-chan's friends...

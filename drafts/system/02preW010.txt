@@ -1,0 +1,53 @@
+@file system/02preW010
+# Office, day. Week 2, sign of White. Same as 02preP010, but the bun is absurdly sweet.
+0000 | Good morning, Producer!
+0001 | G... good morning, Sonico-chan.
+0002 | Producer, is something the matter? Are you feeling unwell, by any chance?
+0003 | Huh? No, not especially.
+0004 | I-is that so? But somehow you look a little pale...
+0005 | No, I'm perfectly fine, see! Same as I always am...
+0006 | W-was that just now... your stomach growling, Producer?
+0007 | Ahaha... The truth is, the President had me work overtime yesterday. So I overslept and missed breakfast.
+0008 | Th-that won't do at all! Breakfast is the source of your energy for the day!
+0009 | U-um! If something from the convenience store is all right, I'll go and buy it!
+0010 | No, that's okay. I couldn't make you run errands for me, Sonico-chan...
+0011 | Not at all! You're always taking such good care of me, Producer!
+0012 | O-oh, yeah? Well then, maybe I'll take you up on that.
+0013 | With that, I handed Sonico-chan some money.
+0014 | Okay! What would you like?
+0015 | Let's see...
+0016 | She leaned forward to look at me, and my eyes were drawn to her face, and to her chest...
+0017 | ...? Producer?
+0018 | They sell... steamed buns, right? Any flavor you like is fine. Could you get me one?
+0019 | Oh, okay! Got it!
+0020 | Well then, I'm off!
+0021 | With that, Sonico-chan dashed out of the office.
+0022 | Now then, I'll make her some tea while she's out.
+0023 | I'm back!
+0024 | Oh, welcome back, Sonico-chan. That was quick.
+0025 | Yes! Here is the item you ordered, sir!
+0026 | Yeah, thank you.
+0027 | I firmly took the steamed bun Sonico-chan held out to me.
+0028 | Mmm. I'm hungry, sure, but it really does look warm and tasty...
+0029 | Well then, thank you for the food!
+0030 | Chomp.
+0031 | Urk, th-this is...!
+0032 | P-Producer? Um, is it not to your taste?
+0033 | C-could it be... you can't eat sweet things?
+0034 | N-no, it's not that...
+0035 | This is just way too sweet... What on earth is this steamed bun...?
+0036 | U-um... It's the "1000% Reconstituted Ultra-Rich Milkshake Bun"...
+0036 ! 還元 as in "from concentrate" on juice labels.
+0037 | 1000%!?
+0038 | That's overdoing it any way you look at it...
+0039 | Just out of curiosity, why this bun in particular?
+0040 | W-well, that's...
+0041 | I had a feeling that what you wanted from me, Producer, was something sugary and sweet!
+0042 | Oh... I see.
+0043 | Talking with her just now, I noticed that Sonico-chan has started to take on a sort of color, a change.
+0044 | Yes, if I had to name that color, it would be "＜３＞White＜３＞," I suppose.
+0045 | Now that she mentions it, I think I have been asking Sonico-chan for a candy-like sweetness lately.
+0046 | Producer, I'm truly sorry for giving you something that wasn't to your taste!
+0047 | No, no, don't worry, don't worry.
+0048 | Now that I've got some food in me, let's move on to today's schedule.
+0049 | O-okay!

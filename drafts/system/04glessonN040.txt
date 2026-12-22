@@ -1,0 +1,9 @@
+@file system/04glessonN040
+# Office, day. After a gravure lesson, great result (variant).
+0000 | Thank you for today!
+0001 | Yeah, that was really good. It's hard to believe you only just became an idol.
+0002 | R-really...?
+0003 | Yeah. Different from your usual friendly charm, Sonico-chan. A radiance that only this moment has.
+0004 | And it's been captured on the film. That's how it feels to me.
+0005 | Oh, thank you very much!
+0006 | Ehehe... I'm super happy!

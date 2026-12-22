@@ -1,0 +1,4 @@
+@file system/04normalN120
+# Office, evening goodbye (variant). She thinks she could have done more.
+0000 | Thank you very much, Producer! I feel like I could have done even more today!
+0001 | I need to put more spirit into it... don't I! Well then, thank you for today!

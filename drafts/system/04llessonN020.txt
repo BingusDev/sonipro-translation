@@ -1,0 +1,10 @@
+@file system/04llessonN020
+# Office, day. Start of live practice (variant). Getting in shape for summer.
+0000 | Sonico-chan, let's do live practice today. It's almost summer, after all.
+0001 | Summer...?
+0002 | That's right. Singing and dancing nonstop on a special outdoor stage, under the blazing sun...
+0003 | So we need to build up your stamina while we can!
+0004 | I-I see~! It really would be terrible to start panicking at the last minute!
+0005 | Looks like you understand. So, about today's assignment...
+0006 | Okay! Got it!
+0007 | I'll practice as hard as I can to get ready for summer!

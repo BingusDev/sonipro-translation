@@ -1,0 +1,4 @@
+@file system/04normalN020
+# Office, morning greeting (variant). All fired up.
+0000 | Good morning! I'll give it my all again today!
+0001 | First of all... what should I do?

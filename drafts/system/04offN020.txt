@@ -1,0 +1,17 @@
+@file system/04offN020
+# Office, day. She won't take the day off unless he does, too.
+0000 | Shall we make today a day off?
+0001 | A d-day off...?
+0002 | U-um...
+0003 | Hm? What is it?
+0004 | If it's a day off, does that mean you'll be resting, too, Producer?
+0005 | No, I have work to do...
+0006 | B-but you're preparing all sorts of things for me every day, too, Producer...
+0007 | I think you should get some proper rest, too, Producer!
+0008 | But that's still... kind of difficult.
+0009 | Then I'll work, too! I can't let you be the only one working, Producer!
+0010 | ...All right.
+0011 | Then maybe I'll take today off, too.
+0012 | R-really...?
+0013 | Yeah, and if I'm resting, I'll give it my all. You get some proper rest, too, Sonico-chan.
+0014 | Okay! Thank you very much!

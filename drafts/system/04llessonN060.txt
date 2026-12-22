@@ -1,0 +1,10 @@
+@file system/04llessonN060
+# Office, day. After live practice, average result (variant). He teases her with one more song.
+0000 | Thank you for today~...
+0001 | Good work. You did well to make it to the end without running out of steam today.
+0002 | Y-yes...! If I stopped here, I'd never beat the summer sun...!
+0003 | Yeah, that's the spirit. Now drink this, and then one more song...
+0004 | Wawa! I-I'll do my b...
+0005 | Sorry, sorry, just kidding. That's it for today's lesson.
+0006 | Get plenty of rest.
+0007 | Huh? ...Oh. P-Producer~!

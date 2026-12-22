@@ -1,0 +1,32 @@
+@file system/03preW010
+# Office, day. Week 3, sign of White. Same as 03preP010, but Sonico feeds him honey.
+0000 | Good morning!
+0001 | I look forward to working with you today, t-- Huh?
+0002 | H-hey, Sonico-chan. Morning...
+0003 | Producer, what's the matter? You look absolutely exhausted...!
+0004 | W-well, the truth is... the President made me keep drinking with her all last night.
+0005 | Ugh... My head still hurts...
+0006 | O-oh my! Th-this is terrible! Producer, could you please wait here a moment!?
+0007 | Hm? Sonico-chan, where are you... Owowow!
+0008 | She didn't even hear me call out. She'd already run out of the room.
+0009 | I would have gone after her, but I was so hung over that I couldn't even stand up.
+0010 | So I just slowly closed my eyes...
+0011 | Producer? Producer!
+0012 | Mm... mmm, mm... Sonico-chan? Are you... back...?
+0013 | Yes! Um, if you'd like, please have this!
+0014 | Mm... oh, sure...
+0015 | With my eyes still closed, I slowly took whatever was touching my lips into my mouth.
+0016 | !? !?!?!?!?
+0017 | Wh-what is this!
+0018 | Um, it's honey!
+0019 | When you eat something sweet, your headache just melts away and you feel happy!
+0020 | You have some sweet, sweeeet honey too, Producer, and feel all refreshed and nice, okay♪
+0021 | E-even if you say that... Huh?
+0022 | M-my headache really is gone?
+0023 | Does honey really have that kind of effect?
+0024 | Or could it be...
+0025 | Producer? What's the matter?
+0026 | N-no, it's...
+0027 | Maybe it's thanks to Sonico-chan, who somehow seems a good bit cuter than usual.
+0028 | Anyway, let's get started on today's schedule!
+0029 | Okay! I look forward to working with you!

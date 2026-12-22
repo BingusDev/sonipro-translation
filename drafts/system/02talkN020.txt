@@ -1,0 +1,13 @@
+@file system/02talkN020
+# Office, day. Small talk: Grandma's grilled eggplant.
+0000 | Huh? Sonico-chan, what's that you're holding?
+0001 | U-um, it's some of my grandma's home cooking!
+0002 | She had me bring it, and told me to be sure to share it with everyone...
+0003 | Um, if you'd like, please try some!
+0004 | Is this... grilled eggplant?
+0005 | Yes, it's in season right now!
+0006 | But... huh? They say "Don't feed your daughter-in-law autumn eggplant." Isn't it best in early fall?
+0006 ! Proverb 秋茄子は嫁に食わすな: autumn eggplant is too good to share with a daughter-in-law.
+0007 | Um, it's called winter-spring eggplant. The ones grown down south are in season now!
+0008 | I see. Then I'll dig right in... Mm, delicious!
+0009 | Yes! Grandma's cooking is the best in the world!

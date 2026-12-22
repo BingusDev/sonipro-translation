@@ -1,0 +1,19 @@
+@file system/04talkN020
+# Office, day. Small talk: she worries he has the May blues.
+0000 | Um, Producer!
+0001 | Hm...? What is it, Sonico-chan?
+0002 | H-have you noticed anything different about your health lately?
+0003 | Like having no motivation, or feeling anxious for no reason, or suddenly feeling you have to do something...
+0004 | Hmm, I do want to make you a full-fledged idol soon, Sonico-chan! Otherwise, I'm the same as usual.
+0005 | R-really! Oh, thank goodness...!
+0006 | Thank goodness? What do you mean?
+0007 | Oh, no, the truth is, there was a show on TV called "Beware the May Blues!"
+0007 ! 五月病: the slump people feel in May, after starting a new job or school in April.
+0008 | They said anyone whose surroundings changed in April should be extra careful...
+0009 | Oh, right. We met right at the beginning of April, didn't we?
+0010 | But I'm fine. What about you, Sonico-cha--
+0011 | ...Hmm, maybe I should ask Suzu-chan and Fuuri-chan, too...
+0012 | ...Oh, is something the matter, Producer?
+0013 | ...You seem to be just fine, Sonico-chan.
+0014 | Yes...?
+0015 | With Sonico-chan, the illness would probably be the one to run away.

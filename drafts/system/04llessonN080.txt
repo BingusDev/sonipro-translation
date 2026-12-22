@@ -1,0 +1,9 @@
+@file system/04llessonN080
+# Office, day. After live practice, poor result (variant). She used up all her energy at the start.
+0000 | Thank... you... for today...
+0001 | Hahaha, are you worn out today, Sonico-chan?
+0002 | Y... yes... I went all out... and overdid it...
+0003 | You started off strong, though. Now you need to make it last to the end.
+0004 | In any case, we'll have to build up your stamina for the summer.
+0005 | O-okay...!
+0006 | I-I'll work... as hard as I can... to build up... my stamina...!

@@ -1,0 +1,4 @@
+@file system/04normalN040
+# Office, morning greeting (variant). Ready to go.
+0000 | Oh! Good morning, Producer!
+0001 | I'm all ready to go! What shall we do today?

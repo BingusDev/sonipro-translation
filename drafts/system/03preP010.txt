@@ -1,0 +1,30 @@
+@file system/03preP010
+# Office, day. Week 3, sign of Pink. He is hung over after drinking with the President; Sonico feeds him a pickled plum.
+0000 | Good morning!
+0001 | I look forward to working with you today, t-- Huh?
+0002 | H-hey, Sonico-chan. Morning...
+0003 | Producer, what's the matter? You look absolutely exhausted...!
+0004 | W-well, the truth is... the President made me keep drinking with her all last night.
+0005 | Ugh... My head still hurts...
+0006 | O-oh my! Th-this is terrible! Producer, could you please wait here a moment!?
+0007 | Hm? Sonico-chan, where are you... Owowow!
+0008 | She didn't even hear me call out. She'd already run out of the room.
+0009 | I would have gone after her, but I was so hung over that I couldn't even stand up.
+0010 | So I just slowly closed my eyes...
+0011 | Producer? Producer!
+0012 | Mm... mmm, mm... Sonico-chan? Are you... back...?
+0013 | Yes! Um, if you'd like, please have this!
+0014 | Mm... oh, sure...
+0015 | With my eyes still closed, I slowly took whatever was touching my lips into my mouth.
+0016 | S-s-s-s-s-sour!!
+0017 | Sonico-chan, what on earth is this!?
+0018 | Um, it's a pickled plum!
+0019 | Wh-why would you give me that!?
+0020 | Pickled plums are good for hangovers. That's what my grandma told me.
+0021 | Grandma runs an izakaya, so she's an expert when it comes to alcohol!
+0022 | O-oh, really.
+0023 | Producer! Are you full of energy now!?
+0024 | Yeah, I guess I am. It seems to be gone already.
+0025 | Maybe that's thanks to Sonico-chan being even livelier than usual...?
+0026 | Now then, let's get started on today's schedule!
+0027 | Okay! I look forward to working with you!

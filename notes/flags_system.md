@@ -37,9 +37,9 @@ Collected from drafting and review. ✅ marks items you have decided.
 
 ## Batch 2: chapter 1 sweets and Muse Ticket scenes (56 scripts, 561 boxes)
 **To decide**
-- **さすがプロデューサーさんです:** the main story has three versions ("You're amazing, Producer!", "You really are something, Producer.", "Just what I'd expect from you, Producer!"). The tickets use the second. Pick one standard?
-- **01GticketN340#0009, "a Buddha in hell":** a literal version of an idiom for unexpected help in a desperate place. Kept without a gloss.
-- **01LticketN230#0004:** Sonico shouts "Yoo-hoo~!" at the stars and he says "that's for mountains...". The Japanese only says "that's not right"; a small addition so the objection makes sense.
+- ✅ **さすがプロデューサーさんです:** the main story has three versions ("You're amazing, Producer!", "You really are something, Producer.", "Just what I'd expect from you, Producer!"). The tickets use the second. **Decided: it can vary, as long as the message and feelings are accurate.**
+- ✅ **01GticketN340#0009, "a Buddha in hell":** a literal version of an idiom for unexpected help in a desperate place. Kept without a gloss. **Decided: keep it literal.**
+- ✅ **01LticketN230#0004:** Sonico shouts "Yoo-hoo~!" at the stars and he objects. **Decided: the plain "that's not right...", with no added mountains joke.**
 
 **Uncertain readings**
 - **01GticketN130, the "sir" routine:** her garbled version is "S-sir, I understand, sirree!". The Japanese sounds like a cute dialect ending.
@@ -54,3 +54,23 @@ Collected from drafting and review. ✅ marks items you have decided.
 - Muse uses contractions, as in 00mainN020 and 02mainN030.
 - The six chocolate/cream versions share their text except for the sweet and the spot; so do their _a, _b and _c outcomes.
 - 07chocolate/07cream and the 07 tickets come later and should follow these.
+
+## Batch 3: chapter 2-4 office scenes (42 scripts, 594 boxes)
+**To decide**
+- Nothing open.
+
+**Uncertain readings**
+- **02preB010#0038, "Wise King Habanero Bun":** 名君 plays on the snack brand 暴君ハバネロ ("Tyrant Habanero"). The joke doesn't carry over; kept literal, nothing added.
+- **02talkN010 (4-1-2), 03talkN010 (4-2-6):** number puns. The Japanese reading is spelled out ("yoi niku", "yoi furo") because the lines make no sense without it. The 11-26 pun is left unexplained.
+
+**New terms**
+- 五月病 = the May blues
+- 世界宇宙旅行の日 = World Space Travel Day
+- 冬春なす = winter-spring eggplant
+- 中華まん = steamed bun
+- 合同ライブ = joint live
+
+**Continuity**
+- The omen scenes (02pre, 03pre, 04pre; P/B/W) share their openings word for word. Pink is the reference.
+- Producer's narration is in the past tense.
+- うう = "Uuu", あうう = "Auu"; a silent box …………。 = "......".

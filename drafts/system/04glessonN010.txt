@@ -1,0 +1,11 @@
+@file system/04glessonN010
+# Office, day. Start of a gravure lesson (after week 4). Sonico is getting the hang of it.
+0000 | Sonico-chan, let's do another gravure lesson today.
+0001 | Okay, I'll do my best!
+0002 | Yeah, good answer. You've gotten pretty used to photo shoots lately, haven't you?
+0003 | U-um, lately, little by little, I feel like I'm getting a grasp on gravure shoots...
+0003 ! 0003-0004 are one sentence; the Japanese order is swapped.
+0004 | ...and what it means to do them as an idol...!
+0005 | Yeah, keep it up. So today, let's put all that practice to use and do...
+0006 | Okay, got it!
+0007 | I look forward to working with you!

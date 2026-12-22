@@ -1,0 +1,4 @@
+@file system/04normalN130
+# Office, evening goodbye (variant).
+0000 | I want to work really hard so I can get even a little closer to Bellstar-san!
+0001 | Thank you very much for your guidance today!

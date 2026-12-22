@@ -1,0 +1,9 @@
+@file system/04glessonN070
+# Office, day. After a gravure lesson, poor result. She's down; he encourages her.
+0000 | H... how did I do...?
+0001 | Hmm, not quite there yet, I guess. We are starting to get good photos, little by little, though.
+0002 | I-I thought so... Uuu... I just can't seem to get the hang of it...
+0003 | I'm so sorry for causing you trouble!
+0004 | It's okay. As long as you have that attitude, your hard work is sure to pay off someday.
+0005 | So let's do our best together again, starting tomorrow.
+0006 | O-okay! Thank you very much...!

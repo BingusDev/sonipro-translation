@@ -1,0 +1,10 @@
+@file system/03otherN010
+# Sonico's May greeting to the fans. She will close the Golden Week joint live.
+0000 | It's May now. Hello, everyone. I'm Super Sonico!
+0001 | May means Golden Week. How will you all be spending this long holiday?
+0002 | Ever since my idol debut, every day has been one surprise after another, and now there's one more!?
+0003 | I get to close the show at a joint live this Golden Week, believe it or not! Yaaay, clap clap clap~♪
+0003 ! トリ = the last act of the night (headliner, as in 03mainN010).
+0004 | I'm super nervous, but it's a very important role, so I'll do my very best!
+0005 | If you still don't have plans for Golden Week, please, please come and listen to me sing!
+0006 | That's all from me, Super Sonico♪

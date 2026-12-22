@@ -18,7 +18,7 @@ This repository holds tools, notes and our English text only. **It contains no g
 
 ## Status (2026-12-22)
 - **Main story:** 13,537/13,537 boxes translated and reviewed, covering the common route plus the Pink, White and Black routes.
-- **System scripts:** 1,034 of 3,757 boxes translated and reviewed (all of `99other` and all chapter 1 scripts).
+- **System scripts:** 1,628 of 3,757 boxes translated and reviewed (all of `99other` and the chapter 1-4 scripts).
 - **Not started:**
   - side stories (`script/sub`, about 13,900 boxes)
   - mail and challenge text

@@ -1,0 +1,11 @@
+@file system/03talkN010
+# Office, day. Small talk: Good Bath Day.
+0000 | Come to think of it, on my way here I saw a poster at a bathhouse: "April 26 is Good Bath Day"...
+0001 | I see! 4-2-6, yo-fu-ro... "yoi furo," a good bath!
+0001 ! Number pun: 4-2-6 = yo-(i)-fu-ro, よいふろ "good bath".
+0002 | But November 26 fits the wordplay better, doesn't it?
+0002 ! 11-26 = i-i-fu-ro, いいふろ "good bath". Real-life Good Bath Day.
+0003 | Wah! Y-you're absolutely right!
+0004 | Oh, but if you love baths, isn't it a bargain to have lots of bath days in one year!?
+0005 | I-I see... You may have a point there.
+0006 | I often take ＜１＞half-body baths＜１＞ at home, too, so I think I understand how they feel...

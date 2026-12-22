@@ -1,0 +1,10 @@
+@file system/04offN010
+# Office, day. He gives her a day off; she worries she isn't good enough yet.
+0000 | Let's take today off.
+0001 | Huh! A d-day off...?
+0002 | B-but I still can't do anything well at all... I need to practice more...
+0003 | Even so, it's no good to rush things too much.
+0004 | Besides, deciding for yourself how to spend a day off is really important, too.
+0005 | Instead of just lazing around, let's look for something you can do because it's your day off.
+0006 | I-I see~... Something I can do because it's my day off!
+0007 | Then I'll take my day off properly and make it a worthwhile one!

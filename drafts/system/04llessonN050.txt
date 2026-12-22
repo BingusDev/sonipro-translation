@@ -1,0 +1,9 @@
+@file system/04llessonN050
+# Office, day. After live practice, average result.
+0000 | Producer, how did I do...?
+0001 | Yeah, that was pretty good, Sonico-chan.
+0002 | With this, I think your energy will get through to the audience, too, Sonico-chan.
+0003 | Oh... Thank you very much! Hearing you say that, I...
+0004 | But don't let your guard down! There's got to be a lot more to you than this, Sonico-chan!
+0005 | Next time, I expect you to show me even better singing and dancing.
+0006 | O-okay! I'll do my best!

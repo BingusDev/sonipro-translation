@@ -1,0 +1,9 @@
+@file system/04glessonN030
+# Office, day. After a gravure lesson, great result.
+0000 | How did I do!
+0001 | Yeah, we got some really great photos!
+0002 | At this rate, I can't wait for the big names to come to us with gravure offers.
+0003 | Th-thank you very much!
+0004 | So, will this bring me even a little closer to Bellstar-san...?
+0005 | That's one more reason we have to make you famous, so that you get offers from all over.
+0006 | Okay! I'll work even harder than ever!

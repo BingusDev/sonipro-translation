@@ -1,0 +1,18 @@
+@file system/04llessonN030
+# Office, day. After live practice, great result. She dreams of a live that makes him dance.
+0000 | Producer, how did I do!
+0001 | Wow, that was amazing, Sonico-chan!
+0002 | It was so perfect that even I, the one supposed to be coaching you, felt like dancing along!
+0003 | Th-then let's do it together!
+0004 | No, no... I doubt I could keep up with your dancing to the very end, Sonico-chan.
+0005 | O-oh, I see... That's too bad.
+0006 | ......
+0007 | ...Sonico-chan?
+0008 | A live that would really make you start dancing, Producer...
+0009 | Someday, I want to be able to put on a live like that!
+0010 | Um, when that time comes... will you... dance with me...?
+0011 | Y... yeah. All right.
+0012 | R-really!
+0013 | If you can pull off that kind of dance, Sonico-chan.
+0014 | O-okay! I'll be counting on you!
+0015 | Hmm, maybe I'd better build up a little stamina myself...

@@ -1,0 +1,14 @@
+@file system/04talkN010
+# Office, day. Small talk: Mother's Day.
+0000 | Oh, by the way...
+0001 | The flower shop I pass on my way to the office was selling lots of carnations today!
+0002 | Hm? Oh, that's right... It's almost Mother's Day, isn't it?
+0003 | Do you send your mother anything, Producer?
+0004 | Hmm, I've never done that sort of thing before. It feels kind of embarrassing.
+0005 | O-oh, is that so...
+0006 | I hardly ever even go home, so I really do feel like I ought to do something.
+0007 | Th-then I think you definitely should!
+0008 | Um, y-you're very busy, Producer... Oh, b-but that's because of me...
+0009 | Um, I know you don't have much free time, but even just a call would surely, surely make her happy!
+0010 | Y... yeah. You may be right. I'll get in touch with her.
+0011 | Yes! Please, please do!

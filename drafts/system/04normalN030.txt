@@ -1,0 +1,4 @@
+@file system/04normalN030
+# Office, morning greeting (variant). Eager to learn.
+0000 | Good morning! Will you teach me lots of things again today!
+0001 | I want to be a proper idol! Producer!
