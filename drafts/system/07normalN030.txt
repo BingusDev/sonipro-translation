@@ -1,0 +1,4 @@
+@file system/07normalN030
+# Office, morning greeting (variant). He catches her muttering to herself.
+0000 | The new me... The new me...
+0001 | Oh, wah! P-Producer! G-good morning! Ehehe... Um, what shall we do today!?

@@ -1,0 +1,20 @@
+@file system/05talkN010
+# Office, day. Small talk: festivals. The Producer briefly turns into the President.
+0000 | Producer... do you like festivals and things like that?
+0001 | Wh-what's this all of a sudden? Is there a festival nearby or something?
+0002 | No, it's not that. I was just thinking there have been a lot of big festivals lately!
+0003 | Last weekend was Asakusa's Sanja Festival, and before that, the Kanda Festival in Kanda and Akihabara.
+0004 | Oh. Now that you mention it, it was on the news.
+0005 | I didn't go, but do you like festivals, Sonico-chan?
+0006 | Yes! When lots of people are smiling, I feel happy just watching them!
+0007 | Fuuri-chan's smile shines even brighter, too, when she goes around the food stalls!
+0008 | Hahaha...
+0009 | And the portable shrines are amazing! Seiya, soiya! Seiya, soiya! Each neighborhood parades around...
+0010 | ......
+0011 | H... huh? Producer, is something the matter?
+0012 | Could you do that "seiya, soiya" one more time?
+0013 | Huh? "Seiya, soiya"? Um...
+0014 | Seiya, soiya! Seiya, soiya! Seiya, soiya! Seiya, soiya!
+0015 | I've got it! Next up is Wasshoi Girl! The age of Wasshoi Girl is coming!
+0015 ! わっしょい: the shout of people carrying a portable shrine.
+0016 | Producer! You're starting to sound like the President~!

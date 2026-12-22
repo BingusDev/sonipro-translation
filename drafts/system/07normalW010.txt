@@ -1,0 +1,18 @@
+@file system/07normalW010
+# Office, day. Week 7, White route: Miyako joins as special coach, with muffins and tea.
+0000 | Yes~, good morning~.
+0001 | Wawa, M-Myako-san? Good morning...!
+0002 | But why are you here, Myako-san... Oh, huh? What's this sweeeet smell...?
+0003 | Yes~. These are the special muffins we serve at Nyan Q~.
+0004 | O-oh my! And there's even tea...!
+0005 | Yes~. I've just finished getting teatime ready~.
+0006 | Myako-san... It's a kind thought, but that's not what we need your help with!
+0007 | Ara ara~, is that so~?
+0008 | Sonico-chan, I mentioned this the other day, but this is our special instructor, Miyako Miya-san.
+0009 | Oh...!
+0010 | Ufufu~, being introduced so properly like this~ makes me a little bashful~. Right, Corleonis~?
+0011 | Ah... To make our new concept a reality, Myako-san will be helping us from today on.
+0012 | ...Y-yes!
+0013 | I'm very happy~ that I, too, get to help make Sonico-san all fluffy~.
+0014 | Myako-san... Um, from today on, I humbly ask for your guidance and encouragement!
+0015 | Yes~. After teatime, let's do our best to make you an idol who's sweeter than muffins~.

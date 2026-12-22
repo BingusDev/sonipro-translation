@@ -1,0 +1,4 @@
+@file system/07normalN130
+# Office, evening goodbye (variant).
+0000 | Producer! I... can do more, much more!
+0001 | So please keep producing me... more and more! Thank you for today!

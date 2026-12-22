@@ -1,0 +1,4 @@
+@file system/07normalN010
+# Office, morning greeting (week 7 on: the new Sonico). Eager.
+0000 | Good morning, Producer!
+0001 | I'll give it everything I've got, so I can properly become the new me!

@@ -1,0 +1,30 @@
+@file system/05preP010
+# Office, day. Week 5, sign of Pink. The President wants a game for her nephew's birthday; Sonico picks a dancing game.
+0000 | Good morning, Producer!
+0001 | Good morning, Sonico-chan.
+0002 | Huh...? Producer, are you reading...
+0003 | ...a ＜１＞video game magazine＜１＞, by any chance!?
+0004 | Oh... yeah.
+0005 | But I don't think I've really seen you playing games before, Producer...
+0006 | Well, the truth is, the President asked me for a favor. She's getting her nephew a birthday present.
+0007 | But I haven't played any games at all lately. Are you good at games, Sonico-chan?
+0008 | Um, I wouldn't say I'm good at them, but... I often play together with my friend Suzu-chan!
+0009 | Oh, really. Then I'd like your advice. What kind of game do you think we should give her nephew?
+0010 | Huh? Um... h-her nephew, right...!
+0011 | In that case... hmmmmm...
+0012 | Sonico-chan took the magazine from me and thought it over in earnest.
+0013 | Hmmmmmmmm~~...!
+0014 | It's one of her good points that she gives everything her all, but she doesn't have to think that hard...
+0015 | I-I've decided!
+0016 | Um, how about this game!?
+0017 | Hm? Let's have a look. This is...
+0018 | "Dancing Music News Bureau 5"... Oh! It's a game where you dance to the music.
+0018 ! Made-up title that echoes real ones (踊る大捜査線, Space Channel 5).
+0019 | Yes! It's super fun to move your body, hiyaaah~! to the music you love~♪
+0020 | What's more! In the story, you solve all sorts of incidents entirely by dancing, believe it or not!
+0021 | The power of song and dance bringing peace... Isn't that just wonderful~!
+0022 | Ahahaha. But remember, I'm not buying it for you, Sonico-chan.
+0023 | ...Ah! Wa, wawa, th-that's right! I-I'm sorry...!
+0024 | Sonico-chan hurriedly bowed her head.
+0025 | Once she starts thinking about music, I guess she gets completely absorbed in it.
+0026 | And that's when she shines brightest to me: when she's just her usual self.

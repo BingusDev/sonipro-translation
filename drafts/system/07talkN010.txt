@@ -1,0 +1,13 @@
+@file system/07talkN010
+# Office, day. Small talk: the summer solstice.
+0000 | ...Producer, you look really sleepy.
+0001 | Hm... Well, I'm just a little short on sleep.
+0002 | Oh... I-I knew it. It's a burden on you, because I'm struggling with this new direction...
+0003 | Ahaha. That's not it, so don't worry.
+0004 | I'm sleepy because I wake up too early. See, it's been getting light so early in the morning lately.
+0005 | I'm ＜１＞not a morning person＜１＞, so I hadn't really noticed...
+0006 | I-I see~... Now that you mention it, the days have been super long lately!
+0007 | Oh, right. Come to think of it, it's already the summer solstice.
+0008 | But... it still feels too early for summer somehow... It's a mysterious season.
+0009 | Yeah. It's only June, and it's already the solstice. It does feel kind of mysterious.
+0010 | Yes! It really is mysterious, somehow...

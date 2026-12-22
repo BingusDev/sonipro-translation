@@ -1,0 +1,43 @@
+@file system/06preP010
+# Office, day. Week 6, sign of Pink. The President makes him study CDs of idols she has worked with; Sonico picks "The Pinkies".
+0000 | Good morning, Produ-- Wawawawa!
+0001 | Oh... Good morning, Sonico-chan.
+0002 | Wh-what happened? There's an incredible number of CDs on your desk...!
+0003 | Well, the President told me to realize how narrow my outlook is. She gave me these to study.
+0004 | They're CDs by idols the President has been involved with in one way or another.
+0005 | I had no idea the President had worked with so many idols...
+0006 | Um... "Sannai-Maruyama Girl"-san... "Kamegaoka Girl"-san... "Omori Girl"-san?
+0006 ! All real Jomon-period archaeological sites.
+0007 | Yeah. Apparently she ran a thing called the Jomon Girls Project: history idols based on Jomon ruins.
+0008 | Their catchphrase was "Hunt down my pottery-pattery heart!"
+0008 ! 土器ドキ: doki (pottery) + dokidoki (heartbeat); 狩って (hunt) also sounds like 買って (buy).
+0009 | ...There's no way that sold.
+0010 | And these are... "Systema Girl"-san, "Kuntao Girl"-san, "Nguni Girl"-san? Wh-what in the world...?
+0011 | They're martial arts from around the world. She tried to crown the first world champion of fighting idols.
+0012 | Their catchphrase was "Fall in love, fall unconscious!" ...Apparently.
+0013 | O-ooh~... How should I put it, um... That's certainly original!
+0014 | You don't have to force yourself to be nice. I'm not getting any good ideas out of these anyway.
+0015 | W-well... But, um, maybe the President has her own reasons for this!
+0016 | Then did you see any CDs that might be useful, Sonico-chan?
+0017 | W-well, let's see... U-um... Hmm...
+0018 | I think it's just the President making one of her crazy demands, though...
+0019 | F-for example, something like this one, perhaps!
+0020 | Huh!? There was one!? And th-this is...
+0021 | "The Pinkies"... Now that's an old one.
+0022 | Well, they're the ones who made the world aware of idols. The originals... you could say.
+0023 | I've heard so much about them!
+0024 | Well, even I never got to see them in their day, though.
+0025 | But why did you choose this CD? You haven't listened to them that much, have you, Sonico-chan?
+0026 | R-right. I haven't listened to their CDs over and over or anything like that...
+0027 | I saw a video of one of their lives at my grandma's house long ago, and a vague impression stayed with me!
+0028 | I see, a live video... What were "The Pinkies" like in your memory, Sonico-chan?
+0029 | They were super sparkly! It felt like they were sharing their happiness with me!
+0030 | And yet their smiles were so natural... So completely themselves... They were truly wonderful.
+0031 | That's why...!
+0032 | I want to be lively, too, in my own way! I want to bring that energy to everyone!
+0033 | When I saw the cover... that's what I thought.
+0034 | ...I see.
+0035 | Not just imitating somebody else.
+0036 | Sonico-chan should be Sonico-chan.
+0037 | I just need to make the most of her charm.
+0038 | Maybe that's... one way to look at it, too...?

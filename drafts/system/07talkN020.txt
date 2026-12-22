@@ -1,0 +1,16 @@
+@file system/07talkN020
+# Office, day. Small talk: UFO Day, by way of Suzu and Fuuri.
+0000 | Wawawa, th-this is terrible!
+0001 | ...Huh? What's wrong, Sonico-chan?
+0002 | U-um, I completely forgot about June 24!
+0003 | June 24...? Is it some kind of special day?
+0004 | Yes! Actually...
+0005 | June 24 is UFO Day all over the world~! ...That's what Suzu-chan said!
+0006 | UFO Day?
+0007 | What do you even do on that day?
+0008 | Um, I'm not really sure, but...
+0009 | From the stroke of midnight, you look up at the sky and eat tons of yakisoba~! ...So says Fuuri-chan!
+0009 ! UFO is also a well-known brand of instant yakisoba in Japan. Not explained in the text.
+0010 | It sounds super fun, but... eating yakisoba that late at night... I'd worry about digestion and all that!
+0011 | I get the feeling there's a fundamental misunderstanding here.
+0012 | Huh! I-is there...?

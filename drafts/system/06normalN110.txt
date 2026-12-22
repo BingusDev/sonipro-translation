@@ -1,0 +1,4 @@
+@file system/06normalN110
+# Office, evening goodbye (week 6 on).
+0000 | Thank you for today! Producer!
+0001 | Well then... see you tomorrow! Please excuse me!

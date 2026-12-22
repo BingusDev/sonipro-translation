@@ -1,0 +1,16 @@
+@file system/07normalB010
+# Office, day. Week 7, Black route: Kurumi joins as special coach. Kurumi rough, the Producer cheeky and then scared.
+0000 | Hey, you're early, Sonico.
+0001 | Wah! Wawa, K-Kamijou-san? Wh-what are you doing here...?
+0002 | Hahaha, Sonico-chan. You think Kamijou-san would come here for no reason? However idle she may look...
+0003 | Ahh?
+0004 | Eek... P-please don't glare at me like that...
+0005 | ...U-um, Sonico-chan. This is our special instructor, Kurumi Kamijou-san.
+0006 | Oh...!
+0007 | ...That's how it is.
+0008 | To make our new concept a reality, Kamijou-san will be helping us from today on.
+0009 | ...Y-yes!
+0010 | I've heard most of it from Sakura and that producer over there.
+0011 | ...Kamijou-san! From today on, I humbly ask for your guidance and encouragement!
+0012 | Yeah... If I'm doin' this, I'm doin' it right. We're goin' all out to be number "one."
+0012 ! ナンバー「ワン」: "one" also sounds like a dog's bark (her dog hat). Kept plain.

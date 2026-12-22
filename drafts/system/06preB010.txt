@@ -1,0 +1,46 @@
+@file system/06preB010
+# Office, day. Week 6, sign of Black. Same as 06preP010, but she picks a sexy adult-oriented unit.
+0000 | Good morning, Produ-- Wawawawa!
+0001 | Oh... Good morning, Sonico-chan.
+0002 | Wh-what happened? There's an incredible number of CDs on your desk...!
+0003 | Well, the President told me to realize how narrow my outlook is. She gave me these to study.
+0004 | They're CDs by idols the President has been involved with in one way or another.
+0005 | I had no idea the President had worked with so many idols...
+0006 | Um... "Sannai-Maruyama Girl"-san... "Kamegaoka Girl"-san... "Omori Girl"-san?
+0007 | Yeah. Apparently she ran a thing called the Jomon Girls Project: history idols based on Jomon ruins.
+0008 | Their catchphrase was "Hunt down my pottery-pattery heart!"
+0009 | ...There's no way that sold.
+0010 | And these are... "Systema Girl"-san, "Kuntao Girl"-san, "Nguni Girl"-san? Wh-what in the world...?
+0011 | They're martial arts from around the world. She tried to crown the first world champion of fighting idols.
+0012 | Their catchphrase was "Fall in love, fall unconscious!" ...Apparently.
+0013 | O-ooh~... How should I put it, um... That's certainly original!
+0014 | You don't have to force yourself to be nice. I'm not getting any good ideas out of these anyway.
+0015 | W-well... But, um, maybe the President has her own reasons for this!
+0016 | Then did you see any CDs that might be useful, Sonico-chan?
+0017 | W-well, let's see... U-um... Hmm...
+0018 | I think it's just the President making one of her crazy demands, though...
+0019 | F-for example, something like this one, perhaps!
+0020 | Huh!? There was one!? And th-this is...
+0021 | Qu... "Queen"!?
+0021 ! 女王様 also means dominatrix; the next box says it isn't the rock band.
+0022 | S-Sonico-chan? You may have the wrong idea, but this, um, isn't the world-famous rock band...
+0023 | It's a slightly sexy idol unit for grown-ups...
+0024 | Y-yes, I know! It's a-all right~!
+0025 | Um... Sonico-chan, could it be that you want to try something sexy like this...?
+0026 | Huh...? Oh! Awawa! N-no! Um, that's not what I meant!
+0027 | A-and besides, I don't think these grown-up clothes would look good on me...!
+0028 | So, oh, um, no, that's not the point. How should I put it, um...
+0029 | Um...?
+0030 | Um, what I mean is! They perform in this style for the sake of their fans, don't they?
+0031 | Y-yeah... I guess so. For people with slightly unusual tastes, who'd like women like this to torment them...
+0032 | U-um... Producer!
+0033 | If I were the one tormenting you... what would you think...?
+0034 | Huh? Y-you, Sonico-chan...?
+0035 | U-um... It is weird, isn't it! I-I'm sorry...!
+0036 | Besides, I'm sure I could never live up to your expectations...!
+0037 | N-no! That's not true!
+0038 | I think... Probably...
+0039 | I-is that so...? Auu...
+0040 | Sonico-chan's sudden words made me raise my voice without thinking.
+0041 | But Sonico-chan wouldn't just start saying something this outlandish out of nowhere...
+0042 | Is this the conclusion she's come to in her own way, after seeing how I produce her...?

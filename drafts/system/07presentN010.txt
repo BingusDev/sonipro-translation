@@ -1,0 +1,10 @@
+@file system/07presentN010
+# Office, day. A gift (generic cute item), week 7 on.
+0000 | Thanks for all your hard work, Sonico-chan. I brought you a gift today.
+0001 | A g-gift!?
+0002 | Wawa, th-this is...! It's s-super cute~!
+0003 | U-um, is it really all right for me to have this...?
+0004 | Of course. I'd be happy if you took good care of it.
+0005 | Y-yes, of course...! I'll treasure it!
+0006 | Uuu~... I'm so happy! Producer!
+0007 | Thank you very much for the wonderful gift!

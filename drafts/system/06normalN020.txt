@@ -1,0 +1,4 @@
+@file system/06normalN020
+# Office, morning greeting (variant). A slightly forced smile.
+0000 | Oh, good morning! Producer!
+0001 | Um... What shall we do today!?

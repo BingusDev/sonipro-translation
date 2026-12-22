@@ -1,0 +1,4 @@
+@file system/07normalN020
+# Office, morning greeting (variant). All prepared.
+0000 | Good morning, Producer! I'm completely, perfectly ready to go!
+0001 | I'll work as hard as I can, so will you teach me lots of things again today!?

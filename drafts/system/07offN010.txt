@@ -1,0 +1,12 @@
+@file system/07offN010
+# Office, day. Day off (week 7 on). She wants to keep practicing; he tells her to step back and look at herself.
+0000 | Let's take today off.
+0001 | A d-day off...? B-but...
+0002 | Um, I'm still all right. I need to get more used to this!
+0003 | So if you'd let me practice more...!
+0004 | No, today is a day off.
+0005 | B-but, um, I have to get closer to all my fans...!
+0006 | No. Just getting closer doesn't mean you'll get good results.
+0007 | Sometimes you also need to look at where you stand objectively.
+0008 | Ob-jec-tive-ly... Hmmmm...
+0009 | A-all right. I'll take on the challenge!

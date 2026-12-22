@@ -1,0 +1,32 @@
+@file system/05preW010
+# Office, day. Week 5, sign of White. Same as 05preP010, but she picks a cute undersea game.
+0000 | Good morning, Producer!
+0001 | Good morning, Sonico-chan.
+0002 | Huh...? Producer, are you reading...
+0003 | ...a ＜１＞video game magazine＜１＞, by any chance!?
+0004 | Oh... yeah.
+0005 | But I don't think I've really seen you playing games before, Producer...
+0006 | Well, the truth is, the President asked me for a favor. She's getting her nephew a birthday present.
+0007 | But I haven't played any games at all lately. Are you good at games, Sonico-chan?
+0008 | Um, I wouldn't say I'm good at them, but... I often play together with my friend Suzu-chan!
+0009 | Oh, really. Then I'd like your advice. What kind of game do you think we should give her nephew?
+0010 | Huh? Um... h-her nephew, right...!
+0011 | In that case... hmmmmm...
+0012 | Sonico-chan took the magazine from me and thought it over in earnest.
+0013 | Hmmmmmmmm~~...!
+0014 | It's one of her good points that she gives everything her all, but she doesn't have to think that hard...
+0015 | I-I've decided!
+0016 | Um, how about this game!?
+0017 | Hm? Let's have a look. This is...
+0018 | "Forest of Aquatic Creatures"...?
+0018 ! Made-up title that echoes どうぶつの森 (Animal Crossing).
+0019 | Yes! You get to be friends with aquatic creatures on a coral reef in the sea!
+0020 | You go swimming together, and decorate your house nicely...
+0021 | As you go further in the game, I hear that even a megalodon shows up!
+0022 | ...Sounds like a game you'd like, Sonico-chan. But why did you choose this one?
+0023 | U-um... Well, that's...
+0024 | You gather lots of star sand among the colorful corals and grow the forest... They're all so cute~♪
+0025 | Th-that sure is cutesy...
+0026 | Huh...? Oh, i-is it...?
+0027 | Honestly, I do wonder if a boy would get hooked on this... but it's very much like Sonico-chan.
+0028 | If only we could bring out this side of her more...

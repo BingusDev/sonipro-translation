@@ -1,0 +1,16 @@
+@file system/07presentN020
+# Office, day. A gift: a souvenir ramen set, week 7 on. She talks him into eating it together.
+0000 | Thanks for all your hard work, Sonico-chan. I brought you a gift today.
+0001 | Wah! A g-gift!?
+0002 | Th-this is! The legendary...! The souvenir ramen set!
+0003 | And isn't it a rare item, sold only in its home region...?
+0004 | Something this precious... Um, I...
+0005 | I bought it just for you, Sonico-chan, so don't say that. Please take it... okay?
+0006 | Auu... Th-then, um, won't you eat it together with me, Producer...?
+0007 | ...But...
+0008 | ......Uuu.
+0009 | ...A-all right. I'm no match for you, Sonico-chan...
+0010 | Ehehe, thank you very much!
+0011 | But... it really does look delicious... My tummy is already rumbling...
+0012 | Then let's eat it later. Together... of course.
+0013 | Oh... Yes! Producer!

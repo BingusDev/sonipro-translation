@@ -74,3 +74,23 @@ Collected from drafting and review. ✅ marks items you have decided.
 - The omen scenes (02pre, 03pre, 04pre; P/B/W) share their openings word for word. Pink is the reference.
 - Producer's narration is in the past tense.
 - うう = "Uuu", あうう = "Auu"; a silent box …………。 = "......".
+
+## Batch 4: chapters 5-6, plus the chapter 7 greetings, days off, gifts and small talk (31 scripts, 403 boxes)
+**To decide**
+- Nothing open.
+
+**Uncertain readings**
+- **06preP010#0008, "Hunt down my pottery-pattery heart!":** the Japanese also puns hunt/buy (狩って/買って). That half is not carried over.
+- **07normalB010#0012, number "one":** may hint at a dog's bark (ワン). Kept plain.
+- **07talkN020 (UFO Day and yakisoba):** plays on the UFO brand of instant yakisoba. Not explained in the text.
+
+**New terms**
+- 特別講師 = special instructor
+- 縄文ガールズプロジェクト = Jomon Girls Project
+- ピンキーズ = The Pinkies
+- 女王様 (idol unit) = Queen
+- くゅにゅーもみゅみょむ = Kyunyu Momyumyomu
+- ワッショイ娘 = Wasshoi Girl
+
+**Continuity**
+- The openings of 05pre and 06pre (P/B/W) are shared word for word.

@@ -1,0 +1,12 @@
+@file system/07offN020
+# Office, day. Day off (variant). He sees that she's tired.
+0000 | Shall we make today a day off?
+0001 | A d-day off...?
+0002 | I'm very happy that you're thinking of me! ...But I can't afford to rest...!
+0003 | It's good that you're fired up about trying something new, but spirit alone isn't enough.
+0004 | The kind of work you do has changed, so the fatigue is piling up.
+0005 | I-is that so...?
+0006 | Don't you trust your producer's eyes?
+0007 | N-no! That's not what I meant at all!
+0008 | Then take it easy and rest today. Promise me. Okay?
+0009 | O-okay! Thank you very much!

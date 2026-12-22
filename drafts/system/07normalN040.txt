@@ -1,0 +1,4 @@
+@file system/07normalN040
+# Office, morning greeting (variant). Aiming for Bay Fest.
+0000 | Good morning! I look forward to working with you today, too!
+0001 | I'm going to be in Bay Fest, no matter what! All riiight! Let's do this~!

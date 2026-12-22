@@ -1,0 +1,31 @@
+@file system/05preB010
+# Office, day. Week 5, sign of Black. Same as 05preP010, but she picks a zombie shooter.
+0000 | Good morning, Producer!
+0001 | Good morning, Sonico-chan.
+0002 | Huh...? Producer, are you reading...
+0003 | ...a ＜１＞video game magazine＜１＞, by any chance!?
+0004 | Oh... yeah.
+0005 | But I don't think I've really seen you playing games before, Producer...
+0006 | Well, the truth is, the President asked me for a favor. She's getting her nephew a birthday present.
+0007 | But I haven't played any games at all lately. Are you good at games, Sonico-chan?
+0008 | Um, I wouldn't say I'm good at them, but... I often play together with my friend Suzu-chan!
+0009 | Oh, really. Then I'd like your advice. What kind of game do you think we should give her nephew?
+0010 | Huh? Um... h-her nephew, right...!
+0011 | In that case... hmmmmm...
+0012 | Sonico-chan took the magazine from me and thought it over in earnest.
+0013 | Hmmmmmmmm~~...!
+0014 | It's one of her good points that she gives everything her all, but she doesn't have to think that hard...
+0015 | I-I've decided!
+0016 | Um, how about this game!?
+0017 | Hm? Let's have a look. This is...
+0018 | "Shot For Dead"!? An FPS where you gun down zombies!?
+0018 ! Title is in English in the Japanese text.
+0019 | Yes! I thought a boy would be sure to like this kind of game!
+0020 | But isn't it a little violent...
+0021 | Not at all! Mowing down the zombies that stand in your way, one after another, feels super good~♪
+0022 | There was something intense about Sonico-chan's expression as she said that.
+0023 | I play FPS games quite a lot, too. For example, let's see~! Um...
+0024 | Was that always the kind of personality she had?
+0025 | ...And then! The enemies attack, and I go "Gyaaah~!" but use my psychic powers to go kaboom...!
+0026 | Or... did I wish for her to have that kind of personality?
+0027 | ...Oh, h-huh? Producer?

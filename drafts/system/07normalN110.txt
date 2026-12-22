@@ -1,0 +1,4 @@
+@file system/07normalN110
+# Office, evening goodbye (week 7 on).
+0000 | Thank you very much for today, too! Taking on a challenge is hard, but it's fun, isn't it!
+0001 | Well then, Producer! Please excuse me!

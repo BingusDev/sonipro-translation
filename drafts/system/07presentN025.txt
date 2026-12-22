@@ -1,0 +1,20 @@
+@file system/07presentN025
+# Office, day. A gift: hard-to-get macarons, week 7 on. She can't bring herself to eat them; he teases her.
+0000 | Thanks for all your hard work, Sonico-chan. I brought you a gift today.
+0001 | Wawa... A g-gift!?
+0002 | ...Th-these are! O-oh my, they're macarons!
+0003 | And they're from that famous shop where you have to stand in a super long line... aren't they?
+0004 | ...U-um, is it really all right for me to have these...?
+0005 | Of course it is. I bought them just for you, Sonico-chan.
+0006 | Th-thank you very much! Uuu~, they look delicious...
+0007 | Oh... but these macarons are so hard to get... It somehow feels like a waste to eat them...
+0008 | But then these special macarons will really go to waste...
+0009 | ...Uuu, but, but, it still feels like such a waste...
+0010 | ...Well then, I'll just eat them all myself~.
+0011 | Huh...? Oh...!
+0012 | Sorry, just kidding.
+0013 | P-Producer~...
+0014 | But... Sonico-chan, just now you looked really disappointed... like you really wanted them.
+0015 | Whaaa!? Wah! Um, that was, um, well...!
+0016 | Then shall we eat them together later?
+0017 | Oh... Y-yes! Let's! L-let's do that~... Ehehe...
