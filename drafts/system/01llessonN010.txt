@@ -1,0 +1,12 @@
+@file system/01llessonN010
+# Office, day. Start of a live lesson. She's nervous without her bandmates.
+0000 | Sonico-chan, let's do some live practice today.
+0001 | Y-yes! A live!
+0002 | You don't have to be that nervous.
+0003 | D-do I really look that ner... vous?
+0003 ! She trips over her words (見えますで、しょうかっ). Kept as a misplaced break.
+0004 | Yeah, very.
+0005 | Uuu... I usually have my friends beside me, so I don't get this nervous...
+0006 | It's okay. Try singing the next song while remembering how it usually feels.
+0007 | I understand!
+0008 | I'll stay calm and do my best!

@@ -1,0 +1,14 @@
+@file system/01presentN050
+# Office, day. A gift: a worldwide bestselling album (unnamed).
+0000 | Actually, I've got a gift for you, Sonico-chan.
+0001 | Whaat!? B-but is it some kind of special day...?
+0002 | No, no, it's because you're always working so hard. Just think of it as a thank-you for that.
+0003 | Here you go.
+0004 | Wawa, this CD is...!
+0005 | Yeah, it's a famous album that's selling all over the world... Do you maybe already have it?
+0006 | No, I know of it, but I don't have it...
+0007 | U-um, i-is it really all right for me to have it?
+0008 | Yeah, please take it.
+0009 | By the way, this album's composer has also written songs for an artist you like, Sonico-chan.
+0010 | Really!? Th-then I'll listen to it with all my heart!
+0011 | Thank you very much, Producer!

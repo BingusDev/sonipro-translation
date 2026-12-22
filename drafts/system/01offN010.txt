@@ -1,0 +1,9 @@
+@file system/01offN010
+# Office, day. He gives her the day off; she vows to rest as hard as she can, then notices something's odd.
+0000 | Let's take today off.
+0001 | A-a day off...?
+0002 | You're always working hard, Sonico-chan. You have to take proper breaks in between.
+0003 | Whatever you do, don't push yourself too hard.
+0004 | I-I understand... I'll do my very best to rest!
+0005 | ...H-huh?
+0005 ! She notices that "doing her best" at resting is exactly what he just told her not to do.

@@ -1,0 +1,6 @@
+@file 99other/99system04
+# Home, morning of Sonico's first live as an idol, at Chaotic Rush. Proud and nervous.
+0000 | Today is Sonico-chan's very first live.
+0000 ! 初めてのライブ: her first as an idol; she already plays live with her band. Kept as the Japanese has it.
+0001 | The Super Sonico I produce is about to appear before an audience! I'm starting to get nervous...
+0002 | ＜２＞Chaotic Rush＜２＞, where she's playing, is a live house full of ardent fans. We need to set up, so let's get going.

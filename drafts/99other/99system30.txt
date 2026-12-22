@@ -1,0 +1,4 @@
+@file 99other/99system30
+# Office, day. He stops giving Sonico any more food gifts today (a limit message).
+0000 | Come to think of it, the President's manual warned: "Idols must never overeat!"...
+0001 | Let's leave it at this for today.

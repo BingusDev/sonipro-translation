@@ -1,0 +1,5 @@
+@file 99other/99systemT2
+# Home, night, after the trial Muse Ticket. Confused, tired.
+0000 | Huh? Was that just now... a dream? ...Was it??
+0001 | I don't even remember coming home... Maybe I'm tired.
+0002 | I'll get ready for tomorrow and go to bed early.

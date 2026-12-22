@@ -1,0 +1,9 @@
+@file system/00otherN010
+# Sonico's monthly greeting for April, spoken straight to the players. Polite, bright, a little flustered.
+0000 | It's April now. Hello, everyone. My name is Super Sonico!
+0001 | Spring is the season of school entrance ceremonies. Have you all gotten used to your new lives yet?
+0002 | When I'd just started college, it was a bit tough until I settled in. I got lost on campus, was late a lot...
+0003 | Getting lost and being late are things I still do every now and then, though...
+0004 | Um... I mean, things like that included, I'm enjoying college life to the fullest!
+0005 | Spring is the season of new encounters. I'll be praying that you all have wonderful ones!
+0006 | This has been Super Sonico♪

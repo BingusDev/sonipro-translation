@@ -1,0 +1,11 @@
+@file system/01glessonN080
+# Office, day. After a gravure lesson, poor result (variant). Tired and apologetic, then sincere.
+0000 | Th-thank you for today...
+0001 | Good work. Are you tired?
+0002 | Y-y-yes... It's, um, different from the shoots I've done before, I suppose...
+0003 | Um, I'm sorry I couldn't do it well...
+0004 | It's no wonder. Lives and gravure... It's like wearing two hats at once.
+0004 ! 二足のわらじ ("wearing two pairs of straw sandals") = holding two jobs. "Wearing two hats" is the English idiom.
+0005 | B-but I'm having so much fun with my work as an idol!
+0006 | Yeah, having fun with it is what matters most. Don't forget that feeling.
+0007 | Producer... Okay! I won't!

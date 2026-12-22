@@ -1,0 +1,5 @@
+@file 99other/99system26
+# Home, morning. Kurumi asks for a fill-in again, after the change of direction. He hopes it's kindness.
+0000 | A stage request from Chaotic Rush. "We're an act short. You'll fill in, right?" It was half a threat, but...
+0001 | I'm sure that was Kamijou-san's way of helping us get used to our new direction... It was, right? Surely.
+0002 | To repay her kindness, too, we have to put on a good stage. All right, let's go and do our best!

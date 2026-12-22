@@ -1,0 +1,9 @@
+@file system/01glessonN020
+# Office, day. Start of a gravure lesson (variant).
+0000 | All right, let's do a gravure lesson.
+0001 | Yes! I look forward to it!
+0002 | Idols don't just do music. If a sponsor offers us a magazine ad, you have to be able to handle it.
+0003 | You need to be able to meet any kind of request.
+0004 | What kind of practice should I do for that?
+0005 | O... okay, I understand.
+0006 | I'll take on the challenge, so I can meet any request at all!

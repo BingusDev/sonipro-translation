@@ -1,0 +1,4 @@
+@file system/01normalN010
+# Office, morning greeting at the start of a week (early game). Formal and nervous.
+0000 | Producer! G-good morning!
+0001 | I'm still very inexperienced, but I humbly ask for your guidance and encouragement!

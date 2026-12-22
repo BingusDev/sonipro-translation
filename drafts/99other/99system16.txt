@@ -1,0 +1,5 @@
+@file 99other/99system16
+# Home, morning. First modelling request from a client (a flyer). Eager but careful.
+0000 | Our first modeling request from a client is here.
+0001 | Modeling for a flyer, huh... It's a cute product that fits Sonico-chan's image perfectly.
+0002 | But we've only just started, so no getting careless. I have to greet the client, so I'll go in early.

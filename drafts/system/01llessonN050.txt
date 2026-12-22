@@ -1,0 +1,11 @@
+@file system/01llessonN050
+# Office, day. After a live lesson, average result. She misses her band; he says he's with her.
+0000 | H-how did I do?
+0001 | Yeah, you've still only just started, but I'd say you're doing well, considering.
+0002 | Th-thank you very much!
+0003 | B-but... um... how should I put it...
+0004 | At our usual lives, I feel like I can sing much, much more freely...
+0005 | You usually have your bandmates with you, too.
+0006 | Ah, yes! I think that's exactly it!
+0007 | Then you'll be fine. Sonico-chan the idol has me right by her side.
+0008 | Y... yes! Producer!

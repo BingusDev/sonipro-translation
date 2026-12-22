@@ -1,0 +1,16 @@
+@file system/01presentN090
+# Office, day. A gift: a "cursed" blues CD. The Producer hams it up; Sonico takes it dead seriously.
+0000 | The time has finally come to give you this, Sonico-chan.
+0001 | Y-yes?
+0002 | I agonized over it for ages, but now I can give it to you.
+0003 | H-huuuh!? B-but... um... did I do something wrong...?
+0004 | The time has come! Now, take it!
+0005 | Y-yes!
+0006 | ...Wh-what's this...?
+0007 | This, you see... is a CD that a devil sold me at a certain crossroads.
+0007 ! Robert Johnson's crossroads legend plus the "27 Club". Unnamed in the Japanese.
+0008 | F-from Mr. Devil...
+0009 | They say whoever listens to this CD dies at 27, but I'm sure you'll be fine, Sonico-chan...!
+0010 | I-I understand! I'll overcome it, I promise!
+0011 | I really want you to listen to this and break new ground!
+0012 | Yes! I'll do my very best!

@@ -1,0 +1,16 @@
+@file system/01presentN040
+# Office, day. A gift: an album by an unnamed star known for a meat dress.
+0000 | Here you go, Sonico-chan.
+0001 | Yes...? Oh, what's this...?
+0002 | A gift for you, Sonico-chan, for always working so hard.
+0003 | Whaaat!? B-but... is it really all right?
+0004 | Yeah. It's a famous album, so you might already have it, though.
+0005 | Um... Oh, I know the person on this cover!
+0006 | She's well known in Japan too. She's even been picked as one of the world's most influential artists.
+0007 | Yes, um... I believe she was wearing a super original outfit!
+0008 | Yeah... The meat dress and all that surprised me, too.
+0008 ! Clearly Lady Gaga, but the game doesn't name her, so neither do we. The Japanese gives no gender; "she" follows the reference.
+0009 | I hope you'll do something that amazing too someday, Sonico-chan. Give it a listen if you like.
+0010 | Y-yes! Thank you very much! I'll do my best to follow her example!
+0010 ! リスペクト here is close to "follow her example", which is why he tells her not to overdo it.
+0011 | ...Okay, but just in moderation.

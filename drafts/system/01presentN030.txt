@@ -1,0 +1,16 @@
+@file system/01presentN030
+# Office, day. A gift: an acclaimed album by an unnamed band.
+0000 | Actually, I have a gift for you today, Sonico-chan.
+0001 | Huh? B-but...
+0002 | You're always working hard for us, after all. I hope you'll like it...
+0003 | Is this... a music CD?
+0004 | Yeah, though you might already have it...
+0005 | Oh, I've seen this cover before!
+0006 | It's a CD that even won a best record award overseas.
+0007 | Wawa, it did!? I had no idea...
+0008 | They say this is the album where the band broke new ground.
+0008 ! The band and album are never named (clues: a genre shift, a boy waking from a coma). Kept vague, per the house rule.
+0009 | There's even a story that a boy who loved this band woke up from a coma when he heard this album.
+0010 | Th-that's amazing!
+0011 | Listen to this and break new ground yourself, Sonico-chan.
+0012 | Y-yes! Thank you very much! I'll do my very best!

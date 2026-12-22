@@ -1,0 +1,5 @@
+@file 99other/99system27
+# Home, morning. George's request for a Tanabata (July 7) live at 4649. Hopeful.
+0000 | There's a request from George-san at 4649 for a Tanabata live.
+0000 ! 七夕 (July 7): people write wishes on paper strips, which is why 0001 talks about a wish. Kept as "Tanabata".
+0001 | We want to play Bay Fest... Let's put our hearts into this one, so that wish of ours comes true, too.

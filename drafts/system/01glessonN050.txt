@@ -1,0 +1,8 @@
+@file system/01glessonN050
+# Office, day. After a gravure lesson, average result.
+0000 | H-how did I do?
+0001 | Yeah, not bad. I'd say you're getting used to shoots.
+0002 | Th-thank you very much!
+0003 | I hope I can get the hang of being photographed as an idol, even if it's little by little!
+0004 | Well, don't be so stiff. Just get a feel for it bit by bit.
+0005 | Okay! I'll do my very best!

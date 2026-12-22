@@ -1,0 +1,8 @@
+@file 99other/99system15D
+# Home, morning of Bay Fest, clear-sky version (a counterpart of 99system15). Disbelief, then resolve.
+0000 | When I woke up in the morning... the sky outside was clear.
+0001 | This isn't a dream, is it?
+0002 | I pinched my cheeks over and over, but I was definitely in the real world.
+0003 | Did our wish reach the heavens?
+0004 | Either way, now that it's come to this, there's no room for excuses.
+0005 | What was it that the two of us were aiming for? Let's go to the Bay Fest venue and find out!

@@ -1,0 +1,7 @@
+@file system/01llessonN060
+# Office, day. After a live lesson, average result (variant).
+0000 | Th-thank you for today.
+0001 | Good work, Sonico-chan. That went pretty well.
+0002 | Y-yes! I feel like I'm getting used to dancing while I sing, little by little.
+0003 | Yeah, but this is only the beginning. The dances will get harder bit by bit, too.
+0004 | Y-yes! I hope I can keep up without causing you any trouble!

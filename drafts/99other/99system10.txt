@@ -1,0 +1,6 @@
+@file 99other/99system10
+# Home, morning of the seaside event (chapter 8). He gets carried away about swimsuits, then catches himself.
+0000 | This time it's a seaside event!
+0001 | The sea means swimsuits! To make the most of Sonico-chan's charms, something even more daring...!
+0002 | ...No, enough weird ideas. Time's limited until Bay Fest, so we should play it straight.
+0003 | Sonico-chan's popularity seems to be on the rise, too. All right, it's the seaside, so let's ride this wave!

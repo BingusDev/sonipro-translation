@@ -1,0 +1,15 @@
+@file system/01presentN070
+# Office, day. A gift: the first album of a big beat pioneer (unnamed).
+0000 | Sonico-chan, I have a gift for you today.
+0001 | A gift... Wait, whaat!?
+0002 | You don't have to be that surprised.
+0003 | B-but I'd really feel bad...!
+0004 | It's fine, don't worry about it. I'm giving it to you because I want to.
+0005 | Here you go.
+0006 | Wawa, i-is this... a music CD?
+0007 | Yeah, it's the first album by a band that pioneered big beat.
+0007 ! ビックビート = the 1990s dance genre "big beat". The band isn't named.
+0008 | I didn't know about that one...
+0009 | I figured you might as well hear it. It's not that famous an album, but it might give you some ideas.
+0010 | I-I understand. Thank you very much, Producer!
+0011 | I'll listen to it very closely, and hopefully make use of it from now on!

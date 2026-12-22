@@ -1,0 +1,9 @@
+@file system/01glessonN010
+# Office, day. Start of a gravure lesson (early game). Sonico eager.
+0000 | Sonico-chan, today is a gravure lesson.
+0001 | Okay! Got it!
+0002 | It's different from your gravure shoots so far. Idols have their own way of presenting themselves.
+0003 | An idol's way of presenting herself... What would that be like!?
+0004 | Okay... I understand!
+0004 ! The practice theme is shown between 0003 and 0004, so she is answering an explanation we don't see.
+0005 | I'll do my very best to look like an idol!

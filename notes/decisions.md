@@ -51,3 +51,8 @@ Newest at the bottom. Each entry is dated and notes who decided.
 - **2026-12-22:** wave 4 (chapters 10–13: common scenes, finale, Pink, White, Black) drafted and reviewed.
   - White and Black were prefilled from the reviewed Pink route (tools/prefill_route.py). Twin scenes are kept in sync with tools/sync_pair.py.
   - **Main story complete (13,537 units).** Checker: 0 problems. Routes and all 15 twin pairs verified in sync.
+- **2026-12-22:** system batch 1 drafted and independently reviewed: all of `99other` (57 scripts) plus the chapter 1 routine scripts in `script/system` (`00otherN010`, `01glesson`, `01llesson`, `01normal`, `01off`, `01present`; 38 scripts).
+  - 473 boxes; 56 review fixes applied. Checker: 0 problems. 14,010/31,509 units done.
+  - Very short scripts share one summary per group instead of one each.
+  - Open questions are in notes/flags_system.md.
+  - Next: the chocolate/cream gift scripts and tickets of chapter 1, then the chapter 2-6 system scripts.

@@ -1,0 +1,8 @@
+@file 99other/99systemB12
+# Black route. Home, morning of Kurumi's overnight training (10mainB030). Shares 0000-0002 and 0004 with P12/W12.
+0000 | A ticket to Bay Fest isn't the goal.
+0001 | If anything, you could say we'd finally made it to the starting line to compete with Bellstar Hoshikage.
+0002 | To win from here, I have to produce her in a way that gets across more of Sonico-chan's charm.
+0003 | Overnight training... That's what Kamijou-san said.
+0004 | I have no idea what we'll be doing, but she's the key person in how I produce Sonico-chan.
+0005 | For Sonico-chan's sake, too, I'll trust Kamijou-san and head to the meeting place.

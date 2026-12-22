@@ -1,0 +1,7 @@
+@file 99other/99system31
+# At the Muse Shop: Muse has just told him to stay calm, and won't let him leave without buying (see the mood of 02mainN030).
+0000 | Stay calm, huh. Sure, I might get nervous when I give a gift, but today I'm just going to look...
+0000 ! No scene text comes before this script; "stay calm" answers a line of Muse's shown by the shop itself.
+0001 | This pressure to buy, it's like a clip joint! What kind of goddess is she?
+0001 ! ぼったくりバー: a bar that traps and overcharges its customers.
+0002 | Oh well, I guess I've got no choice here.

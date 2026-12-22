@@ -1,0 +1,5 @@
+@file 99other/99system24
+# Home, morning. Kurumi has set up a solo live for them, with a taunt. He rises to it.
+0000 | "I set up a solo live just for you guys." Kamijou-san threatened me again. She's always so sudden...
+0001 | She even taunted me: "Don't go runnin' off with your tail between your legs."
+0002 | After hearing that, Sonico-chan and I can't keep quiet. Let's go and let Sonico-chan run wild!

@@ -1,0 +1,6 @@
+@file 99other/99system56
+# Home, morning. The President phones: the Bay Fest audition result is out (chapter 5/6).
+0000 | Today I woke up to a phone call from the President.
+0001 | She said, "Hurry up and get to the office! It's time for the big ta-da results announcement!"
+0002 | In other words, the results of the Bay Fest audition are finally out.
+0003 | It sounds like Sonico-chan's been told too, so I'd better hurry to the office.

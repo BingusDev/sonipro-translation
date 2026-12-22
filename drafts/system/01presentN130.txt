@@ -1,0 +1,9 @@
+@file system/01presentN130
+# Office, day. A gift: a golden guitar pick, a "magic item".
+0000 | Thanks for all your hard work, Sonico-chan. I brought you a gift today.
+0001 | Th... this is...!? Wawawa! It's so bright!
+0002 | C-could it be a golden guitar pick!?
+0003 | They say it's a magic item that brings out even more of your charm, Sonico-chan... apparently.
+0004 | Will you use this to play even better music?
+0005 | Th... thank you very much!
+0006 | Super Sonico will do her very best to live up to your expectations, Producer!

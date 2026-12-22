@@ -1,0 +1,5 @@
+@file 99other/99system53
+# Home, morning of the poster shoot for the seaside event (chapter 8). Confident.
+0000 | The new Sonico-chan is going over well. Next is a seaside event, a good chance to create a buzz.
+0001 | In that case, we'll need to make a poster to announce the event.
+0002 | Our instructor is a great ally, too. I have to keep up with her. Time to head to the photo studio.

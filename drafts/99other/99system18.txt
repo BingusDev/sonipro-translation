@@ -1,0 +1,7 @@
+@file 99other/99system18
+# Home, morning. Image-girl job for a new Washlet (bidet toilet seat). Deadpan, a little worried.
+0000 | Image girl for a top company. It's an ad for a Washlet... Is that the power of Sonico-chan's charm?
+0000 ! ウォシュレット is TOTO's real brand name for a bidet toilet seat. Kept, since the next box says "toilet industry".
+0001 | Apparently it's a new product, and they said they want to stir up a fresh breeze in the toilet industry...
+0002 | What kind of toilet goddess will Sonico-chan be? I'm a bit uneasy, but anyway, off to the office.
+0002 ! トイレの女神さま probably nods to the 2010 hit song "Toilet no Kamisama". Kept as is.

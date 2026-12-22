@@ -1,0 +1,9 @@
+@file 99other/99systemW12
+# White route. Home, morning of Miyako's overnight training (10mainW030). Shares 0000-0004 (except the name) with P12/B12.
+0000 | A ticket to Bay Fest isn't the goal.
+0001 | If anything, you could say we'd finally made it to the starting line to compete with Bellstar Hoshikage.
+0002 | To win from here, I have to produce her in a way that gets across more of Sonico-chan's charm.
+0003 | All we need is for her to win over the wild animals... That's what Myako-san said.
+0003 ! In 10mainW020 Miyako words this differently, but here the Japanese repeats the Pink line (Hibiki) exactly, so the English does too.
+0004 | I have no idea what we'll be doing, but she's the key person in how I produce Sonico-chan.
+0005 | For Sonico-chan's sake, too, I'll trust Myako-san and head to the meeting place.

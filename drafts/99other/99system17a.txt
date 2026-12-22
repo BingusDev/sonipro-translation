@@ -1,0 +1,6 @@
+@file 99other/99system17a
+# Home, morning. First weekly-magazine gravure. The President is overexcited; he wants to show more than Sonico's chest.
+0000 | A weekly magazine gravure job at last... It's a classic job for an idol, so I hope we get good photos.
+0001 | "At last! Boom!! Ginormous boobs!!!" the President cheered. I must show Sonico-chan's more than her chest.
+0001 ! 大爆乳 follows the house rule (乳 = "boobs", 胸 = "chest").
+0002 | The cameraman needs to behave himself, too. Okaaay, let's get fired up and head to the office!

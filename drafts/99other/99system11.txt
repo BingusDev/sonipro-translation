@@ -1,0 +1,8 @@
+@file 99other/99system11
+# Home, morning of Summer Dream Fest (chapter 9), the last chance at Bay Fest. Tense, resolute.
+0000 | Today is Summer Dream Fest. The fateful stage for winning the last ticket to Bay Fest.
+0001 | The top finishers in the online vote will gather and compete with their singing and dancing.
+0002 | Only the one who takes first place in the audience vote will win the right to perform at Bay Fest.
+0003 | Whether they'll accept the new Sonico-chan or not... My true worth as a producer is on the line.
+0003 ! The Japanese has a typo (そに子ちゃんのを). Read as 新しいそに子ちゃんを.
+0004 | Now that we've come this far, all we can do is give it everything we've got. Okay, off to the venue.

@@ -1,0 +1,4 @@
+@file 99other/99system40
+# Variant of 99system38.
+0000 | This time, how about we try\n"＜３＞（課題１）＜３＞" and "＜３＞（課題２）＜３＞"?
+0000 ! See 99system38.

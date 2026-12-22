@@ -1,0 +1,16 @@
+@file system/01presentN110
+# Office, day. A gift: a legendary "Vocanoid" CD. The Producer speaks in a wistful trance; Sonico is worried about him.
+0000 | To tell the truth, I'm really torn about whether to give this to you, Sonico-chan...
+0001 | Y-yes...?
+0002 | But it looks like the time has come when I have to give it to you as a gift.
+0003 | U-um, if it's something precious, then, um, I really couldn't take it...
+0004 | No, it's fine. I've got a train to catch, you see. Looks like the strike's about over, so I have to go.
+0004 ! The train, the strike and "it'll shine beautifully" (0010) look like quotes from a specific musician or song that I couldn't identify. Translated literally.
+0005 | P-Producer... This is a CD... right...?
+0006 | Yeah... It's a Vocanoid CD, made by a legend.
+0006 ! ボーカノイド is the game's parody spelling of Vocaloid, so "Vocanoid".
+0007 | By a legend...?
+0008 | Be careful. This CD has a very mysterious charm.
+0009 | I-I understand! I'll brace myself and listen to it!
+0010 | The weather's nice today, so I bet it'll shine beautifully.
+0011 | P-Producer...? Producer...!

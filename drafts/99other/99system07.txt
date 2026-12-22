@@ -1,0 +1,6 @@
+@file 99other/99system07
+# Home, morning of the Bay Fest audition at Chaotic Rush (chapter 5). Determined.
+0000 | The big summer music event that everyone dreams of, the "Tokyo Bay Festival"...
+0001 | Today is the all-important audition for a spot on that grand stage.
+0002 | I'm sure our formidable foe, Bellstar Hoshikage, will be there too...
+0003 | Now, let's go to Chaotic Rush and settle things with our rival!

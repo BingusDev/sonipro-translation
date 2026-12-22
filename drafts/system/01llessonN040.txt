@@ -1,0 +1,9 @@
+@file system/01llessonN040
+# Office, day. After a live lesson, great result (variant). She has discovered that dancing is fun.
+0000 | Th-thank you for today!
+0001 | Yeah, good work. That was time really well spent.
+0002 | You've only just started dancing, but you're already doing it so well.
+0003 | Y-yes! When the music starts, my body just starts moving on its own!
+0004 | I never thought dancing would be this much fun!
+0005 | Yeah. Let's keep finding out just how fun dancing can be.
+0006 | Yes! I'll do my very best!

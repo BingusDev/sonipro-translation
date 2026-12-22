@@ -1,0 +1,6 @@
+@file 99other/99system14
+# Home, the day before Bay Fest. A day off, but he can't settle.
+0000 | The "Tokyo Bay Festival" is finally tomorrow.
+0001 | I've told Sonico-chan to take the day off, so she won't be tired.
+0002 | I meant to forget about work for once myself... but somehow I can't settle down.
+0003 | Maybe I'll go to the station area and look for a change of pace.

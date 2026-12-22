@@ -1,0 +1,4 @@
+@file 99other/99system38
+# The two themes of a shoot (filled in by the game) are announced. Keep both placeholders exactly.
+0000 | This time, let's go with\n"＜３＞（課題１）＜３＞" and "＜３＞（課題２）＜３＞."
+0000 ! （課題１）/（課題２） are the game's own variables and must stay in Japanese. The theme names' English and their final width still need an in-game check.

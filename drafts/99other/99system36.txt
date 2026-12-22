@@ -1,0 +1,4 @@
+@file 99other/99system36
+# Home, day. The first kind of client request appears (tutorial). Matter-of-fact.
+0000 | A request from a client, huh... So there are jobs like this, too.
+0001 | I'm pretty sure this was in the manual, too...

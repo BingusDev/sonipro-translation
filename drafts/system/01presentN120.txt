@@ -1,0 +1,14 @@
+@file system/01presentN120
+# Office, day. A gift: a metal CD by a "demon king". The Producer is headbanging; Sonico is scared but polite.
+0000 | YEAAAH!!
+0001 | P-Producer!? You're whipping your head around, wh-what's going on...!?
+0002 | I got my hands on the coolest CD ever, so I figured I'd give it to you, Sonico-chan!
+0003 | It was so cool that I went and listened to it first, but it's yours!
+0004 | H-huuuh!? ...Um, th-thank you very much...?
+0005 | The guy in this band is even called the Demon King, so brace yourself, listen, and get totally hooked!
+0005 ! 魔王 ("demon king") is the unnamed musician's nickname; not identified.
+0006 | Y-yes. B-but it feels a little scary...
+0007 | You'll be fine! It's only like that at first!
+0008 | ...I understand! I-I'll do my very best!
+0009 | And then let's go YEAAAH together!
+0010 | ...Y-yeaah...?

@@ -1,0 +1,16 @@
+@file system/01presentN060
+# Office, day. A gift: an album by an unnamed idol group turned rock legends.
+0000 | Sonico-chan, do you have a minute?
+0001 | Y-yes, what is it?
+0002 | You're always working hard, Sonico-chan, so I'm giving you this as a gift.
+0003 | Whaaat!? B-but is it really all right...?
+0004 | Yeah. Actually, I really want you to hear it, Sonico-chan.
+0005 | Ah... Y-yes! Well then...
+0006 | Um... Oh, this album is...!
+0007 | Right, it's by the group that went from world-famous idols to the most famous rock band there is today.
+0007 ! Clearly the Beatles; unnamed in the Japanese, so left unnamed.
+0008 | By the way, this album's in Guinness World Records, too... Did you maybe already have it?
+0009 | N-no!
+0010 | You've probably heard most of the songs on it, but it won't hurt to own it.
+0011 | Besides, if you're a musician, there's no getting around this band.
+0012 | Th-thank you very much! I'll listen to it properly!

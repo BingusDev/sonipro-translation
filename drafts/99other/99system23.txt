@@ -1,0 +1,5 @@
+@file 99other/99system23
+# Home, morning. Kurumi needs a fill-in act at Chaotic Rush. He half suspects he's being threatened.
+0000 | "We're an act short. Fill in, got it?" Kurumi Kamijou-san sounded scary... Is this okay? Is it a threat?
+0001 | Chaotic Rush is famous for its hard-to-please customers. We have to get proper results even there.
+0002 | A producer turns a crisis into a chance. I'll go there and support Sonico-chan with all I've got!

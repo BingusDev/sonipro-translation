@@ -1,0 +1,8 @@
+@file system/01presentN020
+# Office, day. A gift: a souvenir ramen set. She loves ramen.
+0000 | Thanks for all your hard work, Sonico-chan. I brought you a gift today.
+0001 | Wawa! Th-this is... the legendary...! The souvenir ramen set!
+0002 | And it's a rare item, sold only in its home region!
+0003 | I-is it really all right for me to have something this precious...?
+0004 | Of course. Take it home and enjoy it.
+0005 | Y-yes! Thank you very much, Producer!

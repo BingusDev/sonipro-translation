@@ -1,0 +1,9 @@
+@file system/01glessonN070
+# Office, day. After a gravure lesson, poor result. She's down; he encourages her.
+0000 | H-how did I do...?
+0001 | Well, I guess this is about what to expect at first.
+0002 | S-so it really was no good?
+0003 | It's true that you'd have a hard time appearing in public the way you are now.
+0004 | I... suppose so...
+0005 | But that's exactly why we're having lessons. It just makes the effort all the more worthwhile.
+0006 | Ah, yes! I'll try even harder, and then harder still!

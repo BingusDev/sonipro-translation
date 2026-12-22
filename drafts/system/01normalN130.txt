@@ -1,0 +1,4 @@
+@file system/01normalN130
+# Office, evening goodbye (variant).
+0000 | I still have a long way to go, but I'll do my best to live up to your expectations, Producer!
+0001 | Well then, thank you for today!

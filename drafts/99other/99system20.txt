@@ -1,0 +1,6 @@
+@file 99other/99system20
+# Home, morning. A hamburger-chain ad. He jumbles it at first ("a cow!"), then drools over her free smile.
+0000 | Sonico-chan is finally becoming a cow!
+0001 | No, wait!! It's a shoot for that hamburger place, the one they call our national dish!
+0002 | Sonico-chan's smile for 0 yen? I'm so jealous...! I'll go into this shoot with a smile, too!
+0002 ! スマイル０円: McDonald's Japan's menu famously lists "Smile: 0 yen". Kept without a gloss.

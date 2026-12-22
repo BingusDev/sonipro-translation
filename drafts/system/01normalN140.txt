@@ -1,0 +1,4 @@
+@file system/01normalN140
+# Office, evening goodbye (variant). She hurries off to review.
+0000 | Thank you for today, Producer!
+0001 | Um, I want to review right away so I don't forget anything. I'm sorry, please excuse me!

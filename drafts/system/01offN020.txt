@@ -1,0 +1,14 @@
+@file system/01offN020
+# Office, day. オフ = "day off", but Sonico takes it as "power off" and starts switching off her phone.
+0000 | We're off today.
+0001 | Oh, off... Okay, got it!
+0002 | Let's see, off, off, offff--!
+0002 ! Stage directions: she looks at her phone while a remote-control sound plays, so she is switching things off. The off/off pun works the same in English.
+0003 | Sonico-chan? What are you doing?
+0004 | Huh? Y-you said off, so I'm turning off the power...
+0005 | No, that's not it, Sonico-chan! By off, I mean a day off.
+0006 | ...Wawa! I-I'm sorry! I didn't realize it was that kind of off...!
+0007 | Um, I never imagined I'd get a day off... I thought we were saving electricity...
+0008 | W-well, I guess you're still not used to this kind of work.
+0009 | But today, make sure you give your body a proper rest. Got it?
+0010 | Y-yes! Thank you very much!!

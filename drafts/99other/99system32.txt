@@ -1,0 +1,3 @@
+@file 99other/99system32
+# Home, day. He is too troubled to set a schedule (a "can't do this yet" message). Talking to himself.
+0000 | If I schedule while I'm troubled, I'll just confuse Sonico-chan. I can't do anything yet...

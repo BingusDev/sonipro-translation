@@ -1,0 +1,11 @@
+@file system/01llessonN020
+# Office, day. Start of a live lesson (variant). Singing while dancing is new to her.
+0000 | All right, Sonico-chan! It's live lesson time!
+0001 | Y-yes! G-got it!
+0002 | You're stiff. Is dancing not your thing after all?
+0003 | Well... um... I don't have any trouble with playing live, but...
+0004 | I'm still not used to dancing while I sing...
+0005 | It's okay. That's exactly why we have lessons.
+0006 | Ah, yes! Then could you please tell me today's assignment?
+0007 | Okay! Got it!
+0008 | I'll dance as hard as I can!

@@ -1,0 +1,10 @@
+@file 99other/99system35
+# Home, night. A letter from Muse explaining Muse Gold (tutorial); the Muse Ticket glows. He reads it aloud, puzzled.
+0000 | A letter's pretty unusual these days. Who could it be from...?
+0001 | "To you, who have found a wonderful partner, I shall impart the knowledge of 'Muse Gold.'"
+0002 | "The happier you make people, and the better your work turns out, the more 'Muse Gold' you will build up."
+0003 | "From your Muse..."
+0004 | Muse... the one I saw in my dream!? Is this somebody's prank...?
+0005 | Hmmm... Wait, this is no time to be fretting over something like that.
+0006 | There are so many things I need to think about right now. Let's do this!
+0007 | I guess I'll check what I can do at home...

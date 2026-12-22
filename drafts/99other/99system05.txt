@@ -1,0 +1,5 @@
+@file 99other/99system05
+# Home, morning. Kurumi has called them back to Chaotic Rush for a live with many rival acts. Cautiously optimistic.
+0000 | Kamijou-san, the owner of Chaotic Rush, seems pretty hostile to me at first glance...
+0001 | But if she's called us back in spite of that, it must mean she has high hopes for Sonico-chan's music.
+0002 | It seems we'll share the bill with a lot of rivals today... I'll go early so Sonico-chan doesn't lose her nerve.

@@ -1,0 +1,7 @@
+@file system/01glessonN060
+# Office, day. After a gravure lesson, average result (variant).
+0000 | Th-thank you for today.
+0001 | Yeah, good work. I feel like I saw a new side of your charm again today, Sonico-chan.
+0002 | O-oh, not at all! I'm still so inexperienced...!
+0003 | Yeah, maybe so. That's why you need to keep getting more and more practice in.
+0004 | I-I understand! Practice is everything!

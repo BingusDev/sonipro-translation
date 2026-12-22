@@ -1,0 +1,5 @@
+@file 99other/99system55
+# Home, morning of the Bay Fest shoot (chapter 12). Elated, then pulls himself together.
+0000 | We're finally performing at Bay Fest! You're amazing, Sonico-chan...
+0001 | But I can't just walk on air. The miracle cure for pulling myself back together is, without a doubt, work!
+0002 | Today we all meet up at the office, then go to the shoot. I guess it's time to head to the office.

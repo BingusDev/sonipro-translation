@@ -1,0 +1,8 @@
+@file 99other/99system13
+# Home, morning of Rock Castle (Aug 18), the rematch with Bellstar. "Three of us" = Producer, Sonico, route coach.
+0000 | "Rock Castle"... A stage steeped in tradition, where legendary stars have played.
+0001 | There, today, Sonico-chan will face Bellstar Hoshikage once again.
+0002 | We lost last time, but the Sonico-chan of today is completely different from back then.
+0003 | We've polished the new charm Sonico-chan should aim for as a pair... no, as a team of three.
+0003 ! 二人三脚……いや、三人四脚: plays on "three-legged race" (two people working as one), upped to "three people, four legs" to count the coach. Rendered by sense.
+0004 | Today, the results will be put to the test...! Time to steel myself and head for the venue.

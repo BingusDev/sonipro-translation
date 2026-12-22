@@ -4,7 +4,8 @@
   {
    "id": "99system38#0000",
    "hash": "d22ef947da2c",
-   "en": ""
+   "en": "This time, let's go with\n\"＜３＞（課題１）＜３＞\" and \"＜３＞（課題２）＜３＞.\"",
+   "note": "（課題１）/（課題２） are the game's own variables and must stay in Japanese. The theme names' English and their final width still need an in-game check."
   }
  ]
 }

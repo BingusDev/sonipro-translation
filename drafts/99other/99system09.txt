@@ -1,0 +1,5 @@
+@file 99other/99system09
+# Home, morning of the "new Sonico" guerrilla live in the park (chapter 7). Second fresh start.
+0000 | Today's the guerrilla live in the park.
+0001 | Together with the new Sonico-chan, I'm about to make a fresh start once more.
+0002 | A park isn't our usual setting, so something unexpected might hold us up. I should go and get ready.

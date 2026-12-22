@@ -1,0 +1,8 @@
+@file system/01presentN025
+# Office, day. A gift: macarons, her favorite.
+0000 | Thanks for all your hard work, Sonico-chan. I brought you a gift today.
+0001 | Wawa! Th-these are...! Macarons!
+0002 | And they're from that famous shop, the one where you have to wait in a super long line to buy them!
+0003 | Huh... Um, i-is it really all right for me to have them...?
+0004 | Of course. Have them on your break or something.
+0005 | Ah... Y-yes! Thank you very much, Producer!

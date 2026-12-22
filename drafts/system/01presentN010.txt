@@ -1,0 +1,8 @@
+@file system/01presentN010
+# Office, day. A gift (generic cute item). 0000 is a stock line shared by many gift scripts.
+0000 | Thanks for all your hard work, Sonico-chan. I brought you a gift today.
+0000 ! Repeated word for word in the gift, chocolate and cream scripts; keep this English for all of them.
+0001 | Wawa, th-this is...! I-it's so cute...!
+0002 | I-is it really all right, um, for me to have something like this?
+0003 | Of course. In return, take good care of it.
+0004 | Y-yes, of course! Thank you very much, Producer!

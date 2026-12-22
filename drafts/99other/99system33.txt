@@ -1,0 +1,3 @@
+@file 99other/99system33
+# Office. He opens the job request list. Talking to himself.
+0000 | ...Now then, what kind of job should I have Sonico-chan take on? Let's check the requests.

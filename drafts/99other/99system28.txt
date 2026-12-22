@@ -1,0 +1,5 @@
+@file 99other/99system28
+# Home, morning. Guest spot at an outdoor event run by a famous event producer. Upbeat.
+0000 | We're guests at an outdoor event! Like the President said, it's run by a famous idol event producer.
+0001 | It means the new Sonico-chan is starting to get that much attention.
+0002 | All right, let's go to the venue and show off the new Sonico-chan to lots and lots more fans!

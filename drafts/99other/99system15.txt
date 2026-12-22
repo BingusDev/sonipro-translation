@@ -1,0 +1,6 @@
+@file 99other/99system15
+# Home, morning of Bay Fest, stormy version. Uneasy.
+0000 | When I woke up in the morning... a storm was raging outside.
+0001 | The sound of the wind battering my shut windows had woken me again and again during the night.
+0002 | What on earth will happen to Bay Fest?
+0003 | All I can do is go to the office and wait to hear from the organizers...

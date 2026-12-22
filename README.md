@@ -11,15 +11,16 @@ This repository holds tools, notes and our English text only. **It contains no g
 - `glossary/glossary.md`: names and terms (v1, approved). `glossary/terms.json` and `nameplates.json` are what the checker and builder use.
 - `notes/drafting_guide.md`: the translation process and every settled convention. **Read this before translating.**
 - `notes/flags_main.md`: lines and choices flagged during drafting and review
+- `notes/flags_system.md`: the same for the system scripts
 - `drafts/<dir>/<script>.txt`: English drafts, one line per text box (the source of truth). `drafts/summaries/` holds one English summary per scene.
 - `translation/<dir>/<script>.json`: our English, keyed by unit ID plus a hash of the Japanese unit. Generated from the drafts by `tools/fill.py`; no Japanese is stored here.
 - `tools/`: Python tools (see below)
 
 ## Status (2026-12-22)
 - **Main story:** 13,537/13,537 boxes translated and reviewed, covering the common route plus the Pink, White and Black routes.
+- **System scripts:** 473 of 3,757 boxes translated and reviewed (all of `99other`, plus the chapter 1 lessons, greetings, days off and gifts).
 - **Not started:**
   - side stories (`script/sub`, about 13,900 boxes)
-  - system scripts (`script/system` and `99other`, about 3,800 boxes)
   - mail and challenge text
   - tables (costume names, staff credits, lyrics)
   - code.bin strings

@@ -1,0 +1,4 @@
+@file system/01normalN020
+# Office, morning greeting (variant). Unsure what to do.
+0000 | Good morning! I look forward to working with you today, too!
+0001 | Producer, what should I do first...?

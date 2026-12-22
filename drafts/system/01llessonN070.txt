@@ -1,0 +1,11 @@
+@file system/01llessonN070
+# Office, day. After a live lesson, poor result. He tells her to rest; she vows to rest as hard as she can.
+0000 | H-how did I do...?
+0001 | Yeah, let's see... You've still only just started, so I guess this is about what to expect.
+0002 | Uuu... I-I'm sorry. Next time, I'll try much, much harder!
+0003 | I know how you feel, Sonico-chan, but if all you do is try hard, you'll wear yourself out.
+0004 | Sometimes it's good to rest properly and take a fresh look at how you do things.
+0005 | Ah, I-I understand!
+0006 | Then I'll do my very best to rest!
+0006 ! Same joke as 01offN010 0004 (がんばって、休ませていただきます): both use "do my very best to rest".
+0007 | W-well... in moderation, okay?
