@@ -1,0 +1,12 @@
+@file system/07llessonP080
+# Office, day. Pink route, after live practice, poor result (variant). Hibiki's shiatsu.
+0000 | Th... thank you for today~...
+0001 | Sonico-san! Are you tired!?
+0002 | That's no good! Fatigue is the root of all illness! Fatigue is your worst enemy! The final boss!
+0003 | Now! Allow ME! To give you a massage!
+0004 | N-no, um, you really don't have to go that far...!
+0005 | The heart of shiatsu is drive! Energy! Hibiki! One push, and life's geyser erupts! Heeere we go!
+0005 ! Parody of a famous shiatsu slogan (指圧の心は母心、押せば命の泉湧く).
+0006 | PSHAAAAAAAAH!!
+0007 | Gyaaaaaaaaaaaaaaaah!!
+0008 | K-Komatsuri-san! Please go easy on her!

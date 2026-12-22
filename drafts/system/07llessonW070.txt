@@ -1,0 +1,11 @@
+@file system/07llessonW070
+# Office, day. White route, after live practice, poor result. Off to Nyan Q for research.
+0000 | Um... H-how did I do...?
+0001 | Hmm~, not quite there yet~.
+0002 | I thought... so. Auu...
+0003 | Well then, shall we go to Nyan Q~?
+0004 | Fweh? T-to Nyan Q...? But I-I need to practice more...!
+0005 | Yes~. And that's just why I think you still need to do more research on cuteness, Sonico-san~.
+0006 | Oh... I-I see! In that case...!
+0007 | All riiight! I'll do my very best to research the kitties!
+0008 | Sonico-chan, don't get too carried away, okay...?

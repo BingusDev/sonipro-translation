@@ -94,3 +94,16 @@ Collected from drafting and review. ✅ marks items you have decided.
 
 **Continuity**
 - The openings of 05pre and 06pre (P/B/W) are shared word for word.
+
+## Batch 5: chapter 7 lessons (48 scripts, 424 boxes)
+**To decide**
+- Nothing open.
+
+**Uncertain readings**
+- **07glessonB080#0007, "One-one":** also a dog's bark (ワン・ワン). The bark is lost.
+- **07glessonP050#0006, "vroom":** the sound can also be an electric guitar's whine.
+- **07llessonW060#0008, "Miyako-san":** the Japanese has the kanji name here, not みゃーこ, so it isn't "Myako-san".
+
+**New terms**
+- ぽわぽわ = powa-powa (also comes up in sub/10osubP032 and sub/11gsubP011)
+- シャドーメンチング = shadow glarin'

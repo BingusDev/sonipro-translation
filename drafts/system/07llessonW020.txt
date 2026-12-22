@@ -1,0 +1,10 @@
+@file system/07llessonW020
+# Office, day. White route, start of live practice (variant). A reward at Nyan Q.
+0000 | Let's see, live practice today. Come on, let's do our best together with Myako-san.
+0001 | If you do well, as a reward~, you can play with my little ones at Nyan Q all you want~.
+0002 | O-oh my! I can play with the kitties at Nyan Q all I want...!
+0003 | Yes~. Right, Corleonis~?
+0004 | Th-then... I have to do my best...!
+0005 | All right, that's the spirit. Today's lesson is...
+0006 | Yes, certainly!
+0007 | Kitties, please wait for me~♪

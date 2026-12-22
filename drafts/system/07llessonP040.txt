@@ -1,0 +1,11 @@
+@file system/07llessonP040
+# Office, day. Pink route, after live practice, great result (variant). Hibiki runs off to a live house.
+0000 | Thank you for today~!
+0001 | I'm not tired at aaaaaall! It's all been blown awaaaaaay!!
+0002 | Wonderful! What wonderful dancing! I just can't sit still anymore!
+0003 | I-I'm sorry! I have to be going now! I'm off to a live house!
+0004 | Yahoooooooo!
+0005 | K-Komatsuri-san...!? Oh... She's gone...
+0006 | I-I guess that's how wonderful your practice was.
+0007 | Good work, Sonico-chan.
+0008 | Oh, yes! Thank you very much!

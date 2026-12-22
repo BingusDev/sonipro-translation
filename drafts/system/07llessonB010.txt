@@ -1,0 +1,15 @@
+@file system/07llessonB010
+# Office, day. Black route, start of live practice with Kurumi. Asking boldly to be taught.
+0000 | Sonico-chan, today is live practice.
+0001 | Okay...! U-um... I look forward to working with you, Kamijou-san!
+0002 | *Sigh*... Look, just 'cause you're bein' taught don't mean ya gotta grovel.
+0003 | Ask to be taught like ya own the place.
+0004 | U-um, like I own the place...?
+0005 | That's right. Listen... "Go on, try teachin' me."
+0006 | Whaaa!? Whaaa, u-um... T-teach, teach me, teach me...!
+0007 | T-tr-try and teach meee...!
+0008 | Won't you please try teaching me...!
+0009 | Hahaha... Well, you don't have to force it right away.
+0010 | Now then, today's assignment is...
+0011 | Got it!
+0012 | I'll do my very best to perform like I own the place!

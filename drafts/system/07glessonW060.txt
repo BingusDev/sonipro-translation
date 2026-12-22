@@ -1,0 +1,10 @@
+@file system/07glessonW060
+# Office, day. White route, after a gravure lesson, average result (variant). Half-slain fans.
+0000 | Th-thank you for today!
+0001 | Yes, well done. That was quite good~.
+0002 | Th-thank you very much... It may have been a little embarrassing, though...
+0003 | You may not have slain your fans~, but I'd say you left them at least half dead~?
+0003 ! 悩殺 (slay with charm) vs 半殺し (beat half to death).
+0004 | H-half de... Wawawawawa!
+0005 | Please don't say such scary things!
+0006 | Ara ara, ufufufufu~...

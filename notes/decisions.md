@@ -73,3 +73,7 @@ Newest at the bottom. Each entry is dated and notes who decided.
 - **2026-12-22:** system batch 4 drafted and independently reviewed: all chapter 5 and 6 system scripts plus the chapter 7 greetings, days off, gifts and small talk (31 scripts).
   - 403 boxes. Checker: 0 problems. 15,568/31,509 units done.
   - Next: the chapter 7 lessons, then its sweets and tickets.
+- **2026-12-22:** system batch 5 drafted and independently reviewed: the chapter 7 gravure and live lessons (48 scripts).
+  - 424 boxes. Checker: 0 problems. 15,992/31,509 units done.
+  - ぽわぽわ = "powa-powa" (was "poofy-poofy" in the draft): 07glessonW070 needs it to turn into ぱわー = "powerrr".
+  - Next: the chapter 7 sweets and tickets.

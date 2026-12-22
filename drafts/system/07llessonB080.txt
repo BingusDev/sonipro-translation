@@ -1,0 +1,10 @@
+@file system/07llessonB080
+# Office, day. Black route, after live practice, poor result (variant).
+0000 | Th... thank you for today...
+0001 | *Sigh*. Yeah, I'm tired, all right.
+0001 ! She takes the 疲れ in お疲れさま literally.
+0002 | I could see the crowd not gettin' into it. That's the most tirin' thing there is.
+0003 | Uuu... I'm sorry...
+0004 | Well, this is just a lesson. As long as we can fix it before the real show, it's fine!
+0005 | O-okay! I-I want to b-blow everyone's tiredness away!
+0006 | I'll do my best to get it right by the real show!

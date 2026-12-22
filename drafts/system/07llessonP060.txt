@@ -1,0 +1,9 @@
+@file system/07llessonP060
+# Office, day. Pink route, after live practice, average result (variant). Hibiki danced along.
+0000 | Thank you for today!
+0001 | Yes! Thank you for today! Those were some pretty sharp moves!
+0002 | K-Komatsuri-san? You look kind of tired...
+0003 | Your powerful dancing, Sonico-san! Just watching it got my body going hustle, hustle!
+0004 | I ended up dancing along with you! I'm totally wiped out!
+0005 | Wawa! Um... I'm super happy you feel that way, but please don't overdo it, okay...?
+0006 | Ahaha... That's how much your dancing gets to people, I guess.

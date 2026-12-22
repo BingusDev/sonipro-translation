@@ -1,0 +1,13 @@
+@file system/07llessonW060
+# Office, day. White route, after live practice, average result (variant). Is she going to be eaten?
+0000 | Th-thank you for today!
+0001 | Oh, no~, I'm not tired at all~.
+0001 ! She takes the 疲れ in お疲れさま literally.
+0002 | When you eat something sweet, your tiredness just gets blown away, doesn't it~?
+0003 | Th-that's true! When I eat something sweeeet, all my troubles get blown away!
+0004 | Yes~. So please become even, eeeven sweeter, Sonico-san~.
+0005 | Yes! ...Hm?
+0006 | Myako-san's tiredness goes away, and I get sweeter... Th-that means...!
+0007 | The one getting eaten... is me...!?
+0008 | O-of course not! It's just a metaphor. Isn't it, Miyako-san?
+0009 | Ufufufufu~...

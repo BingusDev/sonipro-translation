@@ -1,0 +1,9 @@
+@file system/07llessonB050
+# Office, day. Black route, after live practice, average result.
+0000 | Um, h-how did I do?
+0001 | So-so... I'd say. At a live, ya would've spooked the first ten rows.
+0002 | Wah... The first ten rows...!
+0003 | Don't get cocky. The final goal is to have all of Japan shakin' at your singin'.
+0004 | You've still got a long way to go.
+0005 | O-okay! I'll be counting on your guidance from now on, too!
+0006 | Yeah, that's it, that's it.

@@ -1,0 +1,9 @@
+@file system/07llessonB060
+# Office, day. Black route, after live practice, average result (variant). The smell of a big shot.
+0000 | Thank you for today~...
+0001 | Yeah, good work. Here, wipe your sweat off with this towel.
+0002 | Th-thank you very much~...
+0003 | That was so-so. Bit by bit, you're startin' to smell like a big shot.
+0004 | Huh? Wawa! Do I smell like something...!
+0005 | Sniff sniff... sniff sniff sniff...
+0006 | Th-that's not what she means, Sonico-chan.

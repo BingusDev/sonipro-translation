@@ -1,0 +1,11 @@
+@file system/07glessonP060
+# Office, day. Pink route, after a gravure lesson, average result (variant). An expensive stamina drink.
+0000 | Th-thank you for today!
+0001 | Are you tired!? Then have a stam-dri!
+0002 | St... stam-dri?
+0003 | She means a stamina drink. But isn't this a really expensive one... Look.
+0004 | Wawa! S-something that expensive, I couldn't--
+0005 | If money can buy energy, then buy it!
+0006 | I-is that how it works...?
+0007 | Today's practice was GOOD! Recover your strength and get ready for tomorrow!
+0008 | U-understood! I'll get plenty of rest. Thank you very much, Komatsuri-san!

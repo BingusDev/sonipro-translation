@@ -1,0 +1,10 @@
+@file system/07llessonP020
+# Office, day. Pink route, start of live practice (variant). Hibiki cheers.
+0000 | Now then, Sonico-chan, let's have another energetic live practice today.
+0001 | I'll be cheering you on!
+0002 | Sonico-san, fiiight! Fiiight! Fiiight! Yeaaah!!
+0003 | O-oooooh~~! ...Somehow I feel super energized!
+0004 | Thank you very much, Komatsuri-san!
+0005 | All right, keep that up. Today's lesson is...
+0006 | I see~! Roger that!
+0007 | I have to live up to all that cheering! All riiight, I'll do my best~!

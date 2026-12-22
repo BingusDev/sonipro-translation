@@ -1,0 +1,13 @@
+@file system/07llessonW080
+# Office, day. White route, after live practice, poor result (variant). Cake for a clumsy girl.
+0000 | Uuu... I-I'm sorryyy~...
+0001 | Ara ara, look how down you are~.
+0002 | I messed up again, and again...
+0003 | Fufufu... It's all right~. They do say failure is the mother of clumsy girls~.
+0003 ! Twist on 失敗は成功の母, "failure is the mother of success".
+0004 | Clumsy girls...? I-is that how it goes...?
+0005 | No, I think it goes a bit differently.
+0006 | And so, Sonico-san~, I'll give you a cake we recommend at the cafe~.
+0007 | Huh... U-um, is it all right...? I didn't do well in practice...
+0008 | Yes~. Eat this, and let's start fresh next time~.
+0009 | M-Myako-san... Th-thank you very much!

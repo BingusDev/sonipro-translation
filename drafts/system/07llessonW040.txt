@@ -1,0 +1,10 @@
+@file system/07llessonW040
+# Office, day. White route, after live practice, great result (variant). Invited to Nyan Q.
+0000 | Thank you for today, Myako-san!
+0001 | Yes~, good work today~. Well done, Sonico-san~.
+0002 | Th-thank you very much!
+0003 | Your dancing was so wonderful~, I'll invite you to Nyan Q as a reward~.
+0004 | Wah, r-reallyyy! Waaah~...!
+0005 | Yes~. You can play all you want, of course~, and everyone will be there to welcome you~.
+0006 | Sonico-chan... that's the smile of someone whose tiredness has been blown clean away.
+0007 | Ehehe~...

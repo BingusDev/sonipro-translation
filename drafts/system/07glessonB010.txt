@@ -1,0 +1,13 @@
+@file system/07glessonB010
+# Office, day. Black route, start of a gravure lesson with Kurumi. Sonico takes "lick" at its word.
+0000 | All right... Time for a gravure lesson.
+0001 | Yes... Kamijou-san, I-I look forward to working with you!
+0002 | Don't let the camera lick ya.
+0002 ! 舐められる = to be made light of; also "to be licked", which is how Sonico hears it.
+0003 | Y-yes! I won't let it lick... me? Lick... Kamijou-san... When Kamijou-san says lick...
+0004 | Th-then it's really...! Oh... wawa, I-I have to do my best!
+0005 | Nah, that ain't what I meant.
+0006 | Huh? Awa, wa, u-um...! ...Auu, I'll do my best...
+0007 | Okay, so, for today's shoot...
+0008 | Okay, got it!
+0009 | Well then, I look forward to working with you!

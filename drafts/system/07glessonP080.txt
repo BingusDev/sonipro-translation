@@ -1,0 +1,11 @@
+@file system/07glessonP080
+# Office, day. Pink route, after a gravure lesson, poor result (variant). Guts, soccer and bananas.
+0000 | Th... thank you for todayyy...
+0001 | Kuh! Not enough guts!
+0002 | I'm... I'm so sorry...
+0003 | Listen! It's guts! With guts, you can do anything! Even score with a killer shot right after kickoff!
+0003 ! Sounds like a soccer game or manga where "guts" is a stat. No title is named.
+0004 | A killer shot... Um, what exactly do you mean by that...?
+0005 | I don't think you need to worry about it too much.
+0006 | Rest up until the next whistle and get your guts back! Okay!? Want a banana!?
+0007 | Y-yes, um, thank you, I'll have one! I'll do better next time!

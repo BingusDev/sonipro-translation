@@ -1,0 +1,16 @@
+@file system/07glessonB070
+# Office, day. Black route, after a gravure lesson, poor result. "A dog's chance".
+0000 | I-I'm sorry...!
+0001 | Well, y'know. That's about how it goes at first.
+0002 | U-um... Is that... so...?
+0003 | I knew it, I'm... ...
+0004 | ......
+0005 | If... if I keep working hard like this, will I make it in time...!?
+0006 | Ain't that obvious?
+0007 | ...You've still got a dog's chance.
+0007 ! ワンチャン ("one chance", slang) sounds like わんちゃん ("doggy"). In English the idiom carries the pun.
+0008 | I-I've got a doggy?
+0009 | Yeah. Ya do.
+0010 | ...Um.
+0011 | Then... a kitty, too...!
+0012 | ...That's not it, Sonico-chan.

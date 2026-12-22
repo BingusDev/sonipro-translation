@@ -1,0 +1,11 @@
+@file system/07llessonB030
+# Office, day. Black route, after live practice, great result.
+0000 | Kamijou-san, how did I do!
+0001 | ...Y-yeah. Not bad.
+0002 | Can't believe I'm sayin' this... but that was good enough to spook even me a little.
+0003 | The crowd might just turn tail and run.
+0004 | Huh, th-they'll run away!?
+0005 | They came all that way to see me, so that would be kind of a problem...
+0006 | N-no, that's just a figure of speech.
+0007 | But anyway, that was a really good lesson.
+0008 | Oh, yes! Thank you very much!

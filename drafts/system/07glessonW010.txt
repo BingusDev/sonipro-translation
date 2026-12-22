@@ -1,0 +1,13 @@
+@file system/07glessonW010
+# Office, day. White route, start of a gravure lesson with Miyako. Cuteness is a weapon.
+0000 | All right, Sonico-chan. Let's do a gravure lesson.
+0001 | Yes~. Cuteness is a girl's weapon~, so let's polish it until it sparkles~.
+0002 | Cute is... a weapon...
+0003 | That's right~. Let's slay all the boys with cute photos~.
+0004 | Slay... boys... with a weapon...? Hmmmmm~...
+0005 | ...Um, but, if possible, I'd like girls to think I'm nice, too...
+0006 | Then let's slay the girls, too~, all powa-powa-powa~.
+0006 ! ぽわぽわ: Miyako's word for a soft, dreamy cuteness; it recurs in all these lessons.
+0007 | A-all right! Then to make everyone think you're cute, today's assignment is...
+0008 | Okay, got it!
+0009 | Well then, I look forward to working with you!

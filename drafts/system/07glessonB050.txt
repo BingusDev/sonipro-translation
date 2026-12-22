@@ -1,0 +1,12 @@
+@file system/07glessonB050
+# Office, day. Black route, after a gravure lesson, average result. Practice glares.
+0000 | H... how did I do?
+0001 | So-so.
+0002 | Pretty good for a first try. All ya need now is basic stamina.
+0003 | When ya get home, do a hundred practice glares!
+0003 ! 素メンチ: like 素振り (practice swings), but with a thug's glare (メンチを切る).
+0004 | P-practice glares...? Um, what in the world kind of training is that...?
+0005 | Ahh? Ya don't know? It's practice for starin' people down.
+0006 | One! Two! Three! Four! Keep goin' like that till ya hit a hundred.
+0007 | Wawa, I see~...! All riiight...
+0008 | You don't need to practice that, okay...?

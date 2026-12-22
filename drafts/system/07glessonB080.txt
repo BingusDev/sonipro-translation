@@ -1,0 +1,13 @@
+@file system/07glessonB080
+# Office, day. Black route, after a gravure lesson, poor result (variant). One shot, one kill.
+0000 | Th-thank you for today...
+0001 | Good work. Well, you've still got a ways to go.
+0002 | Uuu... I'm so sorry...
+0003 | Listen. Don't go tryin' to win ten thousand hearts with one click of the shutter.
+0004 | You're up against just one person: the one lookin' at your gravure...
+0005 | One shot, one kill.
+0006 | One... shot... one kill...?
+0007 | One-one for short. Got it?
+0007 ! ワン・ワン is also "woof woof".
+0008 | O... okay! Kamijou-san, thank you very much!
+0009 | Th-that's easy to remember. Very nice...

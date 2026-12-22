@@ -1,0 +1,13 @@
+@file system/07llessonB020
+# Office, day. Black route, start of live practice (variant). Will she bite?
+0000 | Now, let's start live practice. ...Kamijou-san.
+0001 | I'm gonna toughen ya up, so brace yourself.
+0002 | Y-yes! Oh... Um, uh... T-tea... teach, teach me...
+0003 | Ahh? What? You just try sayin' somethin' soft...
+0004 | And I'll bite ya, got it?
+0005 | Hyaah! I-I'm sorry! I'll do my very best, with all my might!
+0006 | No, I'm sure that's just a figure of speech...
+0007 | ...Y-you won't really bite, right?
+0008 | Now then, today's lesson is...
+0009 | O-okay, got it!
+0010 | I'll practice as hard as I can!

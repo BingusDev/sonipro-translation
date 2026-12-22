@@ -1,0 +1,13 @@
+@file system/07glessonP030
+# Office, day. Pink route, after a gravure lesson, great result. Hibiki "dies" of joy, in Dragon Quest style.
+0000 | H-how did I do!
+0001 | Excelleeeeeeeeeent!!
+0002 | That was wonderful! That was wonderful! That was wonderful!
+0003 | There's nothing left for me to teach you!
+0004 | Now, Sonico-san! The future is shining! Step over my dead body and go on ahead!! Urgh!
+0005 | Huh? Dead body... K-Komatsuri-san? ...Huh? No! Whaaaaat!?
+0006 | Ah, wawa...! Y-you can't, there's still, still so much I want you to teach me... Um, so...!
+0007 | There's no response! It appears to be just a corpse!
+0007 ! Quote of the famous Dragon Quest message, spoken by the corpse herself.
+0008 | K-Komatsuri-san~...!
+0009 | Komatsuri-san, that's enough playing dead, okay?
