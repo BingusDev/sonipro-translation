@@ -1,0 +1,19 @@
+@file system/07LticketN130
+# Muse Ticket live, battlefield, 3rd time. "Song is what will save the world!" Earnest; she sings for love and peace.
+0000 | Hyaah!? ...Th-this is...!
+0001 | H-have we come to the battlefield again...?
+0002 | It sure looks that way.
+0003 | So let's sing, Sonico-chan!
+0004 | Wah! P-Producer! Wh-why, all of a sudden!?
+0005 | Meeting force with force only breeds endless retaliation.
+0006 | Song is what will save the world!
+0007 | S-song is what will save the world... B-but even so... I couldn't...
+0008 | No, your singing has that power, Sonico-chan! It really does!
+0009 | Producer...
+0010 | Sonico-chan. Will you sing... for everyone's sake?
+0011 | ...I don't know whether my singing has that kind of power...
+0012 | But you believed in me, Producer!
+0013 | And if possible, I can't help wishing my own singing could bring peace to the world, too!
+0014 | So I'll sing! Praying for a world of love and peace, I'll sing with all my heart!
+0015 | Sonico-chan...
+0016 | Well then, I'm off, Producer!

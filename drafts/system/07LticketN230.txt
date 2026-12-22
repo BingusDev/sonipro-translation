@@ -1,0 +1,19 @@
+@file system/07LticketN230
+# Muse Ticket live, space, 3rd time. A vacuum means no noise complaints. Her shouts seem to be hitting something out there.
+0000 | Wawa, this is!
+0001 | Is it space, yet again!?
+0002 | It... looks that way.
+0003 | Outside is a vacuum...
+0004 | Which means that no matter how loud we are, we'll never get any complaints!
+0005 | Sonico-chan! This is your chance to sing in a loud voice!
+0006 | I... I see~! Just what I'd expect from you, Producer!
+0007 | All right! First, some all-out voice practice! I'll make it ring out to the ends of the galaxy~!
+0008 | That's good, Sonico-chan! Keep it coming!
+0009 | Suuu--... Hiyaaaaaah~!
+0010 | Good, good... Hm?
+0011 | Uoooooooh~!
+0012 | Wh-what's that? Every time she shouts, something flashes in the distance...?
+0013 | Powerrrrrrrrr~!
+0014 | Again...! N-no! It must be my imagination, yeah... It's a vacuum, so nothing could reach it...
+0015 | Yahoooooo~♪
+0016 | ...It can't, right?

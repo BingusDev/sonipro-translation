@@ -1,0 +1,16 @@
+@file system/07GticketN320
+# Muse Ticket gravure shoot, hell, 2nd time. It must be a dream; still, too good a location to waste.
+0000 | Wawa!?
+0001 | Th-this is... again...!
+0002 | Yeah, looks like it's hell.
+0003 | O-oh no, does that mean I really am...!
+0004 | Don't jump to conclusions! Common sense says something like this can't happen, right?
+0005 | Auu, um... It's true, just as you say, I don't think it could happen...
+0006 | Right, this is a dream! It must be a dream!
+0007 | A dream... I-I think that would be best, too!
+0008 | All right, then it's time for a gravure shoot!
+0009 | Whaaa!? Wh-why are we suddenly doing a shoot...?
+0010 | Dream or not, we've got this great location! It'd be a waste not to take photos!
+0011 | You'll show me your professional spirit, won't you, Sonico-chan!
+0012 | Professional spirit...! Y-yes!
+0013 | I'll do my best to show it to you!

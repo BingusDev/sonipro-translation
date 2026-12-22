@@ -1,0 +1,8 @@
+@file system/07LticketN030
+# Muse Ticket live, graveyard, 3rd time. Obon dance season; ghosts like music too.
+0000 | Is this... a dream...? H-huh?
+0001 | Ah, a graveyard... Does that mean... we got another invitation...?
+0002 | Yeah, it looks that way. It's almost the season, so it's probably the influence of the Obon dances.
+0003 | I-I see... So the ghosts like music, too!
+0004 | Now, let's make your singing ring out all over the graveyard again today, Sonico-chan!
+0005 | Yes! All right, everyone! If you'd like, let's dance together~!

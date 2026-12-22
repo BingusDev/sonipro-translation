@@ -1,0 +1,17 @@
+@file system/07LticketN120
+# Muse Ticket live, battlefield, 2nd time. A dance of friendship to stop the war. She doubts herself, then commits.
+0000 | P-Producer! We're on the battlefield again...!
+0001 | Yeah, we are, Sonico-chan.
+0002 | And the sounds of battle here seem even fiercer than before...!
+0003 | The soldiers are all in the trenches, desperately enduring fear, thinking of family and lovers back home...!
+0004 | But!
+0005 | What if Sonico-chan, the future super idol, performs a dance of friendship for them...!?
+0006 | I'm sure they'll all find war ridiculous, and the world will be at peace!
+0007 | Wawa! W-with my dancing... B-but I don't have that kind of power...
+0008 | I believe in it! In your wonderful... captivating dancing, Sonico-chan!
+0009 | Dance is body language! It goes beyond language barriers and borders!
+0010 | P-Producer...
+0011 | ...I-I'll dance!
+0012 | I still don't know whether my dancing has that kind of power, but...
+0013 | Even so! I don't want to see everyone hurting each other!
+0014 | If there's even a small chance, I'll put all my heart into this live!

@@ -1,0 +1,7 @@
+@file system/07chocolate020_a
+# Office, day. After the wiping minigame of 07chocolate020, right spot: shy, then full of energy. Identical in all six versions.
+0000 | Oh, uh...
+0001 | Th-thank you very much...
+0002 | Ehehe~... Eating something delicious really gives you energy, doesn't it!
+0003 | I'll be sure to pay you back for this energy with my work!
+0004 | Producer, thank you for the treat♪

@@ -1,0 +1,17 @@
+@file system/07LticketN330
+# Muse Ticket live, hell, 3rd time. She fears they're dead; "Idols never die!"
+0000 | Ah... H-huh? It's so hard to breathe... C-could this be...!
+0001 | Yeah, it's hell.
+0002 | I thought... so...
+0003 | Um, Producer?
+0004 | For us to visit hell this many times... I really do think something's wrong.
+0005 | Maybe we just haven't noticed, but you and I are already...
+0006 | Idols never die!
+0007 | ...Huh?
+0008 | A moment of brilliance goes on shining forever in the hearts of the fans!
+0009 | I... is that so...?
+0010 | And here's the proof... Sonico-chan, you should still be able to sing!
+0011 | Now, let your singing ring out from here to the world above with all your might, Sonico-chan!
+0012 | Ah...
+0013 | Y... yes! I'll give it a try!
+0014 | May this voice reach the world above!

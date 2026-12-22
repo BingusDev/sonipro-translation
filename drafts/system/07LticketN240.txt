@@ -1,0 +1,20 @@
+@file system/07LticketN240
+# Muse Ticket live, space, 4th time. He's sure aliens abducted them; song and dance are all they have to offer.
+0000 | Wawa... whoa!
+0001 | This is... space, and we're aboard a spaceship, aren't we!
+0002 | Yeah, it's a spaceship. But I have no memory of boarding it.
+0003 | Huh? Whaaaaa!?
+0004 | We may have been subjected to human mutilation!
+0004 ! ヒューマンミューティレーション: UFO lore, after "cattle mutilation". He means they were taken by aliens.
+0005 | B-but we were on the same spaceship last time, too...
+0006 | It's all alien abduction!
+0007 | Hyaaaaah!?
+0008 | Even if it is... an a-abduction... Why would aliens... do something like that...?
+0009 | I don't know... It's not like we can pay a ransom...
+0010 | The reason aliens would target Sonico-chan, an idol... And the things we could offer them...
+0011 | ...Would be singing and dancing...?
+0012 | Maybe so.
+0013 | Sonico-chan! Why don't we practice, just in case?
+0014 | G... got it!
+0015 | I'll practice hard, so I can move properly even under different gravity!
+0016 | Aliens, please wait for me~!

@@ -1,0 +1,11 @@
+@file system/07LticketN340
+# Muse Ticket live, hell, 4th time. Hell is nothing next to the heat of Bay Fest.
+0000 | H-huh... A... dream...?
+0001 | N-no, it isn't... This is... hell... It's so, so hot... and hard to breathe...
+0002 | Heheh, Sonico-chan! Don't underestimate the heat of Bay Fest!
+0003 | If a place like this wears you out, how can you ever live up to the cheers of the fans at the venue!
+0004 | I-I see~! ...You may well be right.
+0005 | I... can't let something like this get me down!
+0006 | Now, Sonico-chan. Let a red-hot song ring out and blow this heat away!
+0007 | Yes! All riiight, I won't lose to the heat of Bay Fest, which is even hotter than hell!
+0008 | I'll sing with burning, burning passion!

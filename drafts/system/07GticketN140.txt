@@ -1,0 +1,12 @@
+@file system/07GticketN140
+# Muse Ticket gravure shoot, battlefield, 4th time. He aims for a photo like Delacroix's painting.
+0000 | ...Ah... It's the b-battlefield...
+0001 | Are we going to do a gravure shoot here again...?
+0002 | This is no ordinary gravure shoot.
+0003 | P-Producer!
+0004 | The photo we're about to take of you, Sonico-chan, will go down in history!
+0005 | Mmmm... A photo that will go down in history...?
+0006 | Yes! Just like Delacroix's masterpiece, "Liberty Leading the People"!
+0007 | Oh, I-I see~! I know that painting, too!
+0008 | Now, let's go! To take a photo that will go down in history!
+0009 | Yes! With that spirit, I'll do my very best at the shoot!

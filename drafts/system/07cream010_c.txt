@@ -1,0 +1,11 @@
+@file system/07cream010_c
+# Office, day. After the wiping minigame of 07cream010, wrong spot: he covers for himself, she takes it at face value. Identical in all six versions.
+0000 | Oh... huh? ...Producer?
+0001 | ...Hm?
+0002 | Wh-where are you wiping?
+0003 | You had some over here, too. There, all clean now.
+0004 | Oh... I-I see~!
+0005 | Oh, I-I'm sorry for all the trouble...!
+0006 | Ehehe~... Eating something delicious really gives you energy, doesn't it!
+0007 | I'll be sure to pay you back for this energy with my work!
+0008 | Producer, thank you for the treat♪

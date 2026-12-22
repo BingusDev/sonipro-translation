@@ -1,0 +1,25 @@
+@file system/07cream030
+# Office, day. Week 7 on. A sweet gift (cream); Sonico gobbles it down, gets some on her chin, and he offers to wipe it off.
+# Touch minigame follows: _a = right spot, _b = his hand slips, _c = wrong spot. The six versions differ only in the sweet and the spot.
+0000 | Thanks for all your hard work, Sonico-chan. I brought you a gift today.
+0001 | Wawa, a gift!?
+0002 | Uwaaa~! It looks super delicious~♪
+0003 | Oh, but something that looks this delicious... Is it really all right for me to have it?
+0004 | Of course. It's a reward for you, Sonico-chan, for always working so hard.
+0005 | Producer... Um, thank you very much!
+0006 | Then I'll gladly take you up on your kindness... Thank you for the food!
+0007 | Nom nom, nom... mmm... Mmm~! Ish sho shweet and yummy~♪
+0008 | S-Sonico-chan? You can take your time eating it, you know?
+0009 | Oh! Sh-shorry...!
+0010 | Gulp... I-it was just so delicious, I guess I... couldn't help it...
+0011 | U-um, then I'll take my time eating it!
+0012 | It was super, super delicious!
+0013 | Oh, that's right. I'd like to do something to thank you, Producer...
+0014 | No, no... Hm?
+0015 | Sonico-chan, you've got some cream right here.
+0016 | Huh? O-on my "＜３＞chin＜３＞"...?!
+0017 | Uwawa, h-how embarrassing...!
+0018 | I'll wipe it off for you. Here.
+0019 | Wah! Um, uh, I... I-I can do it myself...!
+0020 | It's fine. Just hold still, okay?
+0021 | Oh... okay, got it... Then, please go ahead...

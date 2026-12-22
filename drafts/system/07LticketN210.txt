@@ -1,0 +1,21 @@
+@file system/07LticketN210
+# Muse Ticket live, space, 1st time (week 7 on). Sonico is overjoyed: her band is named First Astronomical Velocity.
+0000 | Uwah... H-huh...?
+0001 | S-somehow, I can't, keep my, body steady...
+0002 | Mm... Wh-where... in the world is this...?
+0003 | Huh? ...Wah! Wawawawawa! U-um, outside the window, is that~!?
+0004 | A star... maybe? Which means we're...
+0005 | In ＜２＞space＜２＞!? N-no, it can't be...!
+0006 | Hiyaaah--!!
+0007 | Wawa, what's gotten into you all of a sudden, Sonico-chan!
+0008 | If we've come all the way to space, that means I've reached First Astronomical Velocity!
+0009 | This is so amazing! Producer!
+0010 | Huh? O-oh, yeah... First Astronomical Velocity: a satellite's speed, and your band's name, Sonico-chan?
+0011 | Yes, that's right!
+0012 | Something this... wonderful...
+0013 | Uuuu, I really wanted to see this view with Suzu-chan and Fuuri-chan, all three of us...
+0014 | Hmm, but I think it'd be hard to bring them here...
+0015 | Mmmm~! Then at the very least, so it reaches the two of them on Earth...!
+0016 | I'll put the powerrr of the stars into it, and sing my very best~!
+0017 | Suzu-chan, Fuuri-chan, please listen!
+0018 | H-how did it come to that!?

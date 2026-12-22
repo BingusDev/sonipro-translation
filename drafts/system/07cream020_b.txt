@@ -1,0 +1,8 @@
+@file system/07cream020_b
+# Office, day. After the wiping minigame of 07cream020, wrong touch: she shrieks, he lets slip that he wanted a thank-you. Identical in all six versions.
+0000 | ...Hyaaaah!?
+0001 | S-sorry, sorry. I wanted my thank-- No, I mean, my hand slipped.
+0002 | Uuu... Y-you're so mean, Producer...
+0003 | Ehehe~... Eating something delicious really gives you energy, doesn't it!
+0004 | I'll be sure to pay you back for this energy with my work!
+0005 | Producer, thank you for the treat♪

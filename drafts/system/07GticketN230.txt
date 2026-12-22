@@ -1,0 +1,11 @@
+@file system/07GticketN230
+# Muse Ticket gravure shoot, space, 3rd time. She's aiming to be a star idol, so: space.
+0000 | Wa, wawawa...!
+0001 | W-we've come to space again!
+0002 | Yeah, so it seems.
+0003 | B-but... why is it space again...?
+0004 | Maybe it's because you're aiming to be a star idol, Sonico-chan!
+0005 | Whaaat! I-isn't that a different kind of star...?
+0006 | Sonico-chan! You'll let me capture a radiance brighter than all those stars on this film, won't you!
+0007 | ...Huh? Oh, y... yes!
+0008 | I-I'll do my very best not to lose to the stars!

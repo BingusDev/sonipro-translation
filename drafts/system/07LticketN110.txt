@@ -1,0 +1,16 @@
+@file system/07LticketN110
+# Muse Ticket live, battlefield, 1st time (week 7 on). To be found amid the noise, she has to out-sing it.
+0000 | Uuu... mm... Wh-where is...
+0001 | Huh? ...A t-tank...! A-and it's burning...!
+0002 | Yeah. It looks like we've wandered right into the middle of a ＜２＞battlefield＜２＞.
+0003 | P-Producer!? O-oh no, how did that happen...?
+0004 | Sonico-chan, this is no time to dwell on how we got here! There's about to be fierce fighting!
+0005 | What!? Then if we stay like this, we'll get caught up in it...!
+0006 | Sonico-chan! We have to let everyone know we're here, and fast!
+0007 | Wawa, g-got it!
+0008 | Oh, b-but... with all this loud noise, how can I let everyone know I'm here...?
+0009 | With your singing, of course!
+0010 | M-my singing...!
+0011 | Let's fill the battlefield with a voice loud enough to drown out these explosions!
+0012 | Y-yes... Producer! I'll give it a try!
+0013 | The power of music won't lose to the sounds of battle. I'll make it ring out, you'll see!

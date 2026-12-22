@@ -1,0 +1,20 @@
+@file system/07GticketN340
+# Muse Ticket gravure shoot, hell, 4th time. Good deeds bring help even in hell; her good deed is gravure.
+0000 | Auu... I-it's hell... again...
+0001 | Hell... Hell...? O-oh, that's right, I'd forgotten!
+0002 | This is hell, so shouldn't there really be something terrible waiting for us!?
+0003 | Th-this is awful, Producer!
+0004 | It's okay, Sonico-chan. There's a saying, "a Buddha in hell."
+0004 ! 地獄に仏: unexpected help in a desperate place. Literal, as in 01GticketN340 (user decision).
+0005 | If you keep on doing good deeds, I'm sure someone will save you.
+0006 | Th-that would be such a big help! Then...! Ah...
+0007 | B-but what exactly is a "good deed"...?
+0008 | It's what you can do right now to make lots of people happy, Sonico-chan, of course.
+0009 | Mmmm... Th-that would be...
+0010 | Maybe it has something to do with... this?
+0011 | Wah! P-Producer, where did you pull that camera out from...? A-and you even have an outfit!
+0012 | Now, Sonico-chan! What is it you should be doing right now!?
+0013 | U-um... A g-gravure shoot?
+0014 | Exactly! Now, to make as many people as possible happy!
+0015 | That's... right! ...If it'll make lots of people smile!
+0016 | All riiight! Producer, I look forward to working with you!

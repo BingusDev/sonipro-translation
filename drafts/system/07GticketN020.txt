@@ -1,0 +1,16 @@
+@file system/07GticketN020
+# Muse Ticket gravure shoot, graveyard, 2nd time. Ghosts must have everyday lives too; the thought of their sports day makes her smile.
+0000 | Awawa! I-is it a gravure shoot in the graveyard again...?
+0001 | That's right. Now, will you show me a smile, Sonico-chan?
+0002 | A s-smile... right. A smile...
+0003 | Uuuu... Will I be able to smile properly...?
+0004 | It'll be fine, Sonico-chan. There's nothing to worry about.
+0005 | B-but... what if a gh-ghost shows up in the middle of the shoot...? Wawawawa...!
+0006 | No, I'm sure even ghosts aren't trying to scare humans around the clock!
+0007 | I bet they eat, play, sleep... They're just the same as you, Sonico-chan!
+0008 | The same...? Th-then... what about school, and exams?
+0009 | They don't have those! But I'm sure they have sports days!
+0009 ! 0008-0009 play on the GeGeGe no Kitaro theme song: ghosts have no school and no exams, and hold a sports day at night.
+0010 | Th-that sounds... kind of... a little... fun!
+0011 | Yeah, there's that smile. Let's keep it up just like that!
+0012 | O-okay! Got it!

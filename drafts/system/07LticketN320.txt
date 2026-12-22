@@ -1,0 +1,12 @@
+@file system/07LticketN320
+# Muse Ticket live, hell, 2nd time. No rival idols here: all the fans they want.
+0000 | Uuu... mm... Uuu...? W-wawa, this heat... this feeling...
+0001 | Have we come to hell again...?
+0002 | If so... this is our chance!
+0003 | P-Producer! Um, we've come to hell, and that's our chance...?
+0004 | Yeah! There are probably no idols here besides you, Sonico-chan!
+0005 | Which means... we can win as many fans as we like!
+0006 | J... just what I'd expect from you, Producer. What a positive way of thinking!
+0007 | Now, let's do this, Sonico-chan! Color this hell with your singing!
+0008 | Y-yes! If that's how it is!
+0009 | I'll do my very best to win more fans here, too!

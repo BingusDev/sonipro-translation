@@ -1,0 +1,15 @@
+@file system/07LticketN020
+# Muse Ticket live, graveyard, 2nd time. Graveyards nationwide want her; he runs off dreaming of a tour.
+0000 | Mm, mmm...?
+0001 | Wah, i-it's a graveyard... again...!
+0002 | Yeah, it is. Apparently, that live was a huge hit.
+0003 | Requests for lives keep pouring in from graveyards all over the country.
+0004 | Enough for a nationwide graveyard tour!
+0005 | A n-nationwide graveyard tour...!? S-somehow, that makes my heart pound...
+0006 | Come Obon, the tour final's in Tama! From Yokohama, we could even go overseas! Let's go, Sonico-chan!
+0006 ! Tama and Yokohama: both have well-known large cemeteries (Yokohama's is the foreign cemetery, hence "overseas").
+0007 | Whaaat, P-Producer!? Um... Wah... H-he's gone...
+0008 | U-um... Uuu... Mmmm...
+0009 | Uu~... Okay, g-got it!
+0010 | If there are people waiting for me!
+0011 | Then even if it's in a graveyard! I'll sing with all my heart~!

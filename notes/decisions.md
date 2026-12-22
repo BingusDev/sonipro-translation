@@ -77,3 +77,10 @@ Newest at the bottom. Each entry is dated and notes who decided.
   - 424 boxes. Checker: 0 problems. 15,992/31,509 units done.
   - ぽわぽわ = "powa-powa" (was "poofy-poofy" in the draft): 07glessonW070 needs it to turn into ぱわー = "powerrr".
   - Next: the chapter 7 sweets and tickets.
+- **2026-12-22, user (scope):** all Japanese text in the game is to be translated, buttons and popups included.
+  - Covers the remaining scripts, side stories, mail and challenge text, tables (costumes, credits, lyrics), code.bin strings (menus, popups, errors) and text in textures (buttons, labels, title art).
+  - Order: in-game test, remaining system scripts, then buttons/popups/menus, then side stories and the rest.
+  - A small proof of concept for code.bin and textures comes first, delivered as a patch.
+- **2026-12-22:** system batch 6 drafted and independently reviewed: the chapter 7 sweets and Muse Tickets (56 scripts). All chapter 1-7 system scripts are done.
+  - 686 boxes. Checker: 0 problems. 16,678/31,509 units done.
+  - First inventory of menu, button and popup text: notes/ui_inventory.md.

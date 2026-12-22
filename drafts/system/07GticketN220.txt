@@ -1,0 +1,18 @@
+@file system/07GticketN220
+# Muse Ticket gravure shoot, space, 2nd time. Were they in cold sleep? A mock-tragic goodbye that ends in a photo shoot.
+0000 | Uu... H-huh...?
+0001 | Wow... th-this is!
+0002 | Yeah, that's right, Sonico-chan. It seems we've come to space yet again...
+0003 | O-oh no... Wh-when did we come all the way out here...?
+0004 | I don't know. Maybe we've been in cold sleep this whole time...
+0005 | Cold sleep... I've heard of that!
+0006 | Right. Crossing space takes an incredibly long time, so you sleep in a state like hibernation.
+0007 | O-oh no...
+0008 | Th-then how long will it be before I can see everyone on Earth again...!
+0009 | I don't know... And because I don't know, we shoot!
+0010 | A sh-shoot...?
+0011 | We're going to burn the way you shine right now onto film, Sonico-chan!
+0012 | The way I am now, onto film...
+0013 | ...Producer.
+0014 | My memories with you, Producer. I won't forget them...
+0015 | So please! Make sure you burn your memories with me in properly, too, Producer!

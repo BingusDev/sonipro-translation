@@ -1,0 +1,21 @@
+@file system/07GticketN110
+# Muse Ticket gravure shoot, battlefield, 1st time (week 7 on). "Beautiful fighting girl!" She worries about the danger; he's carried away.
+0000 | Uuu... Wh-where is this...? Where in the world--
+0001 | Gyaah! I-I heard something like gunfire from over there!
+0002 | Huh? Th-the town's in ruins... A t-tank...! It's burning...!
+0003 | C-could it be that we've wandered onto a ＜２＞battlefield＜２＞...?
+0004 | It sure looks that way!
+0005 | Wah! P-Producer! Where have you been?
+0006 | In this space, you don't need to worry about things like that.
+0007 | More importantly, Sonico-chan, this is the chance of a lifetime!
+0008 | U-um... What kind of chance...?
+0009 | A beautiful fighting girl!!
+0010 | B-beautiful fighting girl...?
+0011 | Yes! A beautiful girl in action on the battlefield! Don't you think that's a wonderful subject?
+0012 | U-um... By subject, you don't mean... here...?
+0013 | I do, Sonico-chan! Get ready for the shoot!
+0014 | ...U-um, but isn't it dangerous here...?
+0015 | What are you saying? On the border of life and death, a subject's beauty shines even more!!
+0016 | I... I see...
+0017 | Got it, Producer!
+0018 | I'll try my very best to shine beautifully on the battlefield!

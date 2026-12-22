@@ -1,0 +1,13 @@
+@file system/07LticketN220
+# Muse Ticket live, space, 2nd time. He doubts reality; she offers to prove she's an idol by dancing.
+0000 | Ooooh~! C-could this be!
+0001 | Spaaaaace~!
+0002 | That's ridiculous... Suddenly ending up in space... Something like that can't possibly happen...
+0003 | I'm just a producer... and Sonico-chan is an idol who only just debuted.
+0004 | ...Right?
+0005 | In that case... Ehehe~, why not test it out?
+0006 | Test it...?
+0007 | Um, I'll dance for you, as an idol!
+0008 | I see! Then at the very least, we'll know whether you're an idol, Sonico-chan.
+0009 | All right, then let's dance, Sonico-chan!
+0010 | Yes, I look forward to working with you♪

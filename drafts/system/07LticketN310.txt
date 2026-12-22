@@ -1,0 +1,21 @@
+@file system/07LticketN310
+# Muse Ticket live, hell, 1st time (week 7 on). She fears for her tongue and asks to sing one last time. Comic, with real feeling.
+0000 | Mm, mmm...
+0001 | It's dark... and hot... and somehow, it's hard to breathe...
+0002 | Ah... th-this is just like...!
+0003 | Yeah, ＜２＞hell＜２＞... I think?
+0004 | Gyaah!? P-Producer!
+0005 | ...U-um, if this is hell, does that mean L-Lord Enma is going to pull out my tongue!?
+0006 | If that happens, I'll... never be able to sing again...
+0007 | I-if you haven't told any lies, I think you'll be okay.
+0008 | R-really...?
+0009 | P-probably... You'll be okay... I think. Probably...
+0010 | ......
+0011 | Um... Could I ask for just one thing!?
+0012 | Wh-what is it, Sonico-chan?
+0013 | Please let me sing with everything I've got, one last time!
+0014 | ...I don't want to have any regrets... Ehehe.
+0015 | ...I've taken those feelings to heart.
+0016 | Sonico-chan, go and sing to your heart's content.
+0017 | Y-yes! Thank you very much!
+0018 | This may be my last stage... I'll give it everything I've got!

@@ -107,3 +107,16 @@ Collected from drafting and review. ✅ marks items you have decided.
 **New terms**
 - ぽわぽわ = powa-powa (also comes up in sub/10osubP032 and sub/11gsubP011)
 - シャドーメンチング = shadow glarin'
+
+## Batch 6: chapter 7 sweets and Muse Tickets (56 scripts, 686 boxes)
+**To decide**
+- Nothing open.
+
+**Uncertain readings**
+- **07LticketN240#0004, "human mutilation":** the Producer uses the UFO term loosely for abduction. Kept literal; 0006 makes it clear.
+- **07LticketN230 (light in the distance):** her shouts seem to hit something in space. Left as vague as the Japanese.
+- **07GticketN020#0008-0009:** echoes a well-known anime theme song about ghosts. Not explained in the text.
+
+**Continuity**
+- The six sweets versions share one text; only the sweet and the spot differ.
+- Repeated ticket lines follow the chapter 1 tickets.
