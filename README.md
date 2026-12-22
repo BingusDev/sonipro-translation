@@ -8,9 +8,23 @@ This repository holds tools, notes and our English text only. **It contains no g
 - `notes/plan.md`: risks and plan
 - `notes/decisions.md`: decisions log
 - `notes/prior-work.md`: existing work and references
-- `glossary/glossary.md`: names and terms (draft, awaiting approval)
-- `translation/<dir>/<script>.json`: our English, keyed by unit ID plus a hash of the Japanese unit. No Japanese is stored here.
+- `glossary/glossary.md`: names and terms (v1, approved). `glossary/terms.json` and `nameplates.json` are what the checker and builder use.
+- `notes/drafting_guide.md`: the translation process and every settled convention. **Read this before translating.**
+- `notes/flags_main.md`: lines and choices flagged during drafting and review
+- `drafts/<dir>/<script>.txt`: English drafts, one line per text box (the source of truth). `drafts/summaries/` holds one English summary per scene.
+- `translation/<dir>/<script>.json`: our English, keyed by unit ID plus a hash of the Japanese unit. Generated from the drafts by `tools/fill.py`; no Japanese is stored here.
 - `tools/`: Python tools (see below)
+
+## Status (2026-12-22)
+- **Main story:** 13,537/13,537 boxes translated and reviewed, covering the common route plus the Pink, White and Black routes.
+- **Not started:**
+  - side stories (`script/sub`, about 13,900 boxes)
+  - system scripts (`script/system` and `99other`, about 3,800 boxes)
+  - mail and challenge text
+  - tables (costume names, staff credits, lyrics)
+  - code.bin strings
+  - textures
+- See `notes/plan.md` and the end of `notes/decisions.md`.
 
 ## Tools
 | Tool | Purpose |
@@ -24,6 +38,25 @@ This repository holds tools, notes and our English text only. **It contains no g
 | `darc.py`, `bclim.py`, `bcfnt_info.py` | Archive, texture and font helpers |
 | `text_stats.py` | Text volume statistics |
 | `make_test_build.py`, `make_probe_build.py` | In-game test and probe builds |
+
+## Setting up on a new machine
+The repo has no game data. You rebuild `work/` from your own dump on each machine.
+1. **Install:**
+   - Git
+   - Python 3.10+ with `pip install numpy pillow` (only `bclim.py` needs them; scripts can't use `-I` if those packages are in the user site)
+   - Azahar
+   - optionally the GitHub CLI
+2. **Clone:** `git clone https://github.com/BingusDev/sonipro-translation.git`, then `cd sonipro-translation`.
+3. **Add the dump:** copy your decrypted dump into the repo folder as `Soni Pro.3ds`. It is git-ignored and never committed.
+4. **Rebuild the working files:**
+   ```
+   python tools/extract_3ds.py "Soni Pro.3ds" work/extracted
+   python tools/scripts.py extract work/extracted/romfs work/scenes translation   # keeps existing translation/*.json
+   python tools/bintext.py extract work/extracted/romfs work/bintext translation/bin
+   python tools/scripts.py check work/extracted/romfs translation                 # expect "problems: 0"
+   ```
+5. **Make scene sheets:** run `python tools/sheet.py work/scenes/main/<file>.json > work/sheets/<file>.txt` for each scene you work on.
+6. **Before translating:** read `notes/drafting_guide.md`.
 
 ## Working setup (developer)
 ```
