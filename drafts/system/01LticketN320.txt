@@ -1,0 +1,12 @@
+@file system/01LticketN320
+# Muse Ticket live, hell, 2nd time. He twists a proverb into a reason to sing.
+0000 | ...Wawa! Th-these flames, could it be!?
+0001 | Have we come to hell again?
+0002 | Uuuu~! Th-this time my tongue might really get pulled out!
+0003 | It's okay, don't worry. You know what they always say: even in hell, money talks!
+0003 ! 地獄の沙汰も金次第: "even hell's judgments depend on money".
+0004 | Money... B-but I don't have any money at all...
+0005 | You're going to earn it, Sonico-chan! With that voice of yours!
+0006 | Ah, I-I understand. We're going to do a live!
+0007 | Exactly! You'll sing, won't you, Sonico-chan?
+0008 | Y-yes!

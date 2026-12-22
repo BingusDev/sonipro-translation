@@ -1,0 +1,14 @@
+@file system/01LticketN120
+# Muse Ticket live, battlefield, 2nd time. Quiet and sincere: she grieves for the people there.
+0000 | Ah...
+0001 | H-have we come to the battlefield again...?
+0002 | Yeah, it looks that way.
+0003 | ......
+0004 | What's wrong, Sonico-chan?
+0005 | Everyone looks so sad...
+0006 | To stop hurting each other, and live smiling with people all over the world... What can I do for that?
+0007 | It's okay. I'm sure your singing voice has a mysterious power to bring peace to the world, Sonico-chan.
+0008 | That's what I believe.
+0009 | Producer...!
+0010 | Let's sing, Sonico-chan.
+0011 | I understand! I'll sing with all my heart!

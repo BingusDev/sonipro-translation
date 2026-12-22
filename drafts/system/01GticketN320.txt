@@ -1,0 +1,12 @@
+@file system/01GticketN320
+# Muse Ticket gravure shoot, hell, 2nd time. "Again" proves they can get out.
+0000 | Wawa!? Th-this is... again...!
+0001 | Yeah, looks like it's hell.
+0002 | O-oh no, then that means I'm...!
+0003 | Be cool, Sonico-chan! If it's "again," that proves we managed to get out of here last time!
+0003 ! クールになれ may be a nod to a well-known line in "Higurashi"; not confirmed.
+0004 | Ah, th-that's right! Now that you mention it, we did!
+0005 | You'd lost your calm after all.
+0006 | Now, to get the usual Sonico-chan back, let's start the gravure shoot!!
+0007 | Um... To get my calm back...
+0008 | Y-yes! Understood!

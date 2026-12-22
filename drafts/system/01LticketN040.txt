@@ -1,0 +1,11 @@
+@file system/01LticketN040
+# Muse Ticket live, graveyard, 4th time. Now a priest wants her as an exorcist.
+0000 | Mmmm...?
+0001 | Th-this is a graveyard... So does that mean we've been invited again?
+0002 | This time it's from a church priest.
+0003 | Huh, from a priest...?
+0004 | Yeah. They say strange happenings drop off after your lives. It's the talk of the graveyard world.
+0005 | It seems your lives have the power to drive out spirits, Sonico-chan.
+0006 | N-no, please, you're too kind!
+0007 | All right, Sonico-chan! Let's sing, dance, and cheerfully drive out some spirits again today!!
+0008 | Y-yes! I look forward to working with you!

@@ -1,0 +1,10 @@
+@file system/01LticketN030
+# Muse Ticket live, graveyard, 3rd time. Fan mail from the spirit world.
+0000 | A dream...? H-huh?
+0001 | A graveyard... Does that mean... it's another invitation?
+0002 | Yeah, it looks that way. It seems your lives have become a big hit in the spirit world too, Sonico-chan.
+0003 | I-I had no idea!
+0004 | Yeah. The office mailbox is full of letters with no address, wet letters, and letters covered in blood!
+0005 | Hyaah! Th-that might be a little scary...!
+0006 | But if there are fans there... Sonico-chan, are you ready?
+0007 | Y-yes! I'll sing as hard as I can!

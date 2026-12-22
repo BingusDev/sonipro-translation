@@ -1,0 +1,13 @@
+@file system/01LticketN330
+# Muse Ticket live, hell, 3rd time. She thinks they've died and apologizes; he declares it perfect for rock 'n' roll.
+0000 | Ah... It's so hard to breathe, could this be...!
+0001 | Yeah, it's hell.
+0002 | Ah, o-oh no... So you and I, Producer... we really are...
+0003 | ...I'm sorry for always causing you nothing but trouble...
+0004 | I was working hard so I could pay you back properly someday, but now it's come to this...
+0005 | Sonico-chan, it's too early to be sad. In fact, this might actually be our chance!
+0006 | O-our chance...?
+0007 | Yeah, that's right. This is hell...! The perfect place for rock 'n' roll!
+0008 | Y-you may well be right.
+0009 | Now, Sonico-chan! Let your singing ring out, in a voice worthy of this stage!
+0010 | Y-yes! I'll do my very best!

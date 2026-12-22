@@ -1,0 +1,14 @@
+@file system/01GticketN210
+# Muse Ticket gravure shoot, space, 1st time. "One giant leap" for idols.
+0000 | Wh-where is this...?
+0001 | Ah! Look at that! Outside the window, is that... a big planet?
+0002 | Th-then that means...!
+0003 | That's right, Sonico-chan. It looks like we've ended up in ＜２＞outer space＜２＞.
+0004 | Whaaaaaat...! C-can something like that really happen...?
+0005 | Well, now that that's settled, it's gravure shoot time!
+0006 | Whaaaaaat...! H-how does that lead to a gravure shoot!?
+0007 | No idol has ever pulled off a photo shoot in space!
+0008 | I-I see! You really are something, Producer!
+0009 | Now, let's make a giant leap for idols!
+0009 ! Echoes Neil Armstrong's "one giant leap for mankind".
+0010 | Y-yes!

@@ -1,0 +1,8 @@
+@file system/01cream020_b
+# Office, day. After the wiping minigame of 01cream020, wrong touch: she covers her chest, he says his hand slipped, both apologize. Identical in all six versions.
+0000 | Hyaah!?
+0001 | Ah... um...! A-auu...
+0002 | S-sorry, sorry. My hand slipped.
+0003 | Ah, i-is that what happened...! I'm the one who should be sorry, for crying out like that!
+0004 | Thanks to your gift, I'm feeling full of energy somehow, Producer!
+0005 | Um, thank you so very much for being so thoughtful!

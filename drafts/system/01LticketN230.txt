@@ -1,0 +1,16 @@
+@file system/01LticketN230
+# Muse Ticket live, space, 3rd time. She calls out to the stars; dreamy, a little poetic. He gives in.
+0000 | Wawa, this is...!
+0001 | It's space!
+0002 | Producer, look! The stars are so beautiful...
+0003 | Yoo-hoo~!
+0004 | Sonico-chan, that's for mountains...
+0004 ! Literally "that's not right". やっほー is what people shout from mountaintops in Japan, so his objection is spelled out.
+0005 | Besides, if it's space out there, it's a vacuum, so your voice can't possibly reach...
+0006 | Um, is that really true?
+0007 | Huh? Sonico-chan?
+0008 | I feel like right now, my singing would travel through space, and those stars would twinkle back...
+0009 | I don't know why, but that's how I feel.
+0010 | Y-you think so...?
+0011 | If this is a dream, then I'll believe in that miracle and sing!
+0012 | So that's where this was going after all...

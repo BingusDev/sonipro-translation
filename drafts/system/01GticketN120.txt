@@ -1,0 +1,12 @@
+@file system/01GticketN120
+# Muse Ticket gravure shoot, battlefield, 2nd time. She mourns the ruined town; he tells her what an idol can do.
+0000 | Auu...
+0001 | We've come to the battlefield again...
+0002 | Y-yeah, it looks that way.
+0003 | The town's... in such a terrible state...
+0004 | Why did it have to come to this...?
+0005 | Sonico-chan, there's no use grieving over it.
+0006 | All we can do right now is take photos of you as an idol, to cheer everyone up!
+0007 | Photos of me... as an idol!
+0008 | All right, let's go, Sonico-chan!
+0009 | Y-yes!

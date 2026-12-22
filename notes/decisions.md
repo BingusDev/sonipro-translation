@@ -56,3 +56,10 @@ Newest at the bottom. Each entry is dated and notes who decided.
   - Very short scripts share one summary per group instead of one each.
   - Open questions are in notes/flags_system.md.
   - Next: the chocolate/cream gift scripts and tickets of chapter 1, then the chapter 2-6 system scripts.
+- **2026-12-22:** system batch 2 drafted and independently reviewed: the chapter 1 chocolate and cream gifts (24 scripts) and all chapter 1 Muse Ticket scenes (32 scripts).
+  - 561 boxes. Checker: 0 problems. 14,571/31,509 units done.
+  - Next: the chapter 2-6 system scripts, starting with 02pre and 02talk.
+- **2026-12-22, user (system batch 1 questions):**
+  - イメージガール stays "image girl". ウォシュレット stays "Washlet".
+  - The President's crude lines stay as crude as the Japanese ("part of the fun").
+  - The "Vocanoid" CD reference (01presentN110) is not recognized; it stays a literal translation, listed as unidentified.

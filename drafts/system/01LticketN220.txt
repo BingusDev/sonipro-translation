@@ -1,0 +1,9 @@
+@file system/01LticketN220
+# Muse Ticket live, space, 2nd time. Sonico can't contain herself.
+0000 | Ooooh~! C-could this be...!?
+0001 | Spaaace~!
+0002 | ...Sonico-chan, calm down.
+0003 | Not that there's any point in saying it...
+0004 | I-I'm sorry, um... My heart won't stop pounding with excitement!
+0005 | To settle that pounding heart, there's nothing like a live.
+0006 | Yes! I look forward to it!

@@ -1,0 +1,11 @@
+@file system/01GticketN140
+# Muse Ticket gravure shoot, battlefield, 4th time. He's chasing a Pulitzer; she's moved to help with his goal.
+0000 | ...Ah... This is...
+0001 | It's the battlefield... Are we going to do a gravure shoot here again...?
+0002 | Yeah, that's right.
+0003 | B-but wh-why do a shoot in such a dangerous place...?
+0004 | Nothing ventured, nothing gained! A photo that goes down in history is born on the front lines!
+0005 | We're going for the Pulitzer Prize!!
+0006 | So that's your... goal, Producer...
+0007 | I-I understand! I may not be much help, but please let me lend you a hand!
+0008 | Well then, I look forward to working with you!

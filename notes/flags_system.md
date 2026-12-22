@@ -4,18 +4,18 @@ Collected from drafting and review. ✅ marks items you have decided.
 
 ## Batch 1: 99other and the chapter 1 routine scripts (95 scripts, 473 boxes)
 **To decide**
-- **Job term イメージガール (99system18, 19):** "image girl" is Japanese-English idol jargon, kept like "gravure". The alternative is "the face of ...". The matching side stories should follow the same choice.
+- ✅ **Job term イメージガール (99system18, 19):** "image girl" is Japanese-English idol jargon, kept like "gravure". **Decided: keep "image girl".** The matching side stories should follow the same choice.
 - **欠員 (99system23, 26):** Kurumi's "We're an act short. You'll fill in, right?" The same request recurs in the side stories (07lsub, 09lsub).
-- **ウォシュレット (99system18):** kept as the brand name "Washlet". The alternative is "bidet toilet".
-- **99system17#0000:** the President's 黙って一発脱いできな is "shut up and strip for 'em!", as crude as the Japanese.
-- **99system17a#0001 大爆乳:** "Ginormous boobs!!!"
+- ✅ **ウォシュレット (99system18):** **decided: keep "Washlet"**, the brand name.
+- ✅ **99system17#0000:** the President's 黙って一発脱いできな is "shut up and strip for 'em!", as crude as the Japanese. **Approved: keep the President this crude.**
+- ✅ **99system17a#0001 大爆乳:** approved. "Ginormous boobs!!!"
 - **01presentN040#0010 リスペクト:** "follow her example", which drops the loanword "respect" but keeps the joke of the reply.
 - **01offN020, the オフ pun:** "We're off today." She takes "off" as "power off".
 
 **Uncertain readings**
 - **99system54#0001:** the Japanese is garbled. Read as "just a little more to the ticket".
 - **99system11#0003:** a typo in the Japanese (そに子ちゃんのを), read as "accept the new Sonico-chan".
-- **01presentN110 (the "Vocanoid" CD):** the train, the strike and "it'll shine beautifully" look like quotes from a real song or artist we couldn't identify. Translated literally.
+- **01presentN110 (the "Vocanoid" CD):** the train, the strike and "it'll shine beautifully" look like quotes from a real song or artist we couldn't identify. Translated literally. The user doesn't recognize it either (2026-12-22), so it stays literal and unidentified.
 - **01presentN120:** the "Demon King" musician is not identified either.
 - **CD gifts (01presentN030-N090):** they clearly point to real albums, but the game names none, so neither do we.
 
@@ -34,3 +34,23 @@ Collected from drafting and review. ✅ marks items you have decided.
 - The stock opening of the gift scripts (01presentN010#0000) is "Thanks for all your hard work, Sonico-chan. I brought you a gift today." Keep it identical in all later gift, chocolate and cream scripts.
 - 99systemB12, P12 and W12 share their boxes word for word.
 - Summaries: these scripts are only 1-13 boxes long, so each group shares one summary file (99other_home.md, 01system_routine.md).
+
+## Batch 2: chapter 1 sweets and Muse Ticket scenes (56 scripts, 561 boxes)
+**To decide**
+- **さすがプロデューサーさんです:** the main story has three versions ("You're amazing, Producer!", "You really are something, Producer.", "Just what I'd expect from you, Producer!"). The tickets use the second. Pick one standard?
+- **01GticketN340#0009, "a Buddha in hell":** a literal version of an idiom for unexpected help in a desperate place. Kept without a gloss.
+- **01LticketN230#0004:** Sonico shouts "Yoo-hoo~!" at the stars and he says "that's for mountains...". The Japanese only says "that's not right"; a small addition so the objection makes sense.
+
+**Uncertain readings**
+- **01GticketN130, the "sir" routine:** her garbled version is "S-sir, I understand, sirree!". The Japanese sounds like a cute dialect ending.
+- **01GticketN320#0003, "Be cool, Sonico-chan!":** possibly an anime reference.
+
+**New terms**
+- エンマさま = Lord Enma
+- 戦闘美少女 = beautiful fighting girl
+- 霊界 = spirit world
+
+**Continuity**
+- Muse uses contractions, as in 00mainN020 and 02mainN030.
+- The six chocolate/cream versions share their text except for the sweet and the spot; so do their _a, _b and _c outcomes.
+- 07chocolate/07cream and the 07 tickets come later and should follow these.

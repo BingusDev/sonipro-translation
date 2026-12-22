@@ -1,0 +1,14 @@
+@file system/01GticketN110
+# Muse Ticket gravure shoot, battlefield, 1st time. She sees a burning tank; he sees a photo concept.
+0000 | Wh-where is this...?
+0001 | Uwawa! Wh-what's that...? Is that the sound of guns over there...?
+0002 | Wait, whaat!? The town's in ruins... and a tank is on fire!
+0003 | C-could this be... a ＜２＞battlefield＜２＞...?
+0004 | Sonico-chan, this is our chance!
+0005 | Wawa! P-Producer!? Wh-what do you mean, our chance...?
+0006 | A beautiful fighting girl!!
+0006 ! 戦闘美少女 is the anime archetype of the pretty girl who fights.
+0007 | ...Huh? B-beautiful fighting girl...?
+0008 | It's on the border between life and death that a subject's beauty shines brighter than ever!!
+0009 | Now, Sonico-chan! Get ready for the shoot!
+0010 | Ah, um, y... yes! I-I understand! I'll give it a try...!

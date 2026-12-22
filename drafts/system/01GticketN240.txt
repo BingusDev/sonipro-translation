@@ -1,0 +1,15 @@
+@file system/01GticketN240
+# Muse Ticket gravure shoot, space, 4th time. An alien ship; her gravure photos are their only bargaining chip.
+0000 | Waah...!
+0001 | It's a spaceship! That means we've come to space again.
+0002 | Yeah, it looks that way.
+0003 | I still can't believe this is space! And this spaceship is amazing, too!
+0004 | I wonder who could have built such a splendid ship...?
+0005 | ...Ah, c-could it be! Is this... an alien's ship!?
+0006 | Sonico-chan, photos! We're taking photos!
+0007 | Huh? But... right now?
+0008 | That's exactly why! Right now, we have just one bargaining chip to use with the aliens!
+0009 | Your gravure photos, Sonico-chan, with a beauty the whole universe understands!
+0010 | Huh, m-my photos!?
+0011 | Come on, Sonico-chan! Think of it as saving our lives!
+0012 | I... I understand! I'll do my very best!

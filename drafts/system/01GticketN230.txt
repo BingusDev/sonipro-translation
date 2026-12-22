@@ -1,0 +1,10 @@
+@file system/01GticketN230
+# Muse Ticket gravure shoot, space, 3rd time. Dreamy; an idol's job is to show people dreams.
+0000 | Wawawa...!?
+0001 | W-we've come to space again, haven't we!
+0002 | Yeah, so it seems.
+0003 | We've flown away from Earth, and we're in another world... It's like... a dream!
+0004 | Right, a dream. For an idol, who gives people dreams, this is the perfect photo spot!
+0005 | Ah, you're absolutely right!
+0006 | Now that that's settled, Sonico-chan, can you get ready for the shoot right away?
+0007 | I understand! I'll do my best, so the photos come out like a dream!

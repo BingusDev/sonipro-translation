@@ -1,0 +1,13 @@
+@file system/01LticketN340
+# Muse Ticket live, hell, 4th time. She pities the souls there; he calls her a goddess of song.
+0000 | Huh, a dream...?
+0001 | Is this... hell?
+0002 | Yeah, it is. And there's your proof. Look, over there.
+0003 | Ah... a burning lake... And beside it, so many people, trying so hard...
+0004 | Producer, isn't there anything I can do!?
+0005 | Sing, Sonico-chan.
+0006 | S-sing...?
+0007 | Yeah. You're the goddess of song, descended into hell. Your singing will turn this place into heaven!
+0008 | I'm sure that's why we were called here!
+0009 | I-if that's the case!
+0010 | I'll sing with everything I've got!

@@ -1,0 +1,17 @@
+@file system/01LticketN210
+# Muse Ticket live, space, 1st time. Sonico is overjoyed; her band's name is literally the speed that gets you to orbit.
+0000 | Mm... H-huh...?
+0001 | Where... in the world are we...?
+0002 | Wa, wawawa! Um, what's that outside the window!?
+0003 | Are those... stars? Then that means we're...
+0004 | In ＜２＞space＜２＞!? N-no, that can't be...!
+0005 | Hiyaaah--!!
+0006 | Wah, what's gotten into you all of a sudden, Sonico-chan!?
+0007 | If we've made it all the way to space, that means!
+0008 | We've reached First Astronomical Velocity!
+0008 ! 第一宇宙速度 is both Sonico's band and the scientific term for the speed needed to orbit the Earth. The band name does both jobs.
+0009 | Huh? O-oh, yeah... First Astronomical Velocity. That's the speed you need to become a satellite, right?
+0010 | This is amazing! I wish I could've seen this view together with Suzu-chan and Fuuri-chan...
+0011 | Mmmmm, then at the very least! I'll sing hard enough to reach them both, all the way on faraway Earth!
+0012 | Suzu-chan, Fuuri-chan, please listen!
+0013 | H-how does that follow!?

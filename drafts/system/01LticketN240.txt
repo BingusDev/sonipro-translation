@@ -1,0 +1,17 @@
+@file system/01LticketN240
+# Muse Ticket live, space, 4th time. A spaceship no human could build; she wants to play for the aliens.
+0000 | Wawawawa!
+0001 | I-it's space! Producer!
+0002 | Looks like it. This spaceship doesn't look like a set, either.
+0003 | But it doesn't look like something Earth's technology could build.
+0004 | Um, then does that mean...
+0005 | Th-there might be aliens here...?
+0006 | Y-yeah, there might be.
+0007 | Wawa, mmmmmm...!
+0008 | Sonico-chan? What's wrong?
+0009 | H-how would my singing sound to an alien!?
+0010 | Th-that's... hmm. I have no idea.
+0011 | But I'm sure sincerity will get through... I hope.
+0012 | Sincerity... I understand!
+0013 | I'll practice properly to get ready for a live with the aliens!
+0014 | So that's where this was going after all...

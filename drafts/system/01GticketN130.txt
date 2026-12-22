@@ -1,0 +1,15 @@
+@file system/01GticketN130
+# Muse Ticket gravure shoot, battlefield, 3rd time. He turns drill sergeant; she mangles the "sir" sandwich.
+0000 | Wawa...!
+0001 | H-have we come to the battlefield again...?
+0002 | A gravure shoot h-here is a bit...
+0003 | Don't lose your nerve!
+0004 | Wawa, P-Producer? Wh-what's the matter!?
+0005 | Sonico-chan! If you want to survive on the battlefield, do as I say. Got that?
+0006 | Ah, y-yes! I understand!
+0007 | Wrong! The first and last words out of your mouth will be "sir"! Got that, Sonico-chan!?
+0008 | S-sir, I understand, sirree!
+0008 ! Drill-sergeant movie parody. In Japanese her さー...っさー comes out like a cute dialect ending instead of "sir"; "sirree" keeps it slightly wrong.
+0009 | Th-that sounds a bit off...
+0010 | Well, never mind! Now, get ready for the shoot, on the double.
+0011 | Sir, I'll do my best, sirree!

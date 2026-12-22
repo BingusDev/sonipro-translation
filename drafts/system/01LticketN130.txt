@@ -1,0 +1,13 @@
+@file system/01LticketN130
+# Muse Ticket live, battlefield, 3rd time. A lull like the 1914 Christmas truce. Gentle.
+0000 | ...H-huh?
+0001 | Is this the battlefield...?
+0002 | But it's really quiet, not like last time...
+0003 | A stalemate on the battlefield. The one special day when enemies stop fighting.
+0004 | Maybe... it's Christmas.
+0004 ! Alludes to the Christmas truce of World War I.
+0005 | Ch-Christmas? But I feel like the date's quite a bit off...
+0006 | Sonico-chan! Today is a special day!
+0007 | Let's do a live and sing for them, so everyone's hearts can be at ease!
+0008 | Y-yes! If it can ease everyone's hearts, even a little...!
+0009 | Then I'll sing for them!

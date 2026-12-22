@@ -1,0 +1,17 @@
+@file system/01cream020
+# Office, day. A sweet gift (cream); Sonico gets some on her cheek and he offers to wipe it off.
+# Touch minigame follows: _a = right spot, _b = his hand slips, _c = wrong spot. The six versions differ only in the sweet and the spot.
+0000 | Thanks for all your hard work, Sonico-chan. I brought you a gift today.
+0001 | A-a gift!?
+0002 | Wa, wawawa! I-is it really all right for me to have something that looks this delicious...?
+0003 | Of course. You need to eat something sweet to shake off the fatigue. Go ahead, don't hold back.
+0004 | Ah, y-yes! Thank you very much. Then I'll gladly take you up on your kindness!
+0005 | Nom nom, nom... Mmm... Uwaaa~! It's so sweet and tasty!
+0006 | It was super delicious! Thank you for the treat!
+0007 | Sonico-chan, you've got some cream right here.
+0008 | Huh? O-on my "＜３＞cheek＜３＞"?
+0009 | Uwawa, h-how embarrassing...!
+0010 | I'll wipe it off for you. Here.
+0011 | Oh, n-no! Um, I mean, I'd feel bad... I can do it myself...!
+0012 | It's fine. Just hold still, okay?
+0013 | O... okay... I'm sorry to trouble you, but please go ahead...

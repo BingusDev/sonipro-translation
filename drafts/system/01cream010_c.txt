@@ -1,0 +1,7 @@
+@file system/01cream010_c
+# Office, day. After the wiping minigame of 01cream010, wrong spot: he covers for himself, she takes it at face value. Identical in all six versions.
+0000 | U-um...? I-I don't think that's the right spot...
+0001 | You had some over here, too. There, all clean now.
+0002 | Ah! Y-yes! I'm so sorry for all the trouble...!
+0003 | Thanks to your gift, I'm feeling full of energy somehow, Producer!
+0004 | Um, thank you so very much for being so thoughtful!

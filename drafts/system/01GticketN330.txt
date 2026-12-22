@@ -1,0 +1,14 @@
+@file system/01GticketN330
+# Muse Ticket gravure shoot, hell, 3rd time. Her one regret is not becoming a proper idol; he says it's not too late.
+0000 | Uuu... mm... Ah... This is...
+0001 | Is it... hell?
+0002 | Yeah, so it seems. I guess our deeds in life came back to haunt us.
+0003 | B-but... falling into hell is... how should I put it... It makes me feel so down.
+0004 | Can you think of any reason you'd fall into hell? Something you left undone, maybe?
+0005 | Something I left undone... I might regret that I never became a full-fledged idol...
+0006 | No, it's okay. It's still not too late!
+0007 | P-Producer?
+0008 | In hell or anywhere else, you're an idol, Sonico-chan, and I'm the producer who supports you!
+0009 | Come on, let's take photos together, right now!
+0010 | Producer!
+0011 | Y... yes! Thank you very much!

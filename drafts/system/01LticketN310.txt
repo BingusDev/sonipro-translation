@@ -1,0 +1,21 @@
+@file system/01LticketN310
+# Muse Ticket live, hell, 1st time. She fears losing her tongue, then asks to sing one last time. Comic, with real feeling.
+0000 | Oh... H-huh?
+0001 | It's dark... and hot... and somehow, it's hard to breathe...
+0002 | Ah, wawa, i-is this...!
+0003 | Yeah... ＜２＞hell＜２＞, I think?
+0004 | Hyaah!?
+0005 | I-is Lord Enma going to pull out my tongue!?
+0005 ! Enma, the king of hell, pulls out liars' tongues (a warning given to children). 0007 makes the link to lying.
+0006 | Then I won't be able to sing anymore! Wh-what should I do, Producer!?
+0007 | I-if you haven't told any lies, I think you'll be okay.
+0008 | R-really!?
+0009 | P-probably... You'll be okay... I think. Probably...
+0010 | ...
+0011 | Um... Could I ask for just one thing?
+0012 | Wh-what is it, Sonico-chan?
+0013 | I don't want to have any regrets. ...So!
+0014 | Could you please let me sing with everything I've got, one last time!?
+0015 | ...I've taken those feelings to heart.
+0016 | Sonico-chan, go and sing to your heart's content.
+0017 | Y-yes! Thank you very much!

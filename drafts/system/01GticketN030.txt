@@ -1,0 +1,15 @@
+@file system/01GticketN030
+# Muse Ticket gravure shoot, graveyard, 3rd time. He tells a ghost story about the last photos; she screams.
+0000 | Uuu...
+0001 | I-is it a gravure shoot in the graveyard...?
+0002 | Yeah, it is, but... actually...
+0003 | A-actually...?
+0004 | ...On second thought, never mind.
+0005 | O-oh, no! Please don't stop after saying that much!
+0006 | ......Do you really want to know?
+0007 | Huh? W-well, when you put it that way...
+0008 | In the background of a photo we took here before...! In a spot where there couldn't possibly be anyone...!
+0009 | Huh, ah, no, don't...!
+0010 | From under the ground, a human... hand!
+0011 | GYAAAAAAAAAAAAAAH!!
+0012 | P-Producer! L-let's hurry up and start the shoot!

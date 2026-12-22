@@ -1,0 +1,12 @@
+@file system/01GticketN020
+# Muse Ticket gravure shoot, graveyard, 2nd time. He's scared too; smile at the ghosts first.
+0000 | Hyaah!
+0001 | Is it a gravure shoot in the graveyard again...? Uuu...
+0002 | Exactly! Now, smile, Sonico-chan.
+0003 | B-but... Um, this is all kind of... Aren't you scared, Producer?
+0004 | Haha, of course I'm scared!
+0005 | But maybe the ghosts are just as scared of us, right?
+0006 | So we'll be the first to show them a smile! Come on, Sonico-chan, you too!
+0007 | I-I see! I understand!
+0008 | Everyone, I'll smile, too... and do my best, so please pardon the intrusion for just a little while.
+0008 ! She is speaking to the ghosts.

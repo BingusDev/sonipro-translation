@@ -1,0 +1,51 @@
+@file system/01LticketN010
+# First use of a Muse Ticket (live). Muse Shop, then a graveyard. Muse is annoyed, homely and grand by turns;
+# the Producer is swept along, then covers for himself with an "invitation" story. Sonico is terrified, then moved to sing.
+0000 | Huh...? Where am I?
+0001 | You used the ticket, I see...
+0002 | Huh, Muse...?
+0003 | If you must use it, could you not be a little more considerate?
+0004 | I get summoned by force, whether I'm in the middle of a meal or in the bath, you know.
+0005 | Oh, um, I'm really sorry about that...
+0006 | It's a good thing I just happened to have time on my hands at the shop...
+0007 | So you had nothing to do...
+0008 | Yes, I was just about to have some rice crackers, an offering I got from my neighbor.
+0009 | That's awfully down-to-earth.
+0010 | More importantly, you used the ticket, didn't you?
+0011 | I did, but...
+0012 | Then let's call that girl, too.
+0013 | Huh? By that girl, do you mean Sonico-chan?
+0014 | That's right.
+0015 | Call her... to a baffling place like this?
+0016 | I'm not calling her here. I shall send you and Sonico-san to a place not of this world.
+0017 | Huh?
+0018 | This ticket is imbued with the power of a Muse, so it is able to do such things.
+0019 | They're special training stages, so to speak. Go all out and level up in hell, space, and other unusual places!
+0019 ! スキルアップ: these tickets are the game's special practice stages.
+0020 | You mustn't make Sonico-san cry, all right?
+0021 | W-wait a minute, please!
+0022 | No, I cannot wait. Like a stone that rolls, time waits for no one.
+0023 | Yes, like a rolling stone!
+0023 ! Bob Dylan's "Like a Rolling Stone"; the Producer calls it out as a song title in 0024.
+0024 | No, no, saying it like some song title doesn't tell me what I'm supposed to do!
+0025 | This experience will surely become something precious and irreplaceable to you.
+0026 | So go and give it everything you have.
+0027 | O-okay, okay! I just have to do it, right!
+0028 | That's right. Well then, until the day we meet again!
+0029 | Muse made it sound like a farewell. I wanted to say something back, but the world flipped over first.
+0030 | ...I'm the one who used the ticket, so I have to deal with this calmly.
+0031 | I feel like I'm getting a little reckless here, but I can't let the small stuff bother me.
+0032 | Sonico-chan must be startled too, so I have to put her at ease...
+0033 | Wh-where is this...?
+0034 | Gyaah! I-is this a ＜２＞graveyard＜２＞!? Wh-wh-why am I in a place like this...?
+0035 | Actually, we got an invitation.
+0036 | An invitation...?
+0037 | It said they wanted us as live guests, so I came to the address on it, but this is...
+0038 | ......Uuuuu.
+0039 | S-Sonico-chan, are you okay? Y-you must be scared! I'm sorry I brought you somewhere like this...
+0040 | N-no, that's not it...!
+0041 | I think this must be a ticket from people who were looking forward to a live, but... never got to go.
+0041 ! She never says the word "dead"; the broken-off sentence implies it. Kept indirect.
+0042 | ...Huh?
+0043 | And if that's so, then their wish... I simply have to answer it!
+0044 | I'll sing with all my heart, as best I can, so that everyone can rest in peace!

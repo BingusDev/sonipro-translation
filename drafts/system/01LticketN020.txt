@@ -1,0 +1,11 @@
+@file system/01LticketN020
+# Muse Ticket live, graveyard, 2nd time. Frightened, then delighted to have fans.
+0000 | Mm, mmm...?
+0001 | I-is it a graveyard... again?
+0002 | Yeah, it is. I got another invitation.
+0003 | You might've been too wrapped up in the stage to notice, Sonico-chan, but the last live was a huge hit.
+0004 | R-really!?
+0005 | Yeah. The music was so full of energy, corpses even came leaping out from under their graves...
+0006 | Awawawawa...!?
+0007 | B-but I'm really happy that they'd cheer for me that much!
+0008 | Everyone in the graveyard! Thank you very much! I'll sing my very best this time, too!
