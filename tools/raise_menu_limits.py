@@ -3,7 +3,8 @@
   python raise_menu_limits.py ROMFS_SRC OUT_ROMFS
 
 English needs about twice as many characters as Japanese in the same width, so each limit
-is doubled (the choice buttons get 30). Dialogue windows, names, prices and lyrics are left
+is doubled (the choice buttons get 30). The menus also draw letters about 1.4 times wider than
+the font's own size, so the letters are narrowed to NARROW of their width (same height). Dialogue windows, names, prices and lyrics are left
 alone. A layout already in OUT_ROMFS (for example the translated headings) is used as the
 source, so run this after the other layout tools.
 """
@@ -14,28 +15,42 @@ from text_limits import panes
 
 SKIP_ARC = re.compile(r"talkwindow|backlog|livegame|monolog|staffcg")
 SKIP_PANE = re.compile(r"price|^name$")
+NARROW = 0.7
 
-src, out = sys.argv[1:3]
-arcs = n = 0
-for p in sorted(glob.glob(os.path.join(src, "ui*", "*.arc"))):
-    if SKIP_ARC.search(os.path.basename(p)):
-        continue
-    orig = open(p, "rb").read()
-    dst = os.path.join(out, os.path.relpath(p, src))
-    data = bytearray(open(dst, "rb").read() if os.path.exists(dst) else orig)
-    base = {(name, i): buf for i, (o, name, buf) in enumerate(panes(orig))}
-    hit = 0
-    for i, (o, name, buf) in enumerate(list(panes(bytes(data)))):
-        old = base[(name, i)] // 2 - 1
-        if SKIP_PANE.search(name) or old < 6:
+
+def main():
+    src, out = sys.argv[1:3]
+    arcs = n = 0
+    for p in sorted(glob.glob(os.path.join(src, "ui*", "*.arc"))):
+        if SKIP_ARC.search(os.path.basename(p)):
             continue
-        want = 30 if name.startswith("choicetext") else old * 2 + 2
-        if want * 2 + 2 > buf:
-            struct.pack_into("<H", data, o + 0x4C, want * 2 + 2)
-            hit += 1
-    if hit:
-        os.makedirs(os.path.dirname(dst), exist_ok=True)
-        open(dst, "wb").write(data)
-        arcs, n = arcs + 1, n + hit
-        assert len(data) == len(orig) or os.path.exists(dst)
-print("layouts:", arcs, "text boxes raised:", n)
+        orig = open(p, "rb").read()
+        dst = os.path.join(out, os.path.relpath(p, src))
+        data = bytearray(open(dst, "rb").read() if os.path.exists(dst) else orig)
+        base = {(name, i): buf for i, (o, name, buf) in enumerate(panes(orig))}
+        sizes = {(name, i): struct.unpack_from("<f", orig, o + 0x64)[0] for i, (o, name, buf) in enumerate(panes(orig))}
+        hit = 0
+        for i, (o, name, buf) in enumerate(list(panes(bytes(data)))):
+            old = base[(name, i)] // 2 - 1
+            if SKIP_PANE.search(name) or old < 6:
+                continue
+            if sizes[(name, i)] > 11:
+                narrow = NARROW if sizes[(name, i)] > 13 else 0.8  # small profile labels
+                struct.pack_into("<f", data, o + 0x64, sizes[(name, i)] * narrow)
+                if struct.unpack_from("<f", orig, list(panes(orig))[i][0] + 0x6C)[0] == 2:
+                    struct.pack_into("<f", data, o + 0x6C, 1)  # wide spacing of the message windows
+                hit += 1
+            want = 30 if name.startswith("choicetext") else old * 2 + 2
+            if want * 2 + 2 > buf:
+                struct.pack_into("<H", data, o + 0x4C, want * 2 + 2)
+                hit += 1
+        if hit:
+            os.makedirs(os.path.dirname(dst), exist_ok=True)
+            open(dst, "wb").write(data)
+            arcs, n = arcs + 1, n + hit
+            assert len(data) == len(orig) or os.path.exists(dst)
+    print("layouts:", arcs, "changes:", n)
+
+
+if __name__ == "__main__":
+    main()

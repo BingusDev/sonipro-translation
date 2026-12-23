@@ -1,0 +1,31 @@
+# Labels stored inside the layouts. ARCHIVE PANE | English   (built by tools/build_layout_text.py)
+# Placeholder boxes with the same name are skipped. \n = line break.
+lyt_status s00_text_00 | Muse Gold
+lyt_status s00_text_02 | Sonico Points
+lyt_status s00_text_04 | Gravure Points
+lyt_status s00_text_08 | Live Points
+lyt_status s00_text_10 | Colorful PT
+layout_status_menu_sonico s00_text_00 | Muse Gold
+layout_status_menu_sonico s00_text_02 | Sonico Points
+layout_status_menu_sonico s00_text_04 | Gravure Points
+layout_status_menu_sonico s00_text_08 | Live Points
+layout_status_menu_sonico s00_text_10 | Colorful PT
+lyt_challenge sasidasinin_00 | TO Sonico-chan
+lyt_challenge sasidasinin_01 | FROM Sakura Amagi
+lyt_dlc_shop TextBox_01 | Balance
+lyt_dlc_shop text_01 | Purchased
+lyt_dlc_shop text_05 | Add funds
+lyt_dlc_shop text_06 | Exit
+lyt_dlc_shop text_07 | Delete content
+lyt_dlc_shop set_text0 | Outfit set contents
+lyt_gravure_set help_text_00 | A: Choose  X: Change outfit  Y: Done  L: Key help
+lyt_gravure_set text_08 | Random
+lyt_gravure_set text_01 | Save this image as a 2D image?
+lyt_gravure_set text_02 | Finish saving images?
+lyt_gravure_set text_03 | Choose an image to save.
+lyt_gravure_set text_04 | Image saved.
+lyt_mail foldertext_01 | Sonico
+lyt_mail foldertext_02 | President
+lyt_mail foldertext_03 | Other
+lyt_mail text_00 | Reply to this mail?
+layout_shop_menu_choice text_01 | Buy this?

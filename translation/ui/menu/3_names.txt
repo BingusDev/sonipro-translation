@@ -52,7 +52,6 @@
 0x24b38e | South Beach (Sunset)
 # --- business card poses
 # @card
-0x23fc21 | Main character
 0x240cf3 | Hiyaaah!
 0x240cfe | Signature pose!
 0x241ca8 | Random
@@ -166,7 +165,7 @@
 0x2447a2 | Suzu-chan (bass)
 0x2447b5 | Fuuri-chan (drums)
 # @label
-0x2447cc | Band name (hobby)
+0x2447cc | Band (hobby)
 0x2447dd | Favorite words
 # @value
 0x2447e8 | First Astronomical Velocity
@@ -204,7 +203,7 @@
 0x2448de | Thrill rides
 # @label
 0x2448e9 | Hobby
-0x2448ee | Surprisingly fine with
+0x2448ee | Unfazed by
 # @value
 0x2448f9 | Playing with kitties
 0x24490c | Shu
@@ -471,8 +470,6 @@
 0x24933b | It's hot today too
 0x24934c | It's cold today too
 0x24935d | Howawa~♪
-0x249dd8 | Background 2
-0x249ddf | Background
 # --- song unlocks
 # @banner
 0x249e22 | Love & Peace+\nis available!

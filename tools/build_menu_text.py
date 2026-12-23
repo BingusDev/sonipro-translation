@@ -22,18 +22,24 @@ def width(s):
     return text_width(s)
 
 
+# Words the script reader compares with script text: two background commands and the name of
+# the main character. Translating them stops every scene with "Script Error".
+KEEP = {0x249DD8, 0x249DDF, 0x23FC21}
+
 # Text boxes, measured from the layouts: (width px, character spacing, font scale, lines).
 # "# @kind" in a text file sets the kind for the lines after it.
 KINDS = {
-    "popup": (258, 1, 1, 7), "save": (218, 1, 1, 4), "page": (276, 2, 1, 10), "help": (192, 0, 1, 1),
-    "keys": (640, 1, 1, 1), "key": (208, 2, 1, 1), "place": (205, 1, 1, 1), "card": (228, 0.2, 0.9, 1),
-    "label": (76, 0, 0.7, 1), "value": (168, 0, 1, 1), "item": (194, 1, 1, 1), "about": (256, 1, 1, 2),
+    "popup": (258, 1, 1, 7), "save": (218, 1, 1, 4), "page": (276, 1, 1, 10), "help": (192, 0, 1, 1),
+    "keys": (640, 1, 1, 1), "key": (208, 1, 1, 1), "place": (205, 1, 1, 1), "card": (228, 0.2, 0.9, 1),
+    "label": (78, 0, 0.8, 1), "value": (168, 0, 1, 1), "item": (194, 1, 1, 1), "about": (256, 1, 1, 2),
     "song": (243, 1, 1, 1), "banner": (246, 1, 1, 2), "outfit": (194, 1, 1, 1), "free": (400, 1, 1, 9),
 }
 
 
 def box_width(s, cs, scale):
-    return text_width(s) * scale + (cs - 2 * scale) * len(s)
+    """Drawn width: letters are 17 * 0.7 px for a 12 px font, plus the spacing and 0.8 px (measured in-game)."""
+    s = game_text(s)
+    return (text_width(s) - 2 * len(s)) * scale + (cs + 0.8) * len(s)
 
 
 def wrap(s, px, cs=2, scale=1):
@@ -80,6 +86,8 @@ def main():
         problems.append("duplicate offsets: %s" % [hex(o) for o, k in collections.Counter(r[2] for r in rows).items() if k > 1])
     new, free, pack = bytearray(c), [], []
     for f, n, o, en in rows:
+        if o in KEEP:
+            problems.append("%s:%d %#x is a script keyword and must stay Japanese" % (f, n, o))
         end = c.index(b"\0", o)
         ja = c[o:end].decode("cp932")
         fmt = re.compile(r"%[0-9]*[ds]")
@@ -92,7 +100,7 @@ def main():
                 problems.append("%s:%d %#x: %d px of %d: %s" % (f, n, o, box_width(l, cs, scale), px, l))
         if len(lines) > limit:
             problems.append("%s:%d %#x: %d lines of %d" % (f, n, o, len(lines), limit))
-        txt = "\n".join(lines)
+        txt = "\n".join(game_text(l) for l in lines)  # the plain comma draws blank
         raw = txt.encode("cp932")
         review.append((f, o, ja, txt, max(map(width, lines))))
         if o < RO:
