@@ -76,6 +76,27 @@ STYLES = {
     "mail": dict(font="ariblk.ttf", cap=10.5, fill=(W, W), lines=[(1.4, (20, 125, 140))], align="l"),
     "call": dict(font="trebucbd.ttf", cap=8, fill=(W, W), lines=[(0.8, (20, 125, 140))], align="l"),
     "sender": dict(font="ariblk.ttf", cap=8, fill=(W, W), lines=[(1.2, (45, 45, 45))]),
+    "legal": dict(font="segoeui.ttf", cap=7.6, fill=((60, 60, 60),) * 2, bg="flat"),
+    "legalred": dict(font="segoeuib.ttf", cap=10, fill=((235, 0, 0),) * 2, bg="flat"),
+    "legalhead": dict(font="ariblk.ttf", cap=9, fill=((255, 200, 0),) * 2, lines=[(1, (20, 20, 20))], bg="flat"),
+    # small words inside the tutorial screenshots
+    "caphead": dict(font="ariblk.ttf", cap=8.5, fill=(W, W), bg=(16, 122, 255), align="l", narrow=0.6),
+    "caphelp": dict(font="tahoma.ttf", cap=5.2, fill=(W, W), bg=(16, 122, 255), narrow=0.6),
+    "capbtn": dict(font="arialbd.ttf", cap=5.2, fill=((0, 60, 64),) * 2, bg="fill", narrow=0.55),
+    "caplit": dict(font="arialbd.ttf", cap=5.2, fill=((0, 130, 145),) * 2, bg="fill", narrow=0.55),
+    "captilt": dict(font="ariblk.ttf", cap=6.5, fill=(W, W), turn=13, bg="fill", narrow=0.55),
+    "capbar": dict(font="ariblk.ttf", cap=7, fill=(W, W), bg=(16, 122, 255)),
+    "capsky": dict(font="ariblk.ttf", cap=8.5, fill=((190, 240, 255), (40, 170, 225)), lines=[(0.8, W)], bg="fill"),
+    "caprow": dict(font="trebucbd.ttf", cap=5.5, fill=(W, W), lines=[(0.5, (20, 60, 70))], bg="fill", align="l"),
+    "capbest": dict(font="ariblk.ttf", cap=5, fill=(W, W), bg="fill", narrow=0.6),
+    "capcam": dict(font="ariblk.ttf", cap=6, fill=((205, 170, 0),) * 2, lines=[(1, W)], bg="fill", narrow=0.55),
+    "capblue": dict(font="ariblk.ttf", cap=6.8, fill=(W, W), glow=(1.8, (60, 90, 255)), bg="fill"),
+    "capgold": dict(font="ariblk.ttf", cap=6.8, fill=(W, W), glow=(1.8, (235, 160, 0)), bg="fill"),
+    "capred": dict(font="ariblk.ttf", cap=6.8, fill=(W, W), glow=(1.8, (255, 90, 75)), bg="fill"),
+    "capdown": dict(font="ariblk.ttf", cap=6.8, fill=((225, 230, 255), (160, 170, 205)), glow=(1.8, (40, 60, 165)), bg="fill"),
+    "cappink": dict(font="ariblk.ttf", cap=6.8, fill=(W, W), glow=(1.8, (255, 80, 140)), bg="fill"),
+    "capcyan": dict(font="ariblk.ttf", cap=6.8, fill=(W, W), glow=(1.8, (0, 195, 225)), bg="fill"),
+    "capblack": dict(font="ariblk.ttf", cap=6.8, fill=(W, W), glow=(1.8, (25, 25, 25)), bg="fill"),
     "poster": dict(font="arialbd.ttf", cap=7.8, fill=((0, 60, 64),) * 2, bg="flat"),
 }
 
@@ -229,6 +250,17 @@ def put(im, rects, style, text, log):
                 left = im[y0:y1, max(x0 - 1, 0)].astype(float)[:, None]
                 right = im[y0:y1, min(x1, im.shape[1] - 1)].astype(float)[:, None]
                 base = left * (1 - t) + right * t
+            elif isinstance(bg, tuple):  # plain colour
+                base = np.broadcast_to(np.array(bg + (255,), float), reg.shape).copy()
+            elif bg == "fill":  # smooth fill from all four sides
+                box = im[max(y0 - 1, 0):y1 + 1, max(x0 - 1, 0):x1 + 1].astype(float)
+                oy, ox = y0 - max(y0 - 1, 0), x0 - max(x0 - 1, 0)
+                inside = np.s_[oy:oy + y1 - y0, ox:ox + x1 - x0]
+                box[inside] = np.median(np.concatenate([box[0], box[-1]]), axis=0)
+                for _ in range(400):
+                    q = np.pad(box, ((1, 1), (1, 1), (0, 0)), mode="edge")
+                    box[inside] = ((q[:-2, 1:-1] + q[2:, 1:-1] + q[1:-1, :-2] + q[1:-1, 2:]) / 4)[inside]
+                base = box[inside]
             else:
                 ring = np.concatenate([reg[0], reg[-1]])
                 base = np.broadcast_to(np.median(ring, axis=0), reg.shape).copy()

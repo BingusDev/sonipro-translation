@@ -218,3 +218,72 @@
 4,62,80,80 | poster | DEFAULT
 @p_soniko01
 408,0,440,176 | skydown | SUPER SONICO
+
+# Copyright notice at start-up
+@copyright
+172,47,228,64 | legalhead | <NOTICE>
+40,73,360,89 | legal | Distributing game software over the internet
+40,99,360,115 | legal | without the rights holder's permission, or
+40,124,360,140 | legal | knowingly downloading illegally distributed copies,
+40,150,360,166 | legal | is strictly prohibited by law.
+40,175,360,191 | legal | Thank you for your understanding and cooperation.
+110,200,290,222 | legalred | No Good! Illegal copies!
+
+# Tutorial screenshots
+@t3p2
+55,45,146,60 | capblue | LIVE POINTS UP!!
+@t3p3
+49,45,152,60 | capgold | GRAVURE POINTS UP!!
+@t4p2
+54,45,146,60 | capred | SONICO POINTS UP!!
+@t4p3
+47,45,153,61 | capdown | SONICO POINTS DOWN
+@t5p2
+49,45,151,60 | cappink | COLORFUL POINTS UP!!
+@t5p3
+49,45,151,60 | capcyan | COLORFUL POINTS UP!!
+@t5p4
+49,45,151,60 | capblack | COLORFUL POINTS UP!!
+@t11p1
+20,0,56,11 | caphead | Difficulty
+107,4,180,12 | caphelp | Choose a difficulty
+60,64,90,72 | caplit | NORMAL
+113,63,137,71 | capbtn | HARD
+@t12p3
+70,3,130,14 | capcam | *Change Camera*
+@t20p3
+20,0,76,11 | caphead | Advice
+92,4,180,12 | caphelp | Change Sonico-chan's pose
+26,40,60,66 | captilt | Change/Pose
+67,40,95,66 | captilt | Change/Face
+105,40,133,66 | captilt | Focus
+143,40,170,66 | captilt | Back
+29,93,164,103 | capbar | Theme: Wild & Powerful
+@t20p4
+149,55,195,64 | capbest | BEST ANGLE
+@t20p6
+149,55,195,64 | capbest | BEST ANGLE
+@t20p7
+149,55,195,64 | capbest | BEST ANGLE
+@t44p1
+30,2,104,16 | capsky | SUPER SONICO
+99,25,150,35 | caprow | Muse Gold
+99,40,146,50 | caprow | Sonico Points
+99,56,150,66 | caprow | Gravure Points
+99,71,146,81 | caprow | Live Points
+99,84,136,93 | caprow | Colorful PT
+9,97,50,107 | caprow | Rookie Idol
+@t7p8
+20,0,82,11 | caphead | Produce
+140,4,180,11 | caphelp | Take a day off work
+56,46,96,55 | capbtn | GRAVURE LESSON
+104,46,143,55 | capbtn | LIVE LESSON
+57,79,95,88 | capbtn | CHALLENGE
+104,79,142,88 | caplit | DAY OFF
+@t7p9
+20,0,82,11 | caphead | Produce
+140,4,180,11 | caphelp | Take a day off work
+56,46,96,55 | capbtn | GRAVURE LESSON
+104,46,143,55 | capbtn | LIVE LESSON
+57,79,95,88 | capbtn | CHALLENGE
+104,79,142,88 | caplit | DAY OFF
