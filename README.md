@@ -2,6 +2,20 @@
 
 An unofficial fan-made English translation of **ソニプロ — Super Sonico in Production** (Nintendo 3DS, 2014, Japan, title ID 00040000000FA600). It is not connected to the makers of the game. You need your own copy of the game.
 
+## Screenshots
+<table>
+<tr><td width="50%" valign="top"><img src="docs/screenshots/main-menu.png" alt="Main menu with the buttons Story, Free Mode, StreetPass and Options"><br>Main menu</td>
+<td width="50%" valign="top"><img src="docs/screenshots/office-menu.png" alt="Office scene and the Management menu with Gravure Lesson, Live Lesson, Challenge and Day Off"><br>Planning the week at the office</td></tr>
+<tr><td width="50%" valign="top"><img src="docs/screenshots/story-park.png" alt="Sonico in a park under cherry trees, saying &quot;Um, excuse me...?&quot;"><br>The first meeting</td>
+<td width="50%" valign="top"><img src="docs/screenshots/story-studio.png" alt="Sonico in a music studio, with the line &quot;All right, Sonico-chan. Practice starts today.&quot;"><br>Before the first practice</td></tr>
+<tr><td width="50%" valign="top"><img src="docs/screenshots/choice.png" alt="Sonico in a music shop, and two answers: &quot;If they ask, OK&quot; and &quot;Not on your own&quot;"><br>Giving advice during a challenge</td>
+<td width="50%" valign="top"><img src="docs/screenshots/shop.png" alt="The shop with its categories and a necklace for sale"><br>Muse Shop</td></tr>
+<tr><td width="50%" valign="top"><img src="docs/screenshots/song-select.png" alt="Song details and the redrawn CD for Kichijoji Supersonic"><br>Song Select</td>
+<td width="50%" valign="top"><img src="docs/screenshots/live.png" alt="Sonico singing in a park, with the score and one lyric line in romaji"><br>A live show, with romaji lyrics</td></tr>
+</table>
+
+Taken in the Azahar emulator during testing. "Test" is the player's name.
+
 ## Download
 Get the newest version from the [Releases page](../../releases/latest). Pick one zip:
 
@@ -50,7 +64,7 @@ Your saves are not touched, and existing saves keep working.
 Version 0.9.1: 32,811 of 32,811 text units translated and reviewed. See `CHANGELOG.md`, `notes/audit.md` (what was checked and what stays Japanese) and `notes/testing_todo.md` (what still has to be seen in the game).
 
 ## For developers
-This repository holds tools, notes and our English text only, **no game files**.
+This repository holds tools, notes and our English text, and **no game files** apart from a few screenshots in `docs/screenshots/`.
 - `drafts/`: English drafts, one line per text box (the source of truth); `drafts/summaries/` has a summary per scene
 - `translation/`: the same English keyed by unit ID and a hash of the Japanese, plus menu, mail and table text
 - `glossary/`: names and terms
