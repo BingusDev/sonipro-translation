@@ -1,0 +1,712 @@
+# Places, songs, items, unlock messages, profile entries and business card phrases.
+# --- places
+# @place
+0x23f717 | Station Front
+0x23f71c | Outside a Building
+0x23f727 | Nyan Q
+0x23f72f | Beach Wave Backstage
+0x23f747 | Stage
+0x23f750 | 4649
+0x23f759 | Little Pixie
+0x23f768 | American Diner
+0x23f77b | South Beach
+0x23f788 | Studio Shout
+0x23f79b | Race Circuit
+0x23f7a6 | Oedo Film Studio (Day)
+0x23f7b9 | Oedo Film Studio (Night)
+0x23f7cc | Amusement Park
+0x23f7d3 | JET RECORDS
+0x23f7ea | Muse Shop
+0x23f7fb | Ramen Expo
+0x23f80c | Park
+0x23f811 | Chaotic Rush
+0x23f826 | City Streets
+0x23f82b | Desert Island
+0x23f832 | Space
+0x23f837 | Concert Hall
+0x23f848 | Tokyo Bay Festival
+0x23f85d | Photo Studio Chameleon
+0x23f86d | Chameleon
+0x23f878 | Cinema Complex
+0x23f881 | Laputa Productions
+0x23f89a | Hell
+0x23f89f | Dressing Room
+0x23f8a4 | Meeting Room
+0x23f8ab | Haunted School
+0x23f8b6 | Grand Festival
+0x23f8bd | Aquarium
+0x23f8c4 | Adult Museum
+0x23f8cb | Graveyard
+0x23f8d0 | Battlefield
+0x23f8d5 | Outdoor Event Venue
+0x23f8e6 | Home
+0x23f8eb | Tseppelin
+0x23f8f8 | Hot Spring
+0x24a449 | Mushroom Forest
+0x24a9f4 | City Nightscape
+0x24aaf8 | Beach Wave
+0x24ad5c | Flower Field
+0x24adbd | Girl's Room
+0x24add8 | Classroom
+0x24b142 | Ruins
+0x24b38e | South Beach (Sunset)
+# --- business card poses
+# @card
+0x23fc21 | Main character
+0x240cf3 | Hiyaaah!
+0x240cfe | Signature pose!
+0x241ca8 | Random
+0x241cb1 | Fired up
+0x241cb8 | Exercise
+0x241cc1 | Cheerful
+0x241cca | Heart racing
+0x241cd3 | Looking down
+0x241cdc | Listening
+0x241ce1 | Shocked
+0x241cea | Pointing
+0x241cf3 | Gravure pose
+0x241d02 | Fist pump
+0x241d0f | Ninjutsu
+0x241d1a | Leaning forward
+0x241d25 | Arms crossed
+0x241d30 | Surprised
+0x241d39 | Thinking
+0x241d44 | Holding hair
+0x241d53 | Talking to you
+0x241d60 | Head tilt
+0x241d6f | Hopeful
+0x241d7a | Startled
+0x241d85 | Doing my best
+# --- songs
+# @song
+0x243ab5 | Love & Peace+
+0x243b91 | Run High
+0x243ba1 | Susume, BLUE STAR!
+0x243bb3 | HAPPY☆LUCKY STAR!
+0x243bca | Kichijoji Supersonic
+0x243beb | Music Fighter
+0x243c02 | Paradise☆Summer
+0x243c33 | Hatsukoi Flashlight
+0x243c48 | Jyonetsu Rocket
+0x243c55 | Run High (Arrange)
+0x243c6c | GAME (Arrange)
+0x243c7d | HAPPY☆LUCKY STAR! (Arrange)
+0x243ca0 | Kichijoji Supersonic (Arrange)
+0x243cc3 | SPACESHIP (Arrange)
+0x243cd9 | Music Fighter (Arrange)
+0x243cfc | Jyonetsu Rocket (Arrange)
+0x243d15 | Thrill (Arrange)
+0x243d28 | Namida (Arrange)
+0x243efa | Thrill
+0x243f01 | Dream☆Again
+0x243f14 | Namida
+0x248aad | Run High ARR.
+0x248ac7 | HAPPY☆LUCKY STAR! ARR.
+0x248ae3 | Kichijoji Supersonic ARR.
+0x248b0e | Music Fighter ARR.
+0x248b2a | Jyonetsu Rocket ARR.
+0x248b3c | Thrill ARR.
+0x248b48 | Namida ARR.
+0x248b54 | Start Up
+# --- profile
+# @value
+0x244663 | 90, 57, 87
+0x244674 | Type A
+# @label
+0x244679 | Blood type
+# @value
+0x244680 | 158 cm
+0x24468d | Secret
+# @label
+0x244694 | Weight
+0x244699 | B, W, H
+0x2446a4 | Hometown
+# @value
+0x2446ab | Kichijoji
+# @label
+0x2446b2 | Height
+# @value
+0x2446b7 | 18
+# @label
+0x2446be | Age
+# @value
+0x2446c3 | October 14
+# @label
+0x2446d0 | Birthday
+0x2446d7 | Best sport
+# @value
+0x2446e6 | Swimming
+0x2446eb | Grandma's girl
+0x2446fc | Tseppelin (izakaya)
+# @label
+0x244713 | Best dishes
+# @value
+0x24471e | All Japanese, esp. stews
+# @label
+0x244731 | Family
+# @value
+0x244736 | College student
+# @label
+0x24473d | Family home
+0x244742 | Occupation
+# @value
+0x244747 | Marine biology
+# @label
+0x244756 | Major
+# @value
+0x24475f | A bit weak with fish
+# @label
+0x244774 | Bandmates
+# @value
+0x244783 | Rock
+0x24478a | Love & Peace
+# @label
+0x244797 | Band part
+# @value
+0x2447a2 | Suzu-chan (bass)
+0x2447b5 | Fuuri-chan (drums)
+# @label
+0x2447cc | Band name (hobby)
+0x2447dd | Favorite words
+# @value
+0x2447e8 | First Astronomical Velocity
+# @label
+0x2447f5 | Favorite music
+# @value
+0x244800 | Guitar and vocals
+# @label
+0x24480f | Habit
+# @value
+0x244814 | Humming funny songs
+0x244827 | Dolphins
+0x24482e | Tsukemen (just a little)
+0x244841 | Whales
+0x244848 | Chashu ramen
+# @label
+0x244859 | Favorite food
+0x244866 | Disliked food
+# @value
+0x244873 | Mornings
+# @label
+0x244876 | Likes
+0x244881 | Dislikes
+# @value
+0x24488c | Baths
+# @label
+0x244893 | Surprising flaw
+# @value
+0x24489e | Self-defense (full mastery)
+# @label
+0x2448b9 | Surprising skill
+# @value
+0x2448c4 | Games
+0x2448cb | Struggling to bake sweets
+0x2448de | Thrill rides
+# @label
+0x2448e9 | Hobby
+0x2448ee | Surprisingly fine with
+# @value
+0x2448f9 | Playing with kitties
+0x24490c | Shu
+0x244913 | Cha
+# @label
+0x24491a | Pets
+# @value
+0x244921 | Naruto
+0x244928 | Ajitama
+0x244931 | Drive! Energy! Hibiki!
+0x24494a | Serving (even drunks)
+# @label
+0x244965 | Philosophy
+0x24496a | Skill
+# @value
+0x244971 | Being both cute and rock
+# @label
+0x244988 | Duo name
+# @value
+0x244991 | Super Hibiki
+# @label
+0x24499c | Special move
+# @value
+0x2449a5 | Feline
+0x2449ac | Like a stray cat
+# @label
+0x2449b7 | Class
+0x2449bc | Motto
+# @value
+0x2449c1 | Amazing (cats only)
+0x2449d2 | Magic trick (ears grow big)
+# @label
+0x2449e9 | Party trick
+# @value
+0x2449f0 | Picasso Idol
+0x2449fd | Runaway Idol
+0x244a0a | Loner Idol
+# @label
+0x244a19 | Title: Pink
+0x244a22 | Title: White
+0x244a2b | Title: Black
+0x244a34 | Lifestyle
+0x244a3d | People skills
+# @value
+0x244a46 | Mind the overeating
+0x244a53 | --Confidence!
+0x244a5e | --Spirit!
+0x244a6f | --Resolve!
+0x244a7a | Given by Myako-san
+0x244a93 | Built with Kamijou-san
+0x244aa6 | Received from Komatsuri-san
+# @label
+0x244abd | What I need
+0x244ac8 | What's important
+0x244ad3 | What's precious
+# @value
+0x244ade | A mic full of dreams
+0x244afa | Top idol
+# @label
+0x244b09 | Job
+0x244b10 | Treasure
+# @value
+0x244b15 | Producer
+# --- business card: what you like about Sonico
+# @card
+0x248695 | Small nose
+0x24869e | Shapely nose
+0x2486a7 | Pretty nose
+0x2486ad | Nose
+0x2486b0 | Energy
+0x2486b5 | Everything!
+0x2486be | Soft-looking butt
+0x2486cf | Big butt
+0x2486d5 | Butt
+0x2486da | Guitar technique
+0x2486ed | Soft-looking lips
+0x2486fc | Glossy lips
+0x248707 | Long hair
+0x248714 | Straight hair
+0x248725 | Hairstyle
+0x24872a | Trim waist
+0x248736 | Waist
+0x24873f | Soft-looking cheeks
+0x24874e | Soft-looking upper arms
+0x248761 | Aura that soothes all
+0x248770 | Aura that energizes all
+0x248785 | Aura that excites all
+0x24879a | Knockers
+0x2487a1 | Beautiful body line
+0x2487b6 | Perfect body line
+0x2487cb | Hips
+0x2487ce | Pretty collarbone
+0x2487d4 | Collarbone
+0x2487d9 | Trying so hard
+0x2487e3 | Earnest
+0x2487ec | Scatterbrained
+0x2487fd | Fair skin
+0x248804 | Clear skin
+0x248811 | Silky smooth skin
+0x24881e | Shoulders
+0x248821 | Head
+0x248824 | Loves rock
+0x248831 | Loves kitties
+0x248844 | Toes
+0x24884d | Legs
+0x248850 | Long flowing hair
+0x248857 | Bright hair
+0x248860 | Pretty hair
+0x24886b | Pink hair
+0x248873 | Hair
+0x248876 | Gentle gaze
+0x248887 | Red eyes
+0x24888e | Clear eyes
+0x248897 | Passionate eyes
+0x2488a2 | Large eyes
+0x2488ab | Round, cute eyes
+0x2488b6 | Pretty nape
+0x2488be | Nape
+0x2488c5 | Sexy chest
+0x2488d2 | Ample chest
+0x2488db | Big chest
+0x2488e4 | Bouncing chest
+0x2488ea | Chest
+0x2488ed | Lively singing voice
+0x2488f8 | Pretty singing voice
+0x248905 | Powerful singing voice
+0x248914 | Soothing singing voice
+0x24891c | Singing voice
+0x24891e | Voice
+0x248921 | Silky hair
+0x248932 | Pretty eyebrows
+0x24893d | Pretty cleavage
+0x248948 | Chest cleavage
+0x24894c | Cleavage
+0x248951 | Marshmallow cheeks
+0x24896a | Droopy eyes
+0x248971 | Big eyes
+0x248977 | Eyes
+0x24897a | Neat nails
+0x248980 | Nails
+0x248983 | Soft-looking thighs
+0x248991 | Thighs
+0x248998 | Pretty toes
+0x2489a7 | Sad face
+0x2489b0 | Small face
+0x2489b5 | Angry face
+0x2489be | Bashful face
+0x2489cb | Natural smile
+0x2489da | Fresh smile
+0x2489e7 | Best smile ever
+0x2489f3 | Smile
+0x2489f8 | Blushing face
+0x2489ff | Shyness
+0x248a08 | Guitar-playing hands
+0x248a17 | Pretty hands
+0x248a22 | Lustrous hands
+0x248a2d | Slender, supple hands
+0x248a40 | Trim waistline
+0x248a4c | Waistline
+0x248a53 | Being short
+0x248a64 | Being clumsy
+0x248a71 | Being calming
+0x248a7c | Being plump
+0x248a91 | Bashfulness
+0x248aa4 | Small mouth
+0x248aaa | Mouth
+# --- business card: comments
+0x248b63 | Sonico, I love you.
+0x248b78 | I'm a total beginner.
+0x248b87 | Producing isn't easy...
+0x248ba6 | How's it going?
+0x248bb9 | How are you doing?
+0x248bd0 | Taking good photos?
+0x248be7 | Feeling soothed?
+0x248bf8 | One gravure a day!
+0x248c07 | Sonico has talent...!
+0x248c24 | I'm getting fired up!
+0x248c37 | I won't lose!
+0x248c48 | Powerrr!
+0x248c51 | Here I go!
+0x248c62 | Go for it, everyone!
+0x248c75 | One live a day!
+0x248c82 | StreetPass welcome!
+0x248c95 | Gravure is fun!
+0x248ca6 | Lives are fun!
+0x248cb5 | Sonico-chan's so cute!
+0x248cd0 | Sonico-chan is cute!
+0x248ce5 | Advice, please!
+0x248cfa | Ask me anything!
+0x248d13 | Good luck!
+0x248d26 | Dress-up is fun!
+0x248d37 | No one loves Sonico more!
+0x248d56 | Let's help each other!
+0x248d69 | Let's go all out!
+0x248d82 | Let's be lively today too!
+0x248d88 | Let's be lively!
+0x248d9d | Let's all liven up the live!
+0x248dbc | Let's get along!
+0x248dcf | Let's make the live hot!
+0x248de8 | Let's have fun!
+0x248df9 | Let's both do our best!
+0x248e10 | Let's do our best today too!
+0x248e16 | Let's do our best!
+0x248e27 | Let's be friends!
+0x248e3c | Let's make a legend!
+0x248e51 | A cute outfit change!
+0x248e62 | A chic outfit change!
+0x248e75 | A sexy outfit change!
+0x248e8a | Be good to my Sonico-chan!
+0x248ea9 | I'm a Sonico maniac!
+0x248ebc | I'm a Sonico otaku!
+0x248ecf | The rocker I'm proud of!
+0x248ee8 | Good work!
+0x248ef7 | The idol I'm proud of!
+0x248f10 | I live to produce!
+0x248f2d | I love Sonico!
+0x248f40 | I love kitties too!
+0x248f5b | Thank you, everyone!
+0x248f7a | I'm going all in!
+0x248f8b | Nice to meet you!
+0x248fa2 | Rain won't stop our live!
+0x248fc1 | My life's on the line!
+0x248fd0 | I'm dead serious!
+0x248fe3 | I'll do my best!
+0x248ff0 | Let's go electronic!
+0x24900d | Let's rock!
+0x249020 | Let's go punk!
+0x249033 | Cute photos today too!
+0x24904c | Sexy photos today too!
+0x249069 | I took lots of photos!
+0x249082 | Ask me all about Sonico!
+0x2490a1 | How do you do!
+0x2490ae | Sonico-chan forever!
+0x2490c5 | Treasure each meeting!
+0x2490d8 | Lovely weather!
+0x2490e9 | It must be fate!
+0x249100 | We're fellow Producers!
+0x249119 | We're Sonico pals now!
+0x249134 | Remember my Sonico-chan!
+0x249153 | Isn't Sonico-chan cute?
+0x249170 | You're good. I like you!
+0x24918f | Leave Sonico to me!
+0x2491ac | Have a good New Year, all!
+0x2491c3 | My Sonico love wins!
+0x2491da | Sonico moe~
+0x2491e7 | Viewing photos
+0x2491f2 | Totally hooked on Sonico
+0x249205 | Hooked on gravure
+0x249218 | Hooked on Sonico
+0x249229 | Hooked on lives
+0x24923a | I play to the fullest
+0x249249 | I like gravure
+0x24925c | I like AR
+0x249269 | I like lives
+0x24927a | I'm a beginner
+0x249285 | Self-proclaimed expert
+0x249294 | I've only just started
+0x2492a5 | Happy New Year
+0x2492c4 | Bringing the best music
+0x2492d9 | I hope we stay in touch
+0x2492f6 | Let's keep in touch
+0x249315 | Playing a fair bit
+0x249328 | Taking it easy
+0x24933b | It's hot today too
+0x24934c | It's cold today too
+0x24935d | Howawa~♪
+0x249dd8 | Background 2
+0x249ddf | Background
+# --- song unlocks
+# @banner
+0x249e22 | Love & Peace+\nis available!
+0x249e41 | Run High\nis available!
+0x249e5d | GAME\nis available!
+0x249e73 | Susume, BLUE STAR!\nis available!
+0x249e96 | HAPPY☆LUCKY STAR!\nis available!
+0x249ebe | Kichijoji Supersonic\nis available!
+0x249ee6 | SPACESHIP\nis available!
+0x249f01 | Music Fighter\nis available!
+0x249f29 | Paradise☆Summer\nis available!
+0x249f4d | Hatsukoi Flashlight\nis available!
+0x249f73 | Jyonetsu Rocket\nis available!
+0x249f91 | Run High (Arrange)\nis available!
+0x249fb9 | GAME (Arrange)\nis available!
+0x249fdb | SPACESHIP (Arrange)\nis available!
+0x24a002 | Jyonetsu Rocket (Arrange)\nis available!
+0x24a02c | Thrill (Arrange)\nis available!
+0x24a050 | Namida (Arrange)\nis available!
+0x24a074 | Wonderin' Night\nis available!
+0x24a095 | Thrill\nis available!
+0x24a0ad | Dream☆Again\nis available!
+0x24a0d1 | Namida\nis available!
+0x24a0e9 | HAPPY☆LUCKY STAR!\n(Arrange) is available!
+0x24a11d | Kichijoji Supersonic\n(Arrange) is available!
+0x24a151 | Music Fighter\n(Arrange) is available!
+# --- gifts, posters, items
+# @item
+0x24a185 | Sonico's friend
+0x24a192 | God of Rock CD
+0x24a1a3 | God of Techno CD
+0x24a1b4 | God of Pop CD
+0x24a1c5 | King of Rock CD
+0x24a1d6 | King of Techno CD
+0x24a1e7 | King of Pop CD
+0x24a1f8 | New Star of Rock CD
+0x24a209 | New Star of Techno CD
+0x24a21a | New Star of Pop CD
+0x24a22b | Angel Wings
+0x24a234 | Look This Way, Bellstar!
+0x24a24b | From Kichijoji to the World!
+0x24a25e | The Nation's Idol, New Release!
+0x24a275 | Halation Eighteen!
+0x24a292 | A Girl Like a Spring Breeze!
+0x24a2a5 | Her Heart Is True!
+0x24a2ba | Resound to the Top!
+0x24a2cb | A First-Year Super Idol!
+0x24a2e4 | I'll Leave One Tear Behind!
+0x24a2fd | The Girl Who Moved My Youth!
+0x24a31a | You got 2500MG!
+0x24a333 | I'm Glad You're Here!
+0x24a348 | Meet Sonico and It's Summer!
+0x24a361 | Burning Challenger!
+0x24a370 | A Pearl from a Southern Isle!
+# @about
+0x24a385 | A shortcake with melt-in-your-mouth sponge
+0x24a3ac | A grown-up shortcake made with bitter chocolate
+# @item
+0x24a3ca | Shortcake
+0x24a3d9 | Chocolate Cake
+0x24a3ec | Backpack
+0x24a3fb | Golden Guitar Pick
+# @about
+0x24a40e | Raises your highest Colorful Points even more
+# @item
+0x24a433 | Gorgeous
+0x24a43e | Necklace
+0x24a454 | Tiger Hoodie
+0x24a461 | Sexy
+# @about
+0x24a46a | An accent that looks wild on bare feet
+# @item
+0x24a996 | Anklet
+0x24a9a3 | Bracelet
+0x24a9b0 | Wild
+0x24a9b9 | Wristband
+0x24a9c6 | Choco Banana
+# @about
+0x24a9d3 | A banana covered in lots of chocolate
+# @item
+0x24aad6 | Sonico
+0x24ab07 | Chocolate Crepe
+# @about
+0x24ab16 | A sweet crepe topped with chocolate
+0x24ab39 | A crepe with plenty of cream
+# @item
+0x24ab4b | Crepe
+0x24ab54 | Nail Tips
+0x24ab61 | Pop
+# @about
+0x24ab6b | Rich vanilla soft serve
+# @item
+0x24ab77 | Soft Serve
+# @about
+0x24ab86 | An accent item that adds gorgeous color to your wrist
+# @item
+0x24abd0 | Colorful Points: Pink UP (M)
+0x24abe8 | Colorful Points: White UP (M)
+0x24ac00 | Colorful Points: Black UP (M)
+0x24ac27 | National Idol
+0x24ac36 | Galactic Idol
+0x24ac45 | Rookie Idol
+0x24ac52 | Promising Idol
+0x24ac61 | Trending Idol
+0x24ac70 | Powerful
+0x235a49 | Pretty
+# @about
+0x24ac7c | Miso ramen topped with butter and corn
+# @item
+0x24ac9c | Miso Ramen
+# @about
+0x24aca9 | Tonkotsu ramen topped with mentaiko and takana
+# @item
+0x24acc7 | Tonkotsu Ramen
+0x24acd8 | Soy Sauce Ramen
+0x24ace0 | Men
+# @about
+0x24ace5 | A macaron with a soothing vanilla scent
+# @item
+0x24acfb | Macaron
+# @about
+0x24ad25 | Colorful and very cute when worn on the back
+# @item
+0x24ad75 | Colorful Points: Pink UP (S)
+0x24ad8d | Colorful Points: White UP (S)
+0x24ada5 | Colorful Points: Black UP (S)
+0x24adca | No name
+0x24add3 | President
+0x24b042 | You got "Poster 1"!
+# @about
+0x24b05b | A pop item that seems ready to shine in seven colors
+0x24b07e | A pop item that makes you want to jump
+0x24b0a1 | A lively pop item, a must for any live
+0x24b122 | Simple, old-style ramen
+# @item
+0x24b147 | Angel Halo
+0x24b158 | Colorful Points: Pink UP (L)
+0x24b170 | Colorful Points: White UP (L)
+0x24b188 | Colorful Points: Black UP (L)
+# @about
+0x24b1a0 | Gives a girl's fingertips a delicate, gorgeous look
+0x24b317 | A guitar pendant top that decorates your neck in pop style
+# --- weekdays (shown after the date)
+# @free
+0x2446d4 | Sun
+0x24ac79 | Mon
+0x24b13f | Tue
+0x24abb3 | Wed
+0x24b152 | Thu
+0x24b155 | Fri
+0x24ab68 | Sat
+0x1b369c | %d/%d 
+0x1b36a8 | %s%s
+# --- tickets
+# @item
+0x24a8e6 | Gravure Ticket: Space
+0x24a8fd | Gravure Ticket: Hell
+0x24a914 | Gravure Ticket: Graveyard
+0x24a92b | Gravure Ticket: Battlefield
+0x24a942 | Live Ticket: Space
+0x24a957 | Live Ticket: Hell
+0x24a96c | Live Ticket: Graveyard
+0x24a981 | Live Ticket: Battlefield
+# @about
+0x24b1c7 | Special live ticket. Your stage will be space
+0x24b1f1 | Special live ticket. Your stage will be hell
+0x24b21b | Special live ticket. Your stage will be a graveyard
+0x24b245 | Special live ticket. Your stage will be a battlefield
+0x24b26f | Special gravure ticket. Your location will be space
+0x24b299 | Special gravure ticket. Your location will be hell
+0x24b2c3 | Special gravure ticket. Your location will be a graveyard
+0x24b2ed | Special gravure ticket. Your location will be a battlefield
+# --- outfits
+# @banner
+0x24a766 | Black Sonico: Summer\n[Punk]
+0x24a77d | Black Sonico: Outfit\n[Punk Bondage]
+0x24a79e | White Sonico: Outfit\n[Sweets Dress]
+0x24a7bf | White Sonico: Summer\n[Lolita]
+0x24a7d8 | Future Wear [Warp Suit]
+0x24a7ed | Sonico's Usual [T-shirt]
+0x24a803 | Pink Sonico: Outfit\n[Passion Hot]
+0x24a824 | Collab Outfit [Pastel Stripe]
+0x24a843 | Pink Sonico: Summer\n[Tank Top]
+0x24a860 | Knight [Legendary Hero]
+0x24a9ff | Bikini\n(happening: both buttocks)
+0x24aa1c | Maid Outfit\n(happening: both buttocks)
+0x24aa37 | Bikini\n(happening: one buttock)
+0x24aa54 | Maid Outfit\n(happening: one buttock)
+0x24aa6f | Pink Sonico: Outfit\n[Passion Hot] (happening)
+0x24aa9e | Swimsuit & Bath Towel\n(happening)
+0x24aabb | Bikini\n(happening: chest)
+0x24abb6 | One-piece Swimsuit
+0x24abc5 | Bikini
+0x24ac18 | Swimsuit & Bath Towel
+0x24ad04 | Maid Outfit
+0x24ad0d | China Dress
+0x24ad18 | Blazer Uniform
+0x24ad61 | Kunoichi Garb
+0x24ad6e | Festival Garb
+# --- feature unlocks
+# @banner
+0x24a499 | "Free Gravure" can now\nbe used in Free Mode
+0x24a4c7 | "Check Mail" can now\nbe used in the home menu
+0x24a4f1 | "Music" can now be used in\nFree Mode's "Library"
+0x24a52b | "Status" can now\nbe used in Free Mode
+0x24a555 | "Status" can now be used in\nthe home menu's "System"
+0x24a58b | "Poster" can now\nbe used in the home menu
+0x24a5b3 | The "Management Menu"\ncan now be used freely
+0x24a5df | The "Home Menu" can now be used
+0x24a5fa | "Gallery" can now be used in\nFree Mode's "Library"
+0x24a632 | "Event CG" can now be used in\nFree Mode's "Gallery"
+0x24a66c | "Free Live" can now\nbe used in Free Mode
+0x24a698 | "Photo Album" can now be used\nin Free Mode's "Gallery"
+0x24a6d4 | "Profile" can now\nbe used in the home menu
+0x24a700 | "Profile" can now\nbe used in Free Mode
+0x24a72c | "Sonico Room" can now be used\nin Free Mode's "Library"
+0x24a871 | "JET RECORDS" was added\nto the places you can visit
+0x24a898 | "Nyan Q" was added\nto the places you can visit
+0x24a8bc | "Chaotic Rush" was added\nto the places you can visit
+0x24addd | You learned "Check Mail",\nneeded to produce
+0x24ae0b | You learned "Gravure Lesson",\nneeded to produce
+0x24ae3b | You learned "Live Lesson",\nneeded to produce
+0x24ae69 | You learned "Challenge",\nneeded to produce
+0x24ae97 | You learned "Status",\nneeded to produce
+0x24aec5 | You learned "Management Menu",\nneeded to produce
+0x24aef5 | You learned "Talk",\nneeded to produce
+0x24af1d | You learned "Gift",\nneeded to produce
+0x24af4b | You learned "Day Off",\nneeded to produce
+0x24af73 | You learned "Profile",\nneeded to produce
+0x24afa3 | You learned "Shopping",\nneeded to produce
+0x24afcd | You learned "Visit",\nneeded to produce
+0x24aff5 | You got "Poster",\nneeded to produce
+0x24b021 | All Challenges are finished
+0x24b0c8 | "Food" and "CDs" were\nadded to Shopping
+0x24b0f8 | "Tickets" were\nadded to Shopping
+0x24b33c | "StreetPass" was unlocked\nin the main menu
+0x24b366 | "Free Mode" was unlocked\nin the main menu

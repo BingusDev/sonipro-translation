@@ -1,0 +1,123 @@
+# @popup
+# Popups, errors and status messages in code.bin. OFFSET... | English   (built by tools/build_menu_text.py)
+# Offsets below 0x20b000 sit inside the program and must fit their old space; the tool checks that.
+0x76c0 | SoniPro
+0x76cc | You passed a SoniPro Producer!
+0xa5e4 | End the shoot?
+0xb400 0x2e770 | No SD Card inserted.\nClosing image saving.
+0xb43c 0x2e7ac | SD Card not recognized.\nClosing image saving.
+0xb478 0x2e7e8 | The SD Card is write-protected.\nClosing image saving.
+0xb4bc 0x2e834 | Choose an image to save.
+0xbf50 0x2f2f0 | Save the chosen image?
+0xbf7c 0x2f324 | Finish saving images?
+0xbfa4 0x2f34c | 2D images can't be saved in 3D.
+0xc508 0x2fa04 | Image saved.\nSave another image?
+0xc558 0x2fa5c | Delete this image?
+0x134b4 0x18244 0x1fc80 0x2c55c 0x4072c 0x4a718 0x77e80 0xff670 0x1a5c40 | %s\nis available!
+0x1885c | "Namida" can now be\nchosen in Music.
+0x1b95c | SD Card not recognized.\nReturning to the title menu.
+0x1b99c | A connection error occurred.\nReturning to title menu.
+0x1c7e0 | Delete this content?
+0x1d9d4 | Finish managing content?
+0x27498 | Choose your advice
+0x2e574 | If you go on shooting, you\ncan't save images. Go on?
+0x2ec2c | The SD Card was removed.\nClosing image saving.
+0x33978 | Discard the card back\nsettings and go back?
+0x33f60 | Choose a gravure theme?
+0x36c00 | Start the gravure shoot?
+0x373a0 | Start the live game?
+0x37d0c 0xacdf0 | Random
+# @keys
+0x38218 | A: OK  B: Back  Y: Change pose  L: Key help
+# @popup
+0x38de0 | Finish the card back settings?
+0x4a730 | Poster 2
+0x4a73c | Poster 3
+0x4a74c | Poster 4
+0x4a910 | Poster 5
+# @keys
+0x4e600 | A: Choose  X: Change outfit  Y: Done  L: Key help
+# @popup
+0x4f144 | Finish changing outfits?
+0x4f16c | End Free Play?
+0x4f198 | Stop changing outfits\nand go back?
+# @keys
+0x4fe88 | A: OK  B: Back  X: Change outfit  L: Key help
+# @popup
+0x5087c | Accessories that don't go with\nthis outfit were removed.
+0x75fe8 | Finish your Produce work?
+0x76018 | Confirm your Produce plans?
+0x77e94 | You got\n%dMG!
+0x78444 | StreetPass couldn't be registered.
+0x78470 | StreetPass registered.
+0x7876c | StreetPass isn't registered.
+0x8edf4 | Change the card front?
+0x8ee10 | Discard the card front\nsettings and go back?
+0xcfeb8 0x24591c | You have no items.
+0xf5ee8 | Date  %04d/%02d/%02d
+0xf5f08 | Play time %02d:%02d:%02d
+0xf5f34 | No data
+0xf6188 | %d/%d
+0xf6194 | Ending data
+0xf61b8 | Spring Breeze Girl
+0xf61cc | Prologue
+0x1027ec | No mail
+0x11bd88 | Good morning, Producer♪
+0x1220e4 0x122898 | Blocks needed: %d
+# @key
+0x122498 | Can't buy
+0x122874 | Redeemable
+0x122880 | Downloaded
+0x12288c | Purchased
+# @popup
+0x1af84c | Please enter a name.
+0x1b364c | Produce: Week %d
+0x1b366c | Mo.%d Week %d Early
+0x1b3680 | Mo.%d Week %d Late
+0x20b12c | You have no purchased content.\nPress the B Button to finish managing content and return to the title menu.
+0x20b4a8 | The AR Card can't be read.\nPlace the SoniPro Card so that it shows on the top screen.
+0x20b500 0x20bb64 | Image saved.\nThere are no more images to save. Closing image saving.
+0x20b548 0x20bbac | Save failed.\nNo SD Card inserted.\nClosing image saving.
+0x20b594 0x20bbf8 | Save failed.\nThe SD Card is write-protected.\nClosing image saving.
+0x20b5ec 0x20bc50 | Save failed.\nThe SD Card doesn't have enough free space.\nClosing image saving.
+0x20b640 0x20bca4 | Save failed.\nCouldn't access the SD Card.\nClosing image saving.
+0x20b690 0x20bcf4 | Save failed.\nSD Card not recognized.\nClosing image saving.
+0x20b6e0 0x20bd44 | Save failed.\nThe SD Card has the maximum number of images, so no more can be saved.\nClosing image saving.
+0x20b754 0x20bdb8 | Image deleted.\nThere are no more images to save. Closing image saving.
+0x20bacc 0x20be1c 0x20c320 | No SD Card inserted.\nDownloadable content can't be used.\nTurn the system's power off before you insert or remove an SD Card.
+0x20c430 0x20c650 0x20c6f8 0x20c994 | Return to the title menu?
+0x20c4a4 | SD Card not recognized.\nPress the B Button to close the photo album and return to the Library.
+0x20c508 | The SD Card was removed.\nPress the B Button to close the photo album and return to the Library.
+0x20c564 | There is no saved data.\nPress the B Button to close the photo album and return to the Library.
+0x20c5c8 | The data couldn't be read.\nPress the B Button to close the photo album and return to the Library.
+0x20c7dc | Checking the system data.\nPlease don't turn the power off.
+0x20c83c | Saving the system data.\nPlease don't turn the power off or remove the Game Card or SD Card.
+0x20c8b0 | Checking the save data.\nPlease don't turn the power off.
+0x20c940 | %dMG\nBuy it?
+0x20c954 | Give this gift?
+0x20c9e4 | Go out?
+0x20c9f4 | End the day?
+0x20ca24 | Return to the main menu?
+0x20ca4c | No more StreetPass software can be registered on this system.\nIn StreetPass Management in System Settings, turn StreetPass off for some other software.
+0x20cacc | StreetPass can't be used because of Parental Controls.
+0x20cb48 | There are no StreetPass records.\nPress the B Button to close the list.
+# @save
+0x244b4e | Loading the save data.\nPlease don't turn the power off.
+0x244b94 | Deleting the save data.\nPlease don't turn the power off.
+0x244bd8 | Saving your data.\nPlease don't turn the power off.
+0x244c1c | The save data couldn't be read.\nTurn the power off and reinsert the Game Card.
+0x244c6c | Formatting.\nPlease don't turn the power off or remove the Game Card or SD Card.
+0x244cc5 | Your save data\nhas been loaded.
+0x244cea | Your save data\nhas been deleted.
+0x244d0d | Your save data\nhas been saved.
+0x244d30 | Return to the title menu?
+0x244d5e | Finish saving?
+# @popup
+0x248108 | There is no card data.\nSet up the card you'll exchange through StreetPass.
+0x24815d | Your Producer name and comment can be seen by the people you pass.\nRegister StreetPass and exchange cards?
+0x2482b3 | There is no profile data.\nPlease fill in your profile.
+0x24ad50 | Yes
+0x24ad55 | No
+0x24aadd | Goal: %s
+0x24aae6 | Place: %s
+0x24aaef | Theme: %s

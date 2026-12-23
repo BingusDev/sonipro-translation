@@ -220,3 +220,10 @@ The pilot covered 550 units (00mainN010, 00mainN020, 01mainN010).
 - The load popup holds about 27 characters per line and accepts a line break.
 
 **Still not tested:** a full photo shoot, live, shop, mail, the other ticket and sweets scenes, side stories, real hardware.
+
+## Menu text in code.bin (2026-12-22)
+- 1,084 texts: popups, help lines, key help, places, songs, items, outfits, profile, business card phrases, unlock messages, tutorial pages. All are display tables addressed by pointer; no script looks them up by name.
+- Some short names are the tail of a longer string (shared by the linker), so a plain dump misses them. The builder gives each one its own text.
+- Tutorial and popup window: 278 px, 10 lines. The builder checks every text against its box (`KINDS`), with box sizes taken from the layouts.
+- Build order: `build_buttons.py`, `build_headings.py`, `raise_menu_limits.py` (doubles 220 text limits in 29 layouts), `build_menu_text.py`.
+- Built and checked by tool only. **Not seen in-game yet.** Which box shows which text is inferred for some groups (unlock banners, outfits, posters), so check those first.

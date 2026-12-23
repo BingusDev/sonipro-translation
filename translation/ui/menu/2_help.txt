@@ -1,0 +1,184 @@
+# @help
+# One-line help under the screen headings, and key help labels.
+0x246f77 | How to play
+0x246f80 | Muse Ticket: gravure
+0x246f9b | Side event: gravure
+0x246fb2 | Main event: gravure
+0x246fcb | Play gravure shoots freely
+0x246fe6 | Play lives freely
+0x246ffb | Read, reply to and review mail
+0x247025 | Main story
+0x247034 | Practice a gravure shoot
+0x247047 | Practice a live song
+0x247064 | After the main event
+0x24707d | Check, manage and set things
+0x24709e | Cards you got via StreetPass
+0x2470bf | StreetPass records
+0x2470d4 | Register for StreetPass
+0x2470e9 | Holiday event
+0x2470fa 0x247113 | Download content
+0x247174 | Raises each color's points
+0x247191 | Nyan Q
+0x24719a | Use items that help you produce
+0x2471cf | Muse Ticket: live
+0x2471e8 | Side event: live
+0x2471fd | Main event: live
+0x247214 | Items to dress Sonico-chan up
+0x247235 | Items that change Sonico Points
+0x247256 | Personal notes on Sonico-chan
+0x247275 | Chaotic Rush
+0x247284 | AR Mode is running
+0x247295 | Taking on a job request
+0x2472a8 | Request
+0x2472ad | Lesson
+0x2472b6 | Daily care and communication
+0x2472d5 | Communicate with Sonico-chan
+0x2472f6 | View your saved photos
+0x24730d | View event CGs from the story
+0x24732a | All the points and data you have
+0x24734b | Choose what to save
+0x247368 | Choose where to go
+0x24737d | Choose a difficulty
+0x247392 | Choose a song for the live
+0x2473af | Create your own card
+0x2473cc | Choose a live stage
+0x2473eb | Choose a gravure pose
+0x24740a | Choose a poster
+0x247423 | Choose a charm point
+0x247444 | Choose a comment
+0x24745d | Choose a background
+0x247472 | Choose a frame
+0x24748b | Choose an item to buy
+0x2474a8 | Choose an activity style
+0x2474c5 | Choose an outfit genre
+0x2474e4 | Choose an outfit to view
+0x247501 | Choose a favorite song
+0x24751a | Choose what you like about her
+0x247537 | Save the images you like
+0x247552 | Shooting gravure
+0x247565 | Playing a live song
+0x24757a | Use the sepia effect
+0x24758f | Use the soft focus effect
+0x2475ae | Checking your mail
+0x2475c9 | Shoot with no time limit
+0x2475ea | Shoot with a time limit
+0x24760b | Switch between manual and auto
+0x24762c | Go see Miyako Miya
+0x247647 | Go see Kurumi Kamijou
+0x247662 | Go see Hibiki Komatsuri
+0x24767b | Shoot again with this setup
+0x24769c | Play again with this setup
+0x2476b7 | Reply to this mail
+0x2476ca | Change Sonico-chan's pose
+0x2476eb | Adjust the camera's focus
+0x247706 | Change the camera mode
+0x247721 | Change the frame
+0x247736 | Change the camera's colors
+0x247755 | Change Sonico-chan's expression
+0x247774 | Give Sonico-chan a gift
+0x247793 | Load your save data
+0x2477ae | Save your progress so far
+0x2477cb | Shoot, play lives and view freely
+0x2477ea | Manage your purchased content
+0x247809 | Create new save data
+0x247826 | Adjust the volume
+0x24783b | Save the game
+0x247854 | End the gravure shoot
+0x24786d | End the live
+0x247880 | Changes which events happen
+0x24789d | Changes Sonico-chan's trust
+0x2478bc | Set the camera back to normal
+0x2478d5 | Decide the work schedule
+0x2478f4 | Set up and manage your card
+0x247915 | Choose how often happenings occur
+0x247932 | Play with a SoniPro AR Card
+0x247951 | Take a day off work
+0x247960 | Start Story Mode
+0x24797b | Start from the beginning
+0x247994 | Continue your game
+0x2479ad | Decides how you produce
+0x2479cc | Return to the shoot
+0x2479db | Go back to the last choice
+0x2479ee | Return to the title menu
+0x247a09 | Train on a special stage or set
+0x247a26 | Your results as Producer
+0x247a37 | Choice results
+0x247a40 | Places for advice and a break
+0x247a5d | Finish up and go to the next day
+0x247a7a | Play and watch lives freely
+0x247a95 | Dress up and view Sonico-chan
+0x247ab2 | Watch lives freely
+0x247ac5 | View event CGs and saved images
+0x247ae6 | Enjoy songs, outfits and images
+0x247afb | Listen to the live songs
+0x247b0e | Choose a job request
+0x247b1f | Set how Sonico looks
+0x247b38 | Head out from home
+0x247b47 | Affects Sonico Points
+0x247b60 | Affects Colorful Points
+0x247b7b | Affects job requests
+0x247b8e | Affects the Challenge's outcome
+0x247ba9 | Take on a requested job
+0x247bbe | Quickly pick each color's outfit
+0x247bdd | Buy items that help you produce
+# @key
+0x23930d | Save image (2D)
+0x23931c | Save image (3D)
+0x23932b | Gyro sensor on/off
+0x239344 | Lyrics on/off
+0x239351 | Backlog
+0x23935c | Change outfit
+0x239365 | Screen capture
+0x239376 | Turn character
+0x239381 | Shoot
+0x239386 | Zoom out
+0x239393 | Download again
+0x2393a2 | Rhythm command
+0x2393b1 | Show/hide window
+0x2393ca | Save
+0x2393d1 | Skip event
+0x2393e2 | Stop the song
+0x2393eb | Scroll text
+0x2393fe | Zoom in
+0x239409 | Delete content
+0x239418 | Delete image
+0x239423 | Switch page
+0x239432 | Switch pose
+0x239441 | Switch tab
+0x23944e | Switch icon
+0x23945f | Flip the card
+0x239470 | Show event CG
+0x239483 | Open the menu
+0x239492 | Adjust volume
+0x23949b | Adjust chest jiggle
+0x2394a6 | Move focus
+0x2394b5 | Move camera
+0x2394c0 | Move camera angle
+0x2394d3 | Move cursor
+0x2394e0 | Move character up/down
+0x2394ef | Play voice
+0x2394fa | Play song
+0x239503 | End the scene
+0x23950c | Stop viewing
+0x239515 | Add funds
+0x239520 | Go to the bottom mail
+0x239531 | Advance text
+0x23953e | Fast-forward text
+0x23954d | Turn the page
+0x23955a | Change outfit
+0x239563 | Move camera away
+0x239574 | Move camera closer
+0x239585 | Take a photo
+0x23958e | Turn her around
+0x23959b | Back
+0x2395a0 | Choose a part
+0x2395ab | Not used
+0x239260 | Reset all settings
+0x23941e | Delete
+0x239510 | Done
+# @help
+0x2473f3 | Choose a pose
+0x2474ec | Choose an outfit
+0x247744 | Change the settings
+0x247b1a | OK
+0x239ea0 | This is the help text field
