@@ -134,7 +134,7 @@ See `notes/prior-work.md`.
    - The builder writes a unit's `name` field as this override.
 8. **Choices (・ options), pilot 2026-12-22:**
    - Shown on bottom-screen buttons.
-   - **At most 15 characters are shown.** "Focus on singing" was cut to "Focus on singin".
+   - **At most 15 characters are shown** (a layout limit that `tools/text_limits.py` can raise). "Focus on singing" was cut to "Focus on singin".
    - **More than 30 bytes is a Script Error.** The original choices are at most 15 full-width characters (30 bytes).
    - The game shuffles the order of the options.
    - A code patch could raise the 15-character cap: 30 ASCII characters would still fit the button.
@@ -205,3 +205,18 @@ The pilot covered 550 units (00mainN010, 00mainN020, 01mainN010).
   - Staff credits (`textbin/staffname*.bin`, two copies): 267 entries each, 64-byte field.
   - Lyrics (`lyrics/cdNN_lyrics.bin`): 46-byte field. Arranged versions repeat the same lyrics.
 - **Not yet measured:** on-screen width for item descriptions and lyric lines. Only byte limits are enforced so far.
+
+## In-game test, 2026-12-22 (Azahar 2126.2)
+**Scene jump:** `tools/make_scene_jump.py` swaps a scene into the first story slot (`flow.tbl` string pool), so any scene opens from save slot 6. Several scenes can be chained with `+`. Adding boxes works in a file that is new to `main/`, unlike in the originals. Remove its output before leaving a patch installed. If keys stop working, click the game window once.
+
+**Real patch:** boots at full speed; title buttons, load popup and help line, prologue text.
+
+**Test build (scene jump):**
+- `01chocolate010_c` (wipe outcome), `01GticketN010` (text, colour tag, start of the shoot), `02preP010` / `02preB010` / `02preW010` (sampled, not every box), `01mainN020` up to the first choice, `99system30`: all display correctly.
+- `99system38`-`40`: the game fills in both theme names, and the lines fit. The names come from `code.bin` and are still Japanese. They were played directly; chapter 1's own shoot did not show them first, so their normal trigger has not been seen.
+
+**Character limits are in the layouts:** every text pane (BCLYT `txt1`) stores a buffer size, and the game cuts text there. Help bar 16, load popup 18, choice buttons 15 characters. `tools/text_limits.py` raises them; confirmed for all three.
+- Choices then hold about 21 characters before they wrap, in the middle of a word. The 30-byte script limit still applies.
+- The load popup holds about 27 characters per line and accepts a line break.
+
+**Still not tested:** a full photo shoot, live, shop, mail, the other ticket and sweets scenes, side stories, real hardware.

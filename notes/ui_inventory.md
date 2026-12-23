@@ -1,5 +1,5 @@
 # Japanese text outside the scripts: where it lives
-Made on 2026-12-22 from the extracted files (contact sheets of all 547 unique menu textures, `code.bin` string dump). **Not yet checked against the running game**; the in-game pass will add screenshots and correct this list. English descriptions only.
+Made on 2026-12-22 from the extracted files (contact sheets of all 547 unique menu textures, `code.bin` string dump). **Partly checked in the running game** (2026-12-22): title menu, load screen, main menu, costume select, place select, shoot screen, Colorful Event popup. English descriptions only.
 
 ## 1. Textures (`ui/*.arc`, `ui_menu/**/*.arc`)
 Nearly all are ETC1A4 (small, lossy); a few are ETC1. Everything decodes with `tools/bclim.py`. `tools/bclim_encode.py` writes them back.
@@ -76,3 +76,13 @@ These are fixed slots, so longer English needs a pointer change or free space. D
 1. One `code.bin` pop-up translated through a patch.
 2. One menu button: write an ETC1A4 encoder, rebuild one archive, load it through the mod folder.
 3. Confirm both in Azahar with screenshots, then show button style options before doing the full set.
+
+**Result (2026-12-22): both work in Azahar.** Style A was chosen by the user.
+
+## Seen in the game
+- Title menu, main menu, load, costume select, place select, shoot: heading is a texture (`layout_paneltitle`), help line is `code.bin`.
+- Tutorial pages (gravure practice, shoot, Colorful Event): `code.bin`, with screenshots from `tuto_capture`.
+- Confirm popups: text is `code.bin`; the YES and NO buttons are already English.
+- Save slots: chapter names, "date" and "play time" labels. Source still to check.
+- Costume names and descriptions: `textbin` tables. Theme names: `code.bin`.
+- Chapter title card and opening movie: texture and video.
