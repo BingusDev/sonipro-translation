@@ -1,0 +1,220 @@
+# Words drawn into menu pictures. Built by tools/build_labels.py (format is explained there).
+@cui_story_menu00
+0,48,72,72 | deco | Early Week
+73,48,144,72 | deco | Late Week
+@cui_story_menu01
+0,96,144,112 | note | Choose an activity
+@mui_calendar_week01
+5,5,83,19 | bubble | Event
+93,5,171,19 | bubble | Live
+5,41,83,55 | bubble | Guerrilla Live
+93,41,171,55 | bubble | Bay Fest
+5,77,83,91 | bubble | Live Show
+93,77,171,91 | bubble | Joint Live
+5,113,83,127 | bubble | First Live
+4,147,80,172 | pink | Early Week
+92,111,169,136 | pink | Late Week
+181,78,203,155 | pinkup | Weekend
+@calendar_month01
+0,112,56,168 | blue | -
+@calendar_month02
+0,184,256,208 | blue | A Girl Like a Spring Breeze!
+0,208,256,232 | blue | A First-Year Super Idol!
+0,232,256,256 | blue | From Kichijoji to the World!
+136,120,256,144+208,144,256,168 | blue | I'm Glad You're Here!
+@calendar_month03
+0,0,256,24 | blue | Her Heart Is True!
+0,24,256,48 | blue | Look This Way, Bellstar!
+0,48,256,72 | blue | Burning Challenger!
+0,72,256,96 | blue | I'll Leave One Tear Behind!
+0,96,256,120 | blue | The Nation's Idol, New Release!
+0,120,256,144 | blue | Halation Eighteen!
+0,144,256,168 | blue | Meet Sonico and It's Summer!
+0,168,256,192 | blue | A Pearl from a Southern Isle!
+0,192,256,216 | blue | Resound to the Top!
+0,216,256,240 | blue | The Girl Who Moved My Youth!
+@calendar_month04
+0,177,256,215 | bluebig | *Producer Rating*
+@challenge00:0cd618
+0,0,176,32 | sky | SUPER SONICO
+@calendar_no
+0,0,144,32 | bluebig | Challenge
+@challenge_icon
+0,118,232,161 | steel | CHALLENGE START!!
+0,163,232,205 | steel | CHALLENGE OVER!!
+@result02
+0,16,112,32 | bluesmall | Muse Gold
+0,32,120,48 | bluesmall | Gravure Points
+120,32,256,48 | bluesmall | Challenge Points
+0,48,112,64 | bluesmall | Sonico Points
+0,64,80,80 | whitesmall | Gorgeous
+0,80,48,96 | whitesmall | Pop
+48,80,112,96 | whitesmall | Wild
+0,96,72,112 | whitesmall | Pretty
+72,96,184,112 | bluesmall | Live Points
+0,112,72,128 | whitesmall | Powerful
+72,112,144,128 | whitesmall | Sexy
+152,66,256,96 | bluebig | RESULTS
+@cui_gravure_menu01
+0,0,88,24 | theme | Theme:
+88,0,176,24 | theme | Location:
+176,0,256,24 | theme | Sexy
+0,24,72,48 | theme | Wild
+72,24,168,48 | theme | Gorgeous
+168,24,232,48 | theme | Pop
+0,48,72,72 | theme | Powerful
+72,48,144,72 | theme | Pretty
+@cui_gravure_menu02
+20,151,80,164 | tab | Theme
+@cui_gravure_menu03:c63a3b
+26,60,87,76 | gyroon | GYRO ON
+122,60,186,76 | gyrooff | GYRO OFF
+35,106,101,118 | bestpos | Best Position
+168,103,245,121 | bestang | BEST ANGLE
+@cui_gravure_menu03:d77f1a
+23,60,111,76 | gyroon | GYRO SENSOR ON
+144,60,234,76 | gyrooff | GYRO SENSOR OFF
+35,106,101,118 | bestpos | Best Position
+168,103,245,121 | bestang | BEST ANGLE
+@cui_gravure_menu04
+96,0,176,64 | tilt | Change/Pose
+176,0,256,64 | tilt | Change/Face
+96,64,176,128 | tilt | Focus
+176,64,256,128 | tilt | Back
+@cui_gravure_menu05
+96,0,168,40 | tilt | Wild
+168,0,240,40 | tilt | Pop
+96,40,171,87 | tilt | Gorgeous
+171,40,245,87 | tilt | Powerful
+96,87,171,128 | tilt | Sexy
+171,87,246,128 | tilt | Pretty
+@cui_gravure_menu06
+0,0,80,64 | tilt | Camera/Settings
+80,0,160,64 | tilt | Shooting/Mode
+160,0,240,64 | tilt | Manual
+0,64,80,128 | tilt | End/Shoot
+80,64,160,128 | tilt | Reset
+160,64,240,128 | tilt | Auto
+@cui_gravure_menu07:8109cc
+0,0,80,64 | tilt | Soft/Focus
+0,64,80,128 | tilt | Normal/Camera
+80,0,160,64 | tilt | Sepia
+@cui_gravure_menu07:e6cb7b
+0,0,80,64 | tilt | Soft/Focus
+0,64,80,128 | tilt | Normal/Camera
+80,0,160,64 | tilt | Sepia
+160,0,216,24 | camera | None
+@cui_gravure_theme_d
+0,0,96,24 | plain | Wild
+0,24,96,48 | plain | Pop
+0,48,96,72 | plain | Sexy
+96,0,192,24 | plain | Gorgeous
+96,24,192,48 | plain | Powerful
+96,48,192,72 | plain | Pretty
+96,72,192,96 | plain | Theme
+@cui_gravure_satuei
+0,118,166,161 | steel | SHOOT START!!
+0,162,166,205 | steel | SHOOT OVER!!
+@cui_gravure_bgname
+0,0,232,24 | place | Photo Studio Chameleon
+0,25,128,48 | place | Girl's Room
+129,25,256,48 | place | South Beach
+0,49,64,72 | place | Ruins
+64,49,128,72 | place | Flower Field
+129,49,256,72 | place | Desert Island
+0,73,128,96 | place | Classroom
+129,73,256,96 | place | City Nightscape
+0,97,128,120 | place | Mushroom Forest
+129,97,256,120 | place | Graveyard
+0,121,128,144 | place | Battlefield
+129,121,184,144 | place | Space
+0,144,128,168 | place | Hell
+129,144,256,168 | place | Park
+0,168,160,192 | place | Concert Hall
+0,192,139,216 | place | Beach Wave
+139,192,256,216 | place | Summer Fest Venue
+0,216,152,240 | place | Outdoor Event Venue
+@cui_gravure_bgname1
+0,0,168,24 | place | Studio Shout
+0,24,176,48 | place | South Beach (Sunset)
+0,48,184,72 | place | Chaotic Rush
+0,72,184,96 | place | Tokyo Bay Festival
+@sonico_change00
+2,34,82,52 | tagwhite | PINK
+2,58,82,76 | tagblack | NATURAL
+2,82,82,100 | tagblack | WHITE
+2,106,82,124 | tagwhite | BLACK
+@connect00
+40,71,256,90 | question | What do you like about Sonico?
+40,90,256,109 | question | Favorite Sonico song?
+40,109,256,128 | question | Choose a comment.
+@connectbg_u00
+159,49,264,63 | card | *Producer Name
+84,105,262,119 | card | *What I Like About Sonico
+84,144,197,158 | card | *Favorite Song
+84,184,180,198 | card | *Comment
+@parameter01
+0,104,256,136 | glowblack | COLORFUL POINTS UP!!
+0,136,256,168 | glowpink | COLORFUL POINTS UP!!
+0,168,256,200 | glowcyan | COLORFUL POINTS UP!!
+0,200,256,232 | glowred | SONICO POINTS UP!!
+@parameter02
+0,0,256,32 | glowblue | LIVE POINTS UP!!
+0,32,256,64 | glowgold | GRAVURE POINTS UP!!
+0,208,256,240 | down | SONICO POINTS DOWN
+@colorfull_event_00
+0,129,256,170 | steel | COLORFUL EVENT OVER
+0,171,256,212 | steel | COLORFUL EVENT START
+@colorfull_event_01
+0,0,174,39 | glowsky | Colorful Event
+0,39,174,78 | glowblack | Colorful Event
+0,78,174,117 | glowpink | Colorful Event
+0,117,135,156 | glowsky | White Appears
+141,117,256,156 | glowpink | Pink Appears
+0,156,135,195 | glowblack | Black Appears
+@free_live02
+0,4,128,28 | live | *Change Camera*
+0,36,128,60 | live | *Lights ON*
+0,68,128,92 | live | *Lights OFF*
+0,100,128,124 | live | *Effects ON*
+0,132,128,156 | live | *Effects OFF*
+128,4,256,28 | livegrey | *Change Camera*
+128,36,256,60 | livegrey | *Lights ON*
+128,68,256,92 | livegrey | *Lights OFF*
+128,100,256,124 | livegrey | *Effects ON*
+128,132,256,156 | livegrey | *Effects OFF*
+@dlc_00
+2,58,62,72 | bought | PURCHASED
+@shop00:88289e
+4,64,47,79 | shop | TICKETS
+55,46,98,61 | shop | FOOD
+4,106,47,121 | shop | ACCESSORY
+@shop01
+0,64,128,96 | direct | DIRECT
+@dress_up00
+32,72,56,96 | tiny | Head
+56,72,80,96 | tiny | Body
+80,72,104,96 | tiny | Hands
+104,72,128,96 | tiny | Shoes
+128,72,152,96 | tiny | Legs
+32,97,64,120 | tiny | Outfit
+202,36,232,63 | part | Legs
+226,68,256,95 | part | Shoes
+172,92,200,119 | part | Hands
+69,188,96,215 | part | Head
+115,188,160,215 | part | Outfit
+187,188,216,215 | part | Body
+@mail_phone01
+65,140,224,163 | mail | Mail received.
+0,208,120,232 | mail | Sending mail...
+0,232,160,256 | mail | Mail sent.
+@mail_phone00_u
+312,216,424,240 | call | Incoming call...
+@mail_sender02
+12,36,53,53 | sender | OTHER
+@icon_poster00
+4,62,80,80 | poster | POSTER
+@icon_poster01
+4,62,80,80 | poster | DEFAULT
+@p_soniko01
+408,0,440,176 | skydown | SUPER SONICO
