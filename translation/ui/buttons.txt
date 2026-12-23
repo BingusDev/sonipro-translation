@@ -1,0 +1,79 @@
+# Menu button labels, style A (capitals). TILE [ARCHIVE] | LABEL
+# TILE is the number in cui_storychoice_wNN; ARCHIVE is given where the same number has different art.
+# Wording follows the tiles that are already in English in the game. White = large white text, no icon.
+w00 | TALK
+w01 | GIFT
+w02 | OPTIONS
+w03 | SYSTEM
+w05 | SHOPPING
+w06 layout_panel_06 | STATUS
+w06 04_gravure | STATUS
+w06 05_freelive_top | STATUS
+w06 05_story_system | STATUS
+w06 06_kyuujitu_system | STATUS
+w06 06_library_top | STATUS
+w08 | SAVE
+w09 04_story_produce | GRAVURE LESSON
+w10 04_story_produce | DAY OFF
+w11 04_story_produce | CHALLENGE
+w12 04_story_produce | LIVE LESSON
+w13 | NYAN Q
+w14 03_story_kyuujitu_top | GO OUT
+w14 04_nitijyou | VISIT
+w15 | CHECK MAIL
+w16 | POSTER
+w17 03_free_system | TITLE
+w17 05_story_system | TITLE
+w17 06_kyuujitu_system | TITLE
+w19 | PROFILE
+w20 | GO TO BED
+w21 | CHAOTIC RUSH
+w23 | STORY
+w24 | FREE MODE
+w25 | STREETPASS
+w26 | FREE LIVE
+w27 | FREE GRAVURE
+w28 | LIBRARY
+w29 | CARD SETTINGS
+w30 | CARD LIST
+w31 | SET SELECT
+w32 | OUTFIT SELECT
+w33 06_library_top | MUSIC PLAYER
+w34 06_library_top | SONICO ROOM
+w35 02_library_gallery | PHOTO ALBUM
+w36 05_freelive_top | LIVE VIEWER
+w37 05_freelive_top | FREE PLAY
+w38 04_gravure | FREE PLAY
+w39 | white: NORMAL
+w40 | white: HARD
+w41 | RANDOM
+w44 | CHANGE SETUP
+w45 | CONTINUE
+w46 | MENU
+w47 | CARD FRONT
+w48 | CARD BACK
+w49 | NEW GAME
+w50 | CONTINUE
+w51 | AR MODE
+w52 | EXTRA CONTENT
+w53 | EVENT CG
+w54 | PRODUCE
+w55 | DAILY LIFE
+w56 | NATURAL
+w57 | BLACK
+w58 | PINK
+w59 | WHITE
+w60 | NO FRAME
+w61 | NORMAL CAMERA
+w62 | SEPIA CAMERA
+w63 | FRAME SETTINGS
+w64 | CAMERA SETTINGS
+w65 | CHANGE POSE
+w66 | RESET
+w67 | FOCUS
+w68 | CHANGE FACE
+w69 | GALLERY
+w70 | BUY CONTENT
+w71 | LAUNCH BONUS
+w72 | MANAGE CONTENT
+w74 | DAY OFF

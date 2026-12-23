@@ -8,7 +8,7 @@ Nearly all are ETC1A4 (small, lossy); a few are ETC1. Everything decodes with `t
 All in `ui_menu/panel/*.arc`, teal tile with an icon and a label. About 70 have Japanese labels; the rest are already English (STATUS, TITLE, GRAVURE, LIVE...).
 - **Title and system:** new game, continue, option, system, save, title screen, menu, settings reset, library, extra content, AR mode, StreetPass
 - **Story, office:** story, produce, daily activities, talk, gift, shopping, visit, go out, check mail, go to bed, status, profile, challenge, day off, gravure practice, live practice
-- **Going out:** Nyan Q, Chaotic Crash (JET RECORDS and BAR 4649 are already English)
+- **Going out:** Nyan Q, Chaotic Rush (JET RECORDS and BAR 4649 are already English)
 - **Free mode:** free mode, free live, free gravure, free play, live viewing, normal, hard, random, 0%, 100%
 - **Library:** gallery, event CG, photo album, music, Sonico's room, poster
 - **Camera and gravure:** camera settings, normal/sepia camera, pose change, face change, focus, reset, frame settings, no frame, natural/black/pink/white

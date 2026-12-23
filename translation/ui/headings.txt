@@ -1,0 +1,95 @@
+# Screen headings in layout_paneltitle, one block per texture: 3 columns of 10, read down each column.
+# "-" keeps the original (already English or empty).
+@panel_title00
+Main Menu
+New Game
+Load
+Schedule
+Produce
+Daily Life
+System
+Gift
+Go Out
+Status
+Profile
+Shopping
+Options
+Save
+Home
+Mailbox
+Reply to Mail
+Poster
+Event
+Talking
+Gravure
+Live
+Trust
+Challenge
+Event
+Key Help
+Outfit Genre
+Outfit Select
+Background
+Gravure Shoot
+@panel_title01
+Advice
+Song Select
+Difficulty
+Stage
+Free Mode
+Free Live
+Live Viewer
+Happening
+Free Gravure
+Library
+Event CG
+Photo Album
+Sonico's Room
+Music
+Set Select
+Extra Content
+AR Mode
+Frame Select
+StreetPass
+Card Front
+Card Back
+Register
+Card List
+Directions
+Theme
+Formal Wear
+Save
+Management
+Prologue
+Gravure Pose
+@panel_title02
+Colorful Points
+Event!
+Title Menu
+Gallery
+True End
+Check Mail
+Trust Talk
+Produce Talk
+Advice Talk
+Side Event Talk
+Visit
+Pose Select
+Card Settings
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+Save Image
+Request
+Gravure Lesson
+Live Lesson
+Ticket
+-
