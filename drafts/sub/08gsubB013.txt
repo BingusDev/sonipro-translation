@@ -1,0 +1,13 @@
+@file sub/08gsubB013
+# After the shoot, decent result.
+0000 | Good work todayyy! We got a good photo, didn't weee?
+0001 | I feel like it'll be a poster so charming that people take out their wallets without thinkinggg!
+0002 | I-I'm so glad to hear you say that...
+0003 | I'm the one who should be thanking youuu! I hope we can work together againnn!
+0004 | Yes, I look forward to working with you...!
+0005 | Not bad. Anyone who sees that photo's gonna leave the change in their pocket, at least.
+0006 | I-is that so...?
+0007 | Hey, Producer. Makes ya wanna jump, right...?
+0007 ! Thugs make their victim jump to hear whether coins jingle in his pockets.
+0008 | Please stop putting it that way.
+0009 | Um, there's still so much that I don't know, but I'd like to get the hang of it, little by little!

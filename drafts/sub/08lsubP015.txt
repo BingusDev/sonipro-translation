@@ -1,0 +1,19 @@
+@file sub/08lsubP015
+# After the live show, poor result.
+0000 | Th-thank you for today...
+0001 | ...Good work.
+0002 | U-um... well...!
+0003 | ...Don't say it.
+0004 | ...Next time... I'm counting on you.
+0005 | Y... yes...
+0006 | ...I-I couldn't live up to his expectations...
+0007 | Sonico-san! There's no need to be down!
+0008 | Sometimes it rains on the night of Tanabata! Victory is a matter of luck! It's no use being down!
+0009 | U-um... but...
+0010 | Sonico-chan. It's just as Komatsuri-san says.
+0011 | All sorts of things kept it from going well this time, but that happens when you play live.
+0012 | What matters is showing your fans a cheerful, cloudless Sonico-chan at the next live show.
+0013 | I'm sure that's everyone's wish, too.
+0014 | Everyone's... wish...
+0015 | ...Got it. A cheerful, cloudless me!
+0016 | Next time for sure, I'll do my best to make everyone's wish come true!

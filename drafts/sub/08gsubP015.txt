@@ -1,0 +1,17 @@
+@file sub/08gsubP015
+# After the shoot, poor result.
+0000 | Good work todayyy! Mmm, well, I suppose that's about how it goesss?
+0001 | It doesn't so much give you courage as make you want to cheer her on insteaddd.
+0002 | I-I'm sorry...!
+0003 | No, no, it's not bad in its own wayyy! I hope we can work together againnn!
+0004 | Yes... Please, I'd really like to work with you again...!
+0005 | Uuu...
+0006 | HOW ARE YOU FEELIIIING!!!!!
+0006 ! 元気ですかーッ！: the ring greeting of the pro wrestler Antonio Inoki.
+0007 | Gyaaaaaah!
+0008 | Sonico-san, you're the one who gives others energy! You have no time to be down!
+0009 | K-Komatsuri-san...
+0010 | Komatsuri-san may well be right. You're not used to this personality yet, so it's too early to be down.
+0011 | Why not just do your best next time?
+0012 | Th... thank you very much...
+0013 | So that I can live up to your expectations next time... I'll cheer up and do my best!

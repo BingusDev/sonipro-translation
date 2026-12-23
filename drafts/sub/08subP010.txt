@@ -1,0 +1,104 @@
+@file sub/08subP010
+# Day off: a summer festival, because Hibiki says festivals are rock. Games and food, then burning off the calories; the
+# Producer dries her ＜３＞head＜３＞ after the goldfish scooping.
+0000 | Sonico-chan. Let's take today off.
+0001 | O... off--
+0002 | WAIT A SECOOOOOND!!
+0003 | Whoa, you startled me!
+0004 | Producer! At such an important time, could we possibly take a day off!? No, we couldn't!! (Rhetorical!!)
+0005 | Th-that's true... It's just as Komatsuri-san says. I think this is a very important time.
+0006 | Don't you think... we have no time to rest...?
+0007 | A... all right. Well, I could imagine that it would go this way.
+0008 | And so, Sonico-chan, let's go to a festival.
+0009 | A f-festival...?
+0010 | B-but... we were only just saying that we shouldn't take a day off, so, um, to go and have fun is...
+0011 | It is not fun and games!
+0012 | Uwaah!
+0013 | Th-the backup came from that side!?
+0014 | A festival is rock!!
+0015 | I-is that so...?
+0016 | OMATSURI! IS! FESTIVAL! FESTIVAL! IS! BATTLE! BATTLE! IS! ROCK AND ROLL!
+0016 ! お祭り (omatsuri) is Japanese for "festival"; she shouts the rest in English.
+0017 | Stalls make my heart tremble! Mikoshi heat burns me out! Festival music carves my blood's beat!
+0017 ! After the "Ripple" chant in the manga "JoJo's Bizarre Adventure".
+0018 | Sonico-san! Please go all out at the festival today!
+0019 | Uweeh!? I-is it really all right...?
+0020 | Of course! Rock fests are festivals, too! Learn from them, Sonico-san, and your rock skills will soar!
+0021 | Yeah, it's just as Komatsuri-san says. Sonico-chan, let's enjoy the festival to the fullest today!
+0022 | Y... yes, if Komatsuri-san says so, too, then...
+0023 | Waah~! P-Producer, it's already so, so lively over here!
+0024 | With all the stalls lined up, it really feels like a festival.
+0025 | Yes, everyone is all smiles! It's catching, and now I'm having fun, too!
+0026 | Yeah, it's a special day, so why not go ahead and let yourself catch it?
+0027 | I-is that so...! Th-then I'll go and festival with everything I've got, right away♪
+0028 | Mmm! A shooting gallery! Baaang!
+0029 | Oh... uuu, I missed... One more time! Whatever it takes, that kitty figurine...!
+0030 | A lottery! Uuuuuu~... This one!
+0031 | Wawawawa! I w-won a toy gun! N-now I can try the shooting gallery again...!
+0032 | ...I guess that isn't allowed...?
+0033 | Auu... I'll give up on the kitty and find something else... Oh! A mask stall!
+0034 | Wawa, there are sooo many different masks... Oh!
+0035 | Over there... a kitty mask! Uuu, n-now I've gone and remembered it again...
+0036 | I'll p-pull myself together and focus on the candy cutting... An easy one... which one... wawawa!
+0036 ! 型抜き: cutting a shape out of a thin sheet of candy without breaking it.
+0037 | O-over here, too, there's a kitty~...! Wh-why~!
+0038 | Uuu... I-if that's how it's going to be~!
+0039 | Cotton candy!
+0040 | A candy apple!
+0041 | A frankfurter!
+0042 | Yakisoba!
+0043 | Okonomiyaki, and...!
+0044 | Castella cakes!
+0045 | Sonico-chan!
+0046 | Wah...! Y-yes, what is it!
+0047 | Energy is good, but eat too much and your body will go "festival, wasshoi!", Sonico-chan!
+0048 | Huh? I-I'll turn into "a festival, wasshoi"...?
+0049 | That's right! Wasshoi, wasshoi! And then it'll be too late, after the festival!
+0049 ! 後の祭り: "after the festival", when it is too late to do anything.
+0050 | Wawa! Wh-what should I do...!
+0051 | If this goes on, I'll cause trouble for everyone... The g-gravure, my costume sizes...!
+0052 | No, it's too early to be down. Luckily, this is a festival. There are plenty of ways to burn calories.
+0053 | I... I see~! It's true, there seem to be all sorts of ways to get moving!
+0054 | Th-then, from here on, I'll burn off calories with everything I've got!
+0055 | Balloon fishing...!
+0056 | Hup... whoa, whoa... hiyah! ...I did it~! I got one!
+0057 | A lion dance!
+0058 | Wait... huh? I-I may really go inside it?
+0059 | U-um... th-then, I will! It is a festival, after all!
+0060 | Heave-ho...
+0061 | R-roar~! I'm a lion~! Roar~!
+0062 | A ring toss~!
+0063 | Aim, and aim~... There!
+0064 | I did it~! It went right in the middle~!
+0065 | Goldfish scooping!
+0066 | H-hiyaaah~~~~!
+0067 | Hyaaaah! Auu... I p-put too much energy into it...
+0068 | A-are you all right, Sonico-chan?
+0069 | The goldfish splashed me, too... Uuu... I'm soaked...
+0070 | Whoa, it even got on your head...
+0071 | I'll wipe it off for you right now.
+0072 | Y-yes... I'm sorry, thank you...
+0073 | Sonico-chan tilted her face obediently.
+0074 | To wipe away the drops of water on her "＜３＞head＜３＞," I gently held out my handkerchief...
+0075 | Head
+0076 | Naughty spot
+0077 | Elsewhere
+0078 | Oh, u-um...
+0079 | Hm? What's the matter, Sonico-chan? Your face looks red...
+0080 | I was thinking that... somehow, it's like I'm having my h-head patted...
+0081 | Oh... y-you're right.
+0082 | Oh! Thank you very much...
+0083 | Huh...? Hyaah...! P-Producer...!?
+0084 | Uah, um... i-instead of there, my head is...
+0085 | Aah, sorry, sorry. I got a bit carried away by the festival mood.
+0086 | I-it's the festival's fault...? Auu...
+0087 | U-um... well, I don't think that it's wet there...
+0088 | Oh, sorry, sorry. Then what I saw shining was sweat... maybe?
+0089 | Oh, th-that might be it!
+0090 | Sonico-chan, how was the festival today?
+0091 | Yes! I had a wonderful time!
+0092 | Good, good. Though I didn't really get what's "rock" about it, the way Komatsuri-san says.
+0093 | ...Oh, b-but when you hear festival music, doesn't your body start moving on its own?
+0094 | The lively stalls, the exciting mikoshi, that festival mood... There was so much I can use on stage!
+0095 | Oh... so maybe Komatsuri-san's advice is surprisingly useful...?
+0096 | Yes! Festivals might be rock, just as Komatsuri-san says, Producer!

@@ -1,0 +1,20 @@
+@file sub/08gsubP010
+# Gravure job: a poster for a fundraiser, slogan "Be brave, and give it to me!" The client who drags his endings (chapter 3) is back.
+0000 | I-I look forward to working with you today!
+0001 | It's been a while. Thank you very much for asking for us.
+0002 | No, no, not at allll! I'm always watching how well Sonico-chan is doinggg!
+0003 | Oh! So you know each other!
+0004 | Yeah. He's an acquaintance of our president's.
+0005 | Sonico-chan is one to watch, after allll! I've had my eye on her, her recent image change and allll!
+0006 | Th-thank you very much! I'll do my best to live up to your expectations!
+0007 | What I'd like to ask of you this time is a "poster for a fundraiser," you seeee!
+0008 | We'd like to put a "＜３＞Pop＜３＞" quality front and center, unbound by the usual imageee!
+0009 | We'd like to put a "＜３＞Wild＜３＞" quality front and center, unbound by the usual imageee!
+0010 | Ooh, I see...!
+0011 | The slogan is, in a worddd! "Be brave, and give it to me!"
+0012 | Okaaay! Got iiit! Sonico-san! Don't be shy! Let's go at it, boom-badoom, boom-badoom!
+0013 | H-how gallant...
+0014 | Sonico-chan, not only that. Today, let's put in a "＜３＞（課題２）＜３＞" nuance, too.
+0015 | G-got it...!
+0016 | Is it too difficult...?
+0017 | N-no, I'll take on the challenge! I look forward to working with you!

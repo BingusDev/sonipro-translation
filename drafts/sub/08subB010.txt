@@ -1,0 +1,75 @@
+@file sub/08subB010
+# Day off: a virtual idol concert at George's club. Sonico runs into the acrylic panel (＜３＞forehead＜３＞), then sees what fans can build together.
+0000 | Sonico-chan, shall we take today off from work?
+0001 | Huh? O... off?
+0002 | Hold on. Sonico's still half-baked. We ain't got the time to rest now...
+0003 | About that, actually, someone I know gave me these tickets.
+0004 | Hm... Oh, this is...
+0005 | I think it'll be a good lesson for Sonico-chan, too.
+0006 | ...I see. Well, ya got a point there.
+0007 | Listen, Sonico. Don't ya lose. The other side's only a doll, so go and bite 'em.
+0008 | U-um... A doll? What in the world are you talking about...?
+0009 | Never mind, never mind. You'll see when we get there.
+0010 | This is... George-san's live house...
+0011 | But somehow, the atmosphere seems different from usual... Is it because they aren't open yet...?
+0012 | No, it's as you say, Sonico-chan. The crowd outside is different... and the equipment's special, too.
+0013 | Wah, y-you're right! O... over there, is that a projector?
+0014 | And what in the world is this...?
+0015 | Sonico-chan, not that way...
+0016 | Huh?
+0017 | Gyah!
+0018 | O... ow, ow, ow, ow...
+0019 | Are you all right, Sonico-chan? Wawa, it's turned a little red.
+0020 | Wait here a second!
+0021 | I borrowed a wet towel from the staff right away.
+0022 | Auu... My forehead is throbbing...
+0023 | Hold still.
+0024 | Huh... u-um...
+0025 | Never mind, never mind.
+0026 | To cool Sonico-chan's "＜３＞forehead＜３＞" with the towel, I reached out my hand...
+0027 | Forehead
+0028 | Naughty spot
+0029 | Elsewhere
+0030 | Oh... That feels... nice...
+0031 | I feel like the pain... is easing, too... little by little...
+0032 | U-um... thank you very much!
+0033 | Huh? Whaaat... P-Producer!
+0034 | Wh-where in the world are you touching!
+0035 | S-sorry, sorry. But I was so relieved that you weren't badly hurt that I just...
+0036 | Uuu~... Producer...
+0037 | Sorry, sorry.
+0038 | Hyaaaah, th-that's cold!
+0039 | Aah, sorry. My hand slipped a little.
+0040 | Uuu... I w-was a little surprised...
+0041 | Anyway, I'm glad that it wasn't serious.
+0042 | You couldn't see this acrylic panel, could you, Sonico-chan?
+0043 | Acrylic... panel? Wawa, you're right! There's a clear board in front of the stage!
+0044 | But... what is this panel here for...?
+0045 | Oh, you hadn't noticed yet. Actually, the one performing today is...
+0046 | Wait, the live show's about to start while we're doing this! Sonico-chan, get ready!
+0047 | Huh... oh, y-yes!
+0048 | Waah.........
+0049 | Sonico-chan, are you all right? The live show's already over.
+0050 | ......Oh... P-Producer? D-did you say something just now?
+0051 | Ahaha, Sonico-chan. It looks like you're still in a dream.
+0052 | I-I'm sorry...
+0053 | U-um... how do I put it, I feel like I've had an amazing experience...
+0054 | It wasn't a human person, but a CG person, who performed the live show...
+0055 | Well, it's no wonder you're surprised. A virtual idol, I guess you'd call it?
+0056 | Girls who don't exist in reality are projected on the stage and perform a live show.
+0057 | You see it sometimes at big events, but I don't think it's often done in a club this size.
+0058 | But... the fans' cheers were so amazing, far bigger than the size of the club...!
+0059 | Um, it had nothing to do with being virtual, everyone's feelings just echoed on and on...
+0060 | I think it was a wonderful live show, so hot, hot, hooot that the whole place was shaking!
+0061 | Yeah, that's right. It isn't so much run by an organizer as built by the fans, all working together.
+0062 | Working together...?
+0063 | There's no one organizer. Fans who met on a video site wrote the songs, made up the dances...
+0064 | It's a live show that everyone's power made a success, they say.
+0065 | ...So that's why the stage touched my heart this much...
+0066 | You can't let them beat you, either, Sonico-chan.
+0067 | Huh? M-me?
+0068 | That's right, Sonico-chan. You sing on the same stage, so they're proper rivals, aren't they?
+0069 | I-I see, that's true... Kamijou-san said something like that, too!
+0070 | But could I, too, someday... become an idol who's loved by everyone like that...?
+0071 | You can. If it's you, Sonico-chan, I'm sure of it.
+0072 | Ehehe... I'll do my best!

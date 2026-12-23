@@ -1,0 +1,16 @@
+@file sub/08gsubP011
+# After the shoot, great result.
+0000 | Good work todayyy. Thanks to you, we got a very good photo!
+0001 | Wawa, thank you very much!
+0002 | What a lively fundraiser poster!
+0003 | Aah, I want to give! I want to be brave and give everything in my wallet!
+0004 | Y-you... mustn't! Then you couldn't even take the train home, and, um...
+0005 | Aah, that kindness of yours goes straight to my hearttt!
+0006 | My, my, I wasn't wrong when I saw promise in Sonico-chan!
+0007 | I hope we can keep on working togetherrr!
+0008 | Y-yes, thank you for today!
+0009 | Sonico-san! That was excellent!
+0010 | Th-thank you very much! Komatsuri-san!
+0011 | Your energy will surely stir up people's courage to donate, Sonico-san!
+0012 | It's just as Komatsuri-san says. If you asked me like this, Sonico-chan, I'd walk home with no regrets!
+0013 | Like I said, you mustn't do that~! Oh, come on, even you, Producer...

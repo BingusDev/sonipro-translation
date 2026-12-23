@@ -1,0 +1,19 @@
+@file sub/08lsubB013
+# After the live show, decent result.
+0000 | Th-thank you for today!
+0001 | ......
+0002 | U-um... George-san...
+0003 | ...Not bad.
+0004 | R-really...!
+0005 | The audience... is honest...
+0006 | Keep that up... I'm counting on you.
+0007 | Y-yes! Thank you very much!
+0008 | Thank you very much!
+0009 | That was a so-so job, Sonico.
+0010 | U-um... Was I able to live up to your expectations?
+0011 | Are ya stupid? What good's livin' up to mine? The ones you're facin' are the audience, right?
+0012 | Th... that's right... I'm sorry...
+0013 | Now, now, don't be so down. Today's live show went well.
+0014 | Even if there's still something missing, you just have to fix it at the next live show, by the sea.
+0015 | Y-yes... Got it! I'll be sure to fix it!
+0016 | Kamijou-san, Producer, I look forward to working with you from here on, too!

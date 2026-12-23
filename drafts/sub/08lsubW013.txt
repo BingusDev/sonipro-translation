@@ -1,0 +1,14 @@
+@file sub/08lsubW013
+# After the live show, decent result.
+0000 | Thank you for today~...
+0001 | ......
+0002 | H-huh... Um... George-san...?
+0003 | ...It went very well.
+0004 | Wawa...!
+0005 | You showed them... a good dream.
+0006 | Y-yes, George-san! Thank you very much!
+0007 | Mmm, Sonico-san. It's just as George-san says. It was quite a lovely stage~.
+0008 | Y-yes! I sang with all my heart, so that Orihime-sama and Hikoboshi-sama could meet!
+0009 | Mm-hm. After all, girls grow even cuter when they feel love close by~.
+0010 | It's true, I feel like you were cuter than usual today, Sonico-chan...
+0011 | Huh, wah... um, th-thank you very much...

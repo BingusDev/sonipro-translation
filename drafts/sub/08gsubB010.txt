@@ -1,0 +1,23 @@
+@file sub/08gsubB010
+# Gravure job: the fundraiser poster, slogan "There's something I want..." Kurumi takes it for a shakedown.
+0000 | I-I look forward to working with you today...!
+0001 | It's been a while. Thank you very much for asking for us.
+0002 | No, no, not at allll! I'm always watching how well Sonico-chan is doinggg!
+0003 | Hm? A pal of yours?
+0004 | No, he's an acquaintance of our president's.
+0005 | Sonico-chan is one to watch, after allll! I've had my eye on her, her recent image change and allll!
+0006 | Huh... Ya got a pretty good eye there.
+0007 | K-Kamijou-san! ...Th-thank you so much! I'll do my best to live up to your expectations!
+0008 | What I'd like to ask of you this time is a "poster for a fundraiser," you seeee!
+0009 | A fundraiser...?
+0010 | We'd like to put a "＜３＞Wild＜３＞" quality front and center, unbound by the usual imageee!
+0011 | We'd like to put a "＜３＞Gorgeous＜３＞" quality front and center, unbound by the usual imageee!
+0012 | Wah, g-got it...!
+0013 | The slogan is, in a worddd! "There's something I want..."!
+0014 | Oh, so it's basically a shakedown.
+0015 | It's not.
+0016 | Sonico-chan, not only that. Today, let's try putting in a "＜３＞（課題２）＜３＞" nuance, too.
+0017 | I-I see... Uu~...
+0018 | Is it too difficult...?
+0019 | Why d'ya always beat around the bush? A new way to raise money, right? Listen, Sonico, first ya...
+0020 | I-I'll take on the challenge as best I can! I look forward to working with you!

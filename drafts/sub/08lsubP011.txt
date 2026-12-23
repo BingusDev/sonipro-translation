@@ -1,0 +1,24 @@
+@file sub/08lsubP011
+# After the live show, great result. George says goodbye: she has passed through the gateway.
+0000 | Thank you for today!
+0001 | Um, how did I do!
+0002 | ...I figured you needed this stage... now that you've made a fresh start.
+0003 | Guess I... was wrong...
+0004 | ...The live... I enjoyed it.
+0005 | R-really!
+0006 | Yeah... It was a good, wild festival.
+0007 | ...Keep running, just like that.
+0008 | Y-yes! Thank you very much!
+0009 | ...This place is a gateway for newcomers...
+0010 | ...Huh?
+0011 | ...I doubt we'll meet again...
+0012 | George-san, just now...
+0013 | You did it, Sonico-san! Wasshoi! Wasshoi! It's a festival, wasshoi!
+0013 ! ワッショイ: the chant of people carrying a mikoshi, a portable festival shrine.
+0014 | I could clearly see you dive into the audience and be carried off like a mikoshi, Sonico-san!
+0015 | Huh, what? I was the mikoshi?
+0016 | Komatsuri-san, you're getting too excited.
+0017 | But, well, it's certainly true that the stage was thrilling enough for that.
+0018 | Let's keep this up and cut loose at next week's live show, too.
+0019 | Yes! I even made that my wish on my paper strip!
+0020 | George-san... Thank you very much!

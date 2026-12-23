@@ -1,0 +1,16 @@
+@file sub/08gsubB015
+# After the shoot, poor result.
+0000 | Good work todayyy! Mmm, well, I suppose that's about how it goesss?
+0001 | It's less like she wants something from me, and more like she's putting on a brave face, you seeee.
+0002 | I-I'm sorry...
+0003 | No, no, it's not bad in its own wayyy! I hope we can work together againnn!
+0004 | Y-yes... I look forward to working with you again...
+0005 | Hauu...
+0006 | Listen, Sonico. This ain't the time for sighin'.
+0007 | Oh, I-I'm sorry, Kamijou-san...!
+0008 | Instead of apologizin'... come on, we're goin' outside. Field trainin' for "fundraising." It'll test your guts, too.
+0009 | Uweeh?! W-wawawawawa!
+0010 | By fundraising, you do mean proper fundraising, right!?
+0011 | Yeah, we just gotta gather war funds, right?
+0012 | W-wait a second!
+0013 | Gyaaaaaah~!

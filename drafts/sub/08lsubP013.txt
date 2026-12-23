@@ -1,0 +1,17 @@
+@file sub/08lsubP013
+# After the live show, decent result.
+0000 | Th-thank you for today...!
+0001 | ......
+0002 | U-um... George-san...?
+0003 | ...It was pretty good.
+0004 | Wah...! Really!
+0005 | ...Your decision isn't wrong.
+0006 | ...Next time, too... I'm counting on you.
+0007 | Y-yes! Thank you very much.
+0008 | Sonico-san! It was quite a good stage! I could see it clearly!
+0009 | Music-mad Orihime-sama can't wait for Hikoboshi-sama and dives into the Milky Way! Bobbing along~!
+0010 | I don't think she should get swept away.
+0011 | But it was a really good show. If it's like this, I'm looking forward to next week, too.
+0012 | Y-yes! I want to ride the flow of the Milky Way and make it a good live show!
+0013 | So you're going with the flow after all...
+0014 | Bobbing, bobbing along♪ Bobbing alooong~♪

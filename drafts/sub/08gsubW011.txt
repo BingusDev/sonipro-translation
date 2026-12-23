@@ -1,0 +1,19 @@
+@file sub/08gsubW011
+# After the shoot, great result.
+0000 | Good work todayyy. Thanks to you, we got a very good photo!
+0001 | Th-thank you very much~!
+0002 | Aah, if a girl this cute held out a box and smiled, could I keep from donatinggg? No, I couldn'ttt!
+0003 | O-oh my! I-in a photo like that...?
+0004 | Uu, it's no gooood! At this rate, I might put in my entire fortune! I'll beat a retreat for todayyy!
+0005 | I hope we can keep on working togetherrr!
+0006 | Oh, um, y-yes, thank you for today~!
+0007 | Ufufufu~, well done, Sonico-san~. Here are some cookies as a reward~.
+0008 | Waaah~! May I really have them?
+0009 | Of course~.
+0010 | Th-then, thanks for the food... Chomp!
+0011 | But a donation box with Sonico-chan's poster on it would definitely catch your eye.
+0012 | When there's a donation box, it's only human to want to put money in it~.
+0013 | It's just as they say, "If there's a hole, I want to put it in"~.
+0013 ! Twist on 穴があったら入りたい, "if there's a hole, I want to crawl into it" (from shame).
+0014 | No, I don't think that's how it goes... Well, I hope this brings in more donations.
+0015 | Munch... gulp. Y-yes! I'd be happy if they put in looots of donations!

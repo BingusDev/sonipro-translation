@@ -1,0 +1,22 @@
+@file sub/08lsubW010
+# Tanabata live show at 4649 with Miyako. George recognizes her; he asks for romance.
+0000 | Been a while...
+0001 | Today... Looking forward to it.
+0002 | We look forward to working with you.
+0003 | I look forward to working with you! Thank you very much for inviting us on the night of Tanabata~!
+0003 ! 七夕: July 7, when the lovers Orihime and Hikoboshi (Vega and Altair) may meet across the Milky Way.
+0004 | Ufufufu~. A live show on the night Orihime-sama and Hikoboshi-sama meet. How very romantic~.
+0005 | Oooh~! Ro-man-tic!
+0006 | ...Heard the rumors. Super Sonico, in a new color.
+0007 | ...I see... So you're... the helper.
+0008 | Oh my~? Ara ara~, have you found me out~?
+0009 | Yeah... In a lot of ways...
+0010 | Ufufufufufufu~.
+0011 | Then show me...
+0012 | It's like you say... Today's Tanabata...
+0013 | Y-yes, it's the day they meet for the first time in a year!
+0014 | ...Romance. I'm counting on you.
+0015 | Romance... Romance, mmmm... Oh, George-san! ...He's gone...
+0016 | Now, Sonico-chan. I'm counting on you for a lovely voice and dance to make their love come true!
+0017 | Please deliver the wishes on the paper strips up to the sky~.
+0018 | Y-yes! I'll sing with all my heart, so that everyone's wishes reach the Milky Way!

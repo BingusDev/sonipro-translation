@@ -1,0 +1,13 @@
+@file sub/08gsubW013
+# After the shoot, decent result.
+0000 | Good work todayyy! We got a good photo, didn't weee?
+0001 | I think it's a photo that tickles a man's heart, so that he donates before he knows ittt!
+0002 | D-did I tickle it? U-um, thank you very much!
+0003 | I'm the one who should be thanking youuu! I hope we can work together againnn!
+0004 | Yes, I look forward to working with you!
+0005 | Sonico-san, that was a very cute photo~.
+0006 | I'm sure that they'll bite as fast as they can put it in for you, Sonico-san~.
+0006 ! 入れ食い: a fishing term, a bite every time the line is put in.
+0007 | B-bite...?
+0008 | The wording feels a bit strange, but... it's true that nobody who sees this could leave it alone.
+0009 | U-um... if I get everyone's attention, and lots of donations come in, too... then, um, I m-might be happy... Auu...

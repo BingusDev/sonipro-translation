@@ -1,0 +1,142 @@
+@file sub/08subW010
+# Day off: the movies, "The Cat Returns Double" (Miyako: whoever hasn't seen it, "Can't."). A zombie photo booth on the way,
+# where the Producer touches her ＜３＞back＜３＞ to startle her; in the end it is the Producer who bawls.
+0000 | All right, let's take today off.
+0001 | Huh, o-off...? B-but...
+0002 | Ara ara~? And here I'd come up with a special way of practicing for today~.
+0003 | Myako-san, I'm sure you know this, but Sonico-chan's been trying too hard lately, and she's getting tired.
+0004 | Th-that's not true...
+0005 | Hmm~? ...It's true, she is~...
+0006 | Sonico-chan. As your producer, I know your condition best. You often doze off in lessons lately, right?
+0007 | Th-that's... uuu...
+0008 | I'm in favor of rest~. But~, it's finally starting to take shape~, so just taking a whole day off is~...
+0009 | Aah, it's all right. She won't be sleeping at home all day, just refreshing herself.
+0010 | R... refreshing myself?
+0011 | Yeah. Actually, I got some tickets from a friend...
+0012 | Th-this is... could it be, "The Cat Returns Double"!
+0012 ! 「猫の倍返し」: Studio Ghibli's "The Cat Returns" (猫の恩返し) crossed with "double payback".
+0013 | Yeah. Someone I know in the movie business gave me the tickets.
+0014 | That masterpiece is showing now, digitally remastered.
+0015 | S-so that's how it was~!
+0016 | I've never seen this movie, and I always thought that I'd definitely watch it someday...!
+0017 | Ara ara, that won't do~.
+0018 | Sonico-san, go and take your time watching the movie today~.
+0019 | Huh? U-um, but, today's lesson...
+0020 | Sonico-saaan, listen veeery carefully~.
+0021 | To attract people's hearts~, without having seen "The Cat Returns Double"~...
+0022 | Can't.
+0023 | Ca... huh?
+0024 | U-um, I think saying she can't is going a bit far...
+0025 | Can't.
+0026 | I-is that so... All right. Well then, Sonico-chan.
+0027 | Y-yes! I'll go and study the kitties lots and lots at the movie theater!
+0028 | Wow, Myako-san was even more forceful than usual today.
+0029 | Y-yes. From how Myako-san was, I feel like it's a very important movie for what's ahead, too!
+0030 | I have to watch this with all my might...!
+0031 | Cats are special to Myako-san, but even without that, it's an animal movie with a good reputation.
+0032 | There might be a lot to learn from it, in all sorts of ways.
+0033 | Yes! Then, right away...
+0034 | Wait! We still have time before they let us in. Let's kill a little time here.
+0035 | It's a multiplex, so they're showing all sorts of movies.
+0036 | Oh... yes, action movies, romance movies, historical movies, and horror movies, too...
+0037 | Do you ever watch horror movies, Sonico-chan?
+0038 | H-horror movies? U-um, I'm not all that good with them...
+0039 | Then are you too scared to watch them?
+0040 | U-um, you see, my friend Suzu-chan loves zombies and such, so together we... So it's not that I can't...
+0041 | Aah, no, no!
+0042 | Huh?
+0043 | Because you're an idol, Sonico-chan!
+0044 | Either tremble in fear for real, or go all out to kill the zombies! You have to pick one!
+0045 | I-is that so...?
+0046 | It is. Building your character is important.
+0047 | Going by the kind of idol you're aiming to be, Sonico-chan, I guess it'd be better to have you tremble.
+0048 | I-I see... Got it! When I watch a movie, I'll be sure to keep that in mind!
+0049 | No, today's movie is a touching animal movie, so I don't think there'll be scenes like that...
+0050 | H-huh? What's that over there...!
+0051 | A photo sticker booth? It's called... "Zombie Shot"...?
+0052 | It's a collaboration with a zombie movie. I guess you can have your photo taken with zombies?
+0053 | We still have a little time. Sonico-chan, do you want to try it?
+0054 | Y-yes... u-um... then, please, together with me, Producer...!
+0055 | Huh? No, I'm fine.
+0056 | O-oh... But, it'd be a memento of coming to the movie theater... Auu...
+0057 | No, but together with you, Sonico-chan, is...
+0058 | Is that... a no...?
+0059 | ...Phew. All right.
+0060 | R-really...!
+0061 | But you have to keep the photo safe, so that it doesn't fall into anyone's hands.
+0062 | You're an idol, so be careful not to cause any misunderstandings.
+0063 | G-got it! Of course, I'll treasure it and keep it safe!
+0064 | All right, let's take one, then.
+0065 | Y-yes! Then... a-are you ready...!
+0066 | Huh? Don't you have to choose a frame or something first?
+0067 | Huh? Oh, wawawa, that's right! U-um, um...
+0068 | Wh-what should I do... Which one...? Aah, but they're all nothing but scary zombies...
+0069 | Hmm, let me see... I guess I like the nurse zombie, since you can tell what her job is.
+0070 | Oh! Y-yes! Then it's this one...
+0071 | Wawawawa, Producer! A video started playing on the screen!
+0072 | Aah, it's also a promotion for the movie, so you can see a little bit of the trailer.
+0073 | Th-this is terrible! The policeman was bitten! Th-this town is already...!
+0074 | S-Sonico-chan? Calm down a little...
+0075 | I think you're a lot calmer at your gravure shoots...
+0076 | I didn't know if she could hear me. Sonico-chan was absorbed, her eyes glued to the screen.
+0077 | Still, she seemed less scared than amused. If she'd only tremble a bit more, it would be just right...
+0078 | ...I've got it!
+0079 | The moment the photo was taken, I'd touch Sonico-chan's "＜３＞back＜３＞" and surprise her...!
+0080 | P-Producer, it's finally time for the photo! Look, the camera! ...I-is it all right to f-face this way?
+0081 | Oh... O-one, two!
+0082 | Back
+0083 | Naughty spot
+0084 | Elsewhere
+0085 | Gyaaaaaaaaaah!!
+0086 | Oh, nice reaction!
+0087 | P... Producer...? ...Y-you surprised me...
+0088 | ......
+0089 | Aaah~! Th-the photo... I have such a surprised look on my face...
+0090 | A-and we finally took one together...
+0091 | No, I think this is good in its own way. It's a very natural, cute expression.
+0092 | Huh... I-is that... so...?
+0093 | Yeah, it came out well. I know... Could you give me one, too? As a memento.
+0094 | Wah, t-to you, Producer...?
+0095 | Y-yes... If that's how it is... ehehe...
+0096 | Nhyaaaah!
+0097 | P... Producer! J-just now, something...
+0098 | Huh...? I didn't touch anything.
+0099 | Huh...? B-but... then who was it...?
+0100 | Wah, the photo is... Mm? O-ooh~...
+0101 | ...Producer. What's in this picture is...
+0102 | Oh, darn...
+0103 | When I looked up, there I was, clearly in the picture, touching Sonico-chan...
+0104 | ...Producer, did you lie to me...?
+0105 | I'm sorry! I will never do anything like this again!
+0106 | U-um, then, would you take a photo with me one more time...?
+0107 | ...But next time, no pranks, okay?
+0108 | Auuh!?
+0109 | Huh? That's a lackluster reaction.
+0110 | L-lackluster... Even if you say that...
+0111 | O... owah! P-Producer! This... The photo...
+0112 | Huh? ...Oh.
+0113 | Our photo together, after all that... My face came out somehow strange...
+0114 | You're right, this feels kind of halfway. Let's take one more.
+0115 | Y-yes! Let's take one together, one more time!
+0116 | Oh, it's almost time for the movie to start.
+0117 | Uuu~... I'm really, really looking forward to seeing what kind of kitties there are!
+0118 | And I'm really looking forward to seeing what kind of reactions you have, Sonico-chan.
+0119 | Huh? Y-you'll be watching me...?
+0120 | Oh, no, that's wrong, wrong. It's Myako-san's recommendation. I'll watch the movie carefully.
+0121 | But... I thought that maybe I'd get to see you bawling, Sonico-chan.
+0122 | Uuu... Th-that won't happen...
+0123 | Ahaha, don't you think it might? Shall we go, then?
+0124 | P-please don't tease me too much~!
+0125 | Nn... ehehe... It was... an amazing movie...
+0126 | I can really see... why Myako-san recommended it!
+0127 | Like when the kitty meows in the rain-soaked cardboard box... Oh, I'm r-remembering... uu... uuu...
+0128 | UWAAAAAAAAAAAH!!
+0129 | Wawa! P-Producer?
+0130 | S-Sonico-chan! Wh-why, why did those kitties have to go through something so painful... Uuuuh!
+0131 | Humans are... so! Sniff, sniffle! They're so selfish... Uwaaaah!
+0132 | Producer, p-please don't cry. Um, i-it's all right, it's all right...
+0133 | Y-you're comforting me...? Aah, you're so kind, Sonico-chan...!
+0134 | Huh? N-no, I'm not...
+0135 | I'm glad... that I came to the movies with you today, Sonico-chan...
+0136 | Um, I-I was so, so happy to come here with you, too, Producer!
+0137 | Thank you very much for today!

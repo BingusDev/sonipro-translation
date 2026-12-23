@@ -1,0 +1,12 @@
+@file sub/08gsubP013
+# After the shoot, decent result.
+0000 | Good work todayyy! We got a good photo, didn't weee?
+0001 | It's as if she shares her energy with you! Anyone who sees it will find the courage to donateee!
+0002 | Th-thank you very much...!
+0003 | I hope we can work together againnn!
+0004 | Yes, I look forward to working with you!
+0005 | Sonico-san! It's good! It's so good!
+0006 | It's... good?
+0007 | Everyone's just itching to put money in the box, you see! I think it's a nice push!
+0008 | It's just as Komatsuri-san says. It's a good photo, one that gives people who are hesitating a push.
+0009 | All right! So that I can give everyone even more courage... I'll do my best even more, too!

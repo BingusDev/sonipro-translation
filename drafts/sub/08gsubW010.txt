@@ -1,0 +1,21 @@
+@file sub/08gsubW010
+# Gravure job: the fundraiser poster, slogan "Even just a little... I'd like you to put it in." The innuendo is in the Japanese.
+0000 | Um, I look forward to working with you today!
+0001 | It's been a while. Thank you very much for asking for us.
+0002 | No, no, not at allll! I'm always watching how well Sonico-chan is doinggg!
+0003 | Oh my~, is this someone you know~?
+0004 | Yeah. He's an acquaintance of our president's.
+0005 | Sonico-chan is one to watch, after allll! I've had my eye on her, her recent image change and allll!
+0006 | Wawa... Thank you very much! I'll do my best to live up to your expectations!
+0007 | What I'd like to ask of you this time is a "poster for a fundraiser," you seeee!
+0008 | We'd like to put a "＜３＞Pop＜３＞" quality front and center, unbound by the usual imageee!
+0009 | We'd like to put a "＜３＞Gorgeous＜３＞" quality front and center, unbound by the usual imageee!
+0010 | Mm-hm... I see~!
+0011 | The slogan is, in a worddd! "Even just a little... I'd like you to put it in."
+0012 | Ufufufu... What a lovely slogan~.
+0013 | But it's a donation, so~, however cute Sonico-san is, you mustn't put it all in~.
+0014 | Th-that's right. Donating in moderation is important...
+0015 | Sonico-chan, not only that. Today, let's put in a "＜３＞（課題２）＜３＞" nuance, too.
+0016 | Y-yes! Nu-ance...
+0017 | Is it too difficult...?
+0018 | But, um, I'd like to take on the challenge! I look forward to working with you!

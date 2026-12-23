@@ -1,0 +1,23 @@
+@file sub/08lsubB011
+# After the live show, great result.
+0000 | Thank you for today!
+0001 | Um, h-how did I do!
+0002 | ...I figured you needed this stage... now that you've made a fresh start.
+0003 | Guess I... worried for nothing...
+0004 | ...Good stage.
+0005 | Oh...
+0006 | It was like... you swallowed the audience whole...
+0007 | ...Keep running, just like that.
+0008 | Yes...! Th-thank you very much!
+0009 | Thank you very much!
+0010 | ...This place is a gateway for newcomers...
+0011 | ...Huh?
+0012 | ...I doubt we'll meet again...
+0013 | George-san, just now...
+0014 | Ya did it, Sonico! I'm praisin' ya for this one!
+0015 | Wah... thank you very much, Kamijou-san...!
+0016 | Nah, ya were pretty damn good today...
+0017 | It's just as Kamijou-san says. It was a commanding stage that you can be proud of in front of anyone.
+0018 | If it's like this, I'm looking forward to next week's live show, too.
+0019 | Y-yes! I feel like I can go to the next live show with confidence!
+0020 | ...George-san, thank you very much!

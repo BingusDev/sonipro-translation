@@ -1,0 +1,18 @@
+@file sub/08lsubP010
+# Tanabata live show at 4649. George has heard about Sonico's new color.
+0000 | Been a while...
+0001 | Today... Looking forward to it.
+0002 | We look forward to working with you.
+0003 | Thank you very much for giving us an opportunity like this today!
+0004 | Thank you very much! It's a good opportunity to spread the word about the reborn Sonico-san!
+0005 | Yes! I really look forward to working with you!
+0006 | We look forward to working with you!
+0007 | ......
+0008 | ......Heh.
+0009 | You broke through...
+0010 | ...I'm counting on you.
+0011 | Th-thank you very much! I'll do my very, very best!
+0012 | Now, it's a wonderful Tanabata night! It's a festival that comes once a year! Let's liven it up big!!
+0012 ! 七夕: July 7, when the lovers Orihime and Hikoboshi (Vega and Altair) may meet across the Milky Way.
+0013 | That's right. Let's give it everything you've got, Sonico-chan!
+0014 | Yes! May everyone's wishes come true! I'll deliver them tens of thousands of light-years away~!
