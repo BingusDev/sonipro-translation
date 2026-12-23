@@ -1,0 +1,139 @@
+@file sub/99challengeP100
+# Challenge: minding Grandma's izakaya Tseppelin, part 1 (Heart of Devotion). A regular's "Youko" flew out of the house.
+0000 | Sonico-chan, let's learn the "＜３＞Heart of Devotion＜３＞" today.
+0001 | Y-yes, I look forward to working with you!
+0002 | Um, and, you see... Um... about this place...
+0003 | It's the izakaya "＜２＞Tseppelin＜２＞"! What a WONDERFUL name for an izakaya!
+0004 | Oh, yes, thank you very much!
+0005 | Wait, why are YOU thanking me, Sonico-san!?
+0006 | Ummm... Actually, this is my ＜１＞grandma's restaurant＜１＞...
+0007 | C-c-could it be that your grandmother is the one who got you into MUSIC, Sonico-san...?
+0008 | Yes! I was always very close to my grandma!
+0009 | And I still help out at the restaurant sometimes, too...
+0010 | Which means it's the HO... H-HO!
+0011 | Ho...?
+0012 | HOLY LAND! This is the HOLY LAND of Super Sonico!!
+0012 ! 聖地: a place that fans make pilgrimages to.
+0013 | Oh, n-no, that's an exaggeration... Komatsuri-san.
+0014 | Oooh... To get to help out Sonico-san's GRANDMOTHER! It's the greatest of HONORS!
+0015 | Mm... huh? But I think Grandma said that she's going on a trip from today...
+0016 | Yeah, that's right. So in the meantime, you'll be minding the place, Sonico-chan.
+0017 | Whaaat!? M-me?
+0018 | Komatsuri-san and I will help out, too, but you're the main one, Sonico-chan.
+0019 | B-but... can I really fill in for Grandma...?
+0020 | You can do it, Sonico-chan. Besides, it's to learn the "＜３＞Heart of Devotion＜３＞."
+0021 | G... got it!
+0022 | I don't know how much I can do, but... I'll take on the challenge of being Grandma!
+0023 | Welcome~!
+0024 | Oh, Mr. Chairman of the neighborhood association, good work again today!
+0025 | Your usual beer and morokyu! Just a mo... huh?
+0025 ! もろきゅう: cucumber with chunky moromi miso.
+0026 | N-not beer, but sake today?
+0027 | U-um, but you said that you don't like sake very much...
+0028 | Oh, yes... Got it...
+0029 | ...Producer, a regular customer ordered something different from usual...
+0030 | And that's not all... Um, he looks so very pale!
+0031 | What in the world should I do...?
+0032 | Ask him why
+0033 | Leave him be
+0034 | Imagining it?
+0035 | Th... that's right, isn't it.
+0036 | Having someone listen to you can make you feel lighter!
+0037 | I'm sorry to have kept you waiting! U-um... Mr. Chairman.
+0038 | You look pale... And you even ordered sake, which you don't like very much...
+0039 | Um... did something... happen?
+0040 | If it's all right with you... could you tell me about it...?
+0041 | Th-that's right, isn't it...
+0042 | Even customers who always come here have things that they don't want to be asked about...
+0043 | I'll serve him his meal... as usual, just like always!
+0044 | I'm sorry to have kept you waiting. Here's the sake that you ordered, and the morokyu...
+0045 | Huh... wh-what's the matter? Oh... You'd like me to listen to you...?
+0046 | Huh! I-is that... so...?
+0047 | It's true... I didn't get that good of a look at his face, but...
+0048 | Mmm... Y-yes, I'll go and check on him once more, then?
+0049 | I'm sorry to have kept you waiting. Here's the sake that you ordered, and the morokyu...
+0050 | ...Oh... um... well...
+0051 | Y-you really do look a bit pale... Do you feel unwell somewhere... huh...?
+0052 | Wawa, what's the matter?
+0053 | Mr. Chairman, here, please dry your tears...
+0054 | Youko-san flew out of the house...? D-did she run away from home...!
+0054 ! 家を飛び出す: "to storm out", literally "fly out of the house"; meant literally, as it turns out.
+0055 | So that's what happened... It's no wonder... that you've lost your spirit...
+0056 | But... can't you get in touch with her? And you don't know why she'd run away, either...?
+0057 | ...O-oh, no! Don't say it's because she doesn't love you!
+0058 | You haven't heard her reason, so it's too soon to decide that!
+0059 | Wawa...! Um, please lift your head! Please be your usual cheerful self! You mustn't give up hope...
+0060 | ......Auu...
+0061 | Producer...
+0062 | At a time like this, what can I do...?
+0063 | Cook for him
+0064 | Name his faults
+0065 | Call the police
+0066 | That's right... When you're feeling down, eating something delicious calms your heart...
+0067 | All riiight, then I'll cook something! I may not look it, but I'm good at Japanese food~!
+0068 | And what's more... it's a special dish that we keep for the regulars!
+0069 | I'll cheer him up with the secret recipe that Grandma taught me!
+0070 | Um! How would you like... this nikujaga?
+0070 ! 肉じゃが: beef and potato stew, the classic home-cooked dish.
+0071 | Oh, no, you didn't order it! It's on the house!
+0072 | Ehehe... Please eat up, and get lots and lots of energy!
+0073 | Huh? His f-faults... you say?
+0074 | B-but he's usually such a kind and reliable person, the chairman...
+0075 | And even if he did have some kind of fault, we don't know if that's the reason she ran away...
+0076 | Huh... oh! Mr. Chairman, I'm so sorry to have kept you waiting!
+0077 | Your order is... yes, nikujaga. I'll bring it right away!
+0078 | I'm so sorry to have kept you waiting!
+0079 | Here's my grandma's pride and joy, nikujaga made from her special recipe!
+0080 | The p-police... you say?
+0081 | It's t-true that I'm a little uneasy about him not being able to reach her, but... uuu~...
+0082 | Um, is it all right to go and talk to the police about it...?
+0083 | Won't it just cause trouble for the chairman instead...?
+0084 | Huh... oh! I'm sorry, I was thinking about something and spaced out for a bit...!
+0085 | Um... yes, nikujaga. I'll bring it right away!
+0086 | I'm so sorry to have kept you waiting!
+0087 | Here's my grandma's pride and joy, nikujaga made from her special recipe!
+0088 | Oh, whaaat!? O-oh, no... N-not again...
+0089 | Um, please dry your tears, Mr. Chairman... Oh, your nose, too... I have tissues, too!
+0090 | Are you all right? Did something sad happen?
+0091 | Carrots? Youko-san loved carrots...?
+0092 | Oh, the carrots in the nikujaga...
+0093 | Um, I'm sorry to have reminded you of something so sad...!
+0094 | ...But please cheer up, Mr. Chairman! I'm sure that Youko-san will come back to you!
+0095 | ...Producer, um... I really am worried!
+0096 | I'd like to help him look for Youko-san, but...
+0097 | Let's all look
+0098 | It's private
+0099 | Call the police
+0100 | Wah... y... yes! Thank you very much! Then right away...
+0101 | Oh, b... but then, there'll be no one left here...
+0102 | Auu... Th-this is a problem...
+0103 | Oh... th-that's right... That... may be true, too...
+0104 | It's such, such a shame, but... there are things that we can't help with, too...
+0105 | That's right...
+0106 | I feel bad about it, but... maybe it's best to have the police help!
+0107 | Mm... oh, h-huh? Producer? Are you alone there right now?
+0108 | Somehow, it looks like Komatsuri-san isn't there...
+0109 | Thank you very much. Please come again...
+0110 | ...Uuu... The chairman was so downhearted to the very end...
+0111 | I wanted him to eat a lot and cheer up, but...
+0112 | Oh, welcome.
+0113 | SECURED!! She's been SECURED!!
+0114 | K-Komatsuri-san! Where have you been all this time...?
+0115 | YES! To tell the truth, I was out LOOKING for her!
+0116 | Ummm... a parrot-san?
+0117 | A GREY parrot!
+0117 ! ヨウム (youmu), the African grey parrot, as opposed to オウム, "parrot" in general.
+0118 | ?? A grey... parrot-san?
+0119 | YES! Just now, she said that her name is "YOUKO"!
+0120 | Huh...? C-could it be, then!
+0121 | The "Youko"-san that the chairman said "ran away from home"...?
+0122 | Not "RAN AWAY"! I believe it was "FLEW OUT of the house"!
+0123 | Huh... aah! Come to think of it...! I feel like that's what he said at first!
+0124 | Um, but how did you manage to find her?
+0125 | With SPIRIT!
+0126 | Oooh! Spirit!
+0127 | Spirit... huh.
+0128 | Come to think of it, you're covered in grass and leaves. You must have run around all over...
+0129 | U-um, I'd like to take the grey parrot-san to the chairman...!
+0130 | Yeah, go ahead. Hurry and make him smile.
+0131 | Yes, I'm off!

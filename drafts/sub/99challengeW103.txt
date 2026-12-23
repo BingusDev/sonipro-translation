@@ -1,0 +1,84 @@
+@file sub/99challengeW103
+# White version of 99challengeP103.
+0000 | You're hard at work, Sonico-chan.
+0001 | Yes! Grandma taught me that it's important to prepare everything before you open!
+0002 | That's right. Groundwork like that matters if you want to learn the "＜３＞Heart of Devotion＜３＞."
+0003 | But isn't there more to prepare than usual today?
+0004 | That's right~. If we eat this much, we'll have to exercise properly afterward~.
+0005 | We have to prepare ourselves for it now~.
+0006 | Wait, you're not the one who's going to eat it, Myako-san!
+0007 | Ara ara, that's right~. Ufufufufu...
+0008 | Well, I'm sure that dieting is important to women, but...
+0009 | Sonico-chan, is there anything that I can help with?
+0010 | Huh... ummm, w-well then, I'm terribly sorry, but I have my hands full right now...
+0011 | Could you please put the beer in that case over there to chill?
+0012 | Oh, yeah. Of course, I don't mind... But just what kind of customers are coming today? A big group?
+0013 | Welcome, everyone from the Musaya Zeppelins! Good work out there, under the blazing sun!
+0014 | Um, how was today's game...?
+0015 | Whaaat! O-oh my, you w-won the championship!
+0016 | Does that mean you're the strongest of all the amateur baseball teams around here!
+0017 | That's a-amazing! Congratulations, everyone!
+0018 | P-Producer! I want to do something special to celebrate. What would make them happy?
+0019 | It's beer time!
+0020 | Order sushi
+0021 | Cook red rice
+0022 | Beer! They've been playing with all their might in this heat...
+0023 | So a cold drink is the best!
+0024 | I'm sorry to have kept you waiting~! Here's your ice-cold beer!
+0025 | Today, we're celebrating everyone's victory! Please, please have lots of fun~!
+0026 | Sushi! I see~, sushi's the thing for a celebration! Then I'll order some right a...
+0027 | Oh, h-huh? But... it's a little strange for a restaurant to order in food from another one...
+0028 | Oh! That's it! Everyone's been playing with all their might under the blazing sun!
+0029 | So first of all, isn't it time for a cold beer!
+0030 | Red rice! I see~, red rice is the thing for a happy occasion! Then right a...!
+0031 | Oh... but we don't have any sticky rice... It may be a little hard to get it ready now...
+0032 | Oh! That's it! Everyone's been playing with all their might under the blazing sun!
+0033 | So it really should be a cold beer, shouldn't it!
+0034 | Ehehe... It looks like that toast got everyone excited right away...
+0035 | When everyone's smiling, it makes me happy, too!
+0036 | Oh... y-yes, did you call me? Would you like to order...?
+0037 | Huh? It's not that... You'll tell me how today's game went...?
+0038 | Oh, ummm... I'm happy that you want to, but I don't know the rules of baseball very well...
+0039 | E-even so... you say? Awawa...
+0040 | P-Producer, what should I do...?
+0041 | Listen to them
+0042 | Dodge the drunk
+0043 | Mind the stove!
+0044 | I'd l-like to do that, too, if I can, but there are still so many dishes that I haven't served...
+0045 | Huh, you'll cook for me, Producer! Oh, but I'd f-feel so bad about that...
+0046 | N-no! It's really not that I doubt your cooking...
+0047 | ...G-got it! Then please take care of the kitchen for just a little while!
+0048 | Auu... They're having such a good time, and it pains me so much that I can't keep them proper company...
+0049 | ...But there are still dishes that I haven't served, too...
+0050 | Oh, y-yes... a double play...? C-could that be something like a double serving!
+0051 | Huh... th-that's not it...? I-I'm sorry...
+0052 | Uuu... Maybe it'd be better if I went to get the food ready after all...
+0053 | Wah! Th-that's right! At this rate, the pot will boil over!
+0054 | Ummm, um... you see! I'd love to hear about it, too, but I'm in the middle of cooking... I-I'm sorry!
+0055 | Phew... Somehow, the pot was all right.
+0056 | But... uuu... I may have thrown cold water on the customers' happiness...
+0057 | The party's in full swing... Everyone looks so happy... about winning!
+0058 | Huh...? Wawawa, they got so excited that they've started dancing in the tatami room!
+0059 | U-usually, when they get that drunk, Grandma gets angry with them...
+0060 | P-Producer, what should we do...?
+0061 | Sing for them
+0062 | Dance with them
+0063 | Stop the racket
+0064 | I see~! A song may be the best present that I can give them right now!
+0065 | Ahem... Ummm, well then...!
+0066 | E-everyone! Excuse me! Congratulations on the Musaya Zeppelins' victory today!
+0067 | To celebrate your win, I'd like to give you all a song. Is that all right~?
+0068 | Th-that's right! It's so much fun that you just want to start dancing with them!
+0069 | Huh...? But... I'm staff, so wouldn't it be wrong for me to start dancing with them...?
+0070 | Th-that's right, isn't it...
+0071 | Having fun is such, such a good thing, but if they're too noisy, it may bother the neighbors...
+0072 | ...B-but, but... uuu...
+0073 | W-when I look at everyone's happy, smiling faces...
+0074 | I-I'm sorry... I just can't stop them...!
+0075 | Today was such a busy day!
+0076 | Ufufufu. It's nice when it's lively~. It reminds me of my own place~.
+0077 | A-aren't you treating the customers like cats there...?
+0078 | ...Well, it's true that it was every bit as hectic.
+0079 | You must be tired, too, Sonico-chan.
+0080 | U-ummm... If anything, I feel like they gave me powerrr while I was working. It was so much fun!
+0081 | It's nice to have a busy day like this once in a while!

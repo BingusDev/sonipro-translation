@@ -1,0 +1,102 @@
+@file sub/99challengeW104
+# White version of 99challengeP104.
+0000 | All right, today is the final exam!
+0001 | Y-yes! I'll give it all the strength I have and do my best to make the "＜３＞Heart of Devotion＜３＞" my own!
+0002 | Yeah, that's the spirit. Today's a private party, so take good care of that customer's orders.
+0003 | A p-private party... you say?
+0004 | Yes~. And it's only one person~, so please give them your hospitality from the heart~.
+0005 | They might even be rich~.
+0006 | S-someone rich...?
+0007 | No, I think that someone rich would reserve a different kind of place.
+0008 | So, about the name of today's customer. To tell the truth...
+0009 | Whaaaat!?
+0010 | It's m-m-my grandma!?
+0011 | Welcome home, Grandma.
+0012 | Oh! Ummm, no, that's wrong, you're a customer today...
+0013 | W-welcome, Grandma!
+0014 | Y-yes! Here's the menu. Your order is, ummm, a beer... and then...
+0015 | Huh? What do I r-recommend? Ummm, that's, well...
+0016 | Uuu... P-Producer? Wh-which one should I recommend...!
+0017 | Homemade chashu
+0018 | Gran's pickles
+0019 | Finest caviar
+0020 | Oh... ummm, um... b-but...
+0021 | It's something that I m-made... myself...
+0022 | I wonder if it tastes good enough for Grandma...
+0023 | ...Oh! The "＜３＞Heart of Devotion＜３＞"!
+0024 | Th-that's right! More than the taste, what matters is that I made it with all my heart!
+0025 | G-Grandma! I recommend my homemade chashu pork!
+0026 | Y-yes! I'll have it ready right away, so just a moment, please!
+0027 | I see~! Grandma's pickles are one of this place's specialties!
+0028 | In that case!
+0029 | U-um! I recommend the assorted pickles!
+0030 | Oh... y-yes. They're the ones that you always make, Grandma, but...
+0031 | You'd have liked a different taste for a change...? Wah... I-I'm sorry...
+0032 | I see! It's "hospitality with every luxury"!
+0033 | Oh, h-huh? But we don't have any of the finest caviar...
+0034 | I have to serve her something else, with what we have here... uuu...
+0035 | I'm sorry to have kept you waiting for your food! U-ummm... Would you like another beer...?
+0036 | Huh... I don't have to serve you anymore...? You'd rather have me sit next to you and talk...?
+0037 | Producer? Um, is that really all right?
+0038 | Talk with her
+0039 | Clean up first
+0040 | Be a grandchild
+0041 | ...That's right.
+0042 | Come to think of it, I haven't sat down for a nice, slow talk with Grandma like this in a while...
+0043 | ...Um, Grandma! What do you want to talk about?
+0044 | You want to hear how it was to work here by myself...?
+0045 | Uuun... ummm...
+0046 | Yeah, the first thing I thought was how amazing you are, Grandma, for doing this every day... And then...
+0047 | Wawa, that's right! There are still dishes to wash!
+0048 | Um... Grandma. I'm going to clean up first, okay?
+0049 | Um, wait just a little, okay?
+0050 | Phew... It's just like you say, Producer. It's not only cooking, I have to clean up properly, too...
+0051 | But Grandma looked a little lonely... Maybe I should have listened to her after all...
+0052 | ......
+0053 | Oh... um...!
+0054 | I'm g-going to go after all!
+0055 | U-ummm... Is that r-really all right?
+0056 | I love my grandma, so, um, there are times when I want to be spoiled by her... but...
+0057 | ...G-got it. If you say so, Producer!
+0058 | U-um, Grandma! Tell me lots and lots of stories!
+0059 | Yeah, I want to hear all sorts of things!
+0060 | Huh...? You'd rather hear me talk than talk yourself, Grandma...?
+0061 | Uuu... Something that I can tell you about... I wonder if there's anything...
+0062 | So that's how it is! There's a secret like that to your pickles, Grandma!
+0063 | No fair! The next time I make some, I'm definitely going to try that!
+0064 | Huh... The bill, already...? Oh, that's right, you're a customer, Grandma!
+0065 | Ahem... Um, I think that it's still early for the end of your reservation...
+0066 | Huh? C-customers!? Wawawa! It's everyone from the Musaya Zeppelins!
+0067 | They're still in a party mood from winning the baseball tournament the other day...
+0068 | ...But this is no time to be saying that!
+0069 | P-Producer, we haven't gotten anything ready...! But still... what should we do!?
+0070 | Welcome them in
+0071 | Say it's booked
+0072 | Party with them
+0073 | Th-that's right! If there are customers, welcoming them is the "＜３＞Heart of Devotion＜３＞"!
+0074 | It may be a little hard with this many, but I think that we can manage it somehow!
+0075 | ...Huh? You'll h-help, too, Grandma?
+0076 | Oh, but... today, you're here as a customer... Huh...? "Never mind, leave it to me"... you say...
+0077 | Th-that's right... Grandma has the place reserved today, and we haven't prepared nearly enough food.
+0078 | ...Huh? G-Grandma!? Why are you in the kitchen?
+0079 | O-oh, nooo! Today, you're here as a customer...
+0080 | Huh, "Never mind, leave it to me"... you say...
+0081 | Th-that's right! Not as a job or anything, let's all have fun and celebrate the victory!
+0082 | ...Huh? G-Grandma!? Why are you in the kitchen?
+0083 | O-oh, nooo! Today, you're here as a customer...
+0084 | Huh, "Never mind, leave it to me"... you say...
+0085 | Uuu... Ooh~, there's no stopping you, is there...
+0086 | Got it! With Grandma here, it's like having a hundred people!
+0087 | Help me! Grandma!
+0088 | Phew... I really did get nervous after all.
+0089 | But~, you served her properly, so I think it's all good~.
+0090 | It's a shame that it wasn't a rich man, though~.
+0091 | Myako-san... Were you actually hoping a little to marry into money?
+0092 | Did you say something~? Ufufufufufu~.
+0093 | No, sorry! It's nothing!
+0094 | But your grandmother is amazing, Sonico-san~. She had her eye on me, so I couldn't have any fun~.
+0095 | Ahahaha... But well, now you've got minding the place alone down pat, Sonico-chan.
+0096 | B-but... I'm still nothing at all next to Grandma!
+0097 | I'll learn much, much more, and do my best to be able to serve the customers much, much more!
+0098 | Yeah. And I hope that you can tie that in with your work as an idol.
+0099 | Yes!
