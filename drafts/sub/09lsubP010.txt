@@ -1,0 +1,15 @@
+@file sub/09lsubP010
+# Live show: filling in at an event. Hibiki promises that Sonico will steal the show.
+0000 | Thank you for having us. We look forward to working with you today.
+0001 | I-I look forward to working with you!
+0002 | I've been expecting you. I'm so sorry to have called you here so suddenly.
+0003 | N-no, not at all! Um, it's a great honor that you called me!
+0004 | But! Now that you've called us, we'll go all out! We'll seize the audience's hearts and steal the show!
+0005 | K-Komatsuri-san!?
+0006 | Well, well, those are reassuring words.
+0007 | I'm looking forward to seeing what kind of stage it will be.
+0008 | U-um, Komatsuri-san... will this be all right...? Of course I'll go all out, but... stealing the show is...
+0009 | What are you being so timid for!? Filling in for someone! Chances come rolling in when you least expect it!
+0010 | That's right, Sonico-chan. Since we're here, let's try to give the best performance of the whole event!
+0011 | ...Th-that's right, isn't it! ...Got it!
+0012 | I'll sing and aim for the best performance!

@@ -1,0 +1,13 @@
+@file sub/09gsubP015
+# After the shoot, poor result.
+0000 | Good work today. Yes, this is about right. You've given us a photo that isn't bad.
+0001 | As for the juicy feel, I think that we can manage something with a little retouching.
+0002 | I'm so sorry that I couldn't live up to your expectations...!
+0003 | Not at all... Thank you very much for today.
+0004 | Y-yes, thank you very much...
+0005 | ......
+0006 | Sonico-san! Are you down? If you're going to be down, then boom-badoom! Go ahead and be down!
+0007 | ...I-it's all right... to be down?
+0008 | Yes! To fly high, high into the sky! You first have to crouch down low, low!
+0009 | It's just as Komatsuri-san says. You just have to use this as a spring to take wing next time.
+0010 | Th... thank you very much. Uuu~! Next time... I'll do my very best to burst out more!

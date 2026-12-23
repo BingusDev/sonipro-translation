@@ -1,0 +1,203 @@
+@file sub/09subW010
+# Day off: Miyako sends Sonico alone to clean the Producer's home. The box under the bed is full of Sonico merchandise.
+# Ice on her ＜３＞head＜３＞, dust on her ＜３＞back＜３＞, muffin on the ＜３＞tip of her nose＜３＞. Miyako afterwards: "Coward."
+0000 | Sonico-chan. Let's take today off.
+0001 | A-at last, the time has come!
+0002 | Oh my~? What will you do on your day off~?
+0003 | Well, I'd like Sonico-chan to take it easy and rest...
+0004 | Not that~. I'm asking what you will do, Producer~.
+0005 | Huh? M-me?
+0006 | You're always working for my sake, Producer, and you never have time to rest properly...
+0007 | Um, on a day off, I'd like you to properly rest your body...!
+0008 | I-it's all right. I do rest properly.
+0009 | But you do live alone, don't you, Producer~?
+0010 | In a room like a garbage dump, your body can't rest at all~.
+0011 | H-how rude! I keep my home properly tidy!
+0012 | Really~?
+0013 | I don't like to say it myself, but I always got top marks in home economics, you know?
+0014 | Mmm, I can't believe that so easily~. We'll have to visit your home and see for ourselves~.
+0015 | Isn't that right~, Sonico-san?
+0016 | Y... yes! Um... um!
+0017 | P-Producer, could you please show me your home!
+0018 | W-wait a second! You're coming to my home? Th-that's, well, no, you can't!
+0019 | Oh my~? So your room is dirty after all~.
+0020 | It's not! It's clean! It's properly tidied up!
+0021 | So there's no need to go out of your way to come and look...
+0022 | And so~, she's going there to make sure of that~. Sonico-san, all by herself~.
+0023 | Yes! All by myself... I mean, whaaaaaat~!?
+0024 | B-by myself...? Th-that's not what we talked about...! A-auu...
+0025 | Wait a second, Myako-san! There are all sorts of problems with that!
+0026 | Like morals! Like morals! And, and... um...!
+0027 | Like your self-control, Producer?
+0028 | Myako-san! I'm a producer!
+0029 | Even if Sonico-chan comes to my room, I would never, ever make a mistake like that!
+0030 | Then there's no problem, is there~?
+0031 | Huh... no. W-well, that's true, but...
+0032 | And you see~, Sonico-san will have many chances to sing love songs from here on~.
+0033 | If she's never done a single thing that lovers do by then, it will lack reality, won't it~?
+0034 | L-lovers!?
+0035 | L-lovers...!
+0036 | No, no~, you won't act like a lover, Producer. Sonico-san will only clean the way a lover would~.
+0037 | Th-that logic... I c-can sort of understand it, but I feel like I'm being tricked, somehow...
+0038 | Never mind~. Now, Sonico-san, go to the Producer's home and spend a nice, relaxing day off~.
+0039 | ......!
+0040 | Y-yes! I'll clean with all my heart, so that it's sparkling clean!
+0041 | ......Hauu.
+0042 | Oh, just a moment~.
+0043 | Y-yes...?
+0044 | Producer. This is your chance, your chance.
+0045 | Wh-what!?
+0046 | P-pardon the intrusion!
+0047 | ......
+0048 | So this is the Producer's room...
+0049 | Yeah. That's right.
+0050 | Haah... I never thought it would really come to this. If the President finds out, I'll be in trouble...
+0051 | ......Waah.
+0052 | Oh... A guitar...
+0053 | Y-yeah... I still play it from time to time.
+0054 | ......
+0055 | M-more importantly, look, that spot's already tidy, so somewhere else...
+0056 | Oh... n-no, even if it looks tidy at first glance, p-please look here!
+0057 | It's dirty with dust, all the way in the cooorner!
+0058 | Y-you don't have to worry about... such little details, do you?
+0059 | No, no, cleaning the places that you normally don't notice, Producer, is what gives it meaning!
+0060 | Today, I'll clean your room, every nook and cranny~!
+0061 | Oh... yes, please do...
+0062 | Cleaning, cleaning~♪ Nice and clean, nice and clean~♪
+0063 | Wawa, S-Sonico-chan!? You don't have to clean there!
+0064 | No, no~, dust builds up easily under the bed~♪
+0065 | No, but it's fine! I'll do it later...
+0066 | Wipe, wipe~♪ Scrub, scrub~♪
+0067 | Mmm~! Wah, my hand touched something! ...What's this...?
+0068 | ......OOOOOH!
+0069 | A cardboard box...? ...... I can't reach the back, so I'll just take it out for now, okay?
+0070 | Wah! Wah! Wah! Noooo!
+0071 | Uweeh!?
+0072 | Gyah! Oh... ow, ow, ow, ow...
+0073 | Whoa, I-I'm sorry, Sonico-chan! I'll bring something to cool it right now!
+0074 | It seemed that Sonico-chan had been startled by my shout and bumped her head on the bed.
+0075 | I hoped that it hadn't turned into a bump...
+0076 | I took an ice pack out of the freezer.
+0077 | I'm s-sorry for the trouble...
+0078 | Hold still, then...
+0079 | I meant to cool her "＜３＞head＜３＞" for her, but...
+0080 | Head
+0081 | Naughty spot
+0082 | Elsewhere
+0083 | Oh... P-Producer...
+0084 | Um... th-thank you very much... It's cold, and it feels like the pain is fading...
+0085 | It feels... nice...
+0086 | Hyaaah!
+0087 | Uuu, th-that's cold! And it's e-embarrassing~! Wawa, my clothes are getting wet... Y-you can't...
+0088 | Wawawa... hauuuuu~... H-huh? My feelings are all jumbled up...
+0089 | L-little by little, I don't know what's what anymore...
+0090 | Yeah, I thought that this might take your mind off the pain...
+0091 | Th-that's true, but, um, something doesn't seem right...
+0092 | Hyauu!
+0093 | U-um, what I bumped was my head, but... um, wh-why here?
+0094 | But look, being surprised took your mind off the pain, didn't it?
+0095 | ...I-it's true, it might have!
+0096 | I'm sorry for shouting like that.
+0097 | Oh, n-no! I'm the one who, um, should have noticed sooner!
+0098 | No, it's all right. There was no need to hide it in the first place.
+0099 | Here, take a look.
+0100 | Huh? U-um... may I really... look at it...?
+0101 | Yeah. You have the right to see it, Sonico-chan.
+0102 | I have... the right...?
+0103 | Waah...! Wawa, th... that's amazing! There are so many of me in the box...!
+0104 | I'm a producer, after all.
+0105 | I have to keep a proper grasp of every bit of information about you that's out in the world, Sonico-chan.
+0106 | S... so that's how it was. B-but why did you hide it...?
+0107 | That's... well, you know. I was a little embarrassed.
+0108 | There's no need to be! I'm so, so happy that you care about me this much!
+0109 | Really... thank you very much!
+0110 | Haha, it's all right. You don't have to be so formal.
+0111 | More importantly, I'll help more, too, so let's get the cleaning over with quickly.
+0112 | Y... yes! ...All riiight! Carefully, every nook and cranny! I'm going to clean~!
+0113 | Phew... So is everything clean now?
+0114 | ...Yes! Your room was clean, Producer, so we finished tidying up quickly!
+0115 | Yeah, I clean fairly often, after all.
+0116 | Oh! Sonico-chan, could you turn around for a second?
+0117 | Huh? Turn around...?
+0118 | ...Like this!
+0119 | At my words, Sonico-chan turned around. There was a big ball of dust on her "＜３＞back＜３＞."
+0120 | She wouldn't notice it there herself, so I'd carefully brush it off for her.
+0121 | Back
+0122 | Naughty spot
+0123 | Elsewhere
+0124 | Nn... nnn...?
+0125 | Oh? C-could it be that there was... some dust on me?
+0126 | Yeah, it's gone now.
+0127 | Oh... um, thank you very much!
+0128 | Nnyaaah!?
+0129 | P-Producer...? J-j-just now...!
+0130 | There was dust on you, dust.
+0131 | Huh? S-so that's what it was!
+0132 | I didn't know... I'm sorry for being surprised! U-um... thank you very much!
+0133 | ...Fweh?
+0134 | ...P-Producer? Um, what are you...?
+0135 | Aah, I was brushing off some dust... Oh, here, too!
+0136 | Nwah! Oh... thank you very much for cleaning me up!
+0137 | Well then, the cleaning's done. So now you can go home, Sonico-chan...
+0138 | Ehehe... Actually, you see? There's still something that I have to do~!
+0139 | Something you have to do...?
+0140 | Yes! Myako-san gave me some advice: after the cleaning, I should cook in the kitchen!
+0141 | Cook, you say...
+0142 | ...Well, it's true that that might be the kind of situation that lovers are in.
+0143 | And so, Producer, are there any sweets that you don't like...?
+0144 | No, nothing in particular.
+0145 | Oooh~! In that case, today I'd like to take on the challenge of cupcakes!
+0146 | Wait, Sonico-chan? You already have the ingredients ready...
+0147 | Yes, Myako-san properly taught me the recipe!
+0148 | Well then, once again... Today, I'm going to make muffins!
+0149 | Please look forward to it~! Producer♪
+0150 | Uuu... I-I ＜１＞failed＜１＞...
+0151 | It's t-true, these... didn't rise.
+0152 | I-I'm sorry, Producer...
+0153 | Well, these things happen.
+0154 | I couldn't... make them cute... like Myako-san does... Um...
+0155 | ...Munch, munch... Yeah. They taste good.
+0156 | Huh... R-really...?
+0157 | Yeah, really, really. I can feel your heart in them, Sonico-chan, or how should I put it...
+0158 | ...Waah... Th-thank you very much~!
+0159 | Come on, let's eat them together.
+0160 | Y-yes!
+0161 | Nibble, nibble... Mm, mmm~!
+0162 | Y-you're right! They might... taste good!
+0163 | See?
+0164 | Oh, ahaha, Sonico-chan. There's some muffin on the tip of your nose.
+0165 | Whaaat?
+0166 | Hold still.
+0167 | Oh... y-yes...!
+0168 | Sonico-chan nodded and gazed at me with a meek look.
+0169 | ......
+0170 | Somehow, being gazed at from this close, in my own room...
+0171 | ......Ah.
+0172 | What was I thinking!
+0173 | To fulfill my duty as her manager, I reached for the crumb on Sonico-chan's "＜３＞tip of the nose＜３＞"...
+0174 | Nose
+0175 | Naughty spot
+0176 | Elsewhere
+0177 | ...Nn...
+0178 | .........
+0179 | ...U-um... well...
+0180 | Is it gone now...? Ehehe...
+0181 | ...Nn...!
+0182 | P-Producer...! U-um... well...
+0183 | ......
+0184 | No pranks... okay...?
+0185 | ...Nn...?
+0186 | P-Producer? Wasn't it... my nose...?
+0187 | ......Oh!
+0188 | Auu... Please don't... tease me too much...
+0189 | Thank you very much for today!
+0190 | Thank you, too. My room is sparkling clean because of you.
+0191 | I-I'm sorry about the muffins, though...
+0192 | Next time I make them, I'll do my best to make them turn out better!
+0193 | Yeah, I'm looking forward to it. But next time, you could make them somewhere other than my place.
+0194 | B-but, since we're at it!
+0195 | I-I wonder about that...
+0196 | How was it~?
+0197 | Nothing happened!
+0198 | Coward.
+0199 | You're wrong! I mean, were you waiting here!?

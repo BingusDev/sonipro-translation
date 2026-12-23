@@ -1,0 +1,15 @@
+@file sub/09gsubP010
+# Gravure job: a hamburger ad, slogan "Bursting! Meat juices!" The refined client is carried away by the taste.
+0000 | I look forward to working with you today!
+0001 | Yes, we look forward to working with you. I had the pleasure of seeing your live show by the sea.
+0002 | It was a performance to make one's heart burst, and I was completely captivated.
+0003 | Yes! The way Sonico-san bursts out with a BANG! is simply wonderful!
+0004 | Y... yes, today, too, I'll do my best to burst out with a baaang!
+0005 | Ufufufu, I'm looking forward to it. Today's photo is for a hamburger shop's ad.
+0006 | With the slogan "Bursting! Meat juices!", we'd like to make it a "＜３＞Pop＜３＞" ad.
+0007 | With the slogan "Bursting! Meat juices!", we'd like to make it a "＜３＞Wild＜３＞" ad.
+0008 | Wawa! I-I see~!
+0009 | So the meat bursts inside your mouth! With a BANG!
+0010 | But I feel like that alone isn't enough. Today, let's put in a "＜３＞（課題２）＜３＞" nuance, too.
+0011 | Yes! Got it, that nuance!
+0012 | I'll give the shoot everything I've got, so that the customers can really feel the meat~!

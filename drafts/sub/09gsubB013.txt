@@ -1,0 +1,8 @@
+@file sub/09gsubB013
+# After the shoot, decent result.
+0000 | Good work today. You've given us a good photo.
+0001 | Just looking at it, one wants to take a big bite. That's the kind of photo it is.
+0002 | I-I'm happy to hear you say that!
+0003 | I'm very happy, too. I look forward to working with you again.
+0004 | Y-yes, if there's anything else, I look forward to working with you!
+0005 | This is thanks to your guidance, too, Kamijou-san!

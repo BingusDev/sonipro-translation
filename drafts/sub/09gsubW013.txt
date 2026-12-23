@@ -1,0 +1,13 @@
+@file sub/09gsubW013
+# After the shoot, decent result.
+0000 | Good work today. You've given us a good photo.
+0001 | Once they see such a sugary, sweet Sonico-chan, our customers surely won't be able to sit still.
+0002 | Wawa, sugary and sweet!
+0003 | Yes, very! Aah, now I'm hungry, so perhaps I'll stop by a cake shop on my way home...
+0004 | Oh, th-thank you for today~!
+0005 | Ufufu. Sonico-san, that's a wonderful photo~. I can't take my eyes off how sweet you look~.
+0006 | When you make cute sweets, they're so cute that it feels like a waste to eat them, doesn't it~?
+0007 | Oh, I know that feeling!
+0008 | But... in the end, they look so delicious that I eat them anyway...
+0009 | Ahaha. Be careful not to eat too much, Sonico-chan, so that we can take lots of lovely photos like this.
+0010 | Oh... um, yes... Uuu... I-I'll be careful...

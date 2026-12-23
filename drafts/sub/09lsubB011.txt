@@ -1,0 +1,15 @@
+@file sub/09lsubB011
+# After the live show, great result.
+0000 | Thank you for today...!
+0001 | My, that was a truly wonderful stage.
+0002 | I'll have to properly pay back what I owe you someday...
+0003 | U-um, I'm the one who should be thanking you for calling me to a stage like this...!
+0004 | See? Didn't I tell ya? Next time we team up, Sonico ain't fillin' in. She's the headliner.
+0005 | K-Kamijou-saaan!
+0006 | Yes, that's right. If she keeps this up, that day may not be so far off.
+0007 | I look forward to the day when we meet again.
+0008 | Th-thank you very much!
+0009 | All right, well done.
+0010 | You did it, Sonico-chan. The live show was a success, and you even got his seal of approval.
+0011 | Y-yes! I don't deserve such kind words... Um, I'm really happy!
+0012 | Thank you very much! Kamijou-san, Producer!

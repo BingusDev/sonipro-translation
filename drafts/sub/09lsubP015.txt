@@ -1,0 +1,21 @@
+@file sub/09lsubP015
+# After the live show, poor result.
+0000 | Th-thank you for today...
+0001 | Thank you for your work. The gap in the program was filled, so let's call it good.
+0002 | Y-yes... I'm happy to hear you say that...
+0003 | Sonico-san! You may hold your head high!
+0004 | In this away game, Sonico-san, you properly fulfilled your role!
+0005 | Yes, it's just as you say.
+0006 | Next time, I'd like to book you somewhere you can show your real ability, Sonico-san.
+0007 | Oh... yes... I look forward to working with you again...
+0008 | Good work, Sonico-chan.
+0009 | Thank you for today...
+0010 | Hmm, Sonico-chan. You really are feeling low, aren't you?
+0011 | Komatsuri-san said it, too, but there's nothing to feel bad about.
+0012 | I-is that so...?
+0013 | Everyone fails at first, and covering for that is part of the skill, too.
+0014 | Someday, Sonico-chan, let's have you gain the power to cover for others' failures with your energy, too.
+0015 | The power to cover with my energy...
+0016 | S-someday, I want to be an idol like that, too, one who can cover for others...!
+0017 | Uuu~! All right! If that's how it is, this is no time to be down!
+0018 | I'll do my best to reach my goal~! Hiyaaaaaah!

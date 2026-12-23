@@ -1,0 +1,11 @@
+@file sub/09lsubB013
+# After the live show, decent result.
+0000 | Th-thank you for today!
+0001 | Yes, that was a pretty good stage. Let's say... that I owe you one.
+0002 | U-um, no, not at all...
+0003 | Listen, next time, we're comin' back as the headliner. That's when you'll pay us back.
+0004 | Yes, that's right. I'll be looking forward to that day.
+0005 | Tch... Next time, we're beatin' 'em to a pulp.
+0006 | No, I think that you did more than the role you were given.
+0007 | But... I still have a long way to go... It wasn't a stage that went beyond their expectations...
+0008 | Uuu~! I still have to do so much more~! I'll do it~! Prepare yourselves~! Ooooh~!

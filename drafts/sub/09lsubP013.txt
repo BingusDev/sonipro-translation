@@ -1,0 +1,15 @@
+@file sub/09lsubP013
+# After the live show, decent result.
+0000 | Th-thank you for today...!
+0001 | Yes, yes, that was a pretty good stage. At this rate, you'll put our stars in the shade.
+0002 | Wah, th-that's... I'm so sorry...!
+0003 | That's nothing for you to apologize for, Sonico-san!
+0004 | If you worry about what comes after, you can never fire up an audience!
+0005 | Yes, exactly.
+0006 | Next time we ask you, please give us a stage that eats the stars alive.
+0007 | Yeah, you did well, Sonico-chan. I think you were able to fulfill your role.
+0008 | Y-yes... I only hope that I didn't cause everyone any trouble...
+0009 | That's not it, Sonico-chan.
+0010 | The client said it, too. Far from worrying about trouble, you need the drive to stand out the most.
+0011 | Oh... y-yes! I'm sorry, that's right, isn't it!
+0012 | Mmmmmm~! From next time on, I'll do my best to go into it with that feeling!

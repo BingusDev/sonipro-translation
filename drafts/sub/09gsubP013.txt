@@ -1,0 +1,13 @@
+@file sub/09gsubP013
+# After the shoot, decent result.
+0000 | Good work today. You've given us a good photo.
+0001 | Surely... if I were to put this meat in my mouth... the juices would come gushing out...
+0002 | This meat... you mean...?
+0003 | Oh my, do excuse me!
+0004 | Well then, if there's another opportunity, I look forward to working with you.
+0005 | Y-yes, I look forward to working with you, too!
+0006 | My, oh my! Sonico-san's bursting energy is irresistible! It has that sizzle!
+0006 ! シズル感: Japanese advertising term (from "sizzle") for a photo that makes food look mouthwatering.
+0007 | That... sizzle...?
+0008 | I guess it means that you look that delicious, Sonico-chan?
+0009 | Oh n-no...! U-um, you can't eat me, okay...?

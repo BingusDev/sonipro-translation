@@ -1,0 +1,15 @@
+@file sub/09gsubB011
+# After the shoot, great result. Both the client and Kurumi's hat drool.
+0000 | Good work today. You've given us a truly wonderful photo.
+0001 | Thank you very much!
+0002 | Shown a photo like this... ufufufu, man or woman, one couldn't help but sink one's teeth in... Slurp.
+0003 | ...U-um, ma'am, there's... drool... coming from your mouth...
+0004 | Kyaah! D-do excuse me!
+0005 | In any case, I'm grateful for this wonderful photo! I look forward to working with you again!
+0006 | Yes, thank you for today!
+0007 | Hey, Sonico. You're gettin' pretty used to this.
+0008 | Yes, Kamijou-san! Ehehe...
+0009 | Even I felt like swallowin' the Sonico in that photo whole.
+0010 | H-huh? Kamijou-san, the back of your head, around the brim, it's wet...
+0011 | It's sweat.
+0012 | Of course it is. There's no way a hat would drool...

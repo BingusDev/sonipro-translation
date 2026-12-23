@@ -1,0 +1,5 @@
+@file sub/09gsubB010
+# Gravure job with Kurumi. Only the opening lines are in this script.
+0000 | I look forward to working with you!
+0001 | Yes, we look forward to working with you. I had the pleasure of seeing your live show by the sea.
+0002 | It was a performance that provoked the audience, and it seized hold of my heart.

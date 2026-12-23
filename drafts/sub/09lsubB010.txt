@@ -1,0 +1,18 @@
+@file sub/09lsubB010
+# Live show: filling in at an event. Kurumi tells the event producer that he owes them one.
+0000 | Thank you for having us. We look forward to working with you today.
+0001 | I-I look forward to working with you!
+0002 | I've been expecting you. I'm so sorry to have called you here so suddenly.
+0003 | N-no, not at all! I'm so, so honored that you called me...!
+0004 | Sonico, fillin' in for someone? Sheesh, we ain't exactly free, either, ya know.
+0005 | You guys owe us one.
+0006 | Wawa, K-Kamijou-san...!
+0007 | Yes. I'm looking forward to a stage that will make me glad to owe you.
+0008 | Well then, if you'll excuse me.
+0009 | U-um... was it all right to be so pushy like that?
+0010 | Hah, that guy's an event producer who's seen it all. A li'l bluff like that's nothin' to him.
+0011 | More importantly, now that you've made a show of it like that, we can't put on an embarrassing stage.
+0012 | 'Course not.
+0013 | Sonico-chan, are you ready?
+0014 | Oh... y-yes!
+0015 | I'll go and give it all my might, so that I can live up to the client's expectations!

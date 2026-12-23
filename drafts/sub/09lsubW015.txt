@@ -1,0 +1,15 @@
+@file sub/09lsubW015
+# After the live show, poor result.
+0000 | Th-thank you for today~...
+0001 | Thank you for your work. The gap in the program was filled, so let's call it good.
+0002 | I w-wanted to cheer the place up a little more, but... I'm sorry...
+0003 | That's right~. It seems that you and the audience weren't quite in the same groove~.
+0004 | Well, it was a sudden request this time, so we're the ones who should apologize...
+0005 | Next time, I'd love to call you to a place with idol fans.
+0006 | Good work, Sonico-chan.
+0007 | Uuu... I might have left the audience behind...
+0008 | There's nothing to feel bad about. You properly fulfilled your own role, Sonico-chan.
+0009 | Giving your best in any situation. You did what a professional has to do, Sonico-chan.
+0010 | Oh... thank you very much!
+0011 | Next time, whatever the stage, I'll do my best to lift everyone's spirits...!
+0012 | I'll do my best, too, without bending who I am!

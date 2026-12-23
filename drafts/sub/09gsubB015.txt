@@ -1,0 +1,15 @@
+@file sub/09gsubB015
+# After the shoot, poor result.
+0000 | Good work today. Yes, this is about right. You've given us a photo that isn't bad.
+0001 | The rest depends on the seasoning, and I'm sure it will look delicious.
+0002 | We did know that it would be difficult to compete on the flavor of the ingredients alone...
+0003 | I-I'm so sorry! Um...!
+0004 | Thank you very much for today.
+0005 | Oh... y-yes. Um, thank you very much...
+0006 | Uuu...
+0007 | ...Hey, what's with the gloomy mug? Not even a dog'd eat ya like that.
+0008 | I'm sorry...
+0009 | I ain't the one ya should be apologizin' to.
+0010 | Now, now, blaming her won't get us anywhere.
+0011 | You just have to learn from this and look more delicious next time. Right, Sonico-chan?
+0012 | Y... yes! Next time... I'll do my best to show you a much, much more delicious me!

@@ -1,0 +1,15 @@
+@file sub/09lsubW013
+# After the live show, decent result.
+0000 | Th-thank you for today!
+0001 | Yes, that was a pretty good stage. I could clearly see everyone's hearts going kyun-kyun.
+0002 | Whaaat? H-hearts make a kyun-kyun sound...?
+0003 | That's right~. Kyun-kyun, or dokyuuun, or zukyuuun, they make all sorts of sounds~.
+0004 | Yes. My heart, too, was just about to make a sound...
+0005 | I look forward to even more people's hearts making a sound at your next stage.
+0006 | Yeah, you did well, Sonico-chan. I think you were able to fulfill your role.
+0007 | Y-yes, I only hope that the audience enjoyed it, too...
+0008 | If anything, their chests might ache when they think of you, Sonico-chan.
+0009 | Whaaat! Th-then haven't I done something terrible to them...?
+0010 | No, you're wrong! An aching chest is proof that you've truly fallen for someone.
+0011 | Let's show them even better stages, so that you can answer that ache.
+0012 | Y-yes! It's a big responsibility, but I'll do my best!

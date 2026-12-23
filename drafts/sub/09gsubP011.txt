@@ -1,0 +1,16 @@
+@file sub/09gsubP011
+# After the shoot, great result.
+0000 | Good work today. You've given us a truly wonderful photo.
+0001 | Th-thank you very much!
+0002 | It's as if the meat... leaps out of the picture! Hot! So much juice, in my mouth, it's b-bursting!
+0003 | M-ma'am? Um, are you all right...!
+0004 | Huh... oh, d-do excuse me.
+0005 | The photo was so wonderful that I was carried away...
+0006 | I look forward to working with you next time, too, just like this.
+0007 | Y... yes! I look forward to working with you!
+0008 | You did it! Sonico-san! Aah, hot! H-hot! The juices look hot enough to burn me! Aaah, hot!
+0009 | Th-thank you very much! Komatsuri-san!
+0010 | Aah, the meat that leaps out of this photo! Meat! M-E-A-T!
+0011 | U-um, when you say it that much... it's somehow a little embarrassing...
+0012 | There's nothing to be embarrassed about! It means that your photo was that convincing, Sonico-chan.
+0013 | Oh... thank you very much!

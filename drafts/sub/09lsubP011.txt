@@ -1,0 +1,12 @@
+@file sub/09lsubP011
+# After the live show, great result.
+0000 | Th-thank you for today!
+0001 | My, that was a truly wonderful stage. You became the flower of our event! Wonderful, wonderful!
+0002 | Y-yes, I sang with all my might, as if I were the star of the event!
+0003 | Yes, be proud, Sonico-san! The whole place was glued to your powerful performance!
+0004 | Yes, that's right. When we next call on you, we would love to have you as the headliner.
+0005 | I look forward to the day when we meet again.
+0006 | Th-thank you very much!
+0007 | You did it, Sonico-chan. The live show was a success, and you even got his seal of approval.
+0008 | Yes! He even gave me words of praise... I feel like it's given me so much confidence!
+0009 | Thank you very much! Komatsuri-san, Producer!

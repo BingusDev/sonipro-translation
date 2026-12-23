@@ -1,0 +1,15 @@
+@file sub/09gsubW010
+# Gravure job: a hamburger shop's dessert campaign, slogan "Taste the sweet me".
+0000 | Um... I look forward to working with you!
+0001 | Yes, we look forward to working with you. I had the pleasure of seeing your live show by the sea.
+0002 | I was completely captivated by that sweet summer romance at the seaside.
+0003 | Yes~. After all, Sonico-san's sweet singing voice melts everyone's hearts~.
+0004 | Today, too, I'll do my best so that I can make everyone beam with a smile~!
+0005 | Ufufufu, I'm looking forward to it. Today's photo is a hamburger shop's ad, for a dessert campaign.
+0006 | With the slogan "Taste the sweet me," we'd like to make it a "＜３＞Pop＜３＞" ad.
+0007 | With the slogan "Taste the sweet me," we'd like to make it a "＜３＞Gorgeous＜３＞" ad.
+0008 | Yes~, faced with Sonico-san's charms, I'm sure that everyone will go lick, lick~.
+0009 | L... lick, lick...?
+0010 | But I feel like that alone isn't enough. Today, let's put in a "＜３＞（課題２）＜３＞" nuance, too.
+0011 | I-I see~! A-all right~...!
+0012 | I'll do my best... so that we get a photo that makes the customers want a taste!

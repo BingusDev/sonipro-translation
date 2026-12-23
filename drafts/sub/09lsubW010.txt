@@ -1,0 +1,17 @@
+@file sub/09lsubW010
+# Live show: filling in at an event. Miyako promises to run off with everyone's hearts.
+0000 | Thank you for having us. We look forward to working with you today.
+0001 | I-I look forward to working with you!
+0002 | I've been expecting you. I'm so sorry to have called you here so suddenly.
+0003 | N-no, not at all! Um...! I'm very honored that you called me!
+0004 | Yes~, but now that you've called us~, we'll make every heart here go kyuuun and run off with the fans~.
+0004 ! キューン / きゅん: the sound of a heart squeezed by love.
+0005 | My-Myako-san...!
+0006 | Well, well, those are reassuring words.
+0007 | I'm looking forward to seeing what kind of stage it will be.
+0008 | U-um... I'm only a guest who was called in suddenly...
+0009 | Can I really captivate the audience...?
+0010 | Yes~. It's true that few people here are your fans, Sonico-san~, but it's a good chance to gain more~.
+0011 | That's right. Let's appeal to the people who see you for the first time, Sonico-chan, and enthrall them!
+0012 | Oh... that's right! You can think of it that way, too...
+0013 | G-got it. I don't know how far I can go, but I'll try to appeal to them with all my might!

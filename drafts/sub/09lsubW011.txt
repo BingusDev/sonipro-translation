@@ -1,0 +1,18 @@
+@file sub/09lsubW011
+# After the live show, great result. The event producer calls her a heart thief; Sonico is worried, then picks her first target.
+0000 | Th-thank you for today~!
+0001 | My, that was a truly wonderful stage. Sonico-san's voice made my heart go kyuuun! I can't stand it!
+0002 | Y-yes! Thank you very much~!
+0003 | Ufufufufu. Winning the heart of even an event producer who's seen it all... How sinful, Sonico-san~.
+0004 | Yes, that's right. You heart thief!
+0005 | As long as you keep stealing my heart, I'll chase you to the ends of the earth, so be prepared!
+0006 | You did it, Sonico-chan. The live show was a success, and you even got his seal of approval.
+0007 | ...I mean, huh? You look kind of worried?
+0008 | D-did I... steal his heart...?
+0009 | I-it's all right. That's not a crime. If anything, you should become a master thief of hearts, Sonico-chan!
+0010 | A master thief... of hearts...?
+0011 | ...G-got it!
+0012 | I can't do it very well yet, but... I'll do my best to learn!
+0013 | Weeell then~, my first target is you, Producer!
+0014 | W-wait a second, Sonico-chan, you still haven't come down from the stage mood...
+0015 | Ara ara, ufufufufu~...

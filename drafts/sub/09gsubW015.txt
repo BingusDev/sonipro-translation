@@ -1,0 +1,15 @@
+@file sub/09gsubW015
+# After the shoot, poor result.
+0000 | Good work today. Yes, this is about right. You've given us a photo that isn't bad.
+0001 | If we add a little more topping, I'm sure that it will look sweet.
+0002 | I-I'm sorry~... for all the trouble...
+0003 | No, no... Thank you very much for today.
+0004 | Y-yes. Thank you very much for today...
+0005 | I-it was no good...
+0006 | Mmm, Sonico-san. You still have a way to go~. You need more tricks to look sweet~.
+0007 | I-I'm sorry...
+0008 | You must study it more and more~.
+0009 | And so, how about going to eat some sweet treats~?
+0010 | Th... that's a very good idea, I think!
+0011 | Yeah, that's true. Let's cheer up with something sweet, and get ready for the next shoot.
+0012 | Yes!

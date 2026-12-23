@@ -1,0 +1,186 @@
+@file sub/09subB010
+# Day off: learning ninjutsu (self-defense) at a period theme park. Throwing stars (＜３＞right arm＜３＞), a ninja house where Sonico lives
+# through a whole samurai drama, the "a~re~" obi spinning (＜３＞tummy＜３＞), and a dojo that works only too well.
+0000 | Sonico-chan. Let's take today off.
+0001 | O-off...
+0002 | Ahh? What're ya sayin'?
+0003 | Sonico's still only half-grown. We can't let up on the gas at a point like this.
+0004 | B-but you have to take a breather once in a while...
+0005 | U-um, Producer. I'm still full of energy!
+0006 | See, Sonico says so, too.
+0007 | Haah... All right. Well, I could imagine that it would go this way.
+0008 | And so, Sonico-chan, let's go and learn ninjutsu.
+0009 | Ahh...?
+0010 | N-ninjutsu!
+0011 | Yeah. Ninjutsu... or rather, a kind of self-defense, I guess.
+0012 | There's a place where they teach you how to protect yourself from danger.
+0013 | You're going to get more and more famous, Sonico-chan. You have to be ready for sudden danger, too...
+0014 | But... wh-why ninjutsu...?
+0015 | Learning from the past, Sonico-chan.
+0016 | Learning from the past...
+0017 | Yes. Sometimes you have to borrow the wisdom of those who came before you. Right, Kamijou-san?
+0018 | ...Bushido, huh.
+0019 | Guess there's no helpin' it. ...Hey, Sonico!
+0020 | Y-yes!
+0021 | Ya better come back one size tougher!
+0022 | G-got it, Kamijou-san! I'll study ninjutsu properly, so that I can become one size bigger!
+0023 | Wawa, there are samurai, and people in kimono... Waah~! Horses, too!
+0024 | S-so this is... the stage where we'll learn ninjutsu!
+0025 | Yeah, that's right.
+0026 | B-but... somehow, the atmosphere is like a tourist spot...
+0027 | Yeah, it's a place where you can enjoy sightseeing and learn ninjutsu, too. Two birds with one stone.
+0028 | S-so that's how it was!
+0029 | Of course. It's not like I'd forgotten what we came here for, so don't worry.
+0030 | L-look! There's a shuriken dojo over there already!
+0031 | A sh-shuriken dojo...?
+0032 | Don't you want to try throwing some, Sonico-chan?
+0033 | U-um... I do think that it looks fun, but... didn't we come here for self-defense...?
+0034 | Sonico-chan, we've come all this way, so we have to have at least a little fun!
+0035 | Besides, shuriken are a fine form of self-defense, too!
+0036 | I-is that so...?
+0037 | Yes, yes. Then let's go and try it right away!
+0038 | Wah... y-yes!
+0039 | Mmm... I-it's so difficult~...
+0040 | It is. I can get the four-pointed ones to stick, but the straight ones took quite a knack.
+0041 | B-but you hit the target every single time, Producer!
+0042 | Mmm... How do you get them to stick?
+0043 | Well, I used to copy what I saw and play ninja when I was a kid...
+0044 | S-so that's how it was! Ehehe~, so you were really a ninja all along, Producer, living in disguise~!
+0045 | Ahaha, it's nothing as romantic as that.
+0046 | U-um, Producer. Could you please watch and see what's wrong with how I throw!
+0047 | Yeah, all right. Can you give it a try, then?
+0048 | Yes!
+0049 | Like this... mmmm... and this! Or maybe, like this... and this!?
+0050 | No, no, not like that...
+0051 | Sonico-chan began to practice her shuriken swing, copying what she'd seen.
+0052 | But... hmm, she wasn't swinging her arm well.
+0053 | I'd hold her "＜３＞right arm＜３＞" and teach her the proper form.
+0054 | Right arm
+0055 | Naughty spot
+0056 | Elsewhere
+0057 | Wawa... Oh... l-like this...?
+0058 | O-oooh~... So this is the secret of the shuriken!
+0059 | Ehehe... Somehow, I feel like it'll go well next time!
+0060 | Wawa! Producer, wh-where are you touching~!
+0061 | You have to start correcting from places like this. In the end, it leads to the proper form... probably.
+0062 | I-is that so...? B-but... auuuu...! G-got it...
+0063 | Huh...? O-over there...!
+0064 | Th-that's how it should be, but...
+0065 | I n-never thought... that a place like that would be so important...
+0066 | Wow, Sonico-chan, you really got hooked on shuriken, didn't you?
+0067 | Y-yes, I had a lot of fun practicing!
+0068 | B-but, you see, throwing shuriken to protect myself when the time comes... might be a little difficult...
+0069 | Th-that's true. You can't go around carrying shuriken every day, either.
+0070 | You have to learn some more practical moves.
+0071 | Moves like a ninja's... Oh... um, over there, there's a building called "Ninja House"!
+0072 | Y-you're right...! It's written so big and bold. That's a ninja with no intention of hiding!
+0073 | Now we have no choice but to go in!
+0074 | Y-yes, got it!
+0075 | All right! Then let's infiltrate it right away!
+0076 | P-Produceeer! S-so this is where you were~!
+0077 | Sonico-chan! Thank goodness. We finally found each other...
+0078 | Uuu~... We got separated on the way, and I didn't know what to do...!
+0079 | Wow, I never thought the floor would give way there and I'd be locked up in a dungeon.
+0080 | A d-dungeon...!?
+0081 | On top of that, I was even given the water torture... When the ceiling came down, I was ready to die...
+0082 | Wawawa, th-that's terrible... W-were you all right?
+0083 | Of course! Were you all right after that, Sonico-chan?
+0084 | Y-yes... um, I didn't have a close call like you did, Producer, but...
+0085 | I got caught up in the world of a period drama, or rather...
+0086 | A p-period drama?
+0087 | I was attacked by evil ninja on the way!
+0088 | And a retired old gentleman on a journey saved me, and we fought together!
+0088 ! As in "Mito Komon", a retired lord who travels Japan in disguise.
+0089 | ...Aah, yeah, yeah. That happens a lot in period dramas.
+0090 | There was a hot spring on the way!
+0091 | So I took a bath in it!
+0092 | O... oh, yeah, yeah. That happens a lot in period dramas.
+0093 | After that, when I got out of the bath, they dressed me in a kimono...!
+0094 | And I was captured by a wicked magistrate...!
+0095 | Oh... y-yeah, yeah. That happens a lot in period dramas.
+0096 | And then, at last!
+0097 | I was spun round and round, "A~re~"!
+0097 ! あ～れ～: the cry of the maiden whose sash the villain pulls, so that she spins out of her kimono.
+0098 | Aah, yeah, yeah. In period dramas... wait a second!!
+0099 | "A~re~"? You mean THAT "A~re~"?
+0100 | According to the magistrate, that's what it's called!
+0101 | And when it happens, he said that the rule is to shout "A~re~"!
+0102 | Um, so, in other words, that means...
+0103 | Would you like to do it, too, Producer? A~re~...
+0104 | O-oh...
+0105 | To recreate just what was done to her, I reached for Sonico-chan's "＜３＞tummy＜３＞," where the sash would be!
+0106 | Tummy
+0107 | Naughty spot
+0108 | Elsewhere
+0109 | A-a~re~!
+0110 | Wawawa... ehehe... We were perfectly in sync, Producer!
+0111 | Playing "A~re~" is hard, because it makes me a little dizzy, but it's fun!
+0112 | Wawa! Th-that's not it~! You can't do "A~re~" by touching a place like that~!
+0113 | H-huh? Was I too hasty...?
+0114 | A-a~re~... huh?
+0115 | P-Producer...? Um, not there. You have to pull on the sash, around my tummy...
+0116 | S-so it was THAT "A~re~" after all!
+0117 | They didn't do anything strange to you after that?
+0118 | No, after that, I went round and round and collapsed on the spot...
+0119 | But a shogun who was hiding his identity saved me, and somehow I managed to get outside!
+0120 | Phew... Th-then I'm glad...
+0121 | Well then, who knows what's waiting where, so let's hurry and do what we first came for.
+0122 | What we... first came for?
+0123 | Yeah. Look, it's over there, see?
+0124 | U-um... wah! There's a sign that says "Great Edo Dojo"...
+0125 | It's a dojo, just as it says! Learn self-defense there, and you won't have to fear dark roads anymore!
+0126 | I-I see... Self-defense!
+0127 | Oh, b-but... I'm a little... not good at fighting, or rather...
+0128 | It's all right. The gates are open to everyone, young and old, men and women alike.
+0129 | Come on, let's join up right away! Go on, go inside!
+0130 | Auu... Y-yes... Got it!
+0131 | U-um~, excuse me...! Is anyone there...?
+0132 | Sonico-chan, here you say "Tanomooo!"
+0132 ! たのもー: "I request (a match)!", how a challenger announces himself at a dojo.
+0133 | Wah, I-is that so!
+0134 | Come on, one more time!
+0135 | U-um~...
+0136 | T-tanomooo! Tanomooo!
+0137 | Phew... It's already completely dark out.
+0138 | Fwaah~... They taught me so, so thoroughly...
+0139 | They gave me a "＜１＞Full Mastery License＜１＞," too, so I'm safe even on daaark roads now!
+0140 | I wonder if that's true...?
+0141 | Sonico-chan looked full of confidence, but... Maybe I'd touch her as a test.
+0142 | Still, it would be bad to touch her somewhere strange...
+0143 | Hmm, let's see. I'd try touching her around the "＜３＞tummy＜３＞"...
+0144 | Tummy
+0145 | Naughty spot
+0146 | Elsewhere
+0147 | Wah...!
+0148 | Hiyaaaaaah!
+0149 | Gyaaaaah!
+0150 | Awawa, P-Producer! A-are you all right...!
+0151 | M-my body moved on its own in the heat of the moment... I-I'm sorry! Um, I'm really so...!
+0152 | No, it's all right...
+0153 | If it's you, Producer, even my tummy would be... and yet, um, my body just went on its own~...!
+0154 | I-I got to see you grow, Sonico-chan... and I was happy... Urgh!
+0155 | Huh...? W-wawawawa! P-Produceeer...!
+0156 | Hyaaaah~!?
+0157 | Wait, huh? I could touch her just like normal.
+0158 | Hauu... Producer... Wh-why, um...?
+0159 | N-no, I thought that I'd test the results of your self-defense...
+0160 | Y-you can't touch me there... I can't... resist...
+0161 | Th-then the training was pointless, wasn't it...?
+0162 | Uuu~... If it had been my t-tummy, I could've done it...
+0163 | Wah! Wah!?
+0164 | P-Producer? Wh-what's the matter, all of a sudden...?
+0165 | N... no, it's nothing. I just thought that I'd test you a little, Sonico-chan, but...
+0166 | Oh... I-I see~! I should have used the "self-defense" that they taught me!
+0167 | U-um, with you, Producer, there's no chance to use it, or rather... um, it just doesn't occur to me...
+0168 | Well, I do touch you in all sorts of places...
+0169 | It's trust!
+0170 | Did today give you a good change of pace?
+0171 | Yes, I got to refresh myself to the fullest!
+0172 | ...Oh, c-could it be...!
+0173 | Did you arrange today for my sake, because I can't take a day off...?
+0174 | Oh... y-you found me out.
+0175 | U-um, but Kamijou-san told me to go and learn bushido... I promised that I'd grow one size...
+0176 | Well, you learned self-defense, too, so there's no problem. Two birds with one stone, right?
+0177 | Oh... y-yes! I had so much fun learning it!
+0178 | Thank you very much, Producer!
+0179 | I was happy... to spend the whole day together with you today, Producer~! Ehehe...
