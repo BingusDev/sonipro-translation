@@ -64,8 +64,9 @@ These are fixed slots, so longer English needs a pointer change or free space. D
 ## 3. Tables
 - `textbin/*text.bin`: costume and accessory names and descriptions; staff credits (extracted to `translation/bin/`)
 - `lyrics/`: 24 lyric files (extracted to `translation/bin/`)
-- `script/param.cat`, `rule.csv`, `flow.tbl`: item and parameter tables (no tool yet)
-- `mail/`, `challenge/*.txt`: mail and challenge text (no tool yet)
+- `script/param.cat`, `rule.csv`: item and parameter tables (no tool yet)
+- `script/flow.tbl`: mail titles, challenge names, tasks and places (`build_mail.py`)
+- `mail/`, `challenge/*.txt`: mail and challenge text (`build_mail.py`)
 
 ## 4. Not checked yet
 - Layout text panes (BCLYT `txt1`)

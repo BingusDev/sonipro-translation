@@ -1,0 +1,221 @@
+# Texts in script/flow.tbl: mail titles, challenge titles, tasks and places. Built by tools/build_mail.py.
+# number | English. Left out on purpose: 1157, 1158, 1168, 1169, 1182, 1200, 1239 (names of the table's columns).
+# @mail (one line, 190 px)
+1028 | {heart}Something to ask{heart}
+1034 | Your kind words
+1035 | A new discovery
+1036 | Thank you very mcuh!
+1037 | Thank you very much
+1038 | Awawa
+1039 | Awawa!
+1040 | Awawa~!?
+1041 | No, no, not at all!
+1043 | Always
+1044 | Uuu...
+1045 | Uuu!
+1047 | The sea♪
+1048 | Whaaat!?
+1049 | Whaaat!
+1050 | Whaaaat!?
+1051 | Whaaaat!
+1052 | Whaaat!
+1053 | Ehehe~
+1054 | Ehehe~{peace}
+1055 | Ehehe~{hearts}
+1056 | Oooh!
+1057 | Oooh!{up}
+1058 | Are you all right?
+1059 | How you see work
+1060 | The castle♪
+1061 | Cleaning♪
+1062 | I'm much obliged
+1063 | Thank you for your work
+1064 | How embarrassing...
+1065 | Stretching in the bath
+1067 | Festivals and rock!
+1074 | I'm so embarrassed...
+1080 | Thank you for today!
+1081 | Sea bathing♪
+1082 | Captain!
+1083 | Worn out
+1090 | Goods
+1095 | Thank you, too
+1096 | Thank you for the food!
+1099 | We're the same♪
+1100 | It was so, so much fun♪
+1101 | I'm sorry
+1103 | Absolute territory!
+1104 | Oh, no
+1105 | Taiko drums
+1107 | So very♪
+1108 | Pounding and excited
+1112 | Summer vacation♪
+1114 | I see...
+1116 | Oh my!
+1119 | Kitties!
+1120 | Kitties...
+1121 | Yes
+1122 | Yes!
+1123 | Yes!
+1124 | Yes♪
+1125 | Since the day we met
+1127 | The virtual idol-san
+1128 | Fiction
+1129 | The unexpectde
+1130 | Mmm...
+1131 | Yukata
+1133 | At night?
+1134 | Relaxing
+1135 | Got it!
+1136 | If I'll do!
+1137 | My room
+1138 | Wah{note}
+1139 | Wawa!
+1140 | Wawa
+1142 | Wawa♪
+1143 | Wawawa~!
+1144 | Wawawa...
+1152 | Dolphin-san!
+1154 | Curry
+1156 | The circuit's secret
+1159 | Chashu ramen!
+1160 | It's a secret!
+1161 | Hero-san
+1167 | Bushido, Hagakure?
+1170 | Maid-san
+1172 | Refreshed♪
+1173 | Race queen-san
+1175 | The restaurant stage
+1176 | The lesson
+1177 | Rock♪
+1178 | I feel at ease
+1184 | The world of the sea
+1186 | I'll do my best!
+1190 | Full of energy
+1197 | Stretch out your arms
+1198 | Will you accept them?
+1203 | The right attitude
+1205 | The deep-sea world
+1206 | The aquarium♪
+1207 | Under the starry sky
+1208 | Blue sea, white sand♪
+1229 | Nothing to say
+1236 | Truly, thank yuo very much
+1237 | Today's stage
+1247 | Understood!
+# @title (challenge name, 190 px)
+1069 | Festival Girl Support, 1
+1070 | Festival Girl Support, 2
+1071 | Festival Girl Support, 3
+1075 | Acting Izakaya Hostess, 1
+1076 | Acting Izakaya Hostess, 2
+1077 | Acting Izakaya Hostess, 3
+1078 | Acting Izakaya Hostess, 4
+1079 | Acting Izakaya Hostess, 5
+1085 | Kunoichi Film Debut, 1
+1086 | Kunoichi Film Debut, 2
+1087 | Kunoichi Film Debut, 3
+1088 | Kunoichi Film Debut, 4
+1089 | Kunoichi Film Debut, 5
+1091 | Worn-Out Car-Camping Trip, 1
+1092 | Worn-Out Car-Camping Trip, 2
+1093 | Worn-Out Car-Camping Trip, 3
+1094 | Worn-Out Car-Camping Trip, 4
+1109 | Heart-Pounding Race Queen, 1
+1110 | Heart-Pounding Race Queen, 2
+1111 | Heart-Pounding Race Queen, 3
+1147 | Service, American Style, 1
+1148 | Service, American Style, 2
+1149 | Service, American Style, 3
+1150 | Service, American Style, 4
+1151 | Service, American Style, 5
+1212 | Let's Be a Shop Clerk, 1
+1213 | Let's Be a Shop Clerk, 2
+1219 | I'm Now a Cat, 1
+1220 | I'm Now a Cat, 2
+1221 | I'm Now a Cat, 3
+1222 | I'm Now a Cat, 4
+1225 | Hot Spring of Beauties Ad, 1
+1226 | Hot Spring of Beauties Ad, 2
+1227 | Hot Spring of Beauties Ad, 3
+1228 | Hot Spring of Beauties Ad, 4
+1233 | Moe-Moe Maid Training, 1
+1234 | Moe-Moe Maid Training, 2
+1235 | Moe-Moe Maid Training, 3
+# @task (subtitles, tasks and places, 250 px)
+1033 | JET RECORDS
+1042 | Have a Good Day!
+1046 | Mew.
+1066 | Which CD Do You Recommend?
+1068 | Festival Wasshoi! How Are You?
+1072 | Taking a Stroll
+1073 | How Do You Carry a Mikoshi!?
+1084 | How Does a Kunoichi Act!?
+1097 | Purr, Purr.
+1098 | Purr-Meooow!
+1102 | Sexy!? Steamy Hot Spring
+1106 | Tseppelin
+1113 | What Would You Like!
+1115 | What Could This Be?
+1117 | Meow~.
+1118 | Nyan Q
+1126 | A First-Time Customer
+1132 | Welcome, Master!
+1141 | Wawa, Grandma's Restaurant!
+1145 | Taking On an Action Scene
+1146 | American Diner
+1153 | Camera Test
+1155 | Race Circuit
+1162 | How Can Being Frank Cheer Us Up!?
+1163 | What Is Being Frank!?
+1164 | What Is Frank Service!?
+1165 | A Frank Showtime!?
+1166 | What's the Secret of Being Frank!?
+1171 | Little Pixie
+1174 | I've Become a Race Queen!
+1179 | Liven Up the Food Stalls
+1180 | First Time on the Music Floor!
+1181 | The Charge-Anywhere Reporter!
+1183 | What to Do About Shady Stares!?
+1185 | The Instruments Are So Dusty!
+1187 | Tamahada Hot Spring
+1188 | The Forbidden Door
+1189 | Silver Screen Debut, Nin-Nin!
+1191 | A Taste of Torture
+1192 | What's the Final Exam!?
+1193 | The Final Shoot
+1194 | The Shoot Begins
+1195 | Act with Confidence
+1196 | Become the Role with Confidence
+1199 | First Meeting
+1201 | Hello, Regular Customer
+1202 | What's Wrong, Regular Customer?
+1204 | Welcome, New Maid-san~!
+1209 | The Amateur Baseball Team
+1210 | Oedo Film Studio
+1211 | Bouncing American Dynamite!
+1214 | Heart of Endurance: Hold On
+1215 | Heart of Endurance: Fan Service
+1216 | Face the Camera with Endurance
+1217 | Conquer the Stares with Endurance
+1218 | Being a Cat? How Can It Be-meow!
+1223 | What to Do About the Hot Sun!?
+1224 | Adult Museum
+1230 | Be Considerate with Devotion
+1231 | Satisfy Customers with Devotion
+1232 | Handle Instruments with Devotion
+1238 | Encourage a Lost Child
+1240 | Where Are the Actor's Quick Wits!?
+1241 | Face the Customers with Comfort
+1242 | Care for the Customers with Comfort
+1243 | Learn the Manners of Comfort
+1244 | Learn Comfort from the Kitties
+1245 | Push On with a Heart of Bravery
+1246 | Rouse Your Heart of Bravery
+1248 | Grand Festival
+1249 | Cheerful with Encouragement
+1250 | Make a Child Smile: Encouragement
+1251 | A Full House with Encouragement!
+1252 | Encourage the Mikoshi Bearers
+1253 | A Friendly Way to Encourage
+1254 | Overcome Your Shyness!

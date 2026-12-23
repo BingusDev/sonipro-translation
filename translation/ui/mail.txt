@@ -1,0 +1,720 @@
+# Phone mails (mail/*.txt). Built by tools/build_mail.py. Titles are in flow.txt.
+# @file, then the body (blank lines count), then the three reply choices as "1 | text" (max 22 characters).
+# {smile} and so on are the phone's picture symbols. Sonico types slowly and makes typos: where the Japanese
+# has one, the English has one too (never in a word that would become unclear).
+@01mainN030Mail00
+Um, I'm very sorry to bother you on your day off!
+
+I think this is my first mail to you. Did it arrive all right?
+
+To tell the truth, I'm visiting your office right now, Producer.
+
+Oh my, they say they're holding a welcome party for me today...
+
+I'm sure that you're busy, but would you be able to come, Producer?
+
+If it's all right with you, I'll be waiting for your relpy!
+1 | All right.
+2 | Sure, whatever.
+3 | I'll be there.
+@01mainN030Mail01
+Thank you very much for your reply!
+
+Then I'll be waiting at the office with everyone.
+
+I look forward to seeing you!
+@01mainN030Mail02
+Thank you very much for your reply when you're so busy!
+
+Then, although I feel so bad about it on your day off, I'll be waiting at the office with everyone.
+
+Please take care on your way here!
+@01mainN030Mail03
+Thank you very mcuh for your reply!
+Then I'll be waiting!
+@01mainN030Mail10
+It's me, Sonico{smile}{peace}
+
+What do you think about me??
+
+If you don't answer me fast{dash} I'll {tears} and then {zzz}{down}{down}
+1 | What's this, suddenly?
+2 | Wrong person, maybe?
+3 | I want to raise you
+@01mainN080Mail00
+Thank you very muhc for today!
+You chose a song by First Astronomical Velocity for me, Producer, and I somehow managed to finish the lesson.
+
+You'd gotten the first song ready just for me, and I'm so sorry that I couldn't do it well...
+
+I'll try even harder next time, so I'd be happy if you'd give me some more advice!
+
+And thank you for the yakisoba.
+It was so, so delicious, and it gave me lots of powerrr!
+I look forward to working with you again from tomorrow.
+1 | Should've got a large
+2 | Try hard next time.
+3 | The lesson was great.
+@01mainN080Mail01
+Thank you very much for your kind words!
+
+I'll try much, much harder next time, so I look forward to working with you.
+@01mainN080Mail02
+No, no, I ate until I was more than full...!
+
+Well then, please excuse me.
+I'll do my best to be able to do the sogn that you got ready for me next time, too, Producer!
+@01mainN080Mail03
+Thank you very much for cheering me on!
+
+Next time for sure, I'll do my best to be able to do the sogn that you got ready for me, too, Producer!
+@02mainN090Mail00
+Good evening!
+Thank you for today, too.
+
+I was so, so nervous standing on the stage alone, but you were watching me, Producer, so I felt safe.
+Thank you very much!
+
+When I think back on that venue, so full of everyone's excitement, my heart still pounds.
+
+What left the biggest impression on me was Bellstar Hoshikage-san.
+That singing voice overwhelmed me. It was truly wonderufl!
+If only I could sing like that, too...
+
+What did you think of Bellstar Hoshikage-san, Producer?
+1 | She knows the venue.
+2 | Can't compete with her
+3 | Don't worry about it.
+@02mainN090Mail01
+First, I have to focus on myself!
+I'll do my very best!
+
+Um, and then, was it called an American diner?
+Thank you very much for taking me tehre!
+It was such a cute place, and the meat was so, so delicious!
+Somehow, I feel like I'm bursting with powerrr.
+
+From tomorrow, I'll use the powerrr you gave me to pracitce even more!
+@02mainN090Mail02
+So there are things like that, too!
+
+Um, and then, was it called an American diner?
+Thank you very much for taking me tehre!
+It was such a cute place, and the meat was so, so delicious!
+Somehow, I felt like I was bursting with powerrr!
+@02mainN090Mail03
+That's right. Bellstar-san is an amazing person, after all...
+
+Um, and then, was it called an American diner?
+Thank you very much for taking me tehre.
+The meat was so, so delicious!
+@02subN010Mail00
+Thank you very much for taking me to the prak today.
+
+My feelings had been rushing ahead lately, but you taught me that "resting is part of the job, too," and I was able to make lots and lots of discoveries at the park that I don't usually make.
+
+The cherry blossoms had already fallen, but you let me spend such a meaningful day!
+1 | Healthy, and it's free
+2 | I'd like every day off
+3 | Glad you could relax
+@02subN010Mail01
+I was really able to feel at ease.
+Thank you very much, Producer!
+@02subN010Mail02
+Being healthy and full of energy is the best, isn't it.
+I'll go for a walk now and then from now on, too!
+@02subN010Mail03
+Every day would be a bit of a problem, I think...!
+I'll be careful to rest just the right amount!
+@03mainN060Mail00
+Today, I got to see all sorts of artists on stage, and I learned so, so much!
+
+Stretch out my arms all the way...
+Thank you very much for the wonderful advice, Producer!
+
+And we got to visit Nyan Q-san, too...♪
+Regulus-chan gave me a surprise, but the kitties were so fluffy that they healed my heart!
+
+Come to think of it, do you like kitties, Producer?
+I only ever think about myself, so I hope that I'm not being a buredn on you...
+1 | Fine if you're happy.
+2 | All girls are cats.
+3 | No purroblem at all~
+@03mainN060Mail01
+Ehehe~, thank you for answering in kitty language♪
+Let's please, please go and be healed by all that fluffiness again!
+@03mainN060Mail02
+Thank you very much for being so considerate!
+@03mainN060Mail03
+I'm sorry, I still have a lot to learn, so I don't quite understand, but does that mean that it's all right?
+@03subN010Mail00
+Thank you very much for spending your day off with me today!
+You even came with me to the movie that I'd wanted to see for so long... It was so much fun!
+
+The whale-san swimming so calmly, the schools of fish-san moving like a single living thing.
+The world of the sea on that big screen was so powerful, and so, so mysterious!
+1 | The crepes were good
+2 | I was a bit sleepy
+3 | You love sea life, huh
+@03subN010Mail01
+I chose my college because I wanted to study the living thigns in the sea, too...
+I'd like to know much, much more about all sorts of things♪
+@03subN010Mail02
+The crepes were so delicious, too!
+You let me spend such a full day off!
+@03subN010Mail03
+Uuu, you were tired, and it was your precious day off. I'm so sorry...!
+@04mainN070Mail00
+Producer, thank you so much for staying with me while I practiced until so late.
+
+A stage at 4649-san, and on top of that, the same stage as Bellstar Hoshikage-san. It still feels like a dream!
+Somehow, I couldn't sit still, and I ended up practicing until late.
+You must have been tired, but I was happy that you stayed with me.
+
+But then I went and fell over onto you, Producer, and I'm so sorrry...
+Were you hurt anywhere?
+I caused you so much trouble that I don't know what to say...!
+1 | That's what work is.
+2 | Fall on me anytime.
+3 | Let's do this together
+@04mainN070Mail01
+Thank you very much for your kind words!
+
+I'll work much, much harder, so that I can live up to your feelings, Producer!
+@04mainN070Mail02
+I'm learning so much from you...!
+
+I'll be careful not to make your work too hard, Producer!
+@04mainN070Mail03
+I'd feel far too bad about that...!
+
+I'll be careful not to do it again!
+@04subN010Mail00
+It was so wonderful♪
+
+The veterans were amazing, too, and things like how close they were to the customers felt different again from a live hosue... Looking back, I think that there's so much I can learn from it...!
+
+And the royal jelly juice. You went to the trouble of giving it to me, and I'm so sorry that I spilled it...
+From now on, I'll be very careful to take good care of my throat!
+1 | Take your time and sip
+2 | Don't overeat, either
+3 | That's how a pro acts
+@04subN010Mail01
+Yes!
+I'll be careful to be more aware of it.
+I look forward to your guidance and encouragemnet from now on, too!
+@04subN010Mail02
+Next time, I'll be careful not to rush!
+Truly, thank you very much for everything!
+@04subN010Mail03
+Uuu, I'll be careful about that, too...
+I'm sorry for making you worry about so many things!
+@05mainN060Mail00
+Good work at the audition today.
+Everyone was so fired up for Bay Fest. It was really amazing.
+And then, Bellstar Hoshikage-san's stage... Each time I think back on it, my heart trembles.
+
+Um, by the way, I ended up dozing off at the park...
+You were tired, too, Producer, and I'm so sorry!
+Thank you very muhc for lending me your shoulder!
+
+I hope that our dream of being in Bay Fest, the one we've been aiming for together, comes true...♪
+For today, I think I'll go to sleep early and get myself in good shape. (o^∇^o)
+1 | Sleep makes you grow
+2 | Cute sleeping face
+3 | Bay Fest, here we come
+@05mainN060Mail01
+When you say that, Producer, I feel at ease!
+Until the result comes, I'd like to keep my heart calm and wait...
+
+Well then, good night!
+Please have wonderful dreams, too, Producer♪
+ヽ(*^^*)ノ
+@05mainN060Mail02
+Can I still get any taller, I wonder?
+Uuun~, but sleep is important, isn't it!
+
+Please go to sleep early today, too, Producer!
+@05mainN060Mail03
+Uuu, I'm really so sorrry.
+I'll be careful from now on...!
+@05subN010Mail00
+Producer, the aquarium today was so, so much fun♪
+
+The eel-san's tackle attack gave me a surprise, though...!
+But, but, I had a wonderful day off, and that was part of it, too.
+
+Lately, I've been so worried about the audition result that there have been nites when I couldn't get to sleep, but I feel like I'll be able to sleep soundly tonight♪
+1 | Eel makes me hungry
+2 | Eel power, at night?
+3 | Teach me more sea life
+@05subN010Mail01
+Of course!
+If I'll do, I'd be delighted to explain them all to you♪
+@05subN010Mail02
+It's true that eel-san is a fish-san that gives you powerrr, too, but...!
+
+You mustn't eat the eel-san at the aquarium~!
+@05subN010Mail03
+Oh, do you mean that eel-san is nocturnal, so it's full of energy at night?
+
+You really like eel-san, don't you, Producer~.
+@06mainN090Mail00
+Thank you very much for takign me to the sea for a change of pace!
+
+Ever since I failed the audition, I couldn't get my own voice out well, and it was troubling me...
+Today, for the first time in a long time, I was able to sing from the heart.
+
+But I didn't manage to sing all by myself. Suzu-chan, Fuuri-chan, and you, Producer... I think that I could only sing because everyone was there with me.
+
+I'm truly grateful to you, Producer!
+Thank you for always supporting me.
+
+I'm still so inexperinced, but I look forward to working with you from now on, too! (*´∇｀*)
+1 | It's all your effort
+2 | Let's bare all by sea
+3 | We're always together
+@06mainN090Mail01
+I'm so happy to hear you say that!
+
+Your heart is as wide and big as the sea, Producer~♪
+
+I feel like I'll be able to sing much, much more from tomorrow.
+I'd like to make a new start from here! (≧ω≦)b
+@06mainN090Mail02
+It's all thanks to everyone's support...!
+
+But thank you very much for saying so!
+I feel like I'll be able to sing much, much more from tomorrow.
+I'd like to make a new start from here!
+@06mainN090Mail03
+Um, could that be a metaphor for throwing away your worries and being honest with yourself...?
+Your thoughts are as deep as the sea, Producer...!
+@07mainN080Mail00
+Thank you very much for taking me to the Ramen Expo today!
+I'd wanted to go there for a long time, so I was so, so happy♪
+ヽ(´∀｀)ノ
+
+Ramen, chashu ramen, tantanmen, local ramen...
+There were so, so many kinds of ramen that I was amazed!
+There's still a whole world of ramen that I don't know! It's a food with real depht~♪
+I'm already worrying over what to have the next time I go♪
+
+With chashu powerrr, I'll do my best from tomorrow again, hiyaaah!
+∑d(≧▽≦*)
+1 | Maybe curry next time
+2 | You want more!?
+3 | Chashu ramen is No. 1
+@07mainN080Mail01
+Oh my♪
+You like chashu ramen, too, Producer!
+o(>∀<*)o
+
+I have all sorts of ramen, too, but I love chashu ramen best of all♪
+
+If you'd like, I'll tell you about the chashu ramen places that I recommend♪
+Please, please tell me the ones that you recommend, too, Producer!
+(ノ≧▽≦)ノ
+@07mainN080Mail02
+Oh, curry's delicious, too♪
+I'd be so happy if you'd tell me about some delicious places! (o^∇^o)
+@07mainN080Mail03
+I love ramen, so I couldn't help thinking all the way ahead to the next time...
+I'm sorry for shwoing you what a glutton I am!
+@07subB010Mail00
+I was so scared today that I completely lost my head. I'm so srory...!
+To tell the truth, I'm a little bit bad with ghost-san...
+（;´▽｀A``
+
+But I got to hear about the dream you once had, Producer, and it gave me powerrr!
+I'll do my best to reach my dream, too, so that I don't lose to you! (≧ω≦)b
+1 | Let's forget today
+2 | Next, a raid shoot
+3 | Thank you
+@07subB010Mail01
+I'm the one who should thank you!
+Your memories, and the story of your precious dream, were so, so wonderful, Producer!
+(≧∇≦)b
+@07subB010Mail02
+The story of your dream was really wonderful, but if you say so, Producer...
+Understood!
+(〃ﾟдﾟ；A
+@07subB010Mail03
+I'd feel bad for the ghost-san who live there, too, so I think that it might be bteter not to...!
+@07subP010Mail00
+It was my first time seeing a GT car race, and it was so, so powerful that it gave me a surprise!
+The secret to drawing people in... You let me learn something wonderful. Thank you very much!
+
+And thank you for the beef skewer-san♪
+Maybe it was the lively mood of the circuit, but they were so delicious that my heart danced~♪
+(＞▽＜)b
+1 | Always try local food
+2 | Race queens were nice
+3 | With Komatsuri-san too
+@07subP010Mail01
+I'm sure that Komatsuri-san will be so, so happy, too!
+
+Let's all go and enjoy the excitement of the race and the beef skewer-san together♪
+(o^∇^o)
+@07subP010Mail02
+So a local specialty really is something you need to draw people in at a venue like taht!
+
+I'd like to try and eat things that I can only have at that moment, too♪
+(o^∇^o)
+@07subP010Mail03
+Wawa, it's true, they really did brighten up the circuit...!
+
+They were so charimng♪
+@07subW010Mail00
+Thank you very much for letting me experience something unexpected at the maid cafe-san today!
+At first, my heart was pounding over all sorts of things...
+(〃ﾟдﾟ；A
+
+Not only did I get to learn from how the maid-san act, I even won macarons at the arm wrestling tournament, so it was such a full day off♪
+∑d(≧▽≦*)
+1 | Were they tasty?
+2 | The Territory's power?
+3 | You danced hard, too
+@07subW010Mail01
+Thank you very much for your praise♪
+It's all because you trained me, Producer~♪
+o(≧▽≦)o
+@07subW010Mail02
+I think it's because the maid-san made them by hand, with all their heart♪
+I thought that I have to learn from that side of them, too~♪
+(o^∇^o)
+@07subW010Mail03
+Wawa, that's the mysterious space that you taught me about today~.
+I'm amazed that it even has a powerrr like that!
+Σ(￣口￣*)
+@08mainN080Mail00
+Thank you very much for coming to the aquarium with me today♪
+When I look at the fish-san swimming, I lose all track of time.
+It was so, so, so much fun!
+
+The dolphin-san corner was so lively, with all those children there~♪
+I love dolphin-san, too, so I got completely absorbed, right along with the children (＞▽＜；；
+
+And the deep-sea fish-san corner was so mysterious!
+There are still lots of fish-san whose ecolgoy is full of riddles, so it was so interesting♪
+
+Oh, um, I talked such a lot today. I hope that I didn't tire you out...?
+
+I'd be happy if the living things of the sea healed you, too, Producer♪
+(*ノ´∀`*)ノ
+1 | Isn't deep sea scary?
+2 | I want to eat tuna
+3 | Want to ride a dolphin
+@08mainN080Mail01
+I know just how you feel!
+o(>∀<*)o
+
+I want to swim with them, too♪
+
+It'd be so, so wonderful if we could do that someday!
+o(´▽｀*)/
+@08mainN080Mail02
+It's true that it seems a liiittle scary
+(´▽｀;)
+But being so full of unknown things also makes it charming to me♪
+@08mainN080Mail03
+Uuu, you mustn't eat the fish-san at the aquarium~!
+@08subB010Mail00
+At today's live, I was so, so moved by the presence of the virtual idol-san!
+o(≧▽≦)o
+
+That figure projected onto the clear acrylic panel... It's a real idol-san, given shape by all the fans' dreams and passion~♪
+(*´∇｀*)
+
+What shape do your dreams and passion take, Producer...?
+I found myself wanting so much to ask you♪
+1 | A sold-out stage
+2 | ...I can't say that.
+3 | I'll make it real
+@08subB010Mail01
+I'm so, so looking forward to the day that I see your dream coem true, Producer!
+o(*^▽^*)o
+@08subB010Mail02
+That's a big responsibility~!
+I'll do my very best to be able to give shape to your dream, Producer!
+（"｀д´）ゞ
+@08subB010Mail03
+I'm sorry for asking you something that's so hard to answer!
+
+I'll do my best to be able to give shape to my own dream! (＞▽＜；；
+@08subP010Mail00
+Today, I played to my heart's content, found lots and lots of hints for work, and enjoyed the festival to the very, very fullest♪
+
+And the sound of those big festival drums is still buzzing through my body!
+Maybe festivals really are rokc♪
+(≧∇≦)b
+
+But I enjoyed the food to the fullest, too, a bit too much, and I'm feeling a little sorry about it...!
+(*T▽T*)
+1 | Drums really resound
+2 | You did overeat, huh
+3 | Use it in your rock
+@08subP010Mail01
+Yes♪
+I'll do my best to be able to show what I felt today.
+Hiyaaah!
+∑d(≧▽≦*)
+@08subP010Mail02
+The sound of the taiko drums goes boom, boom, all the way deep into your body~♪
+It'll stay with me forever, together with the fun of the festival♪
+(^○^)
+@08subP010Mail03
+I'm so sorry!
+I'll be a little more careful about what I eta...!
+@08subW010Mail00
+"The Cat Returns Double" moved me so, so, so much!
+
+When I remember how brave the kitties were, the tears still come wlling up (*T▽T*)
+After I got home, I played with my own kitties much more than usual~!
+(´▽｀;)ゞ
+
+How did you like it, Producer♪
+1 | Meow, meow, meow
+2 | It's all just acting
+3 | Me too
+@08subW010Mail01
+So you like kitties, too, Producer!
+When you remember it and feel like crying, I think that you'll cheer up if you come and pet the fluffy kitties at my place~♪
+(*´∇｀*)
+Please come over anytime♪
+(≧ω≦)b
+@08subW010Mail02
+You were so moved that you've started talking like the kitties!
+I know how you feel, meow~
+ヾ(@~▽~@)ノ
+@08subW010Mail03
+Uuu, I do konw that it's a story, that it's all fiction...!
+But I still can't help remembering it! (＞▽＜；；
+@09mainN080Mail00
+Producer, thank you very much!
+Ever since I failed the audition that time...
+You've always supported me so that I could change, and I'm truuuly grateful.
+
+Thanks to you, Producer, I get to be in Bay Fest.
+I'm still so inexperienced, but I feel like I've gronw, just a little.
+I'll keep on doing my very best from now on, too! (*´∇｀*)
+
+I wasn't nervous anymore on the way back, so the festival stalls were so much fun♪
+I'd love to go together again~{sparkle}
+
+We got to pray at the shrine, too, so today was a wonderful day that I'll always remember!
+(〃´∀｀)o_彡☆
+1 | Festivals need yukata.
+2 | What did you wish for?
+3 | The real show's ahead
+@09mainN080Mail01
+That's just what I'd expect from you, Producer♪
+I won't let my guard down either, and I'll stay focused!
+Hiyaaaaah! ∑d(≧▽≦*)
+@09mainN080Mail02
+You can't have a festival without them!
+I'd be so happy if we could go in yukata together next tiem♪
+ヽ(´∀｀)ノ
+@09mainN080Mail03
+Wawa, even if it's you asking, Producer, I have to keep that a secret~!
+(＞▽＜；；
+@09subB010Mail00
+I've trained in ninjutsu, so I thought I'd properly look into what bushido is, too, and I discovered the word "Hagakure"!
+
+Could this be one of the ninja-san's arts?
+(ﾟｰﾟ*?)ｵﾖ?
+I was curious, so I'm asking you!
+Do you know about it, Producer? {swirl}
+1 | "None claim the dead"
+2 | Hide bits with leaves
+3 | Nabeshima samurai code
+@09subB010Mail01
+So it's a kind of bushido!
+I'd like to study this Hagakrue properly!
+(≧∇≦)b
+@09subB010Mail02
+Hagakrue is such a strict teaching...!
+Bushido may be too hard for me to master!
+Σ(|||▽||| )
+@09subB010Mail03
+The Hagakrue of bushido... I don't think that I could ever learn it...!
+(;へ;)
+@09subP010Mail00
+Today, I got to refresh myself so, so much on all sorts of roller coasters♪
+I'm sorry for the trouble when I started feeling sick partway through!
+(;≧∇≦)
+
+But you looked after me, Producer, and once we got on the Ferris wehel, I was all better... Thank you very much!{smile}
+
+Even the wildest roller coasters didn't seem to bother you at all, Producer, so I ended up relying on you such a lto~♪{sparkle}
+1 | Call me Captain P
+2 | Ride first, eat later
+3 | P protects Sonico-chan
+@09subP010Mail01
+You're just like a hero-san who can do anything, Producer~♪
+(*^▽^*)
+
+You're so, so cool♪{sparkle}
+@09subP010Mail02
+Oooh~!
+Somehow, that has such a charming ring to it♪
+Captain Producer♪
+(≧ω≦)b
+@09subP010Mail03
+Uuu, I have nothing to say for myself!!
+(｡□｡；)
+I'll be careful not to do it agian!
+@09subW010Mail00
+Thank you very much for letting me visit your room today♪
+(＞▽＜)b
+
+I learned all over again how much you think about me, Producer, and it made me so hapyp{grin}
+
+Next time, I'll do my best so that you can eat muffins that turned out right!
+o(*'o'*)o
+1 | I'll clean yours next
+2 | Maid outfit next time
+3 | Thanks, but just today
+@09subW010Mail01
+No, thank you. You're always looking after me, so I'm glad that I could be even a little help today♪
+I'd be happy if there's another special cleaning day...♪{smile}{heart}
+@09subW010Mail02
+I keep my room niiice and clean~!
+The kitties are there, so I have to tidy up often♪{grin}
+@09subW010Mail03
+Wawa!
+Could that be one part of my special training...?
+I feel like I'd bake good mufifns in a maid-san's outfit, too♪{sparkle}
+@10mainN060Mail00
+Good work at our special training on the desert island!
+Thank you very much.{sparkle}
+
+Ever since I heard about Rock Castle, I hadn't been able to settle down...
+Out in nature, I was able to face myself, and I feel like I found my... resolve, would you call it? Something like that was born in me.
+
+At night, walking under the starry sky with you, Producer, I thought about all sorts of things.
+
+If idol-san are stars, then the big one that shines the brightest is Bellstar-san.
+And the little star next to it is me.
+But if someone looks at me like this... If I can send my light to someone, even from far away...
+
+Then I want to shine with all my might, too!
+
+I'm going to throw myself at Rock Castle with everything I have!{fist}
+For my own sake, for everyone who's supproting me, and for you, too, Producer...♪{smile}
+1 | You outshine Bellstar
+2 | Next, a month there
+3 | You're ready for this
+@10mainN060Mail01
+Rock Castle, and then Bay Fest!
+
+My heart is pounding, but I'm every bit as excited♪{smile}
+
+I'll go and take them on, hiyaaah, just like taht!{sparkle}
+@10mainN060Mail02
+I still have such a long way to go...!
+But thank you very much for your kind words.
+I'll do my best to live up to those feelings!{sparkle}
+@10mainN060Mail03
+Uuu, I think that's a little too long, and then I couldn't be at Rock Castle...!
+(@д@;
+@10subB010Mail00
+I got to swim lots and lots in the sea, and today was really so much fun♪{sparkle}
+
+When I swim in the big, wiiide sea, I froget all about my little worries~{swirl}
+
+I can't usually split the watermelon well, either, but this time it split so cleanly, and it's a wonderful memory. Thank you very much!
+
+I feel like it was much, much more fun than the sea usually is. Maybe that's because I was with you, Producer...♪
+
+The sea and you gave me as much powerrr as I can hold, so I'll do my best at Bay Fest, hiyaaah!{smile}
+1 | You must be worn out
+2 | Big? Your chest is...
+3 | You gave me power, too
+@10subB010Mail01
+I'm so happy to hear you say that♪
+
+Next time, I'll be the one to send powerrr to you, Producer, from up on the satge!{smile}{sparkle}
+@10subB010Mail02
+We swam such a lot that my eyelids feel like they're about to stick together~!
+Please go to sleep early today and have a good rest{grin}
+@10subB010Mail03
+Um, what were you about to say...!
+Mooou, Producer~?{grin}
+@10subP010Mail00
+Thank you very much for letting me spend such a wonderful summer vacation today♪{sparkle}
+
+Swimming, playing beach volleyball with all my might... and even yakisoba from the beach shack!
+Ehehe~, I tried so hard that I may end up with slightly sore musclse~{grin}
+
+I really got to enjoy the sea to the fullest, and it was so, so much fun♪
+
+I feel like it was much, much more fun than the sea usually is. Maybe that's because I was with you, Producer...♪
+
+The sea and you gave me as much powerrr as I can hold, so I'll do my best at Bay Fest, hiyaaah!{smile}
+1 | I'm sore, too
+2 | Beach ball... chest...
+3 | Extra fun for me, too
+@10subP010Mail01
+Ehehe~, I'm so happy to hear you say taht♪
+
+I'll do my best to send the powerrr that I charged up today to everyone at Bay Fest♪{smile}{sparkle}
+@10subP010Mail02
+You, too, Producer!
+At times like that, I think it's good to do some stretches in the bath~♪{grin}
+@10subP010Mail03
+Um, what about the beach volleyball...!
+Mooou, Producer!?{dash}
+@10subW010Mail00
+I made so many wonderful summer vacation memories at the sea today!
+
+We bulit a splendid sand castle, and then the shaved ice gave me a riiinging headache, and you came to my rescue, Producer~{swirl} Truly, thank you very much♪
+
+I feel like it was much, much more fun than the sea usually is. Maybe that's because I was with you, Producer...♪
+
+The sea and you gave me as much powerrr as I can hold, so I'll do my best at Bay Fest, hiyaaah!{smile}
+1 | A great Himeji Castle
+2 | And your swimsuit, too
+3 | Bay Fest on sea power!
+@10subW010Mail01
+Yes♪
+I'll make the powerrr that I charged up today even bigger, so that I can send it to everyone... I'll do my best!{smile}{sparkle}
+@10subW010Mail02
+Yes!
+I got to build such a splendid castel together with you, Producer, so I'm sure that the princess is happy, too♪{grin}
+@10subW010Mail03
+I sometimes waer swimsuits for work, too, so I don't think it'd be that special a memory...?{sweat}
+@11mainN060Mail00
+Good evening, Producer!
+
+Um, since we first met at that park, it feels like so much time has passed, and also like it was over in a flash...
+Somehow, I can't believe that it's already summer...
+
+Um... I can't put it very well.
+Thank you so much for always supporting me until now.
+Thank you very much for giving me lots and lots of powerrr!
+
+At Rock Castle, I wasn't strong enough to get my feelings across to Bellstar-san... But, but, I don't want to give up yet.
+
+At Bay Fest, this time for sure!
+To everyone who comes to see the stage, and to Bellstar-san, who'll stand on that same stage...
+I want to send out lots and lots of the powerrr that you and everyone have given me, Producer.{sparkle}
+
+I'll do my best... so please stay with me until the very edn!{smile}{note}
+1 | Fans want goods, too
+2 | Winning's everything
+3 | You can, Sonico-chan!
+@11mainN060Mail01
+Wawa!
+Um, well, I'm so, so happy to hear you say that!{smile}
+
+So that I can send you much, much more powerrr, Producer... I'll stand on the stage with all my heart!
+
+May my feelings reach you...♪{grin}{sparkle}
+@11mainN060Mail02
+I see... Do you mean as a service to the fans?
+I'm learning so much!{grin}
+@11mainN060Mail03
+It's true, that may be so, but when I watched Bellstar-san today, I...
+
+No, for now, I'll just do my very best!

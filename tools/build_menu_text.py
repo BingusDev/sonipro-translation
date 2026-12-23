@@ -26,6 +26,13 @@ def width(s):
 # the main character. Translating them stops every scene with "Script Error".
 KEEP = {0x249DD8, 0x249DDF, 0x23FC21}
 
+# Program changes: (address, original instruction, new one). The mail screen breaks a row after
+# 12 characters; these five make it 48, so the rows made by build_mail.py stay whole.
+CODE = [
+    (0x189B94, 0xE280000B, 0xE280002F), (0x189BB4, 0xE1A010C0, 0xE1A011C0), (0x205798, 0x1261500C, 0x12615030),
+    (0x205890, 0xE3A0500C, 0xE3A05030), (0x2058A8, 0xE350000C, 0xE3500030),
+]
+
 # Text boxes, measured from the layouts: (width px, character spacing, font scale, lines).
 # "# @kind" in a text file sets the kind for the lines after it.
 KINDS = {
@@ -85,6 +92,9 @@ def main():
     if len(offs) != len(rows):
         problems.append("duplicate offsets: %s" % [hex(o) for o, k in collections.Counter(r[2] for r in rows).items() if k > 1])
     new, free, pack = bytearray(c), [], []
+    for addr, old, ins in CODE:
+        assert struct.unpack_from("<I", c, addr - BASE)[0] == old, hex(addr)
+        struct.pack_into("<I", new, addr - BASE, ins)
     for f, n, o, en in rows:
         if o in KEEP:
             problems.append("%s:%d %#x is a script keyword and must stay Japanese" % (f, n, o))

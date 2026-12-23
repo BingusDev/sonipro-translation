@@ -41,6 +41,8 @@ def main():
                     struct.pack_into("<f", data, o + 0x6C, 1)  # wide spacing of the message windows
                 hit += 1
             want = 30 if name.startswith("choicetext") else old * 2 + 2
+            if name == "text_02" and "mail" in os.path.basename(p):
+                want = max(want, 255)  # the mail text, 7 rows at once
             if want * 2 + 2 > buf:
                 struct.pack_into("<H", data, o + 0x4C, want * 2 + 2)
                 hit += 1

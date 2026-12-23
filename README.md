@@ -21,7 +21,9 @@ This repository holds tools, notes and our English text only. **It contains no g
 - **System scripts:** 3,757/3,757 boxes translated and reviewed.
 - **Side stories (`script/sub`):** chapters 1-11 (7,357 boxes) and the challenge scripts (7,177 boxes) translated and reviewed.
 - **Menus:** buttons, headings, picture labels, menu text and code.bin strings translated; the picture labels have not been seen in-game yet.
-- **Not finished:** staff credits, lyrics, song title art, the handwritten letter, tutorial screenshots.
+- **Phone mails (113), challenge texts (76) and their 215 titles:** translated and reviewed; not seen in-game yet.
+- **Staff credits:** roles, companies, characters, songs and names with a known spelling are done (192 of 267 entries). About 60 staff names are still in Japanese because their reading is not verified.
+- **Not finished:** those staff names, lyrics, song title art, the handwritten letter, tutorial screenshots.
 - See `notes/plan.md` and the end of `notes/decisions.md`.
 
 ## Tools
@@ -35,6 +37,7 @@ This repository holds tools, notes and our English text only. **It contains no g
 | `sheet.py`, `fill.py` | Scene sheets for drafting and review; load drafts into `translation/` |
 | `darc.py`, `bclim.py`, `bcfnt_info.py` | Archive, texture and font helpers |
 | `bclim_encode.py`, `button_label.py` | Write edited textures back; redraw menu button labels |
+| `build_mail.py` | Phone mails, challenge texts and the titles in `flow.tbl`, from `translation/ui/mail.txt`, `challenge.txt` and `flow.txt` |
 | `code_patch.py` | Builds `code.ips` from the English code.bin strings in `translation/ui/` |
 | `text_stats.py` | Text volume statistics |
 | `make_test_build.py`, `make_probe_build.py` | In-game test and probe builds |

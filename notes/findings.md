@@ -230,3 +230,10 @@ The pilot covered 550 units (00mainN010, 00mainN020, 01mainN010).
 - The plain comma draws blank in menus too; `build_menu_text.py` now swaps it like the script builder does.
 - For menus that need an unlocked save, test in a separate copy of Azahar with its own `user` folder (`build/azahar_test`, git-ignored). Set `nand_directory` and `sdmc_directory` in its `qt-config.ini` to the copy first, or it writes to the real saves.
 - Built and checked by tool only. **Not seen in-game yet.** Which box shows which text is inferred for some groups (unlock banners, outfits, posters), so check those first.
+
+## Phone mails and challenge texts (read from code.bin, 2026-12-22)
+- `mail/*.txt` and `challenge/*.txt` are loaded by name. `mail_data.bin` looks unused.
+- The mail screen shows 7 rows and breaks a row after 12 characters, whatever their width. Five instructions set that number; `build_menu_text.py` (`CODE`) changes it to 48, so English rows are broken by pixel width in `build_mail.py`. Without `code.ips` the English mails would break every 12 characters.
+- A row is stored in 64 bytes and the 7 visible rows hold 255 characters; `raise_menu_limits.py` raises the text box to 255. A reply over 30 bytes is a "Mail Script Error".
+- Titles are strings in `script/flow.tbl`: a string pool at the end, with a u16 end offset per string before it. Seven strings are column names and stay Japanese.
+- Row widths are computed, not yet measured in-game.

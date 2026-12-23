@@ -10,5 +10,7 @@ Seen so far (build 37cddce): title, load, main menu, Options, Free Mode, Library
 - [ ] Side stories, chapters 1-11: one job and one outing per route
 - [ ] The 983 late main story boxes, e.g. the run-up to the Bellstar live and its results
 - [ ] Challenges: one part per route; long rows of dots in 99challengeP091; the last part (Grandma)
+- [ ] Phone mails: rows break where we put them (needs the program patch), scrolling, picture symbols, the three reply buttons, titles in the list
+- [ ] Challenge screen: text fits 7 rows, names, tasks and places not cut
 - [ ] Staff credits scroll without clipping
 - [ ] Install the finished build in the real Azahar (backup first), then compare the folders

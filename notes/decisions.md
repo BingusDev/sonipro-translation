@@ -101,3 +101,8 @@ Newest at the bottom. Each entry is dated and notes who decided.
 - **2026-12-22:** side stories chapters 10-11 (all routes) and the 319 boxes skipped by the parser bug (chapters 4, 7, 9, 10, 11) drafted and independently reviewed; about 65 review fixes. **Side stories 1-11 complete: 7,357/7,357.** Checker: 0 problems.
   - 夏と言えば？ = "When I say summer, you say?" (same in P/W/B). はっ (startled) = "Ah!". ですか？ after an echoed word = "... you say?", not "... is it?".
   - Challenge virtues in dialogue: "＜３＞Heart of Devotion＜３＞" and likewise Comfort, Endurance, Bravery, Encouragement (mine, easy to change).
+- **2026-12-22, user (order):** translate everything before more in-game testing. The list of things to test is `notes/testing_todo.md`.
+- **2026-12-22:** phone mails, challenge texts and titles drafted and independently reviewed (every entry compared; 40 fixes in the mails, 11 in the rest).
+  - Sonico's mail typos are mirrored: an English typo where the Japanese has one, none elsewhere. Kaomoji are copied from the original.
+  - Reply choices are at most 22 characters, so a few are shortened ("P protects Sonico-chan").
+- **Staff credits (mine, open for the user):** real people's names are only romanised where the spelling is established or the name is written in kana. A guessed kanji reading would credit the wrong name.

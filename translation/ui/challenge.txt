@@ -1,0 +1,213 @@
+# Challenge texts (challenge/*.txt). Built by tools/build_mail.py; at most 7 rows and 250 characters each.
+# S1a = the President's letter to Sonico; S1a1 = the narrator's advice.
+@99challengeS1a
+JET RECORDS is looking for a temporary clerk. Knowing the folks who buy music and the folks who sell it is the basics of this business! Go learn the Heart of Devotion. I've already haggled over the pay, so give it your all.
+@99challengeS1a1
+JET RECORDS is the best place to meet people who listen to music.
+Whatever a customer asks, be kind and polite, adapt, and answer with a Heart of Devotion.
+@99challengeS1b
+Go to JET RECORDS again. It's not just how you treat the customers, love for the instruments matters, too. Devotion to music gives birth to good songs. And to money, of course!
+@99challengeS1b1
+Devotion doesn't mean looking only at the customers.
+To welcome them pleasantly, it's also important to take care of the shop itself, like the instruments on sale.
+@99challengeS2a
+We've got a request for support as a festival girl. A star's worth lies in cheering everyone up. Learn the Heart of Encouragement and liven up that festival! In a short outfit, of course! Go show off those fine, long legs.
+@99challengeS2a1
+Festivals are crowded, and many people must be in trouble.
+Look around carefully and help them.
+Treat them warmly, with a Heart of Encouragement, and you're sure to bring back their smiles.
+@99challengeS2b
+It's the festival again. This time, the mikoshi's heading out, wasshoi, wasshoi! Put some power into those legs and go cheer the men on.
+@99challengeS2b1
+The mikoshi is the flower of the festival.
+To keep up its force, its bearers matter.
+With a Heart of Encouragement, make the mikoshi livelier and livelier.
+@99challengeS2c
+Your festival girl's getting quite a name, Sonico-chan. By the way, festivals mean food stalls! When sales go UP, so does your pay! Cheer them on with all your spirit!
+@99challengeS2c1
+The fun of a festival is all its stalls.
+With so many of them, some are sure to be less lively.
+Face their owners with a Heart of Encouragement.
+@99challengeS3a
+Cars, high-cut legs, Super Sonico! We've got you a race queen job. This is the showbiz highway to the top. It's a harsh road, but an idol has to endure it. Go and learn the Heart of Endurance well.
+@99challengeS3a1
+At the circuit, every moment is a photo opportunity.
+And race queens are the flowers that bloom there.
+Grant all sorts of requests, and build up a heart that endures.
+@99challengeS3b
+The racing team thinks well of you, too, Sonico-chan. They're asking you to keep going. The races, the temperature and the stares will all heat up, but you have to endure that heat to be a flower.
+@99challengeS3b1
+The circuit is a harsh environment, and a high-cut leotard is just a frail bit of cloth.
+But at any time, a race queen must never forget that it's her role to be photographed.
+@99challengeS3c
+You're getting more attention. Those high-cut legs are working. Your fee's gone UP, and they're asking you to keep going! Get stared at, endure it, and toughen up!
+@99challengeS3c1
+A race queen is the idol of the circuit, who draws every stare.
+No matter when or by whom she's looked at, she must act the same as always.
+@99challengeS4a
+I won you a movie debut! Top stars? Who cares! I got you a full-contact role that'll stand out more than the lead! To survive in showbiz, go learn the Heart of Bravery at Oedo Film Studio.
+@99challengeS4a1
+Acting is a living thing.
+Sometimes, a performance comes out that you'd never have imagined from the script.
+When you lose your way, it's also important to boldly break the mold and express yourself.
+@99challengeS4b
+Now, on with the filming. Your kunoichi role's only just getting started. Did you learn the script? There may even be a sexy scene. Be brave, and go for it!
+@99challengeS4b1
+Now come the scenes with a lot of lines.
+Whatever happens, don't lose your nerve. What matters is to play the kunoichi with confidence.
+@99challengeS4c
+I hear the next shoot's an action scene. You need bravery for that. Use your bust, your butt, your whole body, and create an EXCITING scene with those men!
+@99challengeS4c1
+It's time for an action scene.
+They want a flashy, glamorous kunoichi. Danger and accidents come with it, but that's experience, too.
+Be brave and throw yourself into it.
+@99challengeS4d
+Looks like the filming's reaching its climax. Aren't you starting to look the part as an actress, too? And the office is raking it in, thank Sonico! Let's both do our best!
+@99challengeS4d1
+Your acting is becoming natural, but that's just when mistakes happen.
+However hard things get, if bravery has truly sprouted in your heart, your quick wits will keep the play going.
+@99challengeS4e
+This is the last of the filming! The time has come to FUSE seduction and action. Be brave, and go show them a kunoichi's resolve.
+@99challengeS4e1
+The filming has reached its last big scene.
+What kind of kunoichi does the audience want!?
+If you're brave enough to become the role, the embarrassment of acting is sure to blow away.
+@99challengeS5a
+Here comes the overflowing meat juice~! The American Diner wants you as a waitress. You can hold your own against that continent's bombshell bodies, Sonico-chan! Go learn the American Heart of Encouragement.
+@99challengeS5a1
+Frank service means no polite speech, just talking as you would to family or friends.
+The closer you are, the easier it is to relate.
+Sonico-chan can't quite get the feel of it, so give her some advice.
+@99challengeS5b
+Isn't the American Diner's swimsuit a knockout? It's got everyone talking about your figure, Sonico-chan. It's important to open up, body and soul! Now, let's bare it all!
+@99challengeS5b1
+Not everyone can be frank from the start.
+It takes a little bravery to connect with people.
+Sometimes, it's also important to encourage each other.
+@99challengeS5c
+The American Diner has a little stage, too. That's the home of show business for you. It's just a shame there's no pole dancing. Well then, do your best and go encourage them~.
+@99challengeS5c1
+Sonico-chan has a way of encouraging people that only she can do.
+There are various grown-up circumstances, but at times, she should be able to encourage customers with frank service, too.
+@99challengeS5d
+We've got yet another request from the American Diner. Looks like they're getting more and more customers. That's our Sonico-chan, a match for any American body! Now, go encourage them even harder~!
+@99challengeS5d1
+Now that you're on frank terms, your words of encouragement should reach deeper into their hearts.
+Take one step closer than a mere work relationship, and make more and more people smile.
+@99challengeS5e
+The American Diner's a huge success, and they're grateful to you. It's about time you mastered American-style encouragement. Go and get that American BODY LANGUAGE down for good!
+@99challengeS5e1
+Being frank brings the other person's heart much closer.
+Treating people with your natural, unadorned heart should feed each of your days from tomorrow on.
+@99challengeS6a
+There's an emergency at Nyan Q! The cats are down with a cold. Now's the time to take their place and learn a cat's Heart of Comfort. You've got plenty of cat in you, Sonico-chan, so it'll work out purr-fectly!
+@99challengeS6a1
+Cats are treasured as pets because they have the power to comfort the hearts of those who watch them.
+Become a cat, Sonico-chan, and get hold of the essence of that power.
+@99challengeS6b
+Nyan Q's cats still aren't well. Your last visit was popular, so I'm sorry, but could you go again? Still, it's hard to turn down a favor for Miyako. I wonder why-meow?
+@99challengeS6b1
+So very cute.
+So cute that you melt, and your hands reach out for the fluff before you know it...
+Copy the way such a cat looks and moves, and comfort those who watch you.
+@99challengeS6c
+Miyako says Nyan Q's cats aren't well yet, but is that really true...!? There's something fishy about her, but I just can't say meow, I mean no! So, could you go over there for a bit?
+@99challengeS6c1
+The moment you spot a cat, you can't take your eyes off it...
+The culprit is the cat's power of comfort.
+Use that power well, and draw new customers to Nyan Q.
+@99challengeS6d
+Nyan Q's cats are getting better! Miyako says you'll be fully initiated after this one, but what's that supposed to mean!? Oh, whatever-meow! Go and master the cats' power of comfort.
+@99challengeS6d1
+The source of a cat's power of comfort is physical contact.
+If you can give off that power like a cat, though you're human, you should be able to use it in your work as an idol, too.
+@99challengeS7a
+I got you a TV job, as a show's reporter~! Long live Sakura Amagi! Long live Laputa Productions!! In showbiz, you just have to charge in. Go learn the Heart of Bravery, and report with your whole body, whatever appears.
+@99challengeS7a1
+At last, you're going on location as a reporter.
+You may be nervous with a crew that you're working with for the first time, but to make a good show, it's also important to be brave and ask questions.
+@99challengeS7b
+Your reporting was a hit, so you're going on! I watched the show, but couldn't you be much, much, much, much braver? The Chinkou Museum's only worth it if you thrust right in!
+@99challengeS7b1
+You came across a mysterious museum on location.
+Its curator surely won't be easy to deal with, either.
+Don't be dazzled by that strong character. Be brave, and keep on reporting.
+@99challengeS7c
+Everyone's talking about the reporter at the mysterious museum! It's heating up nicely! But I'd like some more full-body action. While you're at it, push it right to the limit of the broadcasting code!
+@99challengeS7c1
+Back into the mysterious museum!
+Many a suspicious tool lies in wait for Sonico-chan.
+Be brave, and give a hands-on report right at the limit.
+@99challengeS7d
+Your last time as a reporter! I have nothing more to say. With bravery, love and all your emotions, go and shout it out: CHINKOU MUSEUM!!
+@99challengeS7d1
+The final report on the mysterious museum.
+The show can't end on a tease like this.
+No, forget the show. Whatever the sacrifice, be brave and find out what lies in the depths of the museum.
+@99challengeS8a
+Maid training at Little Pixie! Maids may seem overdone, but those who laugh at maids will cry over maids! The beginning and the end of moe, that's maid moe! Go polish your Heart of Comfort with maid training!
+@99challengeS8a1
+Learn moe from scratch as a new maid, starting with the basics of a maid-san's service.
+There's much to watch out for, but a Heart of Devotion matters most.
+Act in a way that comforts the customers' hearts.
+@99challengeS8b
+Maid training at Little Pixie was hard, wasn't it? But the road of moe is long and harsh! Once you've reached the holy land, come back and show me some blessed moe! It'll be a souvenir from the MAID-O! Just kidding!
+@99challengeS8b1
+When you serve as a maid, unexpected trouble often comes up with all kinds of customers.
+It's hard, but treat them with love, to comfort their hearts.
+@99challengeS8c
+Have you picked up the Heart of Comfort? Today's the last of your maid training. You never know what they'll ask for. It's a jungle of requests, so stay on your guard. Well then, have a good day!
+@99challengeS8c1
+The final stage of maid training.
+The way of the maid is to comfort both body and soul.
+Take care of the customers' bodies, too, and they're sure to come back again.
+@99challengeS9a
+You're the Hot Spring Girl for a hot spring commercial, Sonico-chan! First, a meeting with the crew. Endure the heat! Endure popping out! With that hot body and a warm smile, go polish your Heart of Endurance!
+@99challengeS9a1
+Filming at a hot spring, with a swimsuit under your towel. That can be even more embarrassing.
+Still, bare skin is natural there. The crew is busy preparing, so be as modest as you can, even if you're shy.
+@99challengeS9b
+It's the hot spring commercial rehearsal! Endure to the limit today, too! A Heart of Endurance grabs viewers! Don't pop out! Don't pop out! I said it twice because it matters! It's not like I'm telling you to do it!
+@99challengeS9b1
+The camera test checks for problems before the real shoot.
+There's a lot to check, and you'll be in the bath for a long time, but this step matters, too.
+See it through to the end with a Heart of Endurance.
+@99challengeS9c
+The real shoot for the hot spring commercial begins! Answer the crew's passion with a picture that's TOO HOT, and make it so good, it's the viewers who get dizzy from the heat!
+@99challengeS9c1
+Now for the real shoot! But hot springs have "customs" that normal shoots don't.
+It may be a little embarrassing, but trust the skilled crew and endure it. Then it's sure to be a wonderful shoot.
+@99challengeS9d
+Today's the last of the hot spring shoot! Endure the heat, the stares and the lure of the hot spring buns, and survive a mixed bathing accident. That's a true idol! Soar high into the sky like a geyser, PSHHH!
+@99challengeS9d1
+The shoot is hard, but what matters is that the viewers want to take a bath.
+Endure the painful things, smile at the camera, and tell them about the good that the hot spring does.
+@99challengeS10a
+Ooh! We've got a fun request that I never even expected! It looks a little hard... but there's no better task to finish off your Heart of Devotion! You'll see the details when you get there! Now, Sonico-chan, fight~!
+@99challengeS10a1
+An izakaya with close ties to its neighborhood.
+An idol who's close to the people can surely use the secrets of its service.
+Serve kindly and warmly, as if you were one of the family.
+@99challengeS10b
+How was your work at Tseppelin? Your grandma's quite something, Sonico-chan. Even a veteran like me couldn't turn this request down! So go and get a firm hold of that Heart of Devotion.
+@99challengeS10b1
+Not everyone who comes to an izakaya has had a good day.
+Many customers carry pain, sadness and all sorts of troubles.
+Listening to them warmly is another kind of devotion that staff can offer.
+@99challengeS10c
+The requests from Tseppelin keep on coming! Meet all sorts of customers and gain some life experience! In a long life, there are unexpected accidents, but with enough practice, you'll get through them somehow!
+@99challengeS10c1
+Time with the regulars is important, but welcoming new customers matters even more.
+To gain more and more regulars, give them warm hospitality with a Heart of Devotion.
+@99challengeS10d
+Tseppelin's thriving~! Say, Sonico-chan, why not take it over? In 50 years, that is! For now, turn those regulars into a fan guard, for the sake of Laputa Productions' ambitions! Well then, Heart of Devotion, please~.
+@99challengeS10d1
+A group of working people who play amateur baseball as a hobby.
+After a whole day of baseball under the blazing sun, what do they need most?
+Imagine it with a Heart of Devotion, and you're sure to see the answer.
+@99challengeS10e
+A request from Tseppelin. They say this is the final exam. You'll see what it is when you get there. Can you fully master the secrets of the Heart of Devotion? Go in there fired up!
+@99challengeS10e1
+At last, the final exam in the Heart of Devotion.
+The strongest customer of all appears, but don't lose your calm.
+Never forget your devotion, think of what makes the customer happy, and you'll soon be a master.
