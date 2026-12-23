@@ -1,31 +1,53 @@
 # SoniPro English fan translation
 
-An unofficial English translation of **ソニプロ — Super Sonico in Production** (Nintendo 3DS, 2014, Japan, title ID 00040000000FA600). You need your own copy of the game.
+An unofficial fan-made English translation of **ソニプロ — Super Sonico in Production** (Nintendo 3DS, 2014, Japan, title ID 00040000000FA600). It is not connected to the makers of the game. You need your own copy of the game.
 
-## For players
-**Translated:** the whole story, side stories, challenge and system scenes, phone mails, menus, popups, help pages, items, outfits and song titles. Song lyrics are in romaji.
+## Download
+Get the newest version from the [Releases page](../../releases/latest). Pick one zip:
+
+| You play on | Zip |
+|---|---|
+| PC, with the Azahar emulator | `SoniPro-English-v0.9.1-Azahar.zip` |
+| A modded 3DS, with Luma3DS | `SoniPro-English-v0.9.1-3DS-Luma.zip` |
+
+**You need:**
+- The Japanese version of the game, title ID `00040000000FA600`. It is not included. If it's already installed, you don't have to reinstall or patch it: the translation is a folder that sits next to it.
+- For a 3DS: custom firmware with Luma3DS. An unmodified 3DS can't use the translation.
+
+## Install
+Your saves are not touched, and existing saves keep working.
+
+**Azahar (PC)**
+1. Close the game. Right-click it in Azahar's game list and choose **Open > Mods Location**. A folder named `00040000000FA600` opens.
+2. Open the folder `00040000000FA600` in the zip. Copy `exefs` and `romfs` from it into the folder that Azahar opened.
+3. Start the game. The menus are now in English.
+
+**Modded 3DS (Luma3DS)**, not yet tested on a real 3DS
+1. Turn the 3DS off and put its SD card in your computer. Copy the folder `luma` from the zip to the top level of the card and let it merge.
+2. Put the card back. Hold SELECT while turning the 3DS on, switch on **Enable game patching**, and press START.
+3. Start the game.
+
+**Update:** delete the old folder `00040000000FA600` in `load/mods` (Azahar) or `luma/titles` (3DS), then install the new version.
+
+**Uninstall:** delete that same folder, and the game is Japanese again. Don't delete the folder of the same name inside `sdmc` or `title`: that is the game itself.
+
+## If it doesn't work
+- **The game is still in Japanese:** check the path. It must be `load/mods/00040000000FA600/romfs` (Azahar) or `luma/titles/00040000000FA600/romfs` (3DS), without a second `00040000000FA600` folder inside the first.
+- **Still in Japanese on a 3DS:** check that **Enable game patching** is on in Luma's settings.
+- **Only some of it is in English:** the copy may be incomplete. Delete the folder and copy it again.
+- **The mod folder doesn't match the game:** only the Japanese version with the title ID above is supported.
+
+**To report a problem,** open an [issue](../../issues) with a screenshot, the scene or menu, the version number, and whether you play on Azahar or a 3DS.
+
+## What is translated
+**In English:** the whole story, side stories, challenge and system scenes, phone mails, menus, popups, help pages, items, outfits and song titles. Song lyrics are in romaji.
 
 **Still in Japanese:** the voices, about 60 names in the staff credits, the game's name on the HOME Menu, the electronic manual, the title card in the opening movie, the logo, and signs in some backgrounds.
 
-**Tested:** in the Azahar emulator, but not every scene yet. Not tested on a real 3DS.
-
-### Installing
-There is a ready-made folder for each system. The zips are not in this repository because they contain modified game files. Your saves are not touched.
-
-**Azahar (PC)**, with the zip named "Azahar":
-1. Close the game. Right-click it in Azahar's game list and choose **Open > Mods Location**.
-2. Copy `exefs` and `romfs` from the zip's folder `00040000000FA600` into the folder that opened.
-3. Start the game.
-
-**Modded 3DS (Luma3DS)**, with the zip named "3DS-Luma":
-1. Copy the folder `luma` from the zip to the top level of the SD card and let it merge.
-2. Hold SELECT while turning the 3DS on, switch on **Enable game patching**, and press START.
-3. Start the game.
-
-**Updating:** delete the old folder `00040000000FA600` in `load/mods` (Azahar) or `luma/titles` (3DS), then copy the new one. **Removing:** delete that folder.
+**Not checked in the game yet:** the calendar, day-off visits, many side stories and challenges, most song title art, AR with a real card, StreetPass exchanges, and anything on a real 3DS.
 
 ## Status
-Version 0.9.0: 32,811 of 32,811 text units translated and reviewed. See `CHANGELOG.md`, `notes/audit.md` (what was checked and what stays Japanese) and `notes/testing_todo.md` (what still has to be seen in the game).
+Version 0.9.1: 32,811 of 32,811 text units translated and reviewed. See `CHANGELOG.md`, `notes/audit.md` (what was checked and what stays Japanese) and `notes/testing_todo.md` (what still has to be seen in the game).
 
 ## For developers
 This repository holds tools, notes and our English text only, **no game files**.

@@ -243,3 +243,7 @@ The pilot covered 550 units (00mainN010, 00mainN020, 01mainN010).
 - Thirteen texts sat inside the program code and were missed by the first inventory (mail sender name, card, StreetPass and SD messages). They are in `1_popups.txt` under `# @popup`.
 - The 25 CD pictures of Song Select (`layout_songselect`, `bgmNN.bclim`) carry titles too. `build_titles.py` redraws the 19 with Japanese on them; the picture under the lettering is filled in from its surroundings.
 - To test a late scene in the test copy: `make_scene_jump.py`, then keep only the first lines and the part to see. **Cutting inside a branch block gives "Script Error"**, so an error after a cut says nothing about the real scene; replay it whole.
+
+## Text outside the usual string tables (2026-12-23)
+- The name entry of a new game uses two UTF-16 texts: the keyboard hint at 0x24DCE6 and the confirmation popup at 0x1AF874, inside the program code. `build_menu_text.py` (`WIDE`) checks an md5 before it replaces them. A scan of the patched program in Shift-JIS, UTF-8 and UTF-16 at every offset finds no other visible Japanese text.
+- Dialogue lines: 232 px is the hard limit, but lines over about 226 px touch the frame. `scripts.py` wraps at 226 where the box still fits in three lines, and `raise_menu_limits.py` sets the letter spacing of the dialogue window from 2 to 1.8.

@@ -36,6 +36,7 @@ import sys
 sys.stdout.reconfigure(encoding="utf-8")
 
 SCRIPT_DIRS = ["script/main", "script/sub", "script/system", "script/99other"]
+NEAT_WIDTH = 226  # wider lines touch the frame of the text box
 MAX_WIDTH = 232
 MAX_LINES = 3
 CHOICE_MAX_CHARS = 15  # game shows at most 15 characters per choice; >30 bytes = Script Error
@@ -235,7 +236,12 @@ def wrap(text, max_width=MAX_WIDTH):
 
 
 def en_to_lines(en):
-    return [game_text(l.rstrip()) for l in wrap(normalise(en))]
+    """Wrap at NEAT_WIDTH, so letters stay off the frame. A box that would then need a 4th line uses more width."""
+    for width in (NEAT_WIDTH, NEAT_WIDTH + 3, MAX_WIDTH):
+        lines = wrap(normalise(en), width)
+        if len(lines) <= MAX_LINES and max(text_width(game_text(l.rstrip())) for l in lines) <= width:
+            break
+    return [game_text(l.rstrip()) for l in lines]
 
 
 # ---------------------------------------------------------------- commands

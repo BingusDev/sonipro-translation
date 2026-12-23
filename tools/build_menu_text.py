@@ -8,6 +8,7 @@ pooled, the English is packed into it and the pointers are updated. Text inside 
 (below 0x20b000) stays in place and must fit. The patch holds only our own text and new
 pointers. REVIEW.txt (Japanese next to English, local use only) must stay in work/.
 """
+import hashlib
 import collections, glob, os, re, struct, sys
 
 import numpy as np
@@ -33,8 +34,9 @@ CODE = [
     (0x205890, 0xE3A0500C, 0xE3A05030), (0x2058A8, 0xE350000C, 0xE3500030),
 ]
 
-# UTF-16 text handed to the system keyboard: (offset, English). It stays in place, same length or shorter.
-WIDE = [(0x24DCDC, "Enter name (max 6)")]
+# UTF-16 text (the name entry of a new game): (offset, start of the md5 of the Japanese, English).
+# It stays in place, same length or shorter. Offsets may be odd multiples of 2: check the md5.
+WIDE = [(0x24DCE6, "14b7d780", "Enter name (max 6)"), (0x1AF874, "21b96e5d", "Use the name\n[%ls]?")]
 
 # Text boxes, measured from the layouts: (width px, character spacing, font scale, lines).
 # "# @kind" in a text file sets the kind for the lines after it.
@@ -98,10 +100,11 @@ def main():
     for addr, old, ins in CODE:
         assert struct.unpack_from("<I", c, addr - BASE)[0] == old, hex(addr)
         struct.pack_into("<I", new, addr - BASE, ins)
-    for o, en in WIDE:
+    for o, md5, en in WIDE:
         end = next(i for i in range(o, len(c), 2) if c[i : i + 2] == b"\0\0")
+        assert hashlib.md5(c[o:end]).hexdigest().startswith(md5), "wrong place %#x" % o
         raw = en.encode("utf-16le")
-        assert len(raw) <= end - o, "keyboard hint too long"
+        assert len(raw) <= end - o, "UTF-16 text too long"
         new[o:end] = raw.ljust(end - o, b"\0")
     for f, n, o, en in rows:
         if o in KEEP:
