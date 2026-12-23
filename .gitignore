@@ -10,3 +10,4 @@ build/
 *.arc
 __pycache__/
 notes/screens/
+dist/

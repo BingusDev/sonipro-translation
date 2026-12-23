@@ -1,5 +1,5 @@
 # To check in the game
-Holden (2026-12-22) wants translating finished before more testing. This is the running list; tick items off when seen on screen.
+The user (2026-12-22) wanted translating finished before more testing. This is the running list; tick items off when seen on screen.
 
 Seen so far (build 37cddce): title, load, main menu, Options, Free Mode, Library, Status, Profile, outfit names and descriptions, StreetPass phrases, Yes/No popup, start of the story.
 
@@ -22,3 +22,9 @@ Seen so far (build 37cddce): title, load, main menu, Options, Free Mode, Library
 Shop*, mail with sender name*, office menu and its help*, challenge 99challengeN010 with results*, chapter 11 and 13 gaps* (parts of 11mainN050 and 13mainN010), one chapter 4 scene with a complete photo shoot*, one side story (04osubN011)*, live with long lyric lines and results*, Song Select with four CDs*.
 
 Not reached: concert tickets, the handwritten letter, staff credits, calendar, day-off visits, AR, downloadable content, StreetPass messages, route versions of the side stories, the gaps in chapters 3, 6 and 10, most songs' lyrics and title art.
+
+## Added by the audit (`audit.md`), not seen yet
+- [ ] Popup "Return to the main menu?"
+- [ ] Hint on the keyboard when entering the player name (new game)
+- [ ] A modded 3DS (never tested)
+The build of version 0.9.0 was started in the test copy without looking at the screen: the program patch and the files load, and it kept running.

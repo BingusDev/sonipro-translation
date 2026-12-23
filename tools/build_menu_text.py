@@ -33,6 +33,9 @@ CODE = [
     (0x205890, 0xE3A0500C, 0xE3A05030), (0x2058A8, 0xE350000C, 0xE3500030),
 ]
 
+# UTF-16 text handed to the system keyboard: (offset, English). It stays in place, same length or shorter.
+WIDE = [(0x24DCDC, "Enter name (max 6)")]
+
 # Text boxes, measured from the layouts: (width px, character spacing, font scale, lines).
 # "# @kind" in a text file sets the kind for the lines after it.
 KINDS = {
@@ -95,6 +98,11 @@ def main():
     for addr, old, ins in CODE:
         assert struct.unpack_from("<I", c, addr - BASE)[0] == old, hex(addr)
         struct.pack_into("<I", new, addr - BASE, ins)
+    for o, en in WIDE:
+        end = next(i for i in range(o, len(c), 2) if c[i : i + 2] == b"\0\0")
+        raw = en.encode("utf-16le")
+        assert len(raw) <= end - o, "keyboard hint too long"
+        new[o:end] = raw.ljust(end - o, b"\0")
     for f, n, o, en in rows:
         if o in KEEP:
             problems.append("%s:%d %#x is a script keyword and must stay Japanese" % (f, n, o))

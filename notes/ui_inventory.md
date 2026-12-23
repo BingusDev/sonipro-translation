@@ -70,10 +70,8 @@ These are fixed slots, so longer English needs a pointer change or free space. D
 - `script/flow.tbl`: mail titles, challenge names, tasks and places (`build_mail.py`)
 - `mail/`, `challenge/*.txt`: mail and challenge text (`build_mail.py`)
 
-## 4. Not checked yet
-- Layout text panes (BCLYT `txt1`)
-- 3D backgrounds and models (posters, signs)
-- HOME menu title and icon (`exefs`)
+## 4. Checked in the audit
+Layout text panes, 3D backgrounds and models, HOME Menu title and icon: see `audit.md`.
 
 ## Plan for the proof of concept
 1. One `code.bin` pop-up translated through a patch.

@@ -86,6 +86,7 @@
 0x20b754 0x20bdb8 | Image deleted.\nThere are no more images to save. Closing image saving.
 0x20bacc 0x20be1c 0x20c320 | No SD Card inserted.\nDownloadable content can't be used.\nTurn the system's power off before you insert or remove an SD Card.
 0x20c430 0x20c650 0x20c6f8 0x20c994 | Return to the title menu?
+0x20c628 | Return to the main menu?
 0x20c4a4 | SD Card not recognized.\nPress the B Button to close the photo album and return to the Library.
 0x20c508 | The SD Card was removed.\nPress the B Button to close the photo album and return to the Library.
 0x20c564 | There is no saved data.\nPress the B Button to close the photo album and return to the Library.
@@ -131,3 +132,15 @@
 0x122868 | Redeemed
 0x1a2040 | First StreetPass!
 0x1a2308 0x1a275c | StreetPassed %d times.
+# fallback page of the key help window (used when a screen has no list of its own)
+# @key
+0x2395b8 | Help: A
+0x2395bf | Help: B
+0x2395c6 | Help: +Control Pad up/down
+0x2395d6 | Help: Circle Pad up/down
+0x2395e4 | Help: R
+0x2395eb | Help: +Control Pad left/right
+0x2395fb | Help: Circle Pad left/right
+0x239609 | Help: START
+0x239614 | Help: X
+0x23961b | Help: Y

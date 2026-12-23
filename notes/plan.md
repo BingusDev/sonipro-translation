@@ -1,4 +1,4 @@
-# Risks and plan (draft, waiting for user approval)
+# Risks and plan (the original plan, approved 2026-12-22; kept for reference)
 
 ## Biggest risks
 1. **Text box width and the overflow error.**
