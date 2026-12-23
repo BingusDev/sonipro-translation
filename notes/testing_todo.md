@@ -16,4 +16,9 @@ Seen so far (build 37cddce): title, load, main menu, Options, Free Mode, Library
 - [ ] Romaji lyrics in live shows: line fits, timing, ☆ and ♪ show; listen for "123" in Jyonetsu Rocket, hoho/hoo in cd08 (Namida), yuku/iku in cd15 (SPACESHIP)
 - [ ] Song list (25 lines) and the six concert tickets in the ending pictures
 - [ ] Staff credits scroll without clipping
-- [ ] Install the finished build in the real Azahar (backup first), then compare the folders
+- [x] Install the finished build in the real Azahar (backup first), then compare the folders Done 2026-12-22, 1,131 files match; title screen reached.
+
+## Seen 2026-12-22 in the test copy (scenes marked * were opened with the scene jump)
+Shop*, mail with sender name*, office menu and its help*, challenge 99challengeN010 with results*, chapter 11 and 13 gaps* (parts of 11mainN050 and 13mainN010), one chapter 4 scene with a complete photo shoot*, one side story (04osubN011)*, live with long lyric lines and results*, Song Select with four CDs*.
+
+Not reached: concert tickets, the handwritten letter, staff credits, calendar, day-off visits, AR, downloadable content, StreetPass messages, route versions of the side stories, the gaps in chapters 3, 6 and 10, most songs' lyrics and title art.
