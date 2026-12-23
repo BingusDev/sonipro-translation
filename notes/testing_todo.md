@@ -13,6 +13,7 @@ Seen so far (build 37cddce): title, load, main menu, Options, Free Mode, Library
 - [ ] Phone mails: rows break where we put them (needs the program patch), scrolling, picture symbols, the three reply buttons, titles in the list
 - [ ] Challenge screen: text fits 7 rows, names, tasks and places not cut
 - [ ] Song title art in live shows (all songs, "Arrange ver" tag), the Kichijoji title on the tutorial picture, the handwritten letter
+- [ ] Romaji lyrics in live shows: line fits, timing, ☆ and ♪ show; listen for "123" in Jyonetsu Rocket, hoho/hoo in cd08 (Namida), yuku/iku in cd15 (SPACESHIP)
 - [ ] Song list (25 lines) and the six concert tickets in the ending pictures
 - [ ] Staff credits scroll without clipping
 - [ ] Install the finished build in the real Azahar (backup first), then compare the folders

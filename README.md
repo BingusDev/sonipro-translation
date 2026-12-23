@@ -24,7 +24,8 @@ This repository holds tools, notes and our English text only. **It contains no g
 - **Phone mails (113), challenge texts (76) and their 215 titles:** translated and reviewed; not seen in-game yet.
 - **Staff credits:** roles, companies, characters, songs and names with a known spelling are done (192 of 267 entries). About 60 staff names stay in Japanese (user decision): their reading is not verified.
 - **Song title art and the handwritten letter:** redrawn in English; not seen in-game yet.
-- **Not finished:** lyrics (style choice waiting for the user).
+- **Song lyrics:** romaji for all 24 files (user decision); not seen in-game yet.
+- **Next:** the complete in-game test (`notes/testing_todo.md`), then the install.
 - See `notes/plan.md` and the end of `notes/decisions.md`.
 
 ## Tools

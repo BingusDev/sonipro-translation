@@ -109,4 +109,7 @@ Newest at the bottom. Each entry is dated and notes who decided.
 - **2026-12-23, user (song title art):** option A, each title redrawn in English in its own style, with the official romanised titles. Done in `tools/build_titles.py`. The small Japanese repeat under the Jyonetsu Rocket logo is removed.
 - **2026-12-23, user (handwritten letter):** option C, round and bold lettering (Comic Sans). The letter says "Dear Producer", following the "never Producer-san" rule.
 - **2026-12-23, user (staff names):** option A, the roughly 60 names with an unconfirmed reading stay in Japanese.
-- Lyrics: style still open.
+- **2026-12-23, user (lyrics):** "I'd rather have romanji instead of a translation." Romaji for all 24 files; this replaces the English option.
+  - Style: Hepburn, particles wa/e/o, long vowels written out (ou, uu, oo), no macrons. Loanwords and lines already in English are in English. Arranged versions with the same text are identical.
+  - "123" is written "One two three" (reading not confirmed). In the arranged Jyonetsu Rocket (cd24) line 9 the game text has a likely typo; "karenai" follows the published lyrics.
+  - Second review done. Readings checked against published furigana only for Jyonetsu Rocket, BLUE STAR! and Hatsukoi Flashlight. Not confirmed: cd08 line 9 (hoho/hoo), cd15 line 16 (yuku/iku), cd17 lines 8 and 28 (itte).
