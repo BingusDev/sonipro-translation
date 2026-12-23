@@ -1,0 +1,39 @@
+@file sub/07osubB011
+# Outing to JET RECORDS: Kurumi orders Sonico to stare Hibiki down without a word. Hibiki thinks she has gone deaf and dials for an ambulance.
+0000 | Let's go to JET RECORDS today.
+0001 | Y-yes! That's Komatsuri-san's place!
+0002 | That one's always yappin' her head off. So damn noisy.
+0003 | ...Well, that's exactly why there's somethin' we can try out there.
+0004 | T-try out... What do you mean...?
+0005 | Yeah, listen, Sonico. From here on, ya don't say a single word to Komatsuri.
+0006 | Huh? ...Whaaaaat~!
+0007 | That reaction's why you're still green. Never flinch, just stare. That's today's special training.
+0008 | Y... yes. Auu... Got it...
+0009 | All right, let's go.
+0010 | Welcome, Sonico-san!
+0011 | ......Stare.
+0012 | Welcome, Sonico-san!!
+0013 | Uu... ......Staaare...
+0014 | ?? Sonico-san? Helloooo, hello! So, ni, co, saaaaaaan!!
+0015 | Hya... ...Uu... Staaare...
+0016 | Wh-what in the world! Is the meaning of this!?
+0017 | ...Ah! Could it be! You've been so busy that the stress has made you hard of hearing!?
+0018 | ......N-no, that's n...
+0019 | This is terrible!! An ambulance! Beep-boop-beep!! Riiing... click! Hello, is this Mr. Ambulance!?
+0020 | Gyaaah! P-please wait a second! K-Komatsuri-san! That's not it! You've got it wrong!
+0021 | W-wrong...!? Ah! Did I misdial!? In my panic, did I call number 1 instead of 119!?
+0021 ! 119: the Japanese emergency number for fire and ambulance.
+0022 | That's rushing it too much.
+0023 | Sonico, didn't I tell ya to stare 'em down and not talk, no matter what happens?
+0024 | I-I'm sorry...!
+0025 | B-but I feel bad just staying silent, and K-Komatsuri-san was so very forceful, too, so...
+0026 | Argh! That ain't it, I'm tellin' ya! Ya glare at 'em, like this...
+0027 | ------!
+0028 | Wah...! Wawawawa...!
+0029 | It looks like we still have a long way to go...
+0030 | K-Kamijou-san was... so, so scary...
+0031 | No, but she's a kind person at heart.
+0032 | She's hardening her heart for your sake, Sonico-chan.
+0033 | You'll have to live up to her expectations.
+0034 | That's... that's true, isn't it!
+0035 | G... got it. Next time, I'll do my best to staaare even harder!

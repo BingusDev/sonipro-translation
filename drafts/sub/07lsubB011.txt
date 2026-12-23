@@ -1,0 +1,21 @@
+@file sub/07lsubB011
+# After the live show, great result. Kurumi thanks her for filling in.
+0000 | Nice work.
+0001 | Th-thank you for today!
+0002 | Well, for a first time, it wasn't a bad job.
+0003 | R-really...?
+0004 | Listen, you... Don't be scared.
+0005 | ...The audience had their tails between their legs. They'd surrendered.
+0006 | S-surrendered...?
+0007 | It means that you had the whole place under your control.
+0008 | Ya still got a long way to go, though. Don't be satisfied with a club this size.
+0009 | Y... yes!
+0010 | From now on, let's go on the attack more and more.
+0011 | It'll be a problem for me if ya don't.
+0012 | A... auu... Yes...
+0013 | ......And another thing.
+0014 | ...Thanks for fillin' in. Ya saved me.
+0015 | ......Huh?
+0016 | Don't ya go standin' still in a place like this forever.
+0017 | K-Kamijou-san...
+0018 | I'm the one who should be thanking you!

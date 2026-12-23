@@ -1,0 +1,75 @@
+@file sub/07osubW032
+# Nyan Q: feel like a cat. Cats love cardboard boxes; Sonico leaps into a tiny one and gets stuck.
+0000 | All right, shall we go to Nyan Q?
+0001 | Myako-san's place! Kitties!
+0002 | Ufufu~. Let's learn from those little ones the cuteness that grabs fans' hearts tiiight~.
+0003 | Yes! How their paw pads feel, how they pounce on a cat teaser... I'll do my best to learn it all~!
+0004 | Sonico-chan? You're not just planning to play, are you...?
+0005 | Wah! Hellooo, kitties~♪
+0006 | Uuuuu... Wh... why are the kitties so very cute...!?
+0007 | Yes~, now then, let's search for the secret of these little ones' cuteness today, too~.
+0008 | Uuu~... The secret... of cuteness...
+0009 | Yes~.
+0010 | Mmmm... mmmmmm...
+0011 | Is it hard, Sonico-chan?
+0012 | I... I had one thought, when I tried imitating the kitties...
+0013 | A kitty is only a kitty when everything comes together...
+0014 | So if I only imitate one part... I don't think I can become as cute as a kitty...
+0015 | I see~. Sonico-san, you've noticed something important~.
+0016 | Well then~, how about you start by imitating their feelings~?
+0017 | Their... feelings...?
+0018 | Yes~. They do say that illness starts in the mind~.
+0019 | A-are they ill!?
+0020 | That's right~. People get weaker or stronger just by believing it~. We can even make ourselves ill~.
+0021 | Isn't that so~? Corleonis~?
+0022 | I-I see~!
+0023 | Wh-what persuasive power.
+0024 | To gain their cuteness, I think it'd be good to start by feeling what these little ones feel~.
+0025 | ...G-got it! The kitties' feelings... I'll do my very best!
+0026 | Well then~, here! It's a classic, but I've prepared this for you~!
+0027 | Wawa! Huh? Th-this is...!
+0028 | ...What's that? A cardboard box?
+0029 | Look, when I put this down in front of these little ones, like so...
+0030 | See~? Just like thiiis~.
+0031 | Wah, the cats all jumped into the box!? Wh-why...?
+0032 | You live with cats, Sonico-san, so you must know~. These little ones just love cardboard boxes~.
+0033 | Yes... My kitties love them, too. The tighter, the better, it seems, and they'll even squeeze themselves in...
+0034 | That's right~. If you knew that much, Sonico-san, then why didn't you react~?
+0035 | Oh...!
+0036 | Mmmmm... So I hadn't fully taken on the kitties' feelings yet!
+0037 | In that case~, feel what these little ones feel, more and more~...
+0038 | Y-yes! More, and more, the kitties' feelings... feel what they feel...!
+0039 | Sonico-chan... You don't have to be that serious about it...
+0040 | Here! A new box~.
+0041 | Ah...!
+0042 | Huh, Myako-san, that's a lot smaller than the one before...
+0043 | Hi-meowwwwwww...!
+0044 | Wait, S-Sonico-chan!
+0045 | Meowwww... uuu...
+0046 | ...Sonico-chan... a-are you all right?
+0047 | Y-yes~...
+0048 | Phew... That's probably enough now. Won't you come out of there?
+0049 | Y-yes~... Hup...
+0050 | ......
+0051 | ......?
+0052 | ...Uu, mmmmmm... h-huh?
+0053 | Mmm! Mmm! ...W-wawa! Nngggggh! Haah... haah... haah...
+0054 | I'm... I'm sorry~... I'm s-stuck, and I can't get out anymooore~...
+0055 | Ara ara, ufufufufu~...
+0056 | Hey, Myako-san! You did that on purpose, didn't you!?
+0057 | C-could you please help me...?
+0058 | Uuuuuuuuuuuu~... Ngyaah!
+0059 | All right!
+0060 | Fwaaaah~... ...I s-somehow managed to get out...
+0061 | I-I'm sorry for all the trouble, um... Y-you even h-helped me out, and, well...
+0062 | No, if you'd just not worry about it, that'd help me, too, in all sorts of ways... I think?
+0063 | Th... thank you very much...
+0064 | Uuu... It's difficult to fully take on the kitties' feelings...
+0065 | Oh, no, no~, not at all~! It was a great success~! You've gained one more bit of cuteness~.
+0066 | ...Well, that troubled look when you couldn't get out of the box... was cute, Sonico-chan.
+0067 | Huh...? Hauuu... P-Produceeer...!
+0068 | Oh... Sorry, sorry. Besides, look, it's fine! It's not like you could do that on stage.
+0069 | Th-that's not the problem~! Uuu...
+0070 | ...B-but... i-if you really want me to, Producer...!
+0071 | Ara ara~...?
+0072 | ...We're not doing it, okay?

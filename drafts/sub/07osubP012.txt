@@ -1,0 +1,47 @@
+@file sub/07osubP012
+# Outing to JET RECORDS: a part-time job to learn stage talk (MC). Hibiki's three rules.
+0000 | I'm thinking of going to Komatsuri-san's store today.
+0001 | Welcome! Welcome to JET RECORDS! What are you looking for today!?
+0002 | Too soon! We haven't even left the office yet! Besides, we're not going there to look for CDs.
+0003 | Mmm, so you are just window-shopping...!?
+0004 | No.
+0005 | Th-then why are we going to Komatsuri-san's store...?
+0006 | For you to perform at Bay Fest, Sonico-chan, singing and dancing aren't enough.
+0007 | You have to grab hold of the audience's hearts with your stage talk, too.
+0007 ! ＭＣ: talking to the audience between songs.
+0008 | Stage talk... That's right. Bellstar-san's stage talk is so wonderful, too...
+0009 | And someday, you'll have to surpass that as well.
+0010 | ......
+0011 | But I'm not asking for Bellstar's level yet. To share her stage, you need to make it into Bay Fest first.
+0012 | Yes... I want to get better at stage talk!
+0013 | In that case, leave it to me!! Dialogue is the "A" in the ABCs of customer service!
+0014 | By meeting customers in the field, your conversation skills are sure to shoot up, boom, boom!
+0015 | So this time, for that purpose, I'd like you to work part-time at JET RECORDS.
+0016 | You're okay with that, right, Sonico-chan?
+0017 | Y-yes! I'll do my very best to raise my skills!
+0018 | Well then, Sonico-san! If I may be so bold, I shall teach you the right attitude!
+0019 | Y-yes! Please teach me!
+0020 | Service is! Drive!
+0021 | Service is! Drive!
+0022 | Response is! Energy!
+0023 | Response is! Energy!
+0024 | Emotion is! Hibiki!
+0024 ! 響き "resonance" is also her name, as in her motto "Drive! Energy! Hibiki!"
+0025 | Emotion is! Hibiki!
+0026 | Very good! Keep these ＜１＞three rules＜１＞, polish your service, and stage talk will be a piece of cake!
+0027 | Oooh~! That's so reassuring!
+0028 | W-w-wait a second! Is that really all there is to it!?
+0029 | Producer! Your understanding is still lacking!
+0030 | Customers come in a thousand types! Go by the manual, and something will surely slip through!
+0031 | So what matters is momentum! Hit them hard at the start, and then please just go with the flow!
+0031 ! A line from a text message that became famous in the 2011 sumo match-fixing scandal.
+0032 | I-I see... So that's how it is...
+0033 | Now, Sonico-san! Let us begin!
+0034 | Y-yes! I'm counting on you!
+0035 | Sonico-chan, how was it today?
+0036 | Um, I learned all sorts of things!
+0037 | The secrets of Komatsuri-san's conversation: service, response, emotion... I'm learning so, so much!
+0038 | But Komatsuri-san is the most amazing~! She chats with new customers as if they're old friends!
+0039 | Yeah, I felt that, too. She was perfectly in sync with the customers.
+0040 | Now it's a matter of... how much of what you learned you can use in your stage talk at the real show...
+0041 | Yes! ...I'll do everything I can to make good use of what she taught me!

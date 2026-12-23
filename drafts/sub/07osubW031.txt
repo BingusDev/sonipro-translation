@@ -1,0 +1,44 @@
+@file sub/07osubW031
+# Nyan Q: learning cuteness from the cats. Sonico meows so earnestly that she can't stop.
+0000 | Let's go to Nyan Q today.
+0001 | Wah... Th-then we get to see those kitties again!
+0002 | Yes~, of course~! After all, this time, those little ones are your teachers~.
+0003 | O-oh my! The kitties are my teachers!?
+0004 | That's right~. Cuteness is an idol's life. It all comes down to how lovable a character you can be.
+0005 | Let's spend time with those little ones~, and learn the secret of cuteness properly~.
+0006 | G-got it! I'll learn loooots and lots about the kitties!
+0007 | I wonder if she r-really gets it...
+0008 | Waaah~! Hello, kitties! Today, let's play together lots and...
+0009 | Let's learn the secret of cuteness while we play~.
+0010 | Ah! Th-that's right... The secret of the kitties' cuteness...
+0011 | Mm... mmmm... mmmmmmm~...
+0012 | Have you found out anything, Sonico-san?
+0013 | N-no, well, um... It's so clear to me that I can't make it out, or, um, how do I put this...
+0014 | Ev... everything about them is cute, so I d-don't know where I should start learning...!
+0015 | Ara ara, that's a problem~. Let me see~. Then why not start by imitating their cries~?
+0016 | Their c-cries...?
+0017 | Yes~, just as you did before, become one of these little ones...
+0018 | U-ummm... Meow... meooow...
+0019 | Put more feeling into it~. Yes, go ahead~.
+0020 | M-meow~, meooow!
+0021 | Not yet, not yet~. Look~, your favorite silver vine is wiggling right in front of your eyes~...
+0022 | Uuu... Mya! Mya! Myau! Mya~, mya~, myaaah!
+0023 | Mya~! Myaaah! Nnnyaaaaaah!
+0024 | Well done~. And as a reward~, here you go. Have some silver vine~.
+0025 | Nyaa~! Myau... myauuun. Purr, purr... purrrrr~...
+0026 | Mmm, that's the way~. Moe, moe~. Let's keep going just like that~.
+0027 | Myau♪
+0028 | Good work, Sonico-chan.
+0029 | Meow!
+0030 | S-Sonico-chan?
+0031 | Mya...? Wah! I-I'm sorry, I just g-got carried away...!
+0032 | Uh... o-oh.
+0033 | Oh, c-could it be that I should've kept going...!?
+0034 | No, that's enough now... Aah... I think something like this happened before, too.
+0035 | Um... now that you meowntion it... that did happen...
+0036 | ......
+0037 | ...Auu.
+0038 | Giving it your all is one of your good points, Sonico-chan, but you need to keep a cool head, too.
+0039 | Y... yes. I'm sorry...! Uuu~... I have to try harder... meow... I mean, now...
+0040 | N... no, but, well, maybe it's nice once in a while, too!
+0041 | M-meow~...

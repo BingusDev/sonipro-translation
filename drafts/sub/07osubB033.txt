@@ -1,0 +1,38 @@
+@file sub/07osubB033
+# Nyan Q: "You don't play with cats. You fight 'em." Kurumi ends up facing the cat Butcher herself.
+0000 | Let's go to Myako-san's place.
+0001 | Th-that means we get to see the kitties at Nyan Q!
+0002 | Don't gimme that.
+0003 | Oh... K-Kamijou-san...?
+0004 | Cats ain't for playin' with.
+0005 | They're for fightin'.
+0006 | F... for fighting...? Huh? Whaaat!?
+0007 | H... hello, Myako-san.
+0008 | Oh my, Sonico-san. Welcome~. And Producer, and Kamijou-san, too~.
+0009 | ...Hey.
+0010 | Pardon us.
+0011 | I'm happy that you've been coming to play so often lately~.
+0012 | We ain't here to play. ...Hey, Sonico.
+0013 | U-um, you see...! Actually... I've come to ask you about something today, um, about the kitties...
+0014 | Yes, what is it~?
+0015 | U-um... you see...
+0016 | Um... w-with a kitty...
+0017 | Mm~?
+0018 | With a kitty... uu... I r-really can't...!
+0019 | I wanna have Sonico fight a cat one-on-one.
+0020 | Oh...! Auu...
+0021 | One-on-one~?
+0022 | Yeah, one-on-one.
+0023 | For real~?
+0024 | Yeah, for real.
+0025 | But... once these little ones get going, they don't hold back at all, so it's dangerous~.
+0026 | Even you'd be in danger, Kamijou-san~.
+0027 | Ahh? What was that? You sayin' I'd be scared of these things?
+0028 | Never mind scared, you couldn't win~.
+0029 | ......Now ya said it.
+0030 | K-Kamijou-san! F-fighting really isn't...!
+0031 | Stay outta this. I'll show ya how a one-on-one's done.
+0032 | Oh n-no, Kamijou-san...
+0033 | Come on, bring out my opponent.
+0034 | Well, there's no helping it, then~. Come ooon, Butcher, come on out~.
+0035 | Meow, meow, meow-meow-meow!

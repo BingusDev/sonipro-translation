@@ -1,0 +1,27 @@
+@file sub/07osubP022
+# Outing to Chaotic Rush: make Kurumi laugh. Hibiki and Sonico burst in as a comedy duo, "Super Hibiki".
+0000 | Let's go to Chaotic Rush today.
+0001 | Oh! To see Kamijou-san! My, my, how very, very lucky!
+0002 | Is it lucky...!?
+0003 | It is! The truth is, there's something I would very much like you to do, Sonico-san!
+0004 | I-if it's something I can do! What in the world should I do?
+0005 | Yes, that is, in a word...!
+0006 | "Make Kamijou-san laugh"!
+0007 | M... make Kamijou-san laugh!?
+0008 | Yes! Your smile is super powerful, Sonico-san, but it's still far from making all mankind smile!
+0009 | And so, as the first step of the All Mankind Smile Project, I chose the always sullen Kamijou-san!
+0010 | I-I see...
+0011 | U-um, but... I don't think that I can make Kamijou-san laugh...
+0012 | It's all right! Just leave it to me, Hibiki Komatsuri, dondoko-doooon!
+0012 ! ドンドコドーン: the sound of a drum, for a confident thump on the chest.
+0013 | D-dondoko-don...?
+0014 | W-will this be all right...?
+0015 | Hey, Sonico. And Komatsuri, too...
+0016 | Hello, helloooo, everybody!!
+0016 ! はいどうも: how comedy duos greet the audience.
+0017 | P-p-pardon us for intruding!
+0018 | Ahh? What, what's goin' on?
+0019 | I'm Hibiki Komatsuri!
+0020 | M-my name is Super Sonico!
+0021 | And together!
+0022 | We are ＜１＞Super Hibiki＜１＞!

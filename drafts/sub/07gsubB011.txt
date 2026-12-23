@@ -1,0 +1,27 @@
+@file sub/07gsubB011
+# After the shoot, great result. Kurumi says only "not bad", but her tail is wagging.
+0000 | Ufufufufu... That was wonderful...!
+0001 | Truly a new sensation... An unexpected stimulus to break up dull daily life... It gives me shivers!
+0002 | Y-yes... th-thank you very much... Auu...
+0003 | U-um, it was a little embarrassing, but I'm glad that you were pleased with it!
+0004 | I think I could get a little addicted to this. Would you keep me company again, if you don't mind?
+0005 | Huh? ...Oh! Y-yes, of course!
+0006 | Well then, I look forward to the next opportunity. Good day to you...
+0007 | U-um... Kamijou-san. How did I do at today's shoot?
+0008 | Hm? Well, it wasn't bad.
+0009 | Oh... th-thank you very much!
+0010 | ......
+0011 | ...What's the matter, Sonico-chan?
+0012 | ...Oh, um... I'm sorry...!
+0013 | U-um, this is very selfish of me, but I went and thought that you might be a little happier this time...
+0014 | Uuu~... I have to try harder...!
+0015 | No, you've got it wrong, Sonico-chan.
+0016 | ...Huh? W-wrong...?
+0017 | It's the same as how you purposely acted cool toward the client, Sonico-chan.
+0018 | Look, Kamijou-san, too...
+0019 | ......
+0020 | She's really, really pleased.
+0021 | I-is that so?
+0022 | It is. So go ahead and be confident.
+0023 | Oh... y-yes!
+0024 | Kamijou-san... I'll try much, much harder!

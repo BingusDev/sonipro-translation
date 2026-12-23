@@ -1,0 +1,22 @@
+@file sub/07lsubP015
+# After the live show, poor result.
+0000 | ......
+0001 | Well, it's all up to what ya do from here.
+0002 | ...We're sorry about that.
+0003 | Th-thank you for today... Um... Where's Kamijou-san...?
+0004 | It looks like she went to get the next artist ready.
+0005 | I see...
+0006 | Hey, this is no time to be down!
+0007 | K-Komatsuri-san...!?
+0008 | Good work today, really!
+0009 | Y... yes, thank you for today...
+0010 | It's true, this time you didn't gain any altitude! So to speak, it was a failed takeoff!
+0011 | T-takeoff...?
+0012 | But these, too, are the pains of birth! If anything, we're blessed to have gotten the failure over with first!
+0013 | Th... that might be true.
+0014 | I do feel bad for the fans who came this time, though...
+0015 | What you learned today will surely lead to tomorrow.
+0016 | P-Producer... And you, too, Komatsuri-san...!
+0017 | Drive! Energy! Hibiki!
+0018 | Now! Put your spirits into it! Toward the future, take off!!
+0019 | Y-yes...! I'll put my spirits into it! I'll do my best to take off next time, without fail!

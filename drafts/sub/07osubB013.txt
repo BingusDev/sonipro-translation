@@ -1,0 +1,45 @@
+@file sub/07osubB013
+# JET RECORDS: look down on the clerk. Sonico's haughty talk collapses into polite Japanese every time.
+0000 | Let's go to JET RECORDS today.
+0001 | That's Komatsuri-san's place.
+0002 | Aah, that one's place. All right, Sonico.
+0003 | Y-yes! What is it, Kamijou-san?
+0004 | What ya don't have right now is the guts to look down on people.
+0005 | G-guts... L-look down... Uuu...
+0006 | I-is it no good if I just talk to them normally...?
+0007 | 'Course it's no good. Well, I get that you're not used to it.
+0008 | I-I'm sorry...
+0009 | So you'll do it with Komatsuri, 'cause she's a clerk. A customer's got every right to look down on her.
+0010 | I-is that so...?
+0011 | Well, they say that doing it is easier than worrying about it. Let's just go to the store for now.
+0012 | Welcome! Sonico-san!! My goodness! Even Kamijou-san! Welcome to JET RECORDS!
+0013 | Yeah... Sonico.
+0014 | Y... yes! I have so kindly come here, s-so... would you please be so good as to be grateful!
+0015 | Yes! Of course, I'm grateful, grateful, hugely grateful! Are you looking for something today!?
+0016 | U-um... th-that's... well...
+0017 | U... um, Kamijou-san...! I... I...!
+0018 | Haah... Already? You're completely hopeless.
+0019 | Listen, when you're in some kinda trouble...
+0020 | Mm-hm...
+0021 | Ya blame it all on the other person.
+0022 | Mm? ...I mean, huh, whaaat!?
+0023 | ...Um, Sonico-san?
+0024 | Oh! U-um, uh, uuuuu~...!
+0025 | Guts.
+0026 | G-guuuts...!
+0027 | Gut... H-how unexpected! You're looking for guts!?
+0028 | N-n-n-no, I are not!
+0029 | ...To th-think! That you'd make me w-w-worry about wh-what I'd like you to... want you to do for me...!
+0030 | Yes! I thought that you'd say that, so I've already prepared something right here! Ta-dah!
+0031 | W-wawa! This is...!
+0032 | Yes, handmade by Hibiki Komatsuri! This month's selection of powerful new releases!
+0033 | Please, have a listen...!
+0034 | Oh, th-thank you very much! I'll listen to it right aw...
+0035 | ......
+0036 | I-I'll listen to it... for you, if you would be so kind!
+0037 | I... I couldn't do it very well... Mmmm~...
+0038 | Well, I think that that's just like you, too, Sonico-chan, and that's fine...
+0039 | Let's go and find your own place to land.
+0040 | My own... place to land...?
+0041 | Yeah. So you don't have to force yourself.
+0042 | Oh... ehehe, thank you very much, Producer!

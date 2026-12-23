@@ -1,0 +1,61 @@
+@file sub/07osubP023
+# Outing to Chaotic Rush, a test of courage: touch Kurumi's "tail" by way of Look-That-Way. The scene stops before the game.
+0000 | Let's go to Kamijou-san's place today.
+0001 | Yes, Kamijou-san's place!
+0002 | I've been waiting for thiiis!!
+0003 | Wawa! K-Komatsuri-san...
+0004 | Sonico-san can sing and dance now, and her gravure makes full use of that bombshell body! FULL USE!!
+0005 | Um, please don't... b-bombshell... auu... Wh-when you put it like that...
+0006 | You're just one step away from a kazoe yakuman!
+0006 ! 数え役満: a top-scoring mahjong hand, reached by counting up many small bonuses.
+0007 | K-kazoe... yakuman...?
+0008 | Yes! Just one step... The one step that you're missing, Sonico-san, is this!
+0009 | I-it is...?
+0010 | Courage!
+0011 | And so! Sonico-san, let's put your courage to the test!
+0012 | Uuu... P-Producer... If anything happens, please help me, okay...?
+0013 | ...Good luck!
+0014 | Hey, it's Sonico.
+0015 | H-h-h... hello, Kamijou-san!
+0016 | Ahh? ...What's with ya, all nervous like that?
+0017 | N-no, not at all, I'm n-not nervous in the least!
+0018 | ...Oh, got a tummy ache? Don't hold it in. Look, the john's over there.
+0019 | U-um! It's not that, it's, um... well...
+0020 | ...Hey, if ya got somethin' to say, then hurry up and say it.
+0021 | I-it's... um... auu...
+0022 | S-Sonico-chan... Can she really do this?
+0023 | Yes! I'm sure Sonico-san will pull it off in style!
+0024 | That...! That thing that everyone has been wondering about forever!
+0025 | The daring feat of touching Kamijou-san's tail!
+0026 | I knew it... Anyone would wonder about that.
+0027 | And for that, I have taught her a secret plan!
+0028 | A s-secret plan...?
+0029 | U-um, i-if it's all right with you, I have j-just one favor to ask...
+0030 | I'm tellin' ya, hurry up and say it.
+0031 | Y-yes... The truth is!
+0032 | Yeah.
+0033 | Would you please play Look-That-Way with me!?
+0033 ! あっちむいてホイ: the winner of rock-paper-scissors points in a direction; the loser must not look that way.
+0034 | ...Ahh?
+0035 | At the n-next event, there's a, um, plan to play Look-That-Way with the, uh, p-performers... maybe...!
+0036 | She stumbled... Sonico-chan isn't very good at lying...
+0037 | Um, so I'd like you to be my practice partner for that!
+0038 | ...Why me?
+0039 | U-um... w-well... wawa...
+0040 | Hey, I'm askin' ya, why do I gotta do somethin' like that?
+0041 | Uuu... r... r-r... r...
+0042 | Running away, are you?
+0043 | Ahh?
+0044 | ......
+0045 | ...Sniff, sniff, sniff.
+0046 | Hey, Sonico... Who put ya up to this?
+0047 | Huh? Oh, u-um...!
+0048 | I smell a lie. Come on, spit it out. Who's this challenge from? Ahh?
+0049 | F... from Komatsuri-san... but! But... I'm the one who took it on...!
+0050 | Haha...! Not bad. You're on.
+0051 | My wonderful Look-That-Way...! In honor of your courage, I'll show it to ya!
+0051 ! ワンダフル: "wan", a dog's bark, again.
+0052 | L-Look-That-Way...? Is that the secret plan?
+0053 | Yes! When she turns to look down, that is the decisive chance to grab her tail!
+0054 | And if she grabs that defenseless downturned tail, it's a mistake! Nothing but a mere accident!
+0055 | W-will it really go that well...?

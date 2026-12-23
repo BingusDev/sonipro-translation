@@ -1,0 +1,43 @@
+@file sub/07osubP021
+# Outing to Chaotic Rush as customers: Hibiki teaches Sonico how to enjoy a live show from the crowd.
+0000 | Shall we go to Chaotic Rush today?
+0001 | Oh, yes, that's Kamijou-san's place!
+0002 | Oh! That's a good opportunity!
+0003 | A good opportunity?
+0004 | Yes! There is something I absolutely must do together with Sonico-san, just once!
+0005 | ......??
+0006 | Hello, Kamijou-san!
+0007 | Hey, Sonico. And...
+0008 | Hello.
+0009 | Hellooooooooo!!
+0010 | Shut up. You, keep it down.
+0011 | How could I possibly keep it down!? After all! From now on! It's live! Live! Live!
+0012 | Huh? Did you guys come as customers today?
+0013 | Yes! That's right! Today! We came here! To ENJOY the live show!
+0014 | Now then, Sonico-san! Here we go! Daaaaaash!
+0015 | Wawa, K-Komatsuri-san! P-please waaait!
+0016 | H-huh... They both just went and joined the live show like normal... What did we come here for...?
+0017 | To join the live show, right?
+0018 | To join... the live show...?
+0019 | Ya don't get a live show just by listenin'. Ya gotta experience it for real.
+0020 | That Komatsuri knows her music, all right. She knows how to enjoy a live show.
+0021 | How to enjoy a live show...?
+0022 | Sonico-san! Let's dive! Uoryaaaaaaaaaaaah!!
+0023 | Y-yes, h-hiyaaaaaaaah~!
+0024 | Yeaaaaaaaah, yeaaaaaaaah!
+0025 | Wawa! Hyaah! I-I'm being carried further and further awaaay~!
+0026 | Whoops! Ahahahahahaha!
+0027 | Hyowah! I-I'm going to fall...! Hyoeeeeeeeeeh~!
+0028 | ...It's t-true, I don't think I've ever seen Sonico-chan enjoy a live show that much.
+0029 | See?
+0030 | I'm baaaaack!
+0031 | Oh, welcome back, Sonico-chan. How was the live show with Komatsuri-san?
+0032 | It was so, so, soooo surprising!!
+0033 | Is that all?
+0034 | No! It was so, so much fun~!
+0035 | And I even discovered new ways to have fun, so, anyway, I was really surprised!
+0036 | Um, first, it was so full of powerrr! And what Komatsuri-san sees and feels is so different from me...!
+0037 | And then... just, all sorts of things! I found all sorts of things!
+0038 | ...I'm glad to hear that. It sounds like you'll be able to use it from here on.
+0039 | Yes! So much! I want the fans to feel the same fun that I had!
+0040 | All riiight! I'll do my best~!

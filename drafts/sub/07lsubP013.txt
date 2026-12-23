@@ -1,0 +1,16 @@
+@file sub/07lsubP013
+# After the live show, decent result.
+0000 | ...Hmm. Well, I guess that was all right.
+0001 | Keep it up... Producer.
+0002 | ...Thank you very much.
+0003 | Thank you for today! Oh... huh? Where's Kamijou-san...?
+0004 | It looks like she went to get the next artist ready.
+0005 | Good work today!
+0006 | Komatsuri-san! Thank you for today!
+0007 | Well, well, not bad at all! For a first flight, that was very well done!
+0008 | F-first flight...?
+0009 | Yes! So to speak, you got up to an altitude of 3,000 meters!
+0010 | A-altitude...? 3,000 meters...? What in the world does that mean...?
+0011 | I-I'm not sure about the units either, but... well, it means it went pretty well, right?
+0012 | Anyway, let's keep this up and aim higher and higher.
+0013 | Y-yes! I'll do my best to fly even higher!

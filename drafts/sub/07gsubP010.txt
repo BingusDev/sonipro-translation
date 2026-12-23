@@ -1,0 +1,21 @@
+@file sub/07gsubP010
+# Gravure job briefing with Hibiki as coach: a toilet maker's ad, "Bottoms: clean and bursting!" (弾ける = burst, pop, let loose). The client is a refined lady.
+0000 | Hello.
+0001 | We've been expecting you.
+0002 | I-I look forward to working with you today!
+0003 | We look forward to working with you!!
+0004 | Ufufu, such energy, how nice. You're just as your president told me.
+0005 | Y-yes! I always try to deliver powerrr~ to everyone!
+0006 | Mm-hm, that's wonderful.
+0007 | We in the toilet industry are hoping to shift to a brighter image, with someone as full of energy as you.
+0008 | This is our next slogan: "Bottoms, squeaky clean and bursting out!"
+0009 | ...I-I see~! They burst out!
+0010 | Yes. So we would love it if you could give us a "＜３＞Pop＜３＞" image for the shoot.
+0011 | Yes. So we would love it if you could give us a "＜３＞Wild＜３＞" image for the shoot.
+0012 | G-got it! I'll do my best to burst out in front of the camera, too!
+0013 | Sonico-san! Just bursting out is not enough!
+0014 | Rupture! Explode! Go at it like you're going to detonate!
+0015 | Y-yes! Rupture, explode, detonate...! ...Whaaaat?!
+0016 | In other words, the keyword is "＜３＞（課題２）＜３＞." Don't forget that, either.
+0017 | R-roger! Thank you very much for the advice!
+0018 | Well then, I'm off, full of energy!

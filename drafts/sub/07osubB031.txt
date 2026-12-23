@@ -1,0 +1,22 @@
+@file sub/07osubB031
+# Outing to Nyan Q: Kurumi can't handle Miyako.
+0000 | Let's go to Nyan Q today.
+0001 | Yes! To see the kitties and Myako-san!
+0002 | ...That one's place, huh.
+0003 | H... huh, Kamijou-san?
+0004 | What is it...?
+0005 | It's just that you suddenly look so pale, somehow...
+0006 | Um, a-are you all right...?
+0007 | Nah... It's just, how do I put it, Miyako Miya's... kinda hard for me to deal with.
+0008 | Huh? Even you have someone you can't deal with, Kamijou-san?
+0009 | Shut up. I'll kill ya.
+0010 | Eek. I-I'm sorry!
+0011 | Before Kamijou-san does something terrible to me, shall we go to Myako-san's place?
+0012 | Huh?! Y-yes!
+0013 | Hello, Myako-san!
+0014 | Oh my, Sonico-san. Welcome~.
+0015 | Oh my~, hello~ to you, too, Kamijou-san~.
+0016 | Y... yeah.
+0017 | ......My, my~?
+0018 | Ara ara~, Kamijou-san. Your tail is cute again today~.
+0019 | Huh? Wh-wh-wh-whaaaaaat?

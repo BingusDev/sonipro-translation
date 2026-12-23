@@ -1,0 +1,61 @@
+@file sub/07osubW023
+# Outing to Chaotic Rush: Black Metal Night. Miyako has Sonico perform for the least suitable audience there is.
+0000 | Let's go to Kamijou-san's place today.
+0001 | Yes, to Chaotic Rush!
+0002 | Ufufu, that's convenient~. There just happens to be something I want to try today~.
+0003 | ......???
+0004 | S-something you want to try? I have a bad feeling about this...
+0005 | Oh, Sonico and... her crew.
+0006 | Hello, Kamijou-sa... hm?
+0007 | ...Um... Isn't the atmosphere s-somehow different from usual today?
+0008 | The customers are all dressed so... well, very... aggressively.
+0009 | Y-yes, they all are... They have studs on their belts... and some have p-painted their faces white...!
+0010 | Th-there was someone with blood running down their head, too...
+0011 | They even do m-makeup like that!
+0012 | ......
+0013 | ...Th-that is makeup, right?
+0014 | Well, today's Black Metal Night.
+0015 | W-wawawa, b-black metal!
+0016 | Black metal...? I-I feel like I've heard of it somewhere...
+0017 | Well, ya know, when ya talk about black metal...
+0018 | Um~, Kamijou-san~? There's something I'd like to ask you about~.
+0019 | What is it...? Ask me what?
+0020 | Yes~. Could you let Sonico-san join in today's event~?
+0021 | Whaaat! M-me, join them!? With, w-with all those people over there...?
+0022 | W-wait just a second!
+0023 | Of all the stages, why this one!?
+0024 | We want to put her cuteness front and center, but this is totally an away game!
+0025 | Yes~, it's good because it's an away game~.
+0026 | Huh? Wh-what are you talking about!?
+0027 | If she loses her nerve over this much~, she'll soon stumble on the big stages that are to come~.
+0028 | Sonico-san's cuteness will charm even people with different values. That's today's theme~.
+0029 | B-but... all of a sudden, in front of this audience... right, Sonico-chan?
+0030 | U... uuu... u-um...
+0031 | I-it's true, I've never... had the experience of playing live for an audience like this one...
+0032 | And I do understand that the stage they want to see is completely different from my music...
+0033 | ......B-but...
+0034 | Wanna do it?
+0035 | K-Kamijou-san? Are you serious!?
+0036 | It's like Myako says.
+0037 | To play Bay Fest, ya need enough power to "make 'em get it," even folks with totally different values.
+0038 | So, Sonico... Wanna do it?
+0039 | ...I'll... do it! Please let me do it!
+0040 | All right... Listen, don't get scared.
+0041 | I don't care if this is their turf or whatever. Bite 'em with your own weapons. Got it?
+0042 | Y... yes! I-I'll throw myself at them with everything I've got!
+0043 | Go~, go~, Sonico-san~!
+0044 | Uu... I h-hope this goes well...
+0045 | Sonico-chan, good work!
+0046 | Y-yes... Thank you... for today...
+0047 | Hey, why are you so down?
+0048 | ...I-I'm sorry, Producer! I even went against what you said to get on stage... and then, like this...
+0049 | Aah... No, I was wrong about that. Just what I'd expect from Myako-san.
+0050 | ...Huh?
+0051 | ...I'm the one who's sorry. I have to believe in you more, Sonico-chan.
+0052 | Wah, oh n-no! I... But...
+0053 | True, they didn't go wild, but you did that much in an away game. It must have made you stronger.
+0054 | P-Producer...
+0055 | Besides, it looked like a few of them were quietly enjoying themselves...
+0056 | R-really...?
+0057 | I wouldn't lie to you. Let's stay on this course and polish yourself more and more!
+0058 | Y-yes! Thank you very much for your advice!

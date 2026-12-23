@@ -1,0 +1,44 @@
+@file sub/07osubB021
+# Outing to Chaotic Rush: sniff out which band is first-class. Sonico finds something great in all of them.
+0000 | Let's go to Kamijou-san's club today.
+0001 | Chaotic Rush... right!
+0002 | Yeah, sure. There's a lot I can't teach ya here.
+0003 | I-I look forward to working with you!
+0004 | You're aimin' to be first-class from here on. What d'ya think's the important thing for that?
+0005 | The i-important thing...?
+0006 | U-um... Mmm... I guess it's to do my best without giving up...!
+0007 | Nah... You're already doin' plenty of that. What ya don't have right now is...
+0008 | A nose.
+0009 | A n-nose...?
+0010 | Ya sniff out the smell that says, "This one's happenin'!" and then ya copy the happenin' parts.
+0011 | I-I see~! So that's how it is!
+0012 | Listen, at today's live show, sniff sniff... and smell out which band's first-class.
+0013 | G-got it... Sniff, sniff, I'll give it a try!
+0014 | Now then... How was it, Sonico-chan?
+0015 | Y-yes! Everyone gave such a wonderful performance...!
+0016 | From beginning to end, I couldn't take my eyes off them for a second!
+0017 | Hey, d'ya remember what I told ya?
+0018 | Huh... oh...
+0019 | I told ya to sniff out which band's first-class, didn't I?
+0020 | Y-yes...
+0021 | Which band did ya think was good?
+0022 | U-um... w-well, that's...
+0023 | That's?
+0024 | ...I-I'm sorry!
+0025 | Ahh...?
+0026 | I... couldn't choose...
+0027 | Haah... Then what'd we even come here for?
+0028 | ......N-no, but, but, you see...!
+0029 | The first band was perfectly in sync, and their sound was so cool, I want to learn from them...
+0030 | The next singer sang with so much feeling, and it really showed me how important it is to read the lyrics!
+0031 | The next band had a power that leapt off the stage, or like soul making up for technique, that spirit...!
+0032 | I get it! I get it, that's enough.
+0033 | Huh... b-but then, what about what we came here for...?
+0034 | ...Nah, Sonico's right. Everyone's got somethin' that shines, no matter who they are.
+0035 | Even if they ain't first-class, there's things ya can learn from 'em.
+0036 | Y-yes! I think so, too!
+0037 | But... there's somethin' only the first-class ones have. That's a fact, too. ...Ya get it, right?
+0038 | Bellstar Hoshikage has it.
+0039 | ...Yes.
+0040 | If ya wanna catch up with her... next time, sniff sniff! Make sure ya can smell it.
+0041 | Y-yes! Sniff, sniff... I'll do my best!

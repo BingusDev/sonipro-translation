@@ -1,0 +1,17 @@
+@file sub/07lsubW013
+# After the live show, decent result.
+0000 | ...Huh. Ain't that kinda interesting.
+0001 | Hang in there... Producer.
+0002 | ...Thank you very much.
+0003 | Thank you for today~... ...Um, where's Kamijou-san...?
+0004 | It looks like she went to get the next artist ready.
+0005 | Sonico-san, good work today~.
+0006 | Wawa, Myako-san! Thank you for today~!
+0007 | There are still some parts you're not used to~, but that freshness made it a good show~.
+0008 | I think that the audience was very satisfied, too~.
+0009 | Oh... thank you very much!
+0010 | You flew properly as far as the hop and the step~.
+0011 | Then let's do our best so that you can make the jump next time.
+0012 | Y... yes! ...The jump! Right!
+0013 | Yes~, that's right~, fufufufufu~.
+0014 | I'll do my best to make sure that this leads to the next one!

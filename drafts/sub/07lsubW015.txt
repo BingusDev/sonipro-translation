@@ -1,0 +1,23 @@
+@file sub/07lsubW015
+# After the live show, poor result.
+0000 | ......
+0001 | Still a long way to go, huh.
+0002 | ...We're sorry about that.
+0003 | Th-thank you for today... Oh, wh-where is Kamijou-san...?
+0004 | It looks like she went to get the next artist ready.
+0005 | I... see...
+0006 | Ara ara~. You're so very down~.
+0007 | Myako-san...
+0008 | Good work today~.
+0009 | Thank you for today...
+0010 | Um, I did do my best to be c-cute, but...
+0011 | I don't think... it went very well...
+0012 | Ufufu. A gloomy Sonico-san is very cute, too~.
+0013 | Whaaat...! I-is that so...?
+0014 | It is~. So next time, just do it as you always do, without trying too hard, and you'll be fine~.
+0015 | Right, Producer?
+0016 | Yeah, that's right. Today was your first time, so you must have been too tense.
+0017 | Next time, I'm sure you'll do it better.
+0018 | ......
+0019 | ...Um, thank you very much!
+0020 | Ehehe... To make up for all the trouble I caused, I'll do my best not to try too hard!

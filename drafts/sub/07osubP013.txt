@@ -1,0 +1,18 @@
+@file sub/07osubP013
+# "Market research" at JET RECORDS: training the ears, with a basket full of CDs.
+0000 | Let's go to JET RECORDS today.
+0001 | Yes! A journey of a thousand miles starts with one step! Let's go and do some steady market research!
+0002 | Yes! I look forward to working with you today, too!
+0003 | ...Mmmmmm...
+0004 | U-um... Market research... What exactly should I be doing for that...!?
+0005 | In a word, you'll train your ears!
+0006 | My ears...
+0007 | ...is it?
+0008 | Yes! Idols are nothing without their fans!
+0009 | You must be able to judge by instinct what kind of songs the fans will embrace!
+0010 | And so, I will now have you listen to two songs, Sonico-san!
+0011 | Please tell by ear which of the songs won more fans!
+0012 | Whaaat! Th... that's, um, a little bit difficult...
+0013 | No arguments! ...Hiyah!
+0014 | Wawaaa! K-Komatsuri-san!
+0015 | A b-basket full of CDs! What in the world...? I mean, when did she do that!?

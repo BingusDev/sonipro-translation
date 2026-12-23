@@ -1,0 +1,56 @@
+@file sub/07osubP033
+# Outing to Nyan Q: Hibiki declares it a play day and tries to get an answer out of the cats.
+0000 | Let's go to Myako-san's place.
+0001 | That means...! We get to see the kitties yet again!
+0002 | Yes! Exactly!
+0003 | And! Today is a day for play! I just decided it now!
+0004 | Wawa, a day for play? Um, aren't we going to Nyan Q for work...?
+0005 | Objectioooon!!!
+0006 | Wah! O-objection?
+0007 | Listen, Sonico-san! Playing is part of the job, too!
+0008 | Playing is... a job...?
+0009 | That's right! And if I may go further! Playing with the cats is only a sub-target!
+0010 | Playing with me, the humble Hibiki Komatsuri, is today's must-orderrrr!!
+0011 | She's making it sound plausible, but isn't that still just playing around...?
+0012 | Oh...! C-could it be! Producer!
+0013 | In other words, by playing together with Komatsuri-san, I'll learn her playfulness firsthand... Is that it!?
+0014 | Well spotted!!
+0015 | What...!?
+0016 | Now, Sonico-san! With me! With all your might! With the cats! Let us burn ourselves out completely!
+0017 | Y-yes! Well then! Today, I'll play with all my might!
+0018 | I'm absolutely sure she only just made that up...
+0019 | Hello, Myako-san!
+0020 | ...Hello.
+0021 | Oh, Sonico-san~. And you, too, Producer~. Welcome~.
+0022 | Myako-san! Kitties! Hellooooooo!!
+0023 | Yes, hello to you, too, Komatsuri-san~.
+0024 | ............
+0025 | OOOOOUT!!
+0026 | Huh?
+0027 | Wh-what's the matter, Komatsuri-san!?
+0028 | Cats! I can't hear you answer at all, not one bit, not in the slightest!
+0029 | Once more...!
+0030 | Now, everybody! In a big voice! Hellooooooooo!!
+0031 | ............
+0032 | ...NO REACTION!?
+0033 | Well, of course not. You're talking to cats.
+0034 | B-but! Even if they're cats, as long as I have a sincere heart, then surely...!
+0035 | No, no, it doesn't work that way...
+0036 | Yes~, now then, everyone~, it's time to eat~.
+0037 | Meow, me-meow-meooow.
+0038 | Wawa, amazing! Myako-san's dance made the kitties gather around!
+0039 | Ufufufufu~.
+0040 | Wh-wh-whaaat do you know! So communication between mankind and cats was possible after all!
+0041 | No, I'd say she's a special case...
+0042 | I can't just stand here! I must communicate with the cats through fighting spirit!!
+0043 | Cats, hello! Hello! Hibiki, Hibiki, I'm Hibiki Komatsuri!
+0043 ! Phrased like a candidate calling out their name from an election van.
+0044 | With drive, you can do anything! Drive! Energy! Hibiki!
+0045 | Komatsuri-san... was having fun with the kitties with all her might!
+0046 | Her feelings didn't seem to get through to them, though.
+0047 | ...I-is that so? I think that Komatsuri-san's serious feelings must have reached the kitties, too...
+0048 | I see... Well, if you say so, Sonico-chan, with all you know about cats, maybe they did.
+0049 | And I learned a lot, too! Komatsuri-san is so playful because she's serious about everything...!
+0050 | It's not all about learning, you know. Did you get to refresh yourself, too, Sonico-chan?
+0051 | Yes, of course! Thanks to you, I've charged up on loooots of powerrr!
+0052 | All riiight! I'll do my best next time, too~!

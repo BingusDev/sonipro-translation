@@ -1,0 +1,49 @@
+@file sub/07osubB032
+# Nyan Q: glare at Miyako until she cries. Sonico strains and makes sound effects; Miyako takes it for a staring contest and wins horribly.
+0000 | All right, shall we go to Nyan Q?
+0001 | Yes, Myako-san's place!
+0002 | Hey, Sonico. I don't like that smile of hers.
+0003 | Whaaat...!?
+0004 | So... let's go and make her cry.
+0005 | M-make her cry... Oh no... That's wrong, and I c-can't~!
+0006 | I'll teach ya how. Come on, let's go.
+0007 | W-wait a second, Kamijou-san?
+0008 | Oh my, Sonico-san. Welcome~.
+0009 | H-hello... U-um...
+0010 | Myako-san, I'm s-s-so sorry!
+0011 | Ara ara, whatever is the matter~?
+0012 | ...Uu, one, two!
+0013 | Gmmmmmmmm~...
+0014 | Ara ara? Sonico-san~?
+0015 | ...Nn! ...Nngh! ...Mmm~! ...Nnggh!
+0016 | Oh my~, what's the matter~?
+0017 | Nngh... uuu~...! Grrr... grit, grit, grit, grit~...!
+0018 | Um~?
+0019 | R... raaah~~~! Kaboom! Kablam!
+0020 | ...It's no good.
+0021 | No good... Kamijou-san? What in the world did you put into Sonico-chan's head?
+0022 | I told her to glare Miya down and make her cry.
+0023 | Told her to stare her down.
+0024 | If the one who's always smilin' gets swallowed by her glare and cries, she passes.
+0025 | P-passes... But is Sonico-chan really trying to make her cry with that?
+0026 | Whoo~...! Woooooo~...! C... cuuurse you~... I mean, no~!
+0027 | Kamijou-san's glare... Glaaare~...!
+0028 | A... ahh...? ...Maybe not... A-ahh...? ...That's not it, either...
+0029 | Mmm~...? Oh, I see~! A staring contest~...
+0030 | Well then, please excuse me while I~...
+0031 | Let's have a staring contest~, don't you laugh nooow...
+0031 ! にらめっこ: children's game; both pull faces to a chant, and whoever laughs first loses.
+0032 | Pop.
+0033 | Gy.
+0034 | Gyaaaaaaaaaaaah~!!
+0035 | S-Sonico-chan! ...She ran away.
+0036 | ...What kinda face did she make?
+0037 | And why's she scarin' people when she said it was a starin' contest...? That woman...
+0038 | Ara ara~, ufufufufufu~...
+0039 | A-are you all right, Sonico-chan...?
+0040 | U-um, um, th-that was scary...!
+0041 | I... I-I, I was the one who was supposed to scare her...
+0042 | I-I'm s-s-sorry... I f-failed...
+0043 | No, it's all right... I think that scaring Myako-san is pretty difficult...
+0044 | Well, let's take it one step at a time.
+0045 | Y-yes~...

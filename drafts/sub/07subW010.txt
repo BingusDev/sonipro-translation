@@ -1,0 +1,193 @@
+@file sub/07subW010
+# Day off, "the unexpected": eyes closed, led by the ＜３＞left hand＜３＞ to a maid cafe. Absolute territory, omurice messages,
+# then Sonico wins an arm wrestling contest (＜３＞right arm＜３＞) for handmade macarons.
+0000 | Sonico-chan, I was thinking of taking today off.
+0001 | O-off...?
+0002 | Produceeer~? The new Sonico-san's character isn't even set yet, is it~?
+0003 | It's just as you say, Myako-san. That's why the place we're heading for today is... psst, psst.
+0004 | Hmm~? Aah, I see~... Is that so~! Yes, yes~! That's a great idea~!
+0005 | U-um...
+0006 | Yes~?
+0007 | W-when you look at me while you talk like that, um, I get very, very curious...
+0008 | P-Producer? U-um... what in the world are you talking about...!?
+0009 | I'm sorry... I can't tell you yet, Sonico-chan.
+0010 | P-Producer...
+0011 | This is~ a se-cret~, just between me and the Producer, okay~?
+0012 | A s-secret...? O-oh... auu...
+0013 | No, um... Myako-san.
+0014 | Ara ara. I'm only joking~.
+0015 | When I look at Sonico-san, I just can't help wanting to tease her~. Ufufufufu~...
+0016 | I-is that... so...?
+0017 | But making people think, "Aah, I can't leave this girl alone," is an important technique, too~.
+0018 | You have a wonderful gift for it~, Sonico-san~.
+0019 | Huh? Oh, th-thank you very much...!
+0020 | ...Myako-san really isn't someone to be taken lightly...
+0021 | Producer? Did you say something just now~?
+0022 | N-no! It's nothing!
+0023 | More importantly, Sonico-chan, the theme this time is "the unexpected."
+0024 | The unexpected?
+0025 | It's a day off, but also a sort of test, to see if you react like an idol when something surprising happens.
+0026 | Well... Myako-san just now was one example.
+0027 | I-I see~!
+0028 | So, first... Will you come with me, without asking anything?
+0029 | G... got it! I... I trust you, Producer!
+0030 | All right, then...
+0031 | Have fun on your date, okay~?
+0032 | Bwah!
+0033 | A d-d-date...!?
+0034 | ...Sorry, Sonico-chan, that's not what it is.
+0035 | U-um... oh... auu...
+0036 | I'm sorry~, I got it wrong~.
+0037 | Have fun with the unexpected, okay~?
+0038 | You definitely did that on purpose...
+0039 | And so, we took a taxi and came to a certain place.
+0040 | Sonico-chan, you can't open your eyes yet.
+0041 | Y-yes! Oh, um, but...
+0042 | Hm? What's the matter?
+0043 | With my eyes closed, I can't really walk...
+0044 | Oh, sorry. Come to think of it, that's true.
+0045 | Here, hold out your left hand.
+0046 | Huh? My... hand?
+0047 | Yeah, I'll lead you by the hand. Okay?
+0048 | Huh, wah, um... but...
+0049 | Come on, there's no need to be shy. Here.
+0050 | I reached out for Sonico-chan's ＜３＞left hand＜３＞...
+0051 | Left hand
+0052 | Naughty spot
+0053 | Elsewhere
+0054 | Oh, y-yes! ...Thank you very much!
+0055 | ......
+0056 | Huh? What's the matter, Sonico-chan? You're looking down.
+0057 | U-um... Producer...
+0058 | Your hand... is so big.
+0059 | I-is it...? I don't think it's anything special...
+0060 | Hyau!? P-Producer... Wh-where are you touching...?
+0061 | Fufufu, did I surprise you?
+0062 | Y-yes... I was... so surprised...
+0063 | I haven't been able to see anything this whole time... so my heart is pounding...
+0064 | I wanted to see how you'd react to the unexpected.
+0065 | ...Does that mean that the test has already started...!?
+0066 | Well, something like that.
+0067 | P... Producer? That's, um, not my left hand...
+0068 | Well, I thought that I could lead you by pulling around here, too...
+0069 | ......
+0070 | U-um... Could it be that you're feeling shy, too, Producer...?
+0071 | N-no. Not at this point, I'm not.
+0072 | Well then, shall we go?
+0073 | Y-yes, please lead the way!
+0074 | All right, let's take off the blindfold...
+0075 | ......Mm?
+0076 | Wawa, th-this is...!
+0077 | Yes. It's what they call a "maid cafe"!
+0078 | A maid cafe... S-so that's how it is! Then I'll put on a maid outfit right away, too...
+0079 | Wait a second! Sonico-chan, that's not it.
+0080 | Huh... D-did I get something wrong...?
+0081 | Listen. Today is your day off. If you work, Sonico-chan, it won't be a day off, will it?
+0082 | Th-that's... that's... true.
+0083 | Today, let's enjoy the maid cafe together to the fullest. We'll have fun as customers.
+0084 | A-as customers...!
+0085 | That's right. It's important to look at things from the customer's point of view, too.
+0086 | I-I see~... It's true, it's just as you say, Producer.
+0087 | If that's how it is, then today I'll do my best to enjoy myself, okay?
+0088 | The maid outfits that everyone's wearing... are so, so cute!
+0089 | Yeah. Outfits like that tickle a man's heart, so they might give us ideas for your live costumes.
+0090 | B-but if I ran around on a stage in such a short skirt... um...
+0091 | It'd be risky, or rather... um, I think you'd see everything right away...
+0092 | ......
+0093 | P-Producer?
+0094 | ......
+0095 | Producer!
+0096 | Oh, y-yes?
+0097 | U-um, somehow... you seem to have a very silly grin on your face...
+0098 | Huh, u-um, no. That's not what I was looking at. Look! It's the gap between skirt and knee socks!
+0099 | Is there... s-something about that?
+0100 | That space is called "absolute territory," and it's captured men's hearts since ancient times!
+0100 ! 絶対領域 (zettai ryouiki): fan slang for the bare thigh between a skirt and knee socks.
+0101 | Wah, there's a space like that!
+0102 | That's right! It's n-not like I was staring because I had impure motives or anything!
+0103 | S-so that's how it was... I... I-I'm sorry!
+0104 | Now, let's observe it together, Sonico-chan!
+0105 | If that's how it is... got it!
+0106 | I'll observe the "absolute territory" with all my might!
+0107 | Um, Producer? What is that person over there doing?
+0108 | Oh... yeah. I think that's the omurice service.
+0108 ! オムライス: an omelette filled with fried rice, with ketchup on top.
+0109 | O-omurice...?
+0110 | Yeah. It looks like they'll draw any picture or words you like on it with ketchup.
+0111 | I see~...
+0112 | Um, it looks like that person... had them write "Summer is over."
+0113 | D-did something sad happen to them, I wonder...?
+0114 | M-maybe so.
+0115 | By the way, what would you have them write, Sonico-chan?
+0116 | M-me? W-well, let me see...
+0117 | U-um... Mmm... mmmm... Wh-when you ask me so suddenly, I'm not ready for it, so I don't know...
+0118 | Haha, you don't have to think about it that hard. Let's see. How about something you like?
+0119 | S-something I like? Th-then...
+0120 | I'd like them to write "chashu ramen"!
+0121 | W-wouldn't something like a cat be cuter...?
+0122 | Huh... oh, I-I see!
+0123 | I mean, if an omurice had "chashu ramen" written on it, that'd be pretty surreal, wouldn't it?
+0124 | Wawa, th-that's true! You couldn't really tell if it was omurice or chashu ramen anymore!
+0125 | Uuu... I-is this... the unexpected...!?
+0126 | Oh... Producer! It looks like some kind of event is starting over there!
+0127 | Hmm, is that an arm wrestling contest?
+0128 | Arm... wrestling?
+0129 | I feel like I've heard of them doing rock-paper-scissors, but you don't often see arm wrestling...
+0130 | Everyone is so, so excited! Oh, it looks like you get something if you win!
+0131 | Yeah, usually you'd get your photo taken together or a souvenir, I think...
+0132 | Oh! P-Producer! That's...!
+0133 | It says the prize is a "Moe Moe Macaron Set, Handmade by the Maids"~!
+0134 | Th... this... looks so very delicious...!
+0135 | All right! Then maybe I'll give it a try.
+0136 | Huh? Whaaaaat~! Y-you, Producer!?
+0137 | Y-yeah. It'd be terrible if you got hurt, Sonico-chan. I'll take my shirt off for you.
+0137 ! 一肌脱ぐ: "to bare a shoulder", to pitch in for someone. She takes it literally, as undressing.
+0138 | Take off your... Wawawa... My clothes would never fit you...
+0139 | I wonder if they have a maid outfit in your size, Producer...?
+0140 | ...Huh? S-Sonico-chan, I have no idea what you're talking about...
+0141 | U-um, I mean... um... On that wall over there...
+0142 | "Girls only"... "*Crossdressers welcome"... "Costumes for rent"...?
+0143 | I-I'm happy that you'd undress for me, but, um, you d-don't have to go that far for my sake...!
+0144 | Y-you've got it wrong, all wrong! I just hadn't read what it says on the wall!
+0145 | No, I'd really love to get you those macarons, Sonico-chan, but even I wouldn't go that far...!
+0146 | Huh? Oh... O-of course not! I-I was a little bit surprised, too!
+0147 | I'm surprised, too!
+0148 | Well then... I'll enter in your place, Producer!
+0149 | No, like I said, if you got hurt, Sonico-chan...
+0150 | B-but I think I'll be all right! I train my body with dancing every day!
+0151 | R-really?
+0152 | Mmm... It's true, you know? Nn... Look...
+0153 | And with that, Sonico-chan flexed the muscle of her ＜３＞right arm＜３＞.
+0154 | Now then, had she really been training...?
+0155 | Right arm
+0156 | Naughty spot
+0157 | Elsewhere
+0158 | H-how is it, Producer!?
+0159 | Mm... Yeah. If it's this solid, you should be fine.
+0160 | Hyaah! P-Produceeer! Where are you touching~!?
+0161 | As you can see, you never know what tricks the enemy will use!
+0162 | You can't let your guard down, Sonico-chan!
+0163 | I... I see~! Thank you very much for your advice!
+0164 | ...Producer? I don't think that's my arm muscle...
+0165 | No, what matters is not only the arms, but training the whole body evenly.
+0166 | Sonico-chan, it looks like your training is going well.
+0167 | Th-thank you very much...!
+0168 | Go and fight with all your might, so that you have no regrets!
+0169 | Got it! I swear to fight fair and square, for the macarons!
+0170 | Hiyah!
+0171 | Taah!
+0172 | Hup!
+0173 | Hiyaaah!
+0174 | I-I did it~!
+0175 | S-Sonico-chan... won the whole thing...
+0176 | Producer, thank you very much for cheering me on!
+0177 | Somehow I was even more fired up than usual today... It was like a mysterious power welled up in me!
+0178 | ...Wow... Macaron power.
+0179 | But... there are some things you only learn once you fight.
+0180 | Once you fight...?
+0181 | Yes! The maids are so, so cute even in the middle of a match!
+0182 | Even the sounds they made when they lost were somehow so very cute... I feel like I learned a lot!
+0183 | Yeah. When you put it that way, it was worth bringing you here.
+0184 | Being cute at any time, no matter what.
+0185 | Don't lose to the maids, Sonico-chan. Grab hold of your fans' hearts, too!
+0186 | Y-yes, I'll do my very best!

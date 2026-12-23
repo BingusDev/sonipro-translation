@@ -1,0 +1,63 @@
+@file sub/07osubW012
+# Acting practice at JET RECORDS: find the CD a yokozuna (sumo grand champion) with an injured leg would listen to before his last match.
+0000 | Let's go to JET RECORDS today.
+0001 | Yes, that's a lovely idea~. It's perfect for Sonico-san's special training~.
+0002 | I-is it perfect...?
+0003 | These days, singing and dancing aren't enough for an idol~. You need gravure, talk, and in the end, acting~.
+0004 | From here on, Sonico-san will practice playing the innocent kitty... I mean, acting~.
+0004 ! ネコかぶり: "wearing a cat", hiding one's true nature behind a meek face.
+0005 | Acting... What do you mean by that...?
+0006 | And so~, I'll now give the two of you a theme~.
+0007 | Please go and find a CD in the store that fits that theme~.
+0008 | G-got it...!
+0009 | Bring it ooon!
+0010 | JET RECORDS has been taken over...
+0011 | Yes, now then, question number one~.
+0012 | Sumo's last day. A yokozuna hurt his left leg yesterday. Which CD would he want before his match~?
+0012 ! 横綱: the highest rank in sumo.
+0013 | Hu... huh? A y-yokozuna...? Yokozuna, yokozuna... Mmmm...
+0014 | A yokozuna! That means! It's that one! Zoooooom!
+0015 | Wawawa! Komatsuri-san went off to look for a CD at incredible speed...!
+0016 | Come on~, Sonico-san, this is no time to be wondering, either~.
+0017 | Th-that's true! Um, uh... I'll g-go and look for one!
+0018 | You can do it~!
+0019 | Um... Myako-san, what in the world is the point of this?
+0020 | The idea is to become a real yokozuna and find the music he'd really listen to~.
+0021 | ......Huh?
+0022 | It's acting practice~. To play someone, it's important to have a firm image of that person~.
+0023 | Oh, I s... hm? But the person she plays... There's no way Sonico-chan would ever be cast as a yokozuna...
+0024 | Ufufufufu~...
+0025 | Thank you for waiting!
+0026 | Ara ara, that was quick~.
+0027 | Haah... haah... Thank you for waiting. I l-looked for one, too!
+0028 | Welcome back to you, too, Sonico-san~.
+0029 | Mm-hm, let me see~. First, what Sonico-san has brought is...
+0030 | A rakugo CD?
+0030 ! 落語: traditional comic storytelling.
+0031 | Y-yes! The yokozuna is competing even though he's hurt... And it's just before a big match...
+0032 | So I thought that he'd surely want to ease his nerves...! H-how is it!?
+0033 | Yes, yes~. There may be that way of thinking, too~.
+0034 | Oh, so then she passes...?
+0035 | But it still doesn't come close to Komatsuri-san's imagination~.
+0036 | ...Huh!?
+0037 | K-Komatsuri-san? What's that CD...?
+0038 | Yes! "Ambient Sounds for Games: The Wind of Mongolia"!
+0038 ! Many yokozuna of the time came from Mongolia.
+0039 | The w-wind of... Mongolia...!
+0040 | Yes! Aah, I see it! A man who mastered sumo far away, facing death, his kind eyes turned home!
+0041 | What his eyes see are mountains... and grasslands...! And what his ears hear is...!
+0042 | The wind... of Mongolia!
+0043 | Yes~. And so, it looks like Komatsuri-san has a clearer grasp of her role~.
+0044 | A-amazing, Komatsuri-san! You chose it thinking of his feelings, from his homeland to the ring...
+0045 | Uuu... I still have a long way to go...
+0046 | Th-there's no need to be down, Sonico-chan! You just have to raise your skills little by little!
+0047 | That's right~, all you can do is practice~. Imagine it clearly, and become a sumo wrestler~.
+0048 | Become one...
+0049 | Yes~. Come on~, right away, imagine it, imagine it~. Sonico-san, you're a sumo wrestler~...
+0050 | Mmm... B-become a sumo wrestler... Sumo wrestler... become one... Mmmmmmm!
+0051 | ...First! ...Hup... I put on the belt~, ...hiyah, I stomp my feet~... And then...
+0052 | ...Ummm... collision practice...?
+0053 | ......
+0054 | Produceeer~? What are you imagining~?
+0055 | N-no! Nothing!
+0056 | Ufufufufu~?

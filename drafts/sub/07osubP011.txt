@@ -1,0 +1,35 @@
+@file sub/07osubP011
+# Outing to JET RECORDS: a day as a shop clerk, to learn to sense what the audience wants.
+0000 | Let's go to JET RECORDS today.
+0001 | Oh! That's my store! Very well! Then let us be off! Let's goooo!!
+0002 | Yes... Oh, huh...? Wawawa! P-please wait, Komatsuri-saaan!
+0003 | Sh... she's gone... What i-incredible energy!
+0004 | Yeah. I haven't even explained why I chose JET RECORDS...
+0005 | U-um, Producer, for what reason were you planning to go to Komatsuri-san's store?
+0006 | Actually, Sonico-chan, I want you to be able to sense what the fans want before they even ask.
+0007 | Understand what everyone wants... before they ask?
+0008 | That's right. Like "Today's audience wants to let loose more," or "They're hoping for a mellow song."
+0009 | If you can sense those needs and answer them, the live show will get more and more exciting.
+0010 | I-I see~! Just what I'd expect from you, Producer!
+0011 | That's true... If I knew what the audience wants from me, I feel like I could get much closer to them!
+0012 | Right, right. And I thought the quickest way to learn that might be a customer service job.
+0013 | Got it! I'll learn a lot about how everyone feels from working in customer service!
+0014 | Yeah. Well then, shall we go to Komatsuri-san's store?
+0015 | I've been waiting for you, Sonico-san! Now, would you change into these clothes right away!?
+0016 | K-Komatsuri-san... You're all prepared! Mm...? B-but why...?
+0017 | You haven't heard what the Producer has in mind, Komatsuri-san...!
+0018 | Fufufu! I see through it all! ...Every last bit of it!!
+0018 ! まるっとおみとおしだ: the catchphrase of the TV drama "Trick".
+0019 | After all, I'm the clerk of clerks! I knew what you came here for before I even flew out of the office!
+0020 | The Producer's needs are right in the palm of my hand!
+0021 | S... so that's how it is! You're amazing, Komatsuri-san!
+0022 | Now, this is no time to be surprised! Let's grab hold of the customers' needs together!
+0023 | Y-yes! I'll do my best!
+0024 | Uuu... I wasn't really able to grab hold of "the customers' needs"...
+0025 | Y-you think so...? To me, it looked like your hard work did grab the customers' hearts, Sonico-chan.
+0026 | I-is that so...? Um, if it made them happy, then I'm glad, but...
+0027 | ...Maybe seeing you work that hard, Sonico-chan... is what the customers needed.
+0028 | Uuu...? Working harder to understand what they want is what they want, so to know that, I have to work...
+0029 | Mmmmmmm...? Wh-what should I do...!?
+0030 | N-no, never mind! Don't think about it too hard. Just do your best like you always do, and you'll be fine.
+0031 | Y-yes... g... got it!

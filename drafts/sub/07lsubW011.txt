@@ -1,0 +1,21 @@
+@file sub/07lsubW011
+# After the live show, great result.
+0000 | ...I see.
+0001 | Yeah, I might just look forward to seein' that in a big venue. See ya, Producer.
+0002 | Oh... thank you very much.
+0003 | Thank you for today~! ...H-huh? Where's Kamijou-san...?
+0004 | It looks like she went to get the next artist ready.
+0005 | Good work today~.
+0006 | Myako-san! Thank you for today~!
+0007 | It was a veeery good show~.
+0008 | Oh, thank you very much! I sang with all my might!
+0009 | Um, was I properly able to help out...? What did the audience...
+0010 | Yes, it was much more than help. Hop, step, juuump~. Fly away, beyond the sky~.
+0011 | No, that's flying too far.
+0012 | Did I fly too far!?
+0013 | No, no, that's not what I meant.
+0014 | ...But, Sonico-chan, it's true that you did a good job.
+0015 | At the very least, I think the audience at Chaotic Rush has accepted the new Sonico-chan.
+0016 | ...Oh, what a relief...
+0017 | From here on, let's keep polishing this direction more and more.
+0018 | Y... yes! Next time, I'll do my best to jump much, muuuch further!

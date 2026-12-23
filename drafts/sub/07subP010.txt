@@ -1,0 +1,153 @@
+@file sub/07subP010
+# Day off at a GT car race: beef skewers (sauce on her ＜３＞chin＜３＞), a character-painted race car, race queens and Sonico's jealousy,
+# dust in her ＜３＞eye＜３＞. Back at the office, Hibiki sulks at being left behind.
+0000 | Sonico-chan. Let's take today off.
+0001 | O-off...?
+0002 | Wait just a minuuuute!!!!
+0003 | Producer! That won't do! Such a weak-kneed attitude just won't do!
+0004 | The Sonico-san remodeling project has only just begun! Even one day off is a delay we can't make up for!
+0005 | What decides victory is speed! Yes, Sonico-san must aim to be the fastest in the world!
+0006 | Exactly! That's why I thought we'd go and see the fastest in the world today.
+0007 | The fastest in the world...?
+0008 | S-so this is... the place where you can see the fastest in the world!
+0009 | Yeah, it's a race circuit.
+0010 | So that means, F1...?
+0011 | ...That's what I wanted, but you can't just see Formula One any time you like.
+0012 | Today is a GT car race. The president said, "I got you special seats, so go and learn something."
+0013 | Th-thank you very much! GT cars, is it!
+0014 | Yeah. They race modified versions of cars that are sold to the public. Still, they're really fast.
+0015 | Wow! There are so, so many people here to watch, too!
+0016 | That's how many people are captivated by it.
+0017 | It's a completely different field, but I'm sure there are hints for the stage hidden here, too.
+0018 | I-I see~...!
+0019 | Got it! I'll search this circuit for the secret of drawing people in!
+0020 | Mmmm... The secret is... where... where could it be...
+0021 | Oh, Producer! What in the world is that over there...?
+0022 | Beef skewers... I think.
+0023 | It looks like there's a line!
+0024 | Just like the name says, it's beef grilled on skewers... Come to think of it, I heard they're famous here...
+0025 | Famous... Now that you mention it, something... smells so, so good...
+0026 | Um, wait here a second.
+0027 | Here, Sonico-chan. I got you one.
+0028 | I-I'm sorry! You went out of your way to buy it for me...
+0029 | Come on, we know each other too well to be formal now. Here, eat it while it's warm.
+0030 | Wh-while it's warm... Auu...
+0031 | Here you go.
+0032 | Th-thank you very much! Well then, I'll take you up on that...
+0033 | Thanks for the food! Nom, mmph, mm... mm, mmmm~!
+0034 | How is it, Sonico-chan?
+0035 | Y... yes! It's nice and chewy, and the taste of the beef just oozes out...
+0036 | It's really, really delicious!
+0037 | So this is also a secret of how the circuit draws people in!
+0038 | It's true, winning over people's stomachs is one way. There are lots of stalls with plenty to eat...
+0039 | Although it might be hard to use that in your live shows, Sonico-chan...
+0040 | Oh, th-that might be true...
+0041 | ...Sonico-chan? Can I have a second? There, on your chin.
+0042 | Huh, oh, my ch-chin...?
+0043 | You've got sauce from the beef skewer dripping there. I'll wipe it off for you.
+0044 | Wawa, no, you don't have to...
+0045 | It's fine, it's fine. Come on, stay just like that. I'll get your ＜３＞chin＜３＞...
+0046 | Chin
+0047 | Naughty spot
+0048 | Elsewhere
+0049 | Oh, u-um... I-is it gone...?
+0050 | Yeah, it's all gone.
+0051 | Oh... Th-thank you very much...
+0052 | Hyau! P-Producer!? Y-you don't have to wipe me there...!
+0053 | Hm... Oh, is that right?
+0054 | ...Producer? Um, where are you wiping?
+0055 | Sorry, sorry. My hand just slipped...
+0056 | Oh... huh? Producer! What in the world is that crowd over there?
+0057 | Oh, you're right. There's a crowd... Let's go and have a look.
+0058 | Wawa! There's a wonderful car, Producer!
+0059 | Ah, this is... an interesting collaboration.
+0060 | What's painted on it is... some kind of character...?
+0061 | Yeah. There've always been cars with mascots and characters, but lately race cars have them, too.
+0062 | Oh, now that you mention it, someone once made a car with my photos on it, too!
+0063 | Yeah, that's right, they did.
+0064 | Mmmm... Next to the other teams, it really, really stands out...
+0065 | Oh... And the fans have a bit of a different feel from the other teams' fans, don't they...?
+0066 | Yeah. I hear that thanks to this, people who had no interest in cars have started coming to races.
+0067 | I-I see~! Appealing to new customers is very important, isn't it...!
+0068 | Right. You might win new fans, too, by showing a new side of your charm, Sonico-chan.
+0069 | What matters is the will to take on a challenge.
+0070 | Yes! I want to take on more and more new things, too!
+0071 | Yeah. If you do that, I'm sure you'll... be able to catch... everyone's... eye...
+0072 | Hm? ...Producer? U-um...
+0073 | Wow... That race queen over there... Th-that's quite... a daring outfit...
+0073 ! レースクイーン: models in revealing costumes who promote the teams at Japanese races.
+0074 | Wah...! Wh-where are you looking!?
+0075 | Huh, n-no, nowhere in particular...
+0076 | R... really? Mmm... It sort of looked like you were captivated by that lady over there...
+0077 | O-oh, come on! Of course I wasn't...
+0078 | Is the secret of catching everyone's eye... sexy race queens...?
+0079 | Th-that's part of it, but... well, while we've been talking, it's about time for the race to start!
+0080 | Huh...? Oh, i-it's that time already!
+0081 | It's your day off, so let's enjoy watching the race to the fullest.
+0082 | Y-yes!
+0083 | Wow... It was over in a flash, somehow.
+0084 | Y-yes! Vrooom! Whoosh! The cars raced past, neck and neck, and round and round, through the corners...!
+0085 | S-Sonico-chan, calm down.
+0086 | Oh... y-yes... I'm sorry... I got a little bit excited...
+0087 | Well, I know just how you feel. I got excited, too.
+0088 | Seeing it for real, right in front of me, it was so, so fast that I was surprised!
+0089 | Oh... Here comes another one...
+0090 | Oh... uuu...
+0091 | Hm... Sonico-chan?
+0092 | I-I'm sorry... I got some dust in my ＜３＞eye＜３＞...
+0093 | Oh, th-that's terrible! I'll get it out for you, so hold still...
+0094 | Oh... y-yes...
+0095 | Eye
+0096 | Naughty spot
+0097 | Elsewhere
+0098 | Oh, mmm...
+0099 | There, I got it out.
+0100 | Oh... um, thank you very much...
+0101 | Nyah, P-Producer! Wh-why there of all places!?
+0102 | You m-mustn't do that, nuuu...
+0103 | See, you teared up when you told me off. That washed the dust out, right?
+0104 | ...Huh? Oh! Wh-when did that...!
+0105 | That's what I was aiming for from the start!
+0106 | S... so that's how it was~!
+0107 | Just what I'd expect from you, Producer!
+0108 | P... Producer? That isn't my eye...
+0109 | Oh, you're right. I seem to have gotten dust in my eye, too, so I can't see.
+0110 | I-is that so...! Oh, then I'll get yours, Producer...
+0111 | ...Uuu, I f-forgot, I have dust in my eye, too!
+0112 | It looks like we'd each better do it ourselves...
+0113 | Auuu...
+0114 | How was it today?
+0115 | I had to stay home aloooone!!
+0116 | I-I'm sorry... The president only gave us two tickets...
+0117 | Komatsuri-san, let's all three of us go next time!
+0118 | S-Sonico-san... How very kind you are...! Boo-hoo-hoo...
+0119 | U-ummm... How was it for you, Sonico-chan?
+0120 | Y-yes! Anyway, the speed was incredible!
+0121 | Just what I'd expect from Sonico-san! What a wonderful thing to notice!
+0122 | A world of top speeds over 250 kilometers an hour! What you need most right now is speed, Sonico-san!
+0123 | The race is won on the straights, after all!
+0124 | But a car that's nothing but fast has a pretty hard time in the corners, right?
+0125 | CRAAAAAASH, bang, clatter!
+0126 | Sh-she crashed!
+0127 | ...What a shame! What a pity! A day late and a Komatsuri short!
+0127 ! 後の小祭: a pun on 後の祭り (literally "after the festival": too late) with her own name.
+0128 | A head-on battle of speed is fun, too, but I don't think that's all there is to it.
+0129 | Which means...?
+0130 | There are all sorts of ways to have fun at a circuit.
+0131 | There were lots of things to get even people like me, who aren't into racing, excited, right, Sonico-chan?
+0132 | ...Oh, that's true! Hm...?
+0133 | The race is the main event, of course, but I felt those things were there to win new GT car fans.
+0134 | Mmm... By that, you mean... for example... the race queens... right...?
+0135 | Th-that's... yeah... That's one of them, but...
+0136 | ......
+0137 | W-well, in other words!
+0138 | The people you should be reaching out to aren't just the existing idol fans, Sonico-chan.
+0139 | Mm!? ...Oh!
+0140 | This is just one example, but with the power that Sonico-chan has...
+0141 | She might be able to win over people who aren't interested in idols, but do like rock.
+0142 | I-I see~... I'd be so happy if that happened!
+0143 | If it goes well, I thought, we might be able to win new fans.
+0144 | And so, I'll handle the cornering, and leave the straights entirely to you, Komatsuri-san!
+0145 | Yeeees! But of course! When it comes to speed, just leave it to me, Hibiki Komatsuri!
+0146 | Sonico-san! Be sure to keep up with me! Turning around and finding no one there is bullying!
+0147 | Y-yes! I'll keep right up with you, so that I can become an idol who's overflowing with speed!

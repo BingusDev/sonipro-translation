@@ -1,0 +1,15 @@
+@file sub/07lsubP010
+# Before a live show at Chaotic Rush, filling in again. Hibiki and Sonico overwhelm Kurumi, whose "tail" wags.
+0000 | Thank you very much! For inviting us to today's live show!
+0001 | Th-thank you very much!
+0002 | Nah. Sorry for makin' ya fill in for someone.
+0003 | Not at all! Even Sonico-san needs a run-up before she can fly high, high into the sky!
+0004 | A run-up...
+0005 | I-I need it!
+0006 | O... okay...
+0007 | And so, we are treMENdously grateful to you for calling us!
+0008 | W-we're grateful!
+0009 | O-oh yeah...? Well, good for you...
+0010 | It's just as Komatsuri-san says. This is a big chance to show them the reborn you.
+0011 | First of all, don't worry about what's around you, and give it a go, full of energy!
+0012 | Y-yes! My heart is pounding a little, but I'll give it a go, full of energy!

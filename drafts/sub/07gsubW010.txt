@@ -1,0 +1,33 @@
+@file sub/07gsubW010
+# Gravure job briefing with Miyako as coach: the toilet maker again, "A space of flowers, with Washlet". Sonico bites her tongue (しましゅ),
+# which Miyako declares a winning cute point. The slips spread through all four scripts ("mush", "yoush").
+0000 | Hello.
+0001 | We've been expecting you.
+0002 | We look forward to working with you~.
+0003 | T-today, um, w-we look, l-l-look forward to working with yoush!
+0004 | ...Yoush?
+0005 | I... I'm sorry... I was so nervous... that I bit my tongue...
+0006 | Ufufu, how cute. You're just as your president told me.
+0007 | We in the toilet industry, too, wish to be reborn as something cuter that everyone will love.
+0008 | Oh! That's wonderful!
+0009 | The restroom is a place where I can really relax, so if it gets cuter, I can relax even more!
+0010 | Yes. And so our slogan is, in a word, "A space blooming with flowers, thanks to Washlet."
+0011 | With your cuteness, please transform this cramped toilet into a "＜３＞Pop＜３＞" space!
+0012 | With your cuteness, please transform this cramped toilet into a "＜３＞Gorgeous＜３＞" space!
+0013 | Y-yes, I'll do my very best with all my might!
+0014 | Yes, well done~.
+0015 | Auu~, I-I'm sorry~...
+0016 | I went and bit my tongue right when I answered the client...
+0017 | Oh, no, no, that was really wonderful~. That's just how you grabbed hold of the client's heart~.
+0018 | It's what they call a moe point~.
+0018 ! 萌え: the rush of affection for something cute.
+0019 | M-moe?
+0020 | That's pretty calculating...
+0021 | Fufufu, calculating, but that's what makes it good... Making people feel that way is truly first-class~.
+0022 | Mya... Myako-san?
+0023 | That... may well be true.
+0024 | So I guess Myako-san's point comes down to "＜３＞（課題２）＜３＞." Don't forget that, either.
+0025 | Y-yes! Thank you very mush for the advice!
+0026 | Auu!?
+0027 | Wonderful~.
+0028 | W-will this be all right...?

@@ -1,0 +1,56 @@
+@file sub/07osubB023
+# Chaotic Rush: Sonico gets drunk on a non-alcoholic drink (placebo), says what she never says sober, and falls asleep smiling.
+0000 | Shall we go to Chaotic Rush today?
+0001 | Y-yes! That's Kamijou-san's club!
+0002 | Yeah. I'm gonna toughen ya up at my place, so be ready.
+0003 | Y-yes!
+0004 | H-hello...
+0005 | Well, let's start with a drink, then.
+0006 | Oh... um, yes! I'll have s--...
+0007 | W-wait a second! Kamijou-san! I-is that alcohol?
+0008 | Ahh? Are ya makin' fun of me? It's non-alcoholic.
+0009 | N-non-alcoholic? Really!?
+0010 | Ya should know by the smell.
+0011 | That's asking too much...
+0012 | Sheesh... Like I'd let an idol get into a scandal like that. Right, Sonico?
+0013 | Fweh? D-did you shay shomeshing~?
+0014 | Huh?
+0015 | Whoa! Sonico-chan! ...Are you drunk?
+0016 | N-no... it'sh n-not like that... hic. I'm not... but I feel... a li'l... shtrange~... hic!
+0017 | Shomehow~, it'sh hot... My throat'sh dry... Oh, could I have one more, pleashe... hic!
+0018 | K-Kamijou-san!
+0019 | I'm tellin' ya, it ain't alcohol! Look!
+0020 | Oh... you're right. But then, why?
+0021 | M-maybe she got drunk on the mood...
+0022 | On the mood?
+0023 | Yeah. 'Cause you went and said it was alcohol. Ya know, what's it called? Placebo?
+0024 | O-oh, come on... That's so sudden...
+0025 | Mm~? Produuucerrr~? What are you~ talking about~ over there~?
+0026 | Tell me... about it, too, pleashe... It'sh not fair... whoa, whoa...
+0027 | Whoa, watch out!
+0028 | Nn... wah... Um, I'm sorry... for all the trouble...
+0029 | Always... alwaysh... Produsher...
+0030 | S-Sonico-chan...
+0031 | But! I-I'm all right now... H-huh? Th-that'sh funny, fufu...
+0032 | Shomehow... mmm~...? The world'sh... shpinning...? No, the Earth is shpinning~!
+0033 | Uuu~... Yaaay~! Blue Shtar~! Baby, baby, baby♪ You, too, Produsher, shing with me~♪
+0034 | Round and round, round and round, round round rooound~♪
+0035 | Gyah.
+0036 | Wawa! S-Sonico-chan!
+0037 | Let her sleep.
+0038 | Huh, b-but...!
+0039 | That one's always holdin' back 'cause of other people. Ya don't often see her smilin' like that.
+0040 | N-now that you mention it...
+0041 | Ehehe... Ehehehehe... Zzz~.
+0042 | Bringin' out this natural side of Sonico is your job, too, ya know, Producer.
+0043 | Y... yes.
+0044 | Auu~, I-I'm sorry... As soon as we got to the club, I suddenly got so sleepy, somehow...
+0045 | ...No, you don't have to worry about it.
+0046 | B-but... Mmmm~... What in the world happened...?
+0047 | You suddenly fell over. ...I guess you were tired out. It happens, so don't worry, don't worry.
+0048 | B-but~...!
+0049 | But... you got a good rest, right?
+0050 | Th-that's true, but...
+0051 | ...Really, I have to get used to the new me quickly, and yet...
+0052 | Don't be down. More haste, less speed, as they say.
+0053 | Y-yes...

@@ -1,0 +1,71 @@
+@file sub/07osubP031
+# Outing to Nyan Q: Sonico must keep a cat teaser soaked in silver vine away from the cats. Miyako sends in Regulus.
+0000 | Let's go to Nyan Q today.
+0001 | That means... we get to see the kitties again!
+0002 | Oho, Sonico-san! Could it be that you wish to live like a cat!?
+0003 | Wawa, l-like a kitty...? Ummm... W-well... Mmmm...
+0004 | Fluffy, like a kitty... Rolling around... meow, meow... uu... Ehehe... That might be, just a little, nice...
+0005 | That won't doooo!!
+0006 | Hyoah!
+0007 | Listen, Sonico-san! Cats are said to sleep an average of 14 hours a day!
+0008 | You don't have that kind of time right now, Sonico-san!
+0009 | You must run around in the spirit of "Like a Rolling Stone"!
+0010 | I-I see~! A rolling stone gathers no moss!
+0011 | And so, today, let's run around with the cats to our hearts' content!
+0012 | We're going to... r-run around... with the kitties?
+0013 | Oh, Sonico-san. Welcome~.
+0014 | Hello, Myako-san!
+0015 | And hello to you, too, Producer~, and Komatsuri-san~.
+0016 | Hellooooo!!
+0017 | H-hello...
+0018 | Oh! So these cats are today's prey!
+0019 | Huh, prey?
+0020 | Yes! And what Sonico-san must protect all day today is... this!
+0021 | Th-that's...
+0022 | I-it looks... like a cat teaser...
+0023 | Indeed! And its tip is coated with special silver vine extract! It's cus-tom-MADE!
+0024 | Oh my~. These little ones are already very interested~.
+0025 | Protect that cat teaser from the raging cats to the end! That is the trial set for you today, Sonico-san!
+0026 | U-um! The kitties... seem to be very, very excited...!
+0027 | You only gain experience points by defeating strong enemies!
+0028 | O-oh no... The kitties aren't my enemies, and I w-won't defeat them~!
+0029 | Here, your cat teaser!
+0030 | Uweeeeh~!?
+0031 | Everyone's ready~. Then, start~!
+0032 | Wh-why you, too, Myako-saaan~!
+0033 | Meow, meow, meow!
+0034 | Awawa! Th-that was close...
+0035 | U-uuuuu... I-in that case...
+0036 | H-here I go~!
+0037 | Hiyaah! Yah! Hoh!
+0038 | Whoosh! Bam! Hup!
+0039 | Ehehe~, over here~!
+0040 | Oh! Th-that's amazing, Sonico-chan!
+0041 | Even surrounded by that horde of cats, she doesn't flinch, as if she were dancing a refined dance...!
+0042 | Sonico-san seems to be used to handling those little ones~.
+0043 | Oh, that's right. Sonico-chan has cats at home, too...
+0044 | I'm actually pretty good with kitties!
+0045 | That's it, Sonico-san! Keep going, just like that!
+0046 | Mmm, but this is a contest, after all~. It'd be galling if those little ones just lost~.
+0047 | G-galling...?
+0048 | Meow-meow-meow! Regulus, you may go~.
+0049 | Meooow!
+0050 | Huh...? Th-that kitty's voice just now...!
+0051 | I kn-knew it, Regul-- Hyaaaaah!
+0052 | Wawawawawa! Hey! No! You can't! N-not in my clothes... hauu!
+0053 | Myako-san...
+0054 | Oh no! There's turmoil in Sonico-san's heart!
+0055 | Hawah! S-stop... huh...? Gyaaaaaaaaaaah~!
+0056 | Uuu... I lost to the kitties...
+0057 | I never thought she'd use a trick like that...
+0058 | I-I'm sorry...
+0059 | Don't be so down. There's absolutely no need for you to apologize, Sonico-chan.
+0060 | No, I let my guard down...
+0061 | Now, now... We achieved our goal, so it's fine, isn't it? It really should have been pretty good exercise.
+0062 | Uuu...
+0063 | Oh... I just thought of something about that...
+0064 | What is it?
+0065 | What if we put the moves from playing with kitties into my dancing and practice!?
+0066 | I thought it might be interesting... ...Um... uh...
+0067 | Yeah, sounds good to me. That's it, that's the spirit!
+0068 | ...Yes! Thank you very much!

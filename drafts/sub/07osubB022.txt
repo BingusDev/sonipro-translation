@@ -1,0 +1,43 @@
+@file sub/07osubB022
+# Chaotic Rush: Sonico works the bar among rough regulars. She is used to it from her grandmother's izakaya.
+0000 | Let's go to Chaotic Rush today.
+0001 | Yeah. My place is perfect for special training.
+0002 | Special training... I-I'll do my best!
+0003 | As ya can see, my place is a small club.
+0004 | It's partly our policy, but a rough crowd gathers here... Today, you'll work as staff.
+0005 | A-as a member of the staff?
+0006 | It's nothin', ya just hand the drinks they order over the counter.
+0007 | But listen, okay? They may be customers, but it's over once they look down on ya.
+0008 | Bite 'em.
+0009 | B-bite them...? W-wawawa... I have to go and b-brush my teeth first...!
+0010 | Sonico-chan, you're taking it too seriously!
+0011 | How ya do it is up to you. Do it however ya like, Sonico.
+0012 | Welcome! What would you like to order?
+0013 | Yes! Just a moment, please!
+0014 | Wah, I-I'm sorry! We've run out of rum right now...
+0015 | Wawa... I poured in a little too much...!
+0016 | Um... This part is on the house, okay?
+0017 | Ehehe... Thank you very much!
+0018 | Huh? Wah, y-you mustn't do that~!
+0019 | I-I'm in the middle of work, and besides... my Producer is here, too!
+0020 | Uweeeh!? Oh, come on~!
+0021 | Sexual harassment is not allowed~!
+0022 | ＜１＞Sh-she's surprisingly used to this...?＜１＞
+0023 | Come to think of it, her grandmother runs an izakaya, doesn't she...?
+0023 ! 居酒屋: a Japanese pub.
+0024 | ......Hmph.
+0025 | Th-thank you for today!
+0026 | Good work. How was it?
+0027 | Y-yes! I was able to do it completely like I always do! The customers are all nice people, too!
+0028 | So it seems. But it was your first time, and you looked a lot calmer than on your usual jobs...
+0029 | I know many of Chaotic Rush's regulars, too, so I think that's why I was able to stay calm!
+0030 | And... that kind of atmosphere, um, I don't dislike it, or rather...
+0031 | Um... How did I do, Kamijou-san!
+0032 | Ahh? I ain't satisfied.
+0033 | Why wasn't there a fight? When I did it, there were fights all the time.
+0034 | Isn't that because of your personality, Kamijou-san...?
+0035 | Ahh? Ya say somethin'?
+0036 | N-no. Nothing...
+0037 | Well, still, ya didn't let 'em swallow ya. In that sense, we got somethin' outta it.
+0038 | Next time, do it like you're gonna bite 'em.
+0039 | Y... yes! Thank you very much!

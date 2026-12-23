@@ -1,0 +1,18 @@
+@file sub/07gsubB015
+# After the shoot, poor result. Kurumi blames the Producer.
+0000 | Mmm, let me see...
+0001 | To compare it to a Washlet... the water pressure is still on low... "Soft," I suppose?
+0002 | I-I'm sorry... Um, so it really was l-lacking in stimulation, wasn't it...?
+0003 | Indeed... But it can't be helped. It's good enough for an ad. Let's flush this one away and move on.
+0003 ! 水に流す: "let it flow away in water", to forgive and forget; a toilet pun.
+0004 | Th... thank you very much...
+0005 | Well then, good day to you.
+0006 | ...Hah.
+0007 | K-Kamijou-san... I'm so sorry that I couldn't live up to your expectations...
+0008 | Don't apologize. This is that guy's responsibility.
+0009 | M-mine!?
+0010 | Yeah. Sonico ain't used to this role yet. You're forcin' it on her, so of course she'll struggle at first.
+0011 | W-well... that's certainly true...
+0012 | Sonico. You, too. If ya wanna make your Producer happy, hurry up and learn to stand on your own.
+0013 | Y... yes! Thank you very much for your advice, Kamijou-san!
+0014 | Y... yeah.

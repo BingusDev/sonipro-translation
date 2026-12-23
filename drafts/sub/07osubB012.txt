@@ -1,0 +1,48 @@
+@file sub/07osubB012
+# JET RECORDS: scare Hibiki by any means. Sonico does the detachable thumb trick, and Hibiki believes it completely.
+0000 | Let's go and see Komatsuri-san today.
+0001 | Yeah, that's just perfect.
+0002 | Perfect? What do you mean by that...?
+0003 | Ya don't have the punch to swallow someone whole. So first, you'll practice scarin' that one.
+0004 | Scaring her... Y-you mean surprising her...?
+0005 | Well, somethin' like that.
+0006 | Wawa...!
+0007 | She's so scatterbrained that any little thing'll scare her, right? She's the perfect practice dummy.
+0008 | Oh, n-no...
+0009 | Sonico, ya wanna play "Bay" Fest, right?
+0009 ! 「ワン」フェス: 湾 (bay) said as a dog's bark, "wan"; English "bay" is also a hound's cry.
+0010 | Y... yes!
+0011 | That settles it.
+0012 | I don't care how ya do it. Scare her as much as ya like.
+0013 | A-auu... Surprise K-Komatsuri-san...
+0014 | Uuu, b-but... Hm? ...She doesn't care how... Mmmmmm...?
+0015 | D-don't do anything too cruel, okay...?
+0016 | Good morning, Komatsuri-san!
+0017 | Welcome! Sonico-san!!
+0018 | U-um... Komatsuri-san!
+0019 | Yes! What might it be!?
+0020 | A-actually, well... there's something I'd like to ask of you.
+0021 | Wh-wh-what! A request from Sonico-san! If it's something I can do, anything at all!!
+0022 | Um... you see? I'd like you to look closely at this thumb.
+0023 | Understood! Your thumb, Sonico-san! Will 3 hours of looking do!? Or, c-could it be! 24 hours!?
+0024 | Ahh? What's she up to?
+0025 | She's holding her th-thumb with her other hand? Um... no, it couldn't be...
+0026 | She wouldn't do something that old, like hiding her thumb and pretending that she pulled it off...
+0027 | Even Komatsuri-san would never fall for something like th...
+0028 | M-my finger~... Hiyaaah!
+0029 | GYAAAAAAAAAAAAAAAAAAA AAAAAAAAAAAAAAAAAAAAA AAAAAAAAAAAAAH!!!!!!!
+0030 | Gyaaaaaaaaaaah~!! ...K-K-K-Komatsuri-san...?
+0031 | Sonico-san! Ambulance! Ambulance! I-i-it's all right! If they sew it up right away, it'll reattach!
+0032 | You'll play guitar again! Rehab is a hard and steep road! But I'm always on your side, Sonico-san!
+0033 | U-um! Komatsuri-san! Komatsuri-san! P-please calm down! My finger is, my finger is all right!
+0034 | ...C-c-c-calm, calm down! ......Huh!?
+0035 | I'm sorry, I only wanted to surprise you, Komatsuri-san... I'm really so sorry...!
+0036 | Ah! Is... is that so!
+0037 | W-well now... I jumped the gun, jumped the gun...!
+0038 | That's way past jumpin' the gun.
+0039 | No... but really, I'm so glad!
+0040 | S-somehow, I managed to clear the task that Kamijou-san gave me...
+0041 | But... I've caused Komatsuri-san a terrible amount of trouble... Uuu...
+0042 | Well, Komatsuri-san laughed, too, once we explained it, so I don't think you need to worry.
+0043 | Let's keep this up and find a style that's your own, Sonico-chan, little by little.
+0044 | Y-yes! I look forward to working with you!

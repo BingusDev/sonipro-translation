@@ -1,0 +1,20 @@
+@file sub/07gsubW011
+# After the shoot, great result. The client is so charmed that she lisps, too.
+0000 | Sho, sho, sho amazhing!
+0001 | I-it was sho shplendid, I've gotten a little bit flushtered!
+0002 | Aah, I can shee a field of flowers spreading out before my very eyes!
+0003 | U-um, oh... thank you very mush!
+0004 | Oh, no, thank you! Please, by all means, work with ush again!
+0005 | Yes! I l-look forward to working with yoush!
+0006 | Clap, clap, clap, clap, well done~.
+0007 | Sonico-san was so very cute that even the client went completely out of character~.
+0008 | Out of... character...?
+0009 | Still, you didn't have to match her lisp, too, Sonico-chan.
+0010 | Oh, um, how do I put this...
+0011 | ...It's just a feeling, but I thought that it might make her happier if I did...
+0012 | Ding-dong, ding-dooong! Correct~.
+0013 | Sonico-san, little by little, you're coming to understand the role you play. That's really wonderful~.
+0014 | My-Myako-san... Th-thank you very mush!
+0015 | ...H-huh?
+0016 | No, you don't have to do that anymore, Sonico-chan.
+0017 | Ufufufufu~...

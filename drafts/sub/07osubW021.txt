@@ -1,0 +1,20 @@
+@file sub/07osubW021
+# Outing to Chaotic Rush: Miyako teases Kurumi.
+0000 | Shall we go to Chaotic Rush today?
+0001 | Y-yes, Kamijou-san's place!
+0002 | Ara ara, Chaotic Rush~.
+0003 | Ufufu~, we get to see that cute Kamijou-san, I'm looking forward to it~.
+0004 | C... cute?
+0005 | Pardon us, Kamijou-san.
+0006 | H-hello~...
+0007 | Hey, Producer, Sonico. And...
+0008 | Hello~.
+0009 | O-oh. ...It's you, Myako. What d'ya want?
+0010 | Hmm~? My, my, my~?
+0011 | ...Wh-what?
+0012 | Could it be, could it be~... that you're blushing already~?
+0013 | Huh? I ain't blushin'.
+0014 | ...Are you remembering~? This and that, and all those things~...
+0015 | Why, you... What kinda nonsense...
+0016 | Wow, your hat is as cute as ever~.
+0017 | Haaah!? I'll kill ya...

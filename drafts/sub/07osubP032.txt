@@ -1,0 +1,76 @@
+@file sub/07osubP032
+# Outing to Nyan Q: nothing Hibiki says "resonates" with Miyako, so they try to fluster her with a word-chain game (shiritori) and a swelling balloon.
+# The word chain is rebuilt in English (last letter = next first letter). Miyako keeps handing Sonico an E, as she kept handing her a "ru" in Japanese.
+0000 | All right, shall we go to Nyan Q?
+0001 | Yes, Myako-san's place!
+0002 | Oh! Myako-san, is it! I see... Mmmmmmm...
+0003 | What's the matter, Komatsuri-san? You look so troubled...
+0004 | ...I shall hide nothing! The truth is, I...!
+0005 | Lately, I have been thinking of Myako-san all the time!!
+0006 | W-wawa! Th-thinking of her all the time...? Um, d-don't tell me...!
+0007 | In a word! Nothing resonates back from Myako-san!
+0007 ! 響く: to echo, resonate; the same character as Hibiki's name.
+0008 | She hasn't answered you!?
+0009 | Yes! I always mean to talk with people straight ahead, without swerving!
+0010 | Never mind if what I say is good or bad! Something has always come back from the other person!
+0011 | O-okay...
+0012 | But! When I talk with Myako-san, my BAAANG of momentum is neutralized, or maybe absorbed...!
+0013 | There's no echo! I can't feel any response!
+0014 | I! I want us to bare our hearts to each other!
+0014 ! 裸のお付き合い: literally "naked company", a completely open friendship.
+0015 | K-Komatsuri-san...! You care about Myako-san that much...!
+0016 | No, I think you've probably got the wrong idea there, Sonico-chan.
+0017 | And so, today, in a word!
+0018 | To lay bare Myako-san's naked heart, we'll lean right in! And try to fluster her!
+0019 | G-got it, Komatsuri-san! By all means, please let me help you!
+0020 | No, no, fluster Myako-san? I don't think that can be done...
+0021 | Fufufu! Leave it to me! I'm an expert at jumping to conclusions, so I know every way to fluster people!!
+0022 | I just hope you're not jumping to a conclusion about that, too...
+0023 | Oh, everyone. Welcome~.
+0024 | H-hello, Myako-san...!
+0025 | Wah, i-it's faster than I thought...! Wah, wah, wawawawawa~!
+0026 | Oh my~? Sonico-san, why are you holding such a big balloon~?
+0027 | Ara ara~, it's getting bigger and bigger~. It looks like it'll carry you right up into the sky~.
+0028 | U-um, this is... N-no, it's not what you think!
+0029 | Myako-san, please help us! Sonico-san has been put under a curse!
+0030 | A curse~?
+0031 | Yes! A terrible curse! When it's her turn in a word chain, she has to hold a balloon that keeps on swelling!
+0032 | I know they want to fluster her, but... Couldn't they come up with a slightly better lie...?
+0033 | Ara ara~, that is terrible~...
+0034 | ...She's playing along...
+0035 | And so, let the word chain begin! Today's topic is... "food"!
+0036 | From the "n" at the end of "word chain"... START!
+0036 ! しりとり: each word must start with the last sound of the one before it.
+0037 | N, n, "nectarine"!
+0038 | "Egg custard pie."
+0039 | E? Eee... e, e? Oh, I've got it! "Elephant garlic"!
+0040 | "Camel."
+0041 | Uweeeh~!? Y-you eat camels!?
+0042 | Yes, they're very delicious~.
+0043 | I-is that so... I... didn't know that... Auu...
+0044 | Sonico-san! This is no time to be sentimental!
+0045 | Huh? Wah, awawawa! Th-the balloon's gotten so, so big!
+0046 | U-um! L... l, l! A food that starts with L...! A food...!
+0047 | Oh, l-lemon...!
+0048 | I mean, "lemon milk"!
+0048 ! In Japanese she nearly says だいこん, which ends in "n" and loses the game, and saves herself with だいこんづけ.
+0049 | "Kale."
+0050 | E...! E! E!? Is it E again!? U-um... uh... E! E! Mmmm!
+0051 | No... I can't think of anything...! Uhyaah! It's g-going to pop! Wawa, something, e, e, eeeEEEE!!
+0052 | Gyaaaaaaaaah!
+0053 | Ara ara~, what a shame~.
+0054 | A-are you all right, Sonico-chan...?
+0055 | Uuu... y-yes, I'm all right...!
+0056 | But... Myako-san is amazing in all sorts of ways!
+0057 | Even with a balloon about to burst, she kept attacking with E's, smiling all the while!
+0058 | That was brutal...
+0059 | I am deeply impressed!
+0060 | ...The balloon was scary, though! But I got to know Myako-san a little better... so I think I'm glad we did it!
+0061 | ...Producer?
+0062 | Hm? What is it?
+0063 | How was it? Did the two of them resonate with each other...?
+0064 | Huh? Oh, yeah, I think they both understand each other better now.
+0065 | They do, don't they! Mmmm... I hope I was properly able to help Komatsuri-san...
+0066 | O-oh, I see, so that's why you did it, Sonico-chan...
+0067 | I should probably explain it to her properly later...
+0068 | Ehehe~♪

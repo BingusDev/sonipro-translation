@@ -1,0 +1,23 @@
+@file sub/07lsubB015
+# After the live show, poor result. The Producer sees that the "vacancy" was partly a kindness.
+0000 | I-I'm sorry, Kamijou-san! I've caused trouble for your club...
+0001 | ...Guess it was the right call after all.
+0002 | ...Huh?
+0003 | Oh, nah, good work. ...Sorry it was so sudden.
+0004 | N-no...! I'm the one who's sorry that I wasn't any help...!
+0005 | Nah, I'm the one who asked ya outta nowhere to fill in. That's on me.
+0006 | B-but if only I had more ability...
+0007 | Sonico-chan. It's just as Kamijou-san says.
+0008 | You did the minimum that was asked of you, which was to fill in for someone.
+0009 | For today, let's hold our heads high and say, "Thank you for today."
+0010 | Uu... Is that... really so...?
+0011 | You just have to do your best from here on, so that the audience is amazed the next time they see you.
+0012 | Sonico-chan... Good work today.
+0013 | Y... yes! Thank you for today!
+0014 | ......
+0015 | Kamijou-san, you really helped us out today.
+0016 | You went out of your way to call Sonico-chan when she's still unfinished...
+0017 | Nah, it's a fact that we were a performer short.
+0018 | ...It was just a coincidence.
+0019 | I see. We look forward to working with you from here on, too.
+0020 | I get it, already! ...Sheesh. Listen to what people tell ya for once...

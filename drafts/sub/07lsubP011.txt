@@ -1,0 +1,20 @@
+@file sub/07lsubP011
+# After the live show, great result. Hibiki measures the performance in altitude.
+0000 | ...So that's how ya play it.
+0001 | Not bad, Komatsuri. And you too, Producer.
+0002 | Oh, thank you very much.
+0003 | Thank you for today! Um... h-huh? Where's Kamijou-san...?
+0004 | It looks like she went to get the next artist ready.
+0005 | Good work today!!
+0006 | Komatsuri-san! Thank you for today!
+0007 | That was really, really, fanTAStically done!
+0008 | R-really!? Was I able to fly high up into the sky?
+0009 | Yes! In terms of altitude, I'd say you got up to about 30,000 meters!
+0010 | Then that means... auu... It's still a long way to space...
+0011 | It's aaaaall right! I'll be your multi-stage rocket's first stage, and take you up to space, Sonico-san!!
+0012 | Wawawawa! K-Komatsuri-san...!
+0013 | I-I see. So the goal is to break through the atmosphere...
+0014 | But of course! After all, Sonico-san is First Astronomical Velocity!!
+0014 ! Her band's name: the speed needed to reach orbit.
+0015 | That's true... All right! Then let's keep accelerating!
+0016 | Oh, y... yes! I'll aim for space and do my best! Hiyaaaaah!

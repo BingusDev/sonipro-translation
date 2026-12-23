@@ -1,0 +1,81 @@
+@file sub/07osubW013
+# JET RECORDS: improv test. The Producer, disguised in a blond wig by Miyako, plays a pushy fan. Sonico says "Producer...", then agrees to dinner: fail.
+0000 | Let's go to JET RECORDS today.
+0001 | Komatsuri-san's place!
+0002 | Yeah. We have to do proper market research on what kind of music is popular.
+0003 | Ara ara, that's good to hear~.
+0004 | ...Myako-san? That face... You're up to something, aren't you...?
+0005 | Fufufufufu~...
+0006 | Welcome, Sonico-san!
+0007 | Hello, Komatsuri-san!
+0008 | Oh? You're alone today, how unusual!
+0009 | Oh, no, the Producer and Myako-san are here with me... H-huh?
+0010 | They're both... gone...
+0011 | Myako-san, it looks like Sonico-chan has noticed we're gone.
+0012 | ...Of course she has. However I disguise myself, she's bound to get suspicious.
+0013 | It's all right~. After all, I'm the one who disguised you~. The outfit is perfect~.
+0014 | No, perfect or not, it's not like it's magic...
+0015 | Ara ara, all girls are witches, you know~.
+0016 | Witches? Come on...
+0017 | Never mind that, come on~, hurry~. Pretend to be a fan and talk to her~.
+0018 | It's only natural to run into a fan at a CD store~.
+0019 | O-okay, okay. I get it.
+0020 | Ufufu... Now, let's train Sonico-san's improvisation skills as an idol~.
+0021 | Where did they both go...?
+0022 | U-um, excuse me!
+0023 | Huh...? Oh, y-yes! Can I help you with something?
+0024 | C-could it be... um... You're the i-idol, Super Sonico-san, aren't you!!
+0025 | Fweh? ...Oh, y-yes...
+0026 | I-I'm a huge fan of yours, Sonico-san!
+0027 | Huh!? Wawa, th-thank you very much!
+0028 | U-um, if you don't mind, c-could I shake your hand?
+0029 | Y-yes... oh! Um... well... Actually, I'm in the middle of work right now, so my Pro--
+0030 | PROfile? I can recite all of it!! I'm your fan, Sonico-san!!
+0030 ! In Japanese he cuts off her プロ(デューサー) with プロフィール.
+0031 | Hyowah!?
+0032 | Your birthday is ＜１＞October 14!＜１＞ You're 158 cm tall, and your weight is a secret!
+0033 | Your measurements are 90-57-87! Your blood type is ＜１＞type A!＜１＞ You love chashu ramen and macarons!
+0034 | Wawawa, y-you remember all that about me... Auu, i-it's embarrassing... but th-thank you very much...
+0035 | ...U-um, I was so surprised, I'm sorry!
+0036 | I-I, um, don't often get the chance to spend time with a fan like this...
+0037 | In that case! P-please! Would you have dinner with me after this!?
+0038 | Huh? D-dinner...? U-um... I'm v-very happy that you feel that way, but...
+0039 | I'm begging you!!
+0040 | Whaaat!? Y-your head, on the ground... Oh n-no! Please stop that, please...!
+0041 | Awawa... wawa, um... uh...! Wh-what should I do... Uuu...
+0042 | U-um... f-first of all, could you please stand up...?
+0043 | Then will you have a meal with me?
+0044 | Uuu, u... um, well, I... I...
+0045 | Please! I'm begging you! I'll wait until you're done with work!
+0046 | Oh... uuu, uuuuu...
+0047 | A fan... who supports me... and who cares about me... th-this much...
+0048 | ......
+0049 | ......?
+0050 | ...Producer...
+0051 | ......
+0052 | ......
+0053 | U-um... Just... a meal...?
+0054 | Huh...? Oh... Y-yes, that's right!
+0055 | I-in that case... a... all right...
+0056 | R-really!?
+0057 | ...Y-yes.
+0058 | S... Sonico-chan...
+0059 | Bzzzt, you fail~.
+0060 | Wawa, My-Myako-san!
+0061 | And I'm not the only one~. There!
+0062 | Gyaaaaah!? The f-fan's hair just~!?
+0063 | ...It's only a blond wig, Sonico-chan.
+0064 | A w-wig...? ...Wah! Wawawawa! P-Producer!?
+0065 | Sonico-san. Even if he's a fan, you mustn't go and eat with him~.
+0066 | You are an idol, after all, Sonico-san~.
+0067 | For an idol, turning people down firmly, without hurting them, is part of the job~.
+0068 | I'm sorry, Sonico-chan. We ended up tricking you.
+0069 | Uuu... N-no, I'm the one who...
+0070 | I'm so sorry that I didn't notice it was you, Producer...
+0071 | N-no, that's not the part to be down about.
+0072 | Oh, th-that's right... Ehehe...
+0073 | Sonico-chan, next time, let's make sure that you can turn them down gently.
+0074 | Y-yes!
+0075 | But... if possible, um... Producer, I'd like you to...
+0076 | ...Hm? What is it?
+0077 | N-no! It's nothing! Next time, I'll do my best to do it on my own!

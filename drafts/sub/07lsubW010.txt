@@ -1,0 +1,24 @@
+@file sub/07lsubW010
+# Before a live show at Chaotic Rush, filling in again. Sonico tells Kurumi how much she loves the club; Kurumi gives in.
+0000 | Thank you very much for inviting us to today's live show~.
+0001 | ...Thank you very much!
+0002 | Nah. Sorry for... makin' ya fill in for someone.
+0003 | Not at all~. You have to start in places like this, and then, hop, step, and juuump~!
+0004 | Yeah, just as Myako-san says. You have to work your way up steadily from places like this.
+0005 | ...Well, true, this club might be about the right size for the hop.
+0006 | Kamijou-san! I... I love Chaotic Rush!
+0007 | ...Huh?
+0008 | It has that rock atmosphere, or rather, that feeling of facing the music seriously...
+0009 | But I think that's the world that you've created, Kamijou-san!
+0010 | ...And that's exactly why I thought I might not be called here, the way I am now... I was worried...
+0011 | Um! Today, I'll give it everything I've got!
+0012 | I'm so... so happy that you called me!
+0013 | I'll do my best, so that the audience can properly enjoy the new me, too!
+0014 | Kamijou-san, I look forward to working with you!
+0015 | ......
+0016 | Haah... The rest is up to you guys. Use the place however ya like.
+0017 | ...K-Kamijou-san?
+0018 | Just what I'd expect from Kamijou-san~. Well then~, let's take her up on that~.
+0019 | Let's unveil the newborn Sonico-chan to the audience, with your girlish side front and center!
+0020 | Y-yes...
+0021 | Whether I can show it well, whether they'll accept me... I'm worried about so much... but I-I'll do it!

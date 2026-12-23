@@ -1,0 +1,47 @@
+@file sub/07osubW022
+# Outing to Chaotic Rush: "rock is cute". Miyako's proof is Super Sonico herself, who is sent on stage on the spot.
+0000 | Let's go to Chaotic Rush today.
+0001 | Yes~, that cute place~.
+0002 | Huh, u-um... I-it's a cute place?
+0003 | Kamijou-san's place... I don't remember it being all that cute...
+0004 | Hello.
+0005 | H-hello!
+0006 | Hey, Sonico, Producer. And...
+0007 | Hello~.
+0008 | Aah... So you came along, too, huh...
+0009 | Ufufufufufu. Your place is still so very cute~.
+0010 | It ain't cute. It's rock, and it's death.
+0011 | Yes, and that's why rock is cute.
+0012 | Whaaat!? I-is that so!?
+0013 | I'm tellin' ya, it ain't cute. Are ya lookin' down on rock?
+0014 | I'm not looking down on it at all~.
+0015 | Yeah, ya are. Cuteness and rock can't go together.
+0016 | They can~. I even have proof~.
+0017 | ...Cuteness and rock together... Mmmm...
+0018 | This might be... the very theme you should be pursuing right now, Sonico-chan.
+0019 | Y-you might be right about that...!
+0020 | ...So, what's your proof that they go together?
+0021 | I-I'd like to know, too!
+0022 | It's you, of course~, Super Sonico-san.
+0023 | I-I see, so the proof is Super Sonico-san...
+0024 | ...I'm Super Sonico!
+0025 | Now, Sonico-san~? To prove cute rock, go right up on stage, please~. Is that okay, Kamijou-san~?
+0026 | O-on stage?! Huh, but, oh, I'm not ready, um, I haven't prepared anything...!
+0027 | Fine by me. If that's how it is, I'll lend ya the stage, since we ain't open yet.
+0028 | Uweeeh~!?
+0029 | Ufufufufu~, you're cute when you panic, too~.
+0030 | O-oh no~...!
+0031 | Th-thank you for today~...
+0032 | Good work, Sonico-chan.
+0033 | Good work today~.
+0034 | I-I'm sorry, I got so flustered... I-I was no good at all... U-um, where's Kamijou-san...?
+0035 | "All right, I get it. Ain't my style, though"... is what she said~.
+0036 | ......Huh?
+0037 | Cute rock... I think that you proved it quite well up on the stage~.
+0038 | H-huh...? Wawa... th-thank you very much...
+0039 | In truth~... more than anything, your very ＜１＞existence＜１＞ right now, Sonico-san, is the proof~...
+0040 | ...I-I see...
+0041 | ...B-but... I still have a long, long way to go! I'd like Kamijou-san to come to love it, too, if I can...
+0042 | Uuu~... And for that, I have to practice much harder...!
+0043 | Sonico-saaan, that's the spirit~.
+0044 | Yes, I'll do my best!

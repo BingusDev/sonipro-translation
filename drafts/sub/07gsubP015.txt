@@ -1,0 +1,16 @@
+@file sub/07gsubP015
+# After the shoot, poor result. "Let's flush this one" (水に流す: let bygones be bygones).
+0000 | Mmm, let me see...
+0001 | When it comes to gravure for toilets, the shoot does tend to turn out gloomy, after all.
+0002 | I-I'm so sorry...! I didn't have... enough power to burst out...
+0003 | Well, it can't be helped. It's good enough for an ad... so let's just flush this one away.
+0003 ! 水に流す: to let bygones be bygones, literally "to let it flow away with the water".
+0004 | I'm really... so very sorry...
+0005 | Well then, good day to you.
+0006 | Komatsuri-san, I'm so sorry...! You gave me such good advice, and I couldn't make good use of it...
+0007 | Sonico-san! There's no time to be down! They say a journey of a thousand miles starts with one step!
+0008 | The challenge has only just begun! From here on, it's a three-legged... no! A four-legged race for three!
+0009 | K-Komatsuri-san...
+0010 | It's just as Komatsuri-san says. We're only just getting started, Sonico-chan.
+0011 | Y-you, too, Producer... Oh... th-thank you very much!
+0012 | I'll do my very best with all my might, so I look forward to your guidance from here on, too!
