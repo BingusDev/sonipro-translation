@@ -1,0 +1,23 @@
+@file sub/04lsubN011
+# After the solo live show, great result. Kurumi won't admit it.
+0000 | Welcome back, Sonico-chan.
+0001 | Yes! I'm back!
+0002 | Hah, don't go gettin' full of yourself.
+0003 | I-I'm sorry...!
+0004 | U-um... uh... So it really didn't go well?
+0005 | I didn't say that.
+0006 | I'm sayin', don't get full of yourself just 'cause ya put on a good show once or twice.
+0007 | Oh... Yes, I'll be careful...!
+0008 | Well, don't slack off next time, either.
+0009 | G-got it... Um... thank you very much!
+0010 | ...So Kamijou-san really didn't enjoy it, after all...?
+0011 | That's not true. I'm sure Kamijou-san is just shy.
+0012 | Sh-shy...?
+0013 | That's right.
+0014 | Besides, you know very well yourself that you put on a great live show, don't you?
+0015 | U-um...
+0016 | ......
+0017 | ...I think I was able to give a performance that I can be satisfied with...
+0018 | But, just as Kamijou-san said, I think I still need a lot more training!
+0019 | All right, that's the spirit. Let's stay focused and do our best next time, too.
+0020 | Yes! I look forward to working with you!

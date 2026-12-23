@@ -1,0 +1,21 @@
+@file sub/04osubN033
+# "Find the secret of cats' cuteness!" Sonico plays with the cats while Miyako teases the staring Producer.
+0000 | Let's go and see Myako-san today.
+0001 | That means...! We get to see the kitties again!
+0002 | Yeah, that's right. Today's research topic is, in a word! "Find the secret of cats' cuteness!"
+0003 | The secret of the kitties' cuteness...?
+0004 | From here on, Sonico-chan will be aiming to become an idol who is loved by everyone!
+0005 | And for that, cuteness is essential!
+0006 | And speaking of the cutest creatures around us, there is nothing else but cats!
+0007 | I see~. I think that's a good point to look at~.
+0008 | After all, nothing else can compare to the cuteness of these little ones~.
+0009 | Kittieees, let's play!
+0010 | Meow, meooow, meow! Meow!
+0011 | Wawawawa! N-no, you can't! Not in there!
+0012 | Hyaah! Wawawawa, th-that tickles! Ahha, hieeeeeeee...!!
+0013 | ......
+0014 | Ara ara~...
+0015 | Um, what is it?
+0016 | To you, Producer, Sonico-san may look much cuter than these little ones do~.
+0017 | Wh-wha, n-no, that's not what I was...!
+0018 | Ufufufufu~...

@@ -1,0 +1,14 @@
+@file sub/04lsubN013
+# After the solo live show, decent result.
+0000 | Nice work.
+0001 | Th-thank you for today!
+0002 | Well, it was your first solo show. That's about what I expected.
+0003 | Um... I'm sorry I couldn't do it well...
+0004 | Yeah, make the next one a bit more decent.
+0005 | Y-yes, thank you very much!
+0006 | Uuu... I have to try harder...!
+0007 | You think so? For a first solo live show, I thought you did well.
+0008 | B-but I thought that maybe the people who came could have enjoyed it even more...
+0009 | Yeah, it's good to aim high. Let's hope the audience enjoys the next one even more.
+0010 | Yes!
+0011 | And to make that happen, I'll try much, much harder!

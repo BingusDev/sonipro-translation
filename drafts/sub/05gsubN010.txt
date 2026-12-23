@@ -1,0 +1,31 @@
+@file sub/05gsubN010
+# Gravure job briefing: "A new artist whose chest swells with hope" (期待に胸が膨らむ). Client and Producer keep the double meaning going; Sonico is sincere.
+0000 | We're looking forward to working with you today.
+0001 | I-I look forward to working with you!
+0002 | The pleasure is all mine.
+0003 | You know, I actually saw your live show the other day!
+0004 | Oh, well, well...
+0005 | Oh... th-thank you very much!
+0006 | When I saw you perform, I knew I just had to ask you!
+0007 | That's amazing, Sonico-chan. They asked for you by name!
+0008 | Th-that makes me... so happy!
+0009 | I'll do everything I can to live up to your expectations.
+0010 | So, should the shoot have the same feel as the live show?
+0011 | Yes, since it's a photo to convey the image of a new artist.
+0012 | The theme is "a new artist whose chest swells with hope"!
+0012 ! 期待に胸が膨らむ: to be full of hope. The double meaning about her chest runs through 05gsub.
+0013 | About to step onto the stage, her chest full to bursting with hope. That's the feeling!
+0014 | A chest that swells with hope... Mmm...
+0015 | Um... If anything, before I start, my chest is more often full of worry and nerves...
+0016 | Oh, o-of course! I do also feel that I'm looking forward to it... um... uuu...!
+0017 | Um, i-it's full of all sorts of things, and it's swelling a lot!
+0018 | Hahaha! I think this job is perfect for Sonico-chan, with all her "＜３＞Pop＜３＞" charm!
+0019 | Yeah, it really is perfect for Sonico-chan.
+0020 | After all, it's packed full of dreams and hope in there.
+0021 | Dreams and hope...?
+0022 | My, how very reassuring!
+0023 | All right, it's time to shoot. Let's do our best, Sonico-chan.
+0024 | The secret ingredient this time is a "＜３＞（課題２）＜３＞" mood. You're all ready, right?
+0025 | Y-yes... I-I really am nervous after all, so my chest is pounding a little...
+0026 | Oh, no...! Um, that's not what I meant! Uh...!
+0027 | I-I'll do my very best so that we can take a photo that makes hearts leap!

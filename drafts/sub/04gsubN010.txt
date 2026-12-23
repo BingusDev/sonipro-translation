@@ -1,0 +1,23 @@
+@file sub/04gsubN010
+# Gravure job briefing: a deodorant ad with the slogan "Don't sweat it!" (あせらないでも大丈夫 plays on 焦る "panic" and 汗 "sweat").
+0000 | Well then, we look forward to working with you today.
+0001 | I look forward to working with you!
+0002 | Yes, and I with you.
+0003 | Yes! Then let's start the shoot right away...!
+0004 | Wait a second! We haven't even heard what the shoot is for yet!
+0005 | Oh, th-that's right! I'm sorry...
+0006 | Oh, didn't your president tell you? These photos are for a deodorant ad.
+0007 | Deodorant. So it's an antiperspirant ad.
+0008 | The slogan is "You don't have to sweat it!"
+0008 ! あせらないでも大丈夫: a pun on 焦る (to panic) and 汗 (sweat).
+0009 | Um... Should I be sweating...?
+0010 | We can use a spray bottle, of course. But natural sweat would make the photo more realistic.
+0011 | Please give us something cheerful and "＜３＞Pop＜３＞."
+0012 | Something cheerful and "＜３＞Pop＜３＞"... Yes!
+0013 | I'll do my very best, so that I sweat a whole lot!
+0014 | Hiyaaah! Hiyaaah! Hiyaaah!
+0015 | Uuu... I'm so nervous, I'm sweating all over...!
+0016 | Sonico-chan, it's too early for the shoot!
+0017 | Oh, I-I'm sorry!
+0018 | Don't sweat it too much. This time, let's bring out a "＜３＞（課題２）＜３＞" mood!
+0019 | G-got it!

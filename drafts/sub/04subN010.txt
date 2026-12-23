@@ -1,0 +1,142 @@
+@file sub/04subN010
+# Day off after she strained her throat: a diner with a small stage. She is spellbound by a veteran singer (arm, touch event 0026-0037),
+# then a "royal jelly juice" for professional singers only. It spills on her tummy (touch event 0113-0132).
+0000 | All right, shall we skip lessons today?
+0001 | Huh, b-but...!
+0002 | You only just strained your throat. You need to get some proper rest, too.
+0003 | Th-that's true, but... um...
+0004 | It really is hard for me... to do nothing but rest...
+0005 | I know that you can't just sit still and do nothing, Sonico-chan.
+0006 | I-I'm sorry...
+0007 | Don't worry, I've already thought of a way around that.
+0008 | A way around it...?
+0009 | This place is...
+0010 | I'm pretty fond of this place.
+0011 | Oh, I like places with this kind of atmosphere, too!
+0012 | But this isn't just a place to eat and drink... Look, over there.
+0013 | Wah... Such a wonderful person is singing...!
+0014 | There's a little stage, where guests perform live.
+0015 | She's a veteran who knows just how close to get to the audience, so I'm sure you'll learn something.
+0016 | ...Hey, Sonico-chan, are you listening?
+0017 | Ooooh...
+0018 | Wow, she's watching with incredible focus.
+0019 | Well then, let's take our time and listen to the song...
+0020 | Wow, that song really touched the heart.
+0021 | ......
+0022 | Sonico-chan?
+0023 | ......Mm.
+0024 | Hmm, it seemed Sonico-chan was in a daze, still lost in the afterglow of the song.
+0025 | I'd rub her ＜３＞arm＜３＞ to bring her back.
+0026 | Either arm
+0027 | Naughty spot
+0028 | Elsewhere
+0029 | Oh... Huh? ...Producer?
+0030 | Sonico-chan, how was the song?
+0031 | Hyah! Huh? Uweh?
+0032 | You've finally noticed me, Sonico-chan.
+0033 | U-um... auu...
+0034 | Well, you didn't notice at all, even when I called you.
+0035 | Were you that moved?
+0036 | Wah! Producer...?
+0037 | You've finally noticed me. Can you tell me how it was, Sonico-chan?
+0038 | It was... an amazing performance!
+0039 | Did you learn something from it?
+0040 | Y-yes! Um, it drew me right in before I knew it... Oh, I'm sorry...
+0041 | No, it's fine. And?
+0042 | ...She looked at each and every person in the audience, and sang as if she was talking to them...
+0043 | Um, I was watching to see what I could learn from it, but a veteran and I are just too different...
+0044 | I may not be able to simply copy what she does...
+0045 | But... I learned so, so much!
+0046 | Thank you so much for inviting me!
+0047 | Yeah, if you're happy, then I'm happy, too.
+0048 | But I didn't bring you all the way here just for the live show.
+0049 | Here you go.
+0050 | Huh? Wh-what is this...?
+0051 | It's a special royal jelly juice.
+0052 | A special... royal jelly juice?
+0053 | That's right. The owner here also used to be a singer like that, a long time ago.
+0054 | So there's a special juice that's gentle on the throat, as a secret item on the menu.
+0055 | Producer... Could it be that you brought me here for that...?
+0056 | Well, yeah.
+0057 | Th-thank you so, so much for being so thoughtful...!
+0058 | U-um, I don't know what to say...!
+0059 | You don't have to be so formal. Come on, try it first. It's supposed to taste pretty good, too.
+0060 | Y-yes!
+0061 | ...Oh, "supposed to"... So that means you've never had it either, Producer?
+0062 | The truth is, there's an ironclad rule that they only serve it to professional singers.
+0063 | I-is that so!? B-but I'm not really, um, a professional yet...
+0064 | No, like I said, you don't have to be so formal. Come on, have a taste.
+0065 | Y-yes...
+0066 | Well then, since you went to all this trouble... Thank you for the drink!
+0067 | Sluuurp...
+0068 | ...Mmm?
+0069 | Mmmm, mmmm, mm-sluuuuurp!
+0070 | How is it, Sonico-chan?
+0071 | Mm-sluuuuurp, mm-sluuuuuuurp!
+0072 | Sonico-chan?
+0073 | ...Pwah!
+0074 | I-I can't suck it up through the straw at all!
+0075 | O-oh, I see...
+0076 | That does happen now and then, when you drink a cold shake or something...
+0077 | Why not just drink from the glass?
+0078 | N-no!
+0079 | If they served it with a straw, then I'm sure there must be a meaning to that, too!
+0080 | No, as long as you enjoy it, any way of drinking it is...
+0081 | Mm-sluuuuurp, mm-sluuuuuuurp, mm, mm... mmmmm!!
+0082 | Uu... uuu, uuuuu...!!
+0083 | ...Pwaah!
+0084 | Th-this is... delicious!
+0085 | It's so, so delicious, Producer!
+0086 | I-it was that good?
+0087 | Yes! It's not just delicious, it's like it soaks into my whole body...!
+0088 | It melts right into the back of my throat, and it feels like I'm not tired anymore!
+0089 | It had a sort of mysterious, wonderful taste!
+0090 | Yeah, I'm glad to hear that.
+0091 | I do wonder what it tastes like, but if it's good, then I'm glad.
+0092 | U-um, Producer...
+0093 | Hm?
+0094 | I-if you like, um, would you care for a sip?
+0095 | Huh?
+0096 | Since you've never had it!
+0097 | So I thought you might be interested in what it tastes like...
+0098 | N-no, but... I'm fine.
+0099 | Oh, and also! I'd feel bad keeping something this delicious all to myself!
+0100 | So if you like... please!
+0101 | Hmm... But no, I'll pass. Besides, they say it's only for professional singers.
+0102 | Oh, I-I see. That's true...
+0103 | I'm so sorry for being so push--
+0104 | Hyaah!? ...Wawawawawawa!!
+0105 | Sonico-chan! Are you all right!?
+0106 | Oh, yes! I'm fine... but, awawa...!
+0107 | Th-the legendary royal jelly juice you got for me!
+0108 | As Sonico-chan bowed her head, perhaps in a fluster, her hand knocked over the royal jelly juice.
+0109 | I-I'm really so sorry...! Uuu... Wh-what should I do...!
+0110 | F-first of all, I'll wipe it up... B-but it's such a waste...!
+0111 | Busy with the table, Sonico-chan may not have noticed the royal jelly smeared all over her ＜３＞tummy＜３＞.
+0112 | I'd clean it off for her.
+0113 | Tummy
+0114 | Naughty spot
+0115 | Elsewhere
+0116 | Wawa! P-Producer...?
+0117 | Don't move. It'll leave a stain if we don't wipe it off quickly.
+0118 | Oh... I-I'm sorry. I didn't notice it at all...
+0119 | Thank you very much!
+0120 | Fuyaah!?
+0121 | P-Producer...? Wh-wh-what are you...
+0122 | Well, some royal jelly splashed over here, too.
+0123 | Huh? I-is that so!?
+0124 | I-I'm sorry! I didn't notice...
+0125 | No, I'm the one who's sorry, for startling you.
+0126 | N-no... Auu...
+0127 | U-um... Producer?
+0128 | There was some royal jelly on you.
+0129 | Wah, i-is that so? I'm sorry, I didn't notice...
+0130 | No, never mind that. You've got some there on your tummy, too.
+0131 | Oh, thank you very much!
+0132 | I-it's all right! I can do the rest myself...!
+0133 | You went to the trouble of getting me that royal jelly juice, and I spilled it...
+0134 | Don't worry about that. More importantly, are your clothes all right?
+0135 | Oh, yes! They're all right, because you noticed it right away, Producer!
+0136 | And maybe it's thanks to the royal jelly juice, but my throat feels so, so good, too!
+0137 | Yeah, I'm glad to hear that. But don't push yourself too hard from now on, either.
+0138 | Y-yes, got it!

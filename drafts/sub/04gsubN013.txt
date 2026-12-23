@@ -1,0 +1,16 @@
+@file sub/04gsubN013
+# After the shoot, decent result.
+0000 | Good work today. I think it turned out quite well.
+0001 | Yes, good work today.
+0002 | Th-thank you for today!
+0003 | Well then, please excuse me. Give my best regards to your president.
+0004 | Yes, thank you very much for today!
+0005 | Thank you very much!
+0006 | Phew. Good work, Sonico-chan. You did really well.
+0007 | Yes! Thank you for today, too, Producer!
+0008 | Fwaah... I'm still nervous...
+0009 | But thanks to that, I think the sweat really stood out in the photo.
+0010 | Yes...
+0011 | But... if anything, that might have been a cold sweat...
+0012 | It'd be nice if you could work up a natural sweat next time.
+0013 | Uuu... I-I'll do my best!

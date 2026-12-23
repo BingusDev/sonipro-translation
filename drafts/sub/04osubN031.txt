@@ -1,0 +1,36 @@
+@file sub/04osubN031
+# At the cat cafe: Sonico wants to learn to talk with cats. Miyako "might skin" the doubting Producer; then a cat dance.
+0000 | Let's go to Nyan Q today.
+0001 | Yes! To see Myako-san!
+0002 | Oh? Sonico-chan, are you excited?
+0003 | Yes! The truth is, there's something I wanted to ask Myako-san!
+0004 | Hello~! Myako-san!
+0005 | Oh, welcome~. Did you come to play~?
+0006 | U-um, the truth is, there's something I wanted to ask you today...
+0007 | Oh my~? Yes, what would it be~?
+0008 | ......Um!
+0009 | What should I do to talk with the kitties!?
+0010 | Huh? S-Sonico-chan...!
+0011 | Ara ara~? Do you still think that I can't talk with these little ones, Producer~?
+0012 | No, I mean, it's just...
+0013 | Meow!
+0014 | Hieee!?
+0015 | Wh... what was that just now!?
+0016 | The claws had grazed my forehead, and a lock of my bangs came fluttering down...
+0017 | Had a cat pounced on me at the sound of Myako-san's voice? That's ridiculous...!
+0018 | That would mean that Myako-san really could talk with cats...
+0019 | If you don't stop that soon~...
+0020 | I might just peel your skin off, you know~?
+0021 | S... skin!?
+0022 | Did that mean...
+0023 | ......?
+0024 | ...a cat's skin?
+0024 ! 猫の皮: also 猫をかぶる, "to wear a cat" = to hide one's true nature behind a meek face. He wonders if Miyako does.
+0025 | Myako-san, please!
+0026 | Please teach me how to talk with the kitties!
+0027 | Meow-meow, meow, me-me-meow! Kitty-kitty, meooow!!
+0028 | Mmm, talking with the kitties does seem to be difficult after all, meow.
+0029 | Y-you're right. But...
+0030 | An unexpected find, you might say... That meow-meow dance brought out Sonico-chan's cuteness even more...
+0031 | This might just work...!
+0032 | ...Meow?

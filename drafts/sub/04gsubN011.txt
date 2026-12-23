@@ -1,0 +1,16 @@
+@file sub/04gsubN011
+# After the shoot, great result.
+0000 | Good work today! You gave us a great picture.
+0001 | Th-thank you very much!
+0002 | It's even better than I expected. Our next product is sure to be a hit.
+0003 | I'm honored to hear you go that far.
+0004 | We hope to work with you again. Well then, please excuse me.
+0005 | Yes, thank you very much.
+0006 | I look forward to working with you again!
+0007 | Good work, Sonico-chan. You did really well.
+0008 | Th-thank you for today~!
+0009 | I'm glad it went well.
+0010 | Ehehe... I was so nervous that I sweated a lot.
+0011 | Don't worry, we have some free deodorant samples.
+0012 | I see~! With this, I can sweat as much as I want and still be fine!
+0013 | Yeah, that's right. ...Though that does feel a little backwards.

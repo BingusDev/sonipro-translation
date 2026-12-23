@@ -1,0 +1,17 @@
+@file sub/03gsubN013
+# After the shoot, decent result.
+0000 | Good work todayyy. You gave us something rather good!
+0001 | Good work. I'm very glad to hear you say that.
+0002 | Th-thank you for today.
+0003 | It was so much better than I'd imagined! Thank you very muuuch.
+0004 | No, we're the ones who learned something today.
+0005 | Y-yes! Um, thank you very much for giving me such a valuable experience!
+0006 | I'm rather looking forward to what comes next! Well then, I'll be on my wayyy.
+0007 | Fwaah... Did I do all right?
+0008 | Yeah, no problem at all. You did your best, Sonico-chan.
+0009 | Oh... B-but I think I could have done it better...
+0010 | Maybe you were trying a little too hard?
+0011 | Yes, my mind just went completely blank...
+0012 | But you're used to it now, so next time you'll do even better.
+0013 | Y-yes! I'll do my best so that we can get an even better photo next time!
+0014 | Yeah, that's the spirit, Sonico-chan!

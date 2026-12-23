@@ -1,0 +1,22 @@
+@file sub/03lsubN015
+# After the live show, poor result.
+0000 | Th-thank you for today...
+0001 | Yeah, good work.
+0002 | ...Nice work.
+0003 | Well, the crowd liked it... but that was pretty much a fluke.
+0004 | Um, we're sorry about that.
+0005 | I'm sorry...
+0006 | What, ya ain't used to the stage?
+0007 | N-no... When I got up on stage, my mind, um... suddenly went completely blank...
+0008 | Hmmm... So in other words, ya ain't used to it.
+0009 | ...I-I'm sorry... Is that... what it is...?
+0010 | Well, that's enough for today. Nice work.
+0011 | Good work today.
+0012 | Thank you for today...
+0013 | Um, I'm sorry, Producer... And after you got me this chance to play a live show...
+0014 | Well, don't be so down. The audience liked it, and all's well that ends well.
+0015 | N-no, but... It just, um, doesn't sit right with me...
+0016 | Yeah, let's use that feeling as a springboard for next time. You need experience to get used to this.
+0017 | Y-yes. Um, I want to make sure that I don't repeat the same thing again!
+0018 | Yeah, let's make the next one a good live show!
+0019 | Yes! I'll do my very best!

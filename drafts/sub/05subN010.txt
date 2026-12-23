@@ -1,0 +1,125 @@
+@file sub/05subN010
+# Day off while they wait for the audition result: the aquarium. Marine biology student Sonico lectures happily about jellyfish and whales,
+# then grabs at eels; one slaps her ＜３＞cheek＜３＞ (touch event 0088-0105). He fails to hand over his present.
+0000 | All right! Let's take today off!
+0001 | O-off?
+0002 | You worked hard at the audition, after all.
+0003 | Besides, with this timing, it's hard to really focus on anything, isn't it?
+0004 | Um... I am trying to give it my all, but...
+0005 | I keep worrying about the result, and I can hardly sleep at night...
+0006 | I-I'm sorry.
+0007 | Yeah, I know how you feel, but don't worry. You gave it everything you had, Sonico-chan.
+0008 | ...Y-yes!
+0009 | And as a reward for that... here.
+0010 | Hm? What is... Th-this is!
+0011 | Aquarium tickets!
+0012 | Yeah. Do you like aquariums, Sonico-chan?
+0013 | Yes, I love them! I love how sea creatures live so much, I major in ＜１＞marine biology＜１＞ at college!
+0014 | Yeah, that's right. So today, will you teach me all sorts of things about the sea?
+0015 | G-got it! If you say so, Producer...!
+0016 | Oh, that's a fusilier! And a rainbow runner, and a mahi-mahi!
+0016 ! タカサゴ, ツムブリ, シイラ. She adds -san to every fish.
+0017 | Um, Sonico-chan? What kind of fish are those...?
+0018 | The ones I know are sea bream, flounder, yellowtail, flounder fin, fatty tuna...
+0018 ! He only knows sushi toppings; engawa and toro are cuts, not fish.
+0019 | Oh, that's a crystal jelly!
+0020 | Jellyfish? Hmm, what's the point of keeping jellyfish?
+0021 | It's not like you can eat them...
+0022 | W-with all due respect, Producer! Crystal jellies play a very important role!
+0023 | An important role...?
+0024 | Yes! Studying how they glow led to the discovery of aequorin and green fluorescent protein!
+0025 | As reporter genes, they play a huge part in the field of biology!
+0026 | They were discovered by a Japanese scientist, who even won the Nobel Prize in Chemistry~!
+0026 ! Osamu Shimomura, 2008.
+0027 | Oh... is that so. Now that you mention it, I think I've heard of that...
+0028 | Still, when it came to sea creatures, Sonico-chan really did get a whole different look in her eyes...
+0029 | Phew... I guess you've had your fill by now?
+0030 | Yes! I enjoyed it to the fullest!
+0031 | No regrets?
+0032 | Regrets...? U-um...
+0033 | ......
+0034 | Um... If I may be selfish about just one thing...
+0035 | I don't mind at all. Go ahead?
+0036 | ...It's a shame that I can't meet any whales!
+0037 | Whales... I see.
+0038 | But however big the tanks are, isn't that asking too much?
+0039 | N-no, it isn't!
+0040 | Huh, but I mean, dolphins, sure, but...
+0041 | B... but if there are dolphins, then it should be possible to keep whales, too, depending on the species!
+0042 | Huh? But aren't they a completely different size...?
+0043 | There are some species that aren't all that different in size...
+0044 | Huh! There are small whales?
+0045 | ...Huh? Oh! Um, I-I'm sorry, that was hard to understand...
+0046 | Um, uh, well...
+0047 | Huh? Could it be that I've got something wrong?
+0048 | No! It's not that you're wrong, it's more that it's a little bit different...
+0049 | ...Um, Producer, do you know the difference between dolphins and whales?
+0050 | Huh? The difference between whales and dolphins?
+0051 | U-um... Well, whales eat krill and things, and they spout water... or something?
+0052 | No, actually... in biological classification, there's no difference between dolphins and whales!
+0053 | Huh...? Really? Then what in the world is the difference between them...?
+0054 | ...It's their size!
+0055 | Their size?
+0056 | Yes! It varies by species, but those under about 4 m are called dolphins, and larger ones are called whales.
+0057 | So if the tank is big enough and the conditions are right, you can even keep whales!
+0058 | Some aquariums in Japan do keep whales, too...
+0059 | I-I see...
+0060 | Oh, I-I'm sorry! I got all excited by myself...
+0061 | No, you really do love sea creatures, Sonico-chan.
+0062 | Oh, um... yes! I really, really love them! Ehehehe...
+0063 | Then are you fine with touching them, too?
+0064 | Yes, we do have practical classes, so...
+0065 | Then what about that?
+0066 | Huh? ...Wah! Th-that's...!
+0067 | The "Catch a Slippery Eel with Your Bare Hands" corner!
+0068 | Can you grab one, Sonico-chan?
+0069 | Mmmm...
+0070 | I've never grabbed an eel before... Um, may I take on the challenge!?
+0071 | Of course. I'm counting on you.
+0072 | Y-yes!
+0073 | Sonico-chan rolled up her sleeves and went up to the eel tank...
+0074 | Hiyaaah!!
+0075 | Hyah! Wah! Wawawa! Uuu...! It's long and thin and slippery, and I c-can't grab it!
+0076 | Mm...! Nnngh... wah! Wah! M-Mr. Eel, please don't run awaaay!
+0077 | G-got y... Gyaah! I-it's thrashing around! U-wah!
+0078 | Hyaah! N-no! It's c-coming closer and closer, right at me~!
+0079 | A-at this rate, it'll hit my face, p-please sto... Hyaaaaah~!
+0080 | At the end of the struggle, the fleeing eel slammed right into Sonico-chan's cheek.
+0081 | Th-the eel body-slammed me...
+0082 | A-auu... uu... I'm all slimy...
+0083 | Sonico-chan, stay like that. I'll wipe it off for you right now!
+0084 | Oh, n-no! You'll get dirty, too, Producer...
+0085 | It's fine, don't move.
+0086 | Y-yes...
+0087 | I turned to face Sonico-chan, whose ＜３＞cheek＜３＞ was wet, and...
+0088 | Cheek
+0089 | Naughty spot
+0090 | Elsewhere
+0091 | ......Mmm.
+0092 | There, all wiped clean.
+0093 | Oh... um, uh...
+0094 | Thank you very much!
+0095 | Ehehe...
+0096 | Wah! Uwehh!? Th-there's slime there, too...?
+0097 | Wait, h-huh? P-Producer...? It doesn't seem to be wet there...
+0098 | ...Huh?
+0099 | U-um, like I said, it's all right there...
+0100 | O-oh. Sorry, sorry.
+0101 | H-huh...? Did it splash there, too?
+0102 | Hm? You didn't notice?
+0103 | I was sure that only my cheek got wet...
+0104 | Hmm, maybe it's hard to notice it yourself.
+0105 | I-I see~! Th-thank you very much!
+0106 | Thank you very much for spending the whole day with me today!
+0107 | You're welcome. Were you able to refresh yourself?
+0108 | Yes! Completely!
+0109 | Yeah, I'm glad to hear that.
+0110 | ......
+0111 | ......? Producer, is something the matter?
+0112 | Hm, no, it's nothing. Well then, I'll leave you here. See you tomorrow.
+0113 | Oh... yes!
+0114 | Well then, Producer, I look forward to working with you again tomorrow!
+0115 | ......
+0116 | ...I'd gone and gotten her a present, but I couldn't give it to her.
+0117 | Well, never mind. Once we knew the audition result, I'd surely be able to give it to her with a smile...
+0118 | Until then, I'd hold on to the present.

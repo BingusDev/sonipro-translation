@@ -1,0 +1,111 @@
+@file sub/03subN010
+# Day off in Golden Week: he tricks her into resting ("I can't rest unless you do"), then she asks to spend the day with him.
+# Town, a whale documentary at the cinema, then crepes; whipped cream on her ＜３＞nose＜３＞ (touch event 0078-0099).
+0000 | Shall we make today a day off?
+0001 | A d-day off...?
+0002 | B-but I'm still so inexperienced. I have to practice more, so everyone can properly enjoy my show... Auu...
+0003 | But the live show is right around the corner. If you push yourself too hard, you'll slip up at the real show.
+0004 | B-but... at the next live event, I'm the closing act, so I have to do my best...!
+0005 | It was a problem. Sonico-chan's hard work was a good thing, but it also made her inflexible.
+0006 | I thought that having her take a breather here would lead to a better live show this weekend.
+0007 | All right, in that case...!
+0008 | Sonico-chan?
+0009 | Y-yes!
+0010 | Do you know what people generally call this time of year?
+0011 | U-um... that would be... Golden Week?
+0011 ! ゴールデンウィーク: the run of public holidays in late April and early May.
+0012 | Exactly!
+0013 | B-but I'm working as an idol. So a day off is...
+0014 | Sonico-chan, are you fighting all on your own?
+0015 | Huh...? Oh!
+0016 | Th... that's right! If I don't take a day off, then you won't get your Golden Week either, Producer...
+0017 | No, you don't need to worry about me...
+0018 | N-no! I understand! In that case, I'll take the day off, too!
+0019 | ...Just as planned!
+0020 | I felt bad for using Sonico-chan's kindness, but it was my job to keep her from working too hard!
+0021 | U-um, well then... Producer?
+0022 | What do you do on your days off, Producer?
+0023 | Huh? O-on my days off...?
+0024 | Yes! I was just wondering how you spend them!
+0025 | Th-that's...
+0026 | Th-this was bad. I'd actually planned to work on Sonico-chan's barely started promotion plan...
+0027 | I couldn't be the only one working after that... But I couldn't think of what to do on a day off, either.
+0028 | Producer...?
+0029 | Huh? Oh, no, let's see. Wander around town and shop, and then maybe watch a movie...?
+0030 | I-I see! So there's a move like that!
+0031 | A move... like that?
+0032 | Y-yes! Um, the truth is, I couldn't really think of how to spend the day off you gave me...
+0033 | O-oh. Right, it's not like you'd planned anything ahead of time.
+0034 | ...Hmm? ...Oh!
+0035 | U-um, I have one favor to ask...
+0036 | W-would it be all right if I spent today's day off together with you, Producer?
+0037 | H-how did it come to this...?
+0038 | Producer? What's the matter?
+0039 | N-no... It's nothing.
+0040 | C... could it be that I'm in your way...?
+0041 | Not at all! Of course not! I never even imagined I'd get to spend a day off with you, Sonico-chan!
+0042 | That's right, walking side by side through town on a day off... This was just like a date.
+0043 | A producer and an idol going on a date... As scandals go, that would be a big one.
+0044 | If Sonico-chan became famous one day, she might not be able to stroll around town on a whim like this.
+0045 | ......
+0046 | P-Producer? ...What's the matter?
+0047 | Sonico-chan, let's enjoy today to the fullest!
+0048 | Y... yes!
+0049 | Then first... what should we do? Is there anywhere you'd like to go?
+0050 | Yes! If it's all right with you, I'd like to go shopping, and then... there's actually a movie I want to see...
+0051 | Wow, that was great. Did you enjoy it, too, Sonico-chan?
+0052 | Y... yes! The oceans of Earth... were full of mystery.
+0053 | Wow, but who'd have thought we'd watch a documentary on a cinema's big screen?
+0054 | U-um... Did you not enjoy it...?
+0055 | No, that's not it. The footage was so beautiful... and the sound was clear. It really feels like being there.
+0056 | Oh, yes! I'd love to hear that whale's singing with my own ears, just once!
+0057 | Yeah, if you keep at this job, I'm sure you'll get a chance like that someday.
+0058 | Y-yes!
+0059 | Now, next is shopping... but before that. After concentrating so hard, I'm a little hungry.
+0060 | Hmm...? Sniff, sniff... Th-this smell is...!
+0061 | It's a crepe stand!
+0062 | Oh, you're right.
+0063 | Wawa... Such a sweeeet smell... Th-this is...!
+0064 | Well, that settles it.
+0065 | Wooow...! They look delicious!
+0066 | What did you get again, Sonico-chan?
+0067 | I got the strawberry and whipped cream cheesecake one!
+0068 | Oh, nice. I went with apple custard.
+0069 | That looks delicious, too!
+0070 | Hahaha. Then let's dig right in. ...Thanks for the food.
+0070 ! いただきます, said before eating.
+0071 | Thanks for the food♪
+0072 | Nom... Mmmmm! It's freshly made, and the crepe itself is so delicious!
+0073 | Munch... Mm, yeah, it's good.
+0074 | And inside, the tart strawberries and the sweet cream go so well together...! Mmmm...! I'm so happy!
+0075 | Maybe because she was so absorbed in eating, Sonico-chan had whipped cream on her ＜３＞nose＜３＞.
+0076 | Oh, Sonico-chan, hold still.
+0077 | Fwa, fwes?
+0078 | Nose
+0079 | Naughty spot
+0080 | Elsewhere
+0081 | Fwah...
+0082 | You had whipped cream on your nose.
+0083 | Oh, huh!? I-I'm sorry, I just got so absorbed in it...!
+0084 | Um, thank you very much!
+0085 | Fuyah!?
+0086 | Huh...? Wah, u-um...!
+0087 | Sorry, sorry, there was whipped cream...
+0088 | Huh? Oh, um...
+0089 | Oh... um... I don't see any there...
+0090 | Y-you're right.
+0091 | ...Auu...
+0092 | U-um...?
+0093 | Oh, sorry, sorry. It wasn't here.
+0094 | You've got whipped cream on your nose, you know?
+0095 | Oh! Wawawa! I-I'm sorry!
+0096 | I-is it gone?
+0097 | Yeah, you got it.
+0098 | Oh... What a relief... Thank you very much for telling me!
+0099 | Yeah, you're welcome.
+0100 | While we were doing that, we finished our crepes in no time.
+0101 | That was so good... U-um... thank you for the meal!
+0102 | All right, now that we're not hungry anymore, shall we go shopping next?
+0103 | Yes!
+0104 | And as I looked around the shops with Sonico-chan, the time flew by.
+0105 | I hoped that this would become a good memory for her, as she spread her wings as an idol from here on.

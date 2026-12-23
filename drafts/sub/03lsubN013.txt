@@ -1,0 +1,19 @@
+@file sub/03lsubN013
+# After the live show, decent result.
+0000 | Nice work.
+0001 | Oh, good work today.
+0002 | Th-thank you for today...
+0003 | Well, it worked out somehow.
+0004 | I'm grateful to hear you say so.
+0005 | Y-yes...
+0006 | Well, today was pretty sudden... Try harder next time.
+0007 | Oh, y-yes!
+0008 | Well, I gotta go clean up.
+0009 | Right. Thank you very much for today.
+0010 | Uuu... I have to try harder...
+0011 | Hmm, but today wasn't that bad either, you know?
+0012 | Oh, was it... really...?
+0013 | Yeah. And Kamijou-san did say "next time," too.
+0014 | Th-that's true...
+0015 | Come on, don't be down. On to the next one!
+0016 | ...Yes! Next time, I'll give a live show that everyone will be satisfied with, too, without fail!

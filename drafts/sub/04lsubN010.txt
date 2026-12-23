@@ -1,0 +1,17 @@
+@file sub/04lsubN010
+# Before her first solo live show at Chaotic Rush. Kurumi's "nose": the running joke that she is like a dog.
+0000 | A s-solo live show...!
+0001 | I-is it really all right for me to be given such an important role...?
+0002 | What? Ya don't wanna do it?
+0003 | N-no! I do want to! Please... please let me do it!
+0004 | Yeah, don't get cold feet. I saw your last show and picked ya for this.
+0005 | Don't underestimate my nose.
+0006 | Oh, no, it's not that I'm underestimating your n-nose, Kamijou-san... not at all...! Um...
+0007 | Ahahahaha, it does seem pretty sharp...
+0008 | Ahh? Ya say somethin'?
+0009 | N-no! It's nothing!
+0010 | Anyway, Sonico-chan.
+0011 | Y-yes!
+0012 | It's the solo live show that Kamijou-san set up for us! Are you ready?
+0013 | O-of course!
+0014 | I'll sing it properly, with all my heart!

@@ -1,0 +1,23 @@
+@file sub/04gsubN015
+# After the shoot, poor result.
+0000 | Good work today.
+0001 | Good work today.
+0002 | Y-yes, thank you for today.
+0003 | You gave us photos that aren't bad. Thank you very much.
+0004 | Yes, thank you very much.
+0005 | W-we should be thanking you... Um... Thank you very much!
+0006 | Well then, please excuse me.
+0007 | Good work, Sonico-chan.
+0008 | Thank you for today...
+0009 | U-um... Producer? About today's shoot...
+0010 | Yeah... Well, it's all right. There's always next time. Let's try harder!
+0011 | W-was it no good...?
+0012 | It's all right. We're only just getting started!
+0013 | B-but... I feel so bad about it...
+0014 | Sonico-chan. You did the best you can do right now.
+0015 | So hold your head up higher!
+0016 | Y... yes... ...Yes!
+0017 | I-I'll do my very best!
+0018 | Yes, keep up that energy. With energy like that, you can do anything!
+0019 | Yes! Next time, I'll make it a success, without fail!
+0020 | Hiyaaaaah!!

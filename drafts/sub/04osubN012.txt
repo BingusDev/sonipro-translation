@@ -1,0 +1,37 @@
+@file sub/04osubN012
+# Hibiki explains today's idols ("go and see them live") and praises Sonico's "weapon" while staring at her chest.
+0000 | Let's go to JET RECORDS today.
+0001 | Yes! We're going to look into the music that's popular lately, right?
+0002 | Yeah. But the music itself isn't the only thing to look into.
+0003 | Not only the music...?
+0004 | Exactly right, Sonico-san!
+0005 | Unlike before, today's idols can't compete on the quality of their songs alone!
+0006 | What matters is to work steadily, steadily, starting from local events!
+0007 | I-is that so...?
+0008 | Yes! The keyword for today's idols is, in a word! "You can go and see them in the flesh"!!
+0009 | Just watching them shine on the other side of a TV tube won't win the hearts of today's fans!
+0010 | I-I see~!
+0011 | And in that respect, you, Sonico-san!
+0012 | Y-yes.
+0013 | You, Sonico-san!!
+0014 | Y-yes!
+0015 | You, Sonico-san...!!
+0016 | U-um...?
+0017 | GREEEEEEEAAAAAAAT!!
+0018 | Hyaah!
+0019 | A closeness that makes me want to see you! A comfort that wraps me up! And that... PRESENCE!!
+0020 | K-Komatsuri-san? U-um, where are you looking...?
+0021 | Sonico-san! You possess a tremendous weapon!
+0022 | Please, by all means, make use of that weapon!
+0023 | Oh, um, g-got it! I'll do my best to look for it!
+0024 | That's what I told her, but...
+0025 | Producer! Just what is my weapon...?
+0026 | W-well, let's see...
+0027 | Komatsuri-san was clearly paying attention to your chest, but...
+0028 | My chest...?
+0029 | N-no! It's nothing.
+0030 | But, well, I do think that being so natural is your best weapon.
+0031 | Being natural... Mmmmmm...
+0032 | In other words, just keep doing your best, the same way you have so far.
+0033 | Oh... G-got it!
+0034 | Producer, thank you very much for your advice!

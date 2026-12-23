@@ -1,0 +1,31 @@
+@file sub/04osubN023
+# Kurumi tells them to move on from her small club; Sonico takes it as "I hate you". Ends in a hug and a wagging "tail".
+0000 | Then Chaotic Rush it is, I guess.
+0001 | Yes! To see Kamijou-san!
+0002 | Hello, Kamijou-san!
+0003 | Hello.
+0004 | Oh, it's you two.
+0005 | Sheesh, and ya don't even have a real reason to come. Ya must be pretty bored, with no work to do.
+0006 | N-no, it's not like that...
+0007 | I don't wanna see your faces. Forget this tiny club and hurry up and go someplace else.
+0008 | O-oh no! I still want to talk with you more, much more, Kamijou-san...
+0009 | I want to... talk with you...
+0010 | So please don't say something so sad... Uuu...
+0011 | Oh, uh, well... how do I put this. It's not like I meant it that way.
+0012 | Th-that's right, Sonico-chan. Kamijou-san definitely doesn't hate you.
+0013 | B-but... she said she doesn't even want to see my face anymore...
+0014 | No, her words may be prickly, but deep down, she loves you, Sonico-chan!
+0015 | Right, Kamijou-san!?
+0016 | ......
+0017 | Kamijou-san!
+0018 | Y... yeah.
+0019 | Fine, let's just say that's how it is.
+0020 | ...I-is that so...?
+0021 | ......
+0022 | ...K...
+0023 | Kamijou-san!
+0024 | Huh, wait, hey!
+0025 | I'm really so happy that I got to meet you, Kamijou-san!
+0026 | Y-you idiot! You're too close!
+0027 | Thank you very much!
+0028 | Even as she said that, Kamijou-san's tail... I mean, her bangs, were flapping back and forth.

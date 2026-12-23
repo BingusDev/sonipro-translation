@@ -1,0 +1,23 @@
+@file sub/03lsubN010
+# Before a live show at the club Chaotic Rush. Sonico fills in for performers who cancelled. Kurumi is gruff.
+0000 | Well then, we look forward to working with you today.
+0001 | I-I look forward to working with you!
+0002 | Yeah.
+0003 | U-um, I heard that some of the performers can't make it...
+0004 | That's right. Sheesh... If ya can't go on, then say so sooner.
+0005 | Hauu...! I-I'm sorry...
+0006 | You're going on in their place, Sonico-chan, so you don't have to apologize.
+0007 | Th-that's right... I-I just did it without thinking...
+0008 | Well, that's how it is, so it'd help if ya made up for those guys.
+0009 | Y-yes! I'll do everything I can, and do their share, too!
+0010 | ...I'm sure it must be hard on them, not being able to play the show.
+0011 | I don't think you need to take on that much, though...
+0012 | Nah, if ya don't go at it with that much energy, the folks who came all this way won't be satisfied.
+0013 | Yes! I'll do my best!
+0014 | Yeah. Well, we ain't done settin' up the stage, so I'm headin' back.
+0015 | Right. We're counting on you.
+0016 | I look forward to working with you!
+0017 | Now then, let's get ready, too.
+0018 | Yes! My throat is in perfect shape, too!
+0019 | Good. Let's make this another good live show.
+0020 | Yes!

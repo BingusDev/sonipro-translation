@@ -1,0 +1,20 @@
+@file sub/05gsubN011
+# After the shoot, great result.
+0000 | Good work today!
+0001 | Thank you for today!
+0002 | Good work today. ...So, how did it turn out?
+0003 | Magnificent...! The chest... the chest! I never thought... it would swell this much...! With hope!
+0004 | Huh? Oh, y-yes! Th-thank you very much!
+0005 | Yes, next time, too, fufufu... I'll let my chest swell with hope! Well then, please excuse me.
+0006 | Yes. Thank you very much for today.
+0007 | Thank you very much!
+0008 | ...Phew, it looks like that went well.
+0009 | Yes! They seemed to be happy with it, so I'm glad!
+0010 | ...That's a weight off my chest.
+0010 ! 胸をなでおろす: literally "to stroke one's chest", to be relieved.
+0011 | Haha... But this shoot really was perfect for you, Sonico-chan.
+0012 | I-is that so...?
+0013 | Mmm... I hope it conveyed the anticipation... that excited feeling before going on stage...
+0014 | Yeah. You can be confident and stick your chest out.
+0014 ! 胸を張る: to hold one's head high, literally "to stick out one's chest".
+0015 | Y-yes! Thank you very much!

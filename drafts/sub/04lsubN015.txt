@@ -1,0 +1,21 @@
+@file sub/04lsubN015
+# After the solo live show, poor result. Kurumi's proverb slips into dog talk ("wan" = one / woof).
+0000 | Nice work.
+0001 | Th-thank you for today...
+0002 | U-um, today was... well...
+0003 | I'm so sorry...!
+0004 | Mm, well, how do I put this...
+0005 | A journey of a thousand miles starts with "wan" step.
+0005 ! 「ワン」ステップ: "one step", but ワン is also a dog's bark (Kurumi is always likened to a dog).
+0006 | W... wan...?
+0007 | Th-thank you very much for today!
+0008 | Yeah, try harder next time.
+0009 | Th-thank you very much...
+0010 | ...Uuu...
+0011 | Come on, don't be so down. Everyone's first solo live show is like this.
+0012 | Besides, Kamijou-san said so, too, right? "A journey of a thousand miles starts with one step."
+0013 | ...With one... step.
+0014 | G... got it!
+0015 | Um, it might be a small step at first, but I'll walk the whole thousand miles, you'll see!
+0016 | Um, Producer, I look forward to your guidance and encouragement!
+0017 | Yeah. I look forward to working with you, too.

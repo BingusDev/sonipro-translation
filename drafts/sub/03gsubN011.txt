@@ -1,0 +1,15 @@
+@file sub/03gsubN011
+# After the shoot, great result. The client leaves; she lets out her nerves.
+0000 | Good work todayyy. Thanks to you, we got a very good photo!
+0001 | Th-thank you very much!
+0002 | I'm so glad you're pleased with it.
+0003 | Yes, I'm completely satisfied. I'm so glad I came to you twooo.
+0004 | Now then, I must go and get that flyer made right awayyy.
+0005 | Yes, thank you very much for today.
+0006 | Thank you very much!
+0007 | Fwaah... I was so, so nervous...
+0008 | But it went really well.
+0009 | D-do you think so?
+0010 | The client was satisfied, too. It was a big success.
+0011 | Then it's all thanks to you, Producer!
+0012 | Thank you very much for today!

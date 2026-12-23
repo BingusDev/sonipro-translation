@@ -1,0 +1,33 @@
+@file sub/04osubN021
+# At Chaotic Rush: the secret of success. "Don't take it lightly" (舐めんな, also "don't lick"): Kurumi means the audience.
+0000 | Shall we go to Chaotic Rush?
+0001 | That's where Kamijou-san is!
+0002 | Yeah. She'd surely know how to give a live show that fans enjoy.
+0003 | Hello.
+0004 | H-hello!
+0005 | Oh, it's you two. Need somethin'? Just so ya know, I ain't got time to kill, either.
+0006 | U-um, I'm sorry to bother you when you're busy! We do need something... if you could call it that...
+0007 | Um, there's something I'd really like to ask you, Kamijou-san...
+0008 | Huh? Ask me somethin'?
+0009 | Y-yes.
+0010 | ...I thought that, since you spend all year seeing live shows up close, Kamijou-san...
+0011 | ...you might know the secret to success, or something like that...
+0012 | Don't take it lightly.
+0013 | Huh?
+0014 | I said, don't ya take it lightly.
+0015 | Wah, I-I'm so-so-so sorry!
+0016 | U-um, I, um... oh, I-it's not that I'm taking you lightly, Kamijou-san...
+0017 | B-but if that's how it sounded, then I'm truly...!
+0018 | Wrong.
+0019 | ...Huh? Wr-wrong...?
+0020 | I'm sayin', don't take the audience lightly.
+0021 | That you're always dead serious... I already know.
+0022 | Listen. Take the audience lightly on stage, and they'll see right through ya. It's a serious one-on-one match.
+0023 | Go at 'em like you're gonna bite.
+0024 | Like I'm going to b-bite them...!?
+0025 | Sonico-chan, did you get any hints today?
+0026 | Yes! First, um, I'll chew lots of dried squid and train my bite!
+0027 | ...You're always so serious, Sonico-chan.
+0028 | C-could it be that I got it wrong...?
+0029 | No, not at all. Do your best, Sonico-chan.
+0030 | Y-yes!

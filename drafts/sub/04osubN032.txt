@@ -1,0 +1,32 @@
+@file sub/04osubN032
+# Sonico brings silver vine (matatabi) for the cats and gets buried under them. She is in heaven.
+0000 | Let's go to Nyan Q to play today.
+0001 | Yes! ...Huh? T... to play?
+0002 | Yeah. We need to relax when we can, to get ready for the next live show.
+0003 | B-but shouldn't we be practicing...?
+0004 | Sonico-chan? What's that in your right hand?
+0005 | Huh? Oh, um, this is... well...
+0006 | It's not like I got it ready to go to Nyan Q, um, how do I put it, it's a treat for my kitties at home...!
+0007 | A treat?
+0008 | Hello!
+0009 | Oh, welco...
+0010 | Oh my~?
+0011 | Wawa! K-kitties! Huh, awa, w-wawawawawawa~?
+0012 | S-Sonico-chan's surrounded by cats!
+0013 | Wh-what should I do? At this rate, I c-can't move... Uwawa!
+0014 | Um~, Sonico-san. Could it be that what's in that bag~ is these little ones' favorite treat...?
+0015 | Oh, yes! It's actually silver vine... Gyaaaaaaaaaaaaah!!
+0015 ! マタタビ (silver vine): works on cats like catnip.
+0016 | Sonico-chan!?
+0017 | The pouncing cats pulled her down, and she tumbled to the floor.
+0018 | Like ants swarming over their prey, the cats gathered on Sonico-chan's body.
+0019 | Ara ara~, you said it out loud. These little ones do know the name of their favorite treat, at least~.
+0020 | This is no time to relax! We have to help Sonico-chan! Come on, stop the cats with your usual dance!
+0021 | Mmm, this is a problem~. When they get like this, they won't listen to a word I say~.
+0022 | O-oh no!
+0023 | Well, but they're cute, so isn't it all right~?
+0024 | Ehehehehehe... Fluffy, fluffy...
+0025 | Sonico-chan! We're going home now!
+0026 | Nfufufu~... It feels like I'm still wrapped in kitties from head to toe...
+0027 | Good grief... Silver vine for cats, and kitties for Sonico-chan, huh...
+0027 ! ネコにマタタビ: a saying for something one cannot resist.

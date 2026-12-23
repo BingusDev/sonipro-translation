@@ -1,0 +1,25 @@
+@file sub/05gsubN015
+# After the shoot, poor result.
+0000 | Good work today.
+0001 | Th-thank you for today...
+0002 | U-um, today... I couldn't do it well, and I'm really so sorry...
+0003 | No, no, I got to see a private side of Sonico-chan. That's a perk of the job!
+0004 | ...I-I'm very happy to hear you say that, but... um...
+0005 | Well then, please excuse me.
+0006 | Yes, thank you very much for today.
+0007 | Th-thank you very much...
+0008 | ...I'm sorry! I got so nervous...!
+0009 | No, it's my fault for not being able to calm your nerves.
+0010 | Besides, next time you'll be able to do it more relaxed, right?
+0011 | Next time, will I... be able to do it better...?
+0012 | ...I'm so worried, it feels like my chest is going to burst.
+0013 | Your chest is... going to burst...?
+0014 | I see... So there's... that kind, too...? No, but... that would be far too extreme...!
+0015 | ...Producer?
+0016 | Wah! S-Sonico-chan!
+0017 | Um, did you say something...?
+0018 | No, it's nothing, nothing at all!
+0019 | ...Is that so? Then it really was my...
+0020 | No, it's really nothing.
+0021 | Time for a fresh start! Let's do our best at the next shoot, too, Sonico-chan!
+0022 | Oh... Y-yes!

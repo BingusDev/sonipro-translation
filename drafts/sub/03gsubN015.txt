@@ -1,0 +1,15 @@
+@file sub/03gsubN015
+# After the shoot, poor result. The client is kind about it.
+0000 | Good work todayyy...
+0001 | Good work today.
+0002 | Th-thank you for today...
+0003 | You gave us quite an innocent sort of picture. It's not bad in its own wayyy.
+0004 | I'm very sorry that we couldn't live up to your expectations.
+0005 | I-I'm so sorry...
+0006 | No, no, she's only just getting started!
+0007 | I hope we can work together againnn.
+0008 | I-I guess we just barely got a passing grade?
+0009 | I-I'm sorry, Producer. It's because I couldn't do it well...
+0010 | No, it's not your fault, Sonico-chan. We're only just getting started!
+0011 | Um, I'll do my best not to fail next time, so I'll be counting on you...!
+0012 | Yeah. That's the spirit, Sonico-chan.

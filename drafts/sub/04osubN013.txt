@@ -1,0 +1,31 @@
+@file sub/04osubN013
+# Hibiki guesses what Sonico came for, teaches her about real customer service, and sells her a pile of CDs.
+0000 | All right, shall we go to see Komatsuri-san?
+0001 | Yes! To JET RECORDS!
+0002 | Yeah. We need to keep up with what your rivals are doing, too.
+0003 | Y-yes! In this wide world, I'm sure there are others like Bellstar-san...
+0004 | It's awfully presumptuous of me, but I hope to learn many things from them!
+0005 | Yeah, keep that up.
+0006 | Welcome, Sonico-san!
+0007 | Hello, Komatsuri-san! U-um! There's actually something I wanted to ask you...
+0008 | Yes! You're looking for new idols who could be your rivals, Sonico-san, aren't you!?
+0009 | Whaaat!? H-how did you know that...!?
+0010 | Of course I know! Reading what our customers want is our job as store clerks!
+0011 | Th-that's amazing, Komatsuri-san!
+0012 | If only I, too... could understand how the audience feels, and give everyone what they want...!
+0013 | But it's no good to only give people what they want!
+0014 | Is that... so?
+0015 | Of course! Giving customers a chance to meet music they never even imagined is also our job!
+0016 | To read the other person's heart, and still hit them with your own feelings! That's true service!
+0017 | I-I see~! I've learned something!
+0018 | And for you, Sonico-san, the artist that Hibiki Komatsuri recommends most of all iiis...!
+0019 | I-I ended up buying a lot of CDs...
+0020 | Komatsuri-san is a good saleswoman...
+0021 | Yes... Just what I'd expect from Komatsuri-san!
+0022 | She told me about lots of other good CDs, too, so I'm looking forward to hunting for those next!
+0023 | Um, just keep an eye on what's in your wallet.
+0024 | Auu! Th-that's right... Uuu...
+0025 | B-but Komatsuri-san's words were so, so convincing.
+0026 | Thanks to her, I got to meet some wonderful music, too!
+0027 | Yeah, that really put Komatsuri-san's hit-you-head-on personality front and center.
+0028 | Yes! I learned so, so much!

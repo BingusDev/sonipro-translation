@@ -1,0 +1,19 @@
+@file sub/03lsubN011
+# After the live show, great result. Kurumi's "tail" (her hair) wags, so she is pleased.
+0000 | Nice work.
+0001 | Well, that wasn't half bad.
+0002 | Haaah... Th-thank you very much... What a relief...
+0003 | When Sakura introduced ya, I wondered how it'd go, but hey, all's well that ends well.
+0003 ! 桜 = Sakura Amagi.
+0004 | Yes, I'm glad to hear that.
+0005 | That said, it all depends on what ya do from here. Don't go lettin' your guard down.
+0006 | Well, nice work.
+0007 | Uuu... I have to try much, much harder...
+0008 | No, no, I'm telling you, you did a really great job.
+0009 | B-but Kamijou-san hasn't praised me yet...
+0010 | Her words might not have said it, but deep down she seemed pretty happy.
+0011 | Huh...? I-is that so?
+0012 | Yeah.
+0013 | Judging by the way that tail was wagging, today's live show was a success.
+0014 | And so, good work, Sonico-chan.
+0015 | Y-yes...?
