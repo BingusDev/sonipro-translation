@@ -87,7 +87,7 @@ def parse(lines):
     while i < n:
         line = lines[i]
         if in_block:
-            if line.strip().startswith("*/"):
+            if "*/" in line:  # may close at the end of a line of commands
                 in_block = False
             i += 1
             continue
@@ -395,8 +395,27 @@ def check_file(path, en, hashes):
     # structural: box count can't change by construction (one unit -> one block)
 
 
+def live_text_lines(path):
+    """Independent count of displayed lines: strip all comments first, then count text.
+    Guards against the parser silently skipping live dialogue."""
+    text = "\n".join(read_lines(path))
+    text = re.sub(r"/\*.*?\*/", lambda m: "\n" * m.group(0).count("\n"), text, flags=re.S)
+    return sum(1 for l in text.split("\n") if is_text(l))
+
+
 def cmd_check(romfs, trans_dir, show=50):
     problems = 0
+    for d, fn, path in iter_scripts(romfs):
+        units = parse(read_lines(path))
+        n, live = sum(u["end"] - u["start"] for u in units), live_text_lines(path)
+        if n != live:
+            problems += 1
+            print(f"{d}/{fn}: parser covers {n} text lines, the script has {live}")
+        tp = os.path.join(trans_dir, d, fn[:-4] + ".json")
+        have = len(json.load(open(tp, encoding="utf-8"))["units"]) if os.path.exists(tp) else 0
+        if have != len(units):
+            problems += 1
+            print(f"{d}/{fn}: translation file has {have} units, the script has {len(units)}")
     done = total = 0
     for d, fn, path in iter_scripts(romfs):
         en, hashes = load_translation(trans_dir, d, fn[:-4])

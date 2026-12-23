@@ -164,13 +164,13 @@ See `notes/prior-work.md`.
 - v6 changed line counts and tested characters: it loaded.
 
 ## Script units (tools/scripts.py, 2026-12-22)
-- **Units:** 838 scripts parse into **31,509 units**: 30,666 text boxes (one per `￥`) and 843 choice options.
+- **Units:** 838 scripts parse into **32,811 units** (31,509 before the comment fix below).
   - Round-trip rebuild is byte-identical for all 838 files.
 - **Parser quirks:**
   - A few original text lines have no leading tab.
   - Some files mix CRLF and LF line endings.
   - Multi-line `__cos:` commands continue on lines like `acce_a[...]`.
-  - `/* */` blocks hold disabled dialogue, which is not translated.
+  - `/* */` blocks hold disabled dialogue, which is not translated. **A block can close at the end of a line of commands.** Until 2026-12-22 the parser only saw `*/` at the start of a line, so it skipped the live dialogue after such a block: 1,302 boxes in 28 scripts (983 in 10 main story scripts, 319 in 18 side story scripts). `check` now compares the parser with an independent count of the live text lines.
 - **Builder:**
   - Word-wraps English to 232 px using the font's widths.
   - Writes one box per original box, so the box count can't change.

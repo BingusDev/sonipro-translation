@@ -17,10 +17,10 @@ This repository holds tools, notes and our English text only. **It contains no g
 - `tools/`: Python tools (see below)
 
 ## Status (2026-12-22)
-- **Main story:** 13,537/13,537 boxes translated and reviewed, covering the common route plus the Pink, White and Black routes.
+- **Main story:** 13,537/14,520 boxes translated and reviewed. 983 boxes in 10 scripts are still Japanese: `scripts.py` used to skip them (see `notes/findings.md`).
 - **System scripts:** 3,757/3,757 boxes translated and reviewed.
 - **Not started:**
-  - side stories (`script/sub`): 340 of about 13,900 boxes done (chapters 1-2)
+  - side stories (`script/sub`): chapters 1-9 done apart from boxes found late in 14 scripts; chapters 10-11 in progress
   - mail and challenge text
   - tables (costume names, staff credits, lyrics)
   - code.bin strings

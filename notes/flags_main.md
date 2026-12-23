@@ -303,4 +303,4 @@ Collected from the drafting agents' reports. ✅ marks items you have decided.
 - **Black ch10–12 part 2 review:** two errors fixed (B050#0049 そこまで言うなら = "if you're that set on it"; #0084 the thanks is now unambiguous). Black Sonico's polite tails restored. "Wan-Nai" gloss sharpened ("'Wan,' like a dog's woof"). 25 fixes ✅
 - **Final sync:** the last twin (07B060/070) and route (11B020) lines aligned. All 15 twin pairs and the P/W/B routes verified in sync ✅
 
-**Main story complete: 13,537/13,537 units, all independently reviewed.**
+**13,537 of 14,520 main story units translated and independently reviewed.** The other 983 were skipped by a parser bug until 2026-12-22 and are listed in `notes/decisions.md`.

@@ -5,4 +5,4 @@
 0002 | I-I'm happy to hear you say that!
 0003 | I'm very happy, too. I look forward to working with you again.
 0004 | Y-yes, if there's anything else, I look forward to working with you!
-0005 | This is thanks to your guidance, too, Kamijou-san!
+0006 | This is thanks to your guidance, too, Kamijou-san!
