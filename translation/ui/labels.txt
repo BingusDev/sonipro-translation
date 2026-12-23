@@ -287,3 +287,61 @@
 104,46,143,55 | capbtn | LIVE LESSON
 57,79,95,88 | capbtn | CHALLENGE
 104,79,142,88 | caplit | DAY OFF
+# --- song list (official romanised titles; + = the arranged version)
+@free_songlist00
+0,0,320,23 | song | HAPPY*LUCKY STAR!
+0,24,228,47 | song | HAPPY*LUCKY STAR!
+230,24,320,47 | songtag | ~ Arrange ver ~
+0,48,320,71 | song | Jyonetsu Rocket
+0,72,228,95 | song | Jyonetsu Rocket
+230,72,320,95 | songtag | ~ Arrange ver ~
+0,96,320,119 | song | Love & Peace+
+0,120,320,143 | song | Kichijoji Supersonic
+0,144,228,167 | song | Kichijoji Supersonic
+230,144,320,167 | songtag | ~ Arrange ver ~
+0,168,320,191 | song | Hatsukoi Flashlight
+0,192,228,215 | song | Namida
+230,192,320,215 | songtag | ~ Arrange ver ~
+0,216,320,239 | song | Run High
+@free_songlist01
+0,0,228,23 | song | Run High
+230,0,320,23 | songtag | ~ Arrange ver ~
+0,24,320,47 | song | Thrill
+0,48,228,71 | song | Thrill
+230,48,320,71 | songtag | ~ Arrange ver ~
+230,96,320,119 | songtag | ~ Arrange ver ~
+0,120,320,143 | song | Susume, BLUE STAR!
+230,168,320,191 | songtag | ~ Arrange ver ~
+0,192,320,215 | song | Music Fighter
+0,216,228,239 | song | Music Fighter
+230,216,320,239 | songtag | ~ Arrange ver ~
+@free_songlist02
+0,0,320,23 | song | Dream*Again
+0,24,320,47 | song | Paradise*Summer
+0,72,320,95 | song | Random
+0,96,320,119 | song | Namida
+# --- concert tickets in the ending
+@cgticket02_u
+42,62,284,30 | ticket | Ring Out, Super Spirits!
+94,143,386,105 | ticketsub | Tokyo Bay Festival Special Venue    Potential Stage
+55,165,400,120 | ticketsub | Rain or shine. No refunds. Inquiries: Muse Amusement
+@cgticket03_u
+42,62,302,28 | ticket | With Resolve, Reach Them, Heart!
+94,143,386,105 | ticketsub | Tokyo Bay Festival Special Venue    Potential Stage
+55,165,400,120 | ticketsub | Rain or shine. No refunds. Inquiries: Muse Amusement
+@cgticket04_u
+42,62,266,32 | ticket | Like a Sparkling, Shining Light!
+94,143,386,105 | ticketsub | Tokyo Bay Festival Special Venue    Potential Stage
+55,165,400,120 | ticketsub | Rain or shine. No refunds. Inquiries: Muse Amusement
+@cgticket05_u
+42,62,266,32 | ticket | After the Storm, a Big Rainbow!
+94,143,386,105 | ticketsub | Tokyo Bay Festival Special Venue    Hard Sell Stage
+55,165,400,120 | ticketsub | Rain or shine. No refunds. Inquiries: Muse Amusement
+@cgticket06_u
+42,62,320,25 | ticket | A Wonderful Girl Beyond Words!
+94,143,386,105 | ticketsub | Tokyo Bay Festival Special Venue    Hard Sell Stage
+55,165,400,120 | ticketsub | Rain or shine. No refunds. Inquiries: Muse Amusement
+@cgticket07_u
+42,62,284,30 | ticket | Sweeter Than a Macaron!
+94,143,386,105 | ticketsub | Tokyo Bay Festival Special Venue    Hard Sell Stage
+55,165,400,120 | ticketsub | Rain or shine. No refunds. Inquiries: Muse Amusement

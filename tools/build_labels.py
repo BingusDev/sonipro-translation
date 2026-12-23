@@ -6,6 +6,7 @@ Table format:
   @texture[:md5start] [archive ...]     picture to edit, everywhere it appears (or only in those archives)
   x0,y0,x1,y1 | style | text            clear that rectangle and draw the text in it
   x0,y0,x1,y1+x0,y0,x1,y1 | ...         a label the game joins from two pieces
+  x0,y0,x1,y1 | ticket... | text       here the points are the two ends of the middle of a slanted line
   "/" starts a new line, "*" draws a star. "-" as text only clears.
 
 Rectangles come from the picture panes of the layouts. Archives already present in OUT_ROMFS
@@ -97,6 +98,11 @@ STYLES = {
     "cappink": dict(font="ariblk.ttf", cap=6.8, fill=(W, W), glow=(1.8, (255, 80, 140)), bg="fill"),
     "capcyan": dict(font="ariblk.ttf", cap=6.8, fill=(W, W), glow=(1.8, (0, 195, 225)), bg="fill"),
     "capblack": dict(font="ariblk.ttf", cap=6.8, fill=(W, W), glow=(1.8, (25, 25, 25)), bg="fill"),
+    "song": dict(font="ariblk.ttf", cap=12, fill=((45, 130, 255),) * 2, lines=[(1.6, W)]),
+    "songtag": dict(font="ariblk.ttf", cap=7.5, fill=((45, 130, 255),) * 2, lines=[(1.2, W)]),
+    # slanted lines on the concert tickets of the ending: band = height of the old text
+    "ticket": dict(font="ariblk.ttf", cap=11, fill=(W, (235, 230, 215)), lines=[(1.8, (75, 45, 30))], align="l", band=24),
+    "ticketsub": dict(font="arialbd.ttf", cap=6.6, fill=(W, W), lines=[(1.5, (75, 45, 30))], align="l", band=17),
     "poster": dict(font="arialbd.ttf", cap=7.8, fill=((0, 60, 64),) * 2, bg="flat"),
 }
 
@@ -227,8 +233,54 @@ def render(text, st, w, h, log):
     return out.reshape(h, S, w, S, 4).mean((1, 3))
 
 
+def slant_zone(im, line, st):
+    x0, y0, x1, y1 = line
+    n = float(np.hypot(x1 - x0, y1 - y0))
+    yy, xx = np.mgrid[:im.shape[0], :im.shape[1]]
+    along = ((xx - x0) * (x1 - x0) + (yy - y0) * (y1 - y0)) / n
+    off = ((yy - y0) * (x1 - x0) - (xx - x0) * (y1 - y0)) / n
+    return (along > -3) & (along < n + 3) & (abs(off) < st["band"] / 2) & (xx < 400) & (yy < 240)
+
+
+def wipe(im, hole):
+    """Replace the marked pixels by a smooth blend of what surrounds them (picture area 400 x 240)."""
+    a = im[:240, :400].astype(float)
+    hole = hole[:240, :400]
+    known = ~hole
+
+    def around(v):
+        q = np.pad(v, ((1, 1), (1, 1)) + ((0, 0),) * (v.ndim - 2), mode="edge")
+        return q[:-2, 1:-1] + q[2:, 1:-1] + q[1:-1, :-2] + q[1:-1, 2:]
+
+    while not known.all():
+        num, den = around(a * known[..., None]), around(known.astype(float))
+        new = ~known & (den > 0)
+        a[new] = (num / np.maximum(den, 1)[..., None])[new]
+        known = known | new
+    for _ in range(300):
+        a[hole] = (around(a) / 4)[hole]
+    im[:240, :400] = np.clip(np.rint(a), 0, 255).astype(np.uint8)
+
+
+def put_slanted(im, line, st, text, log):
+    """Draw text along a slanted line; its left end and middle height are the first point."""
+    x0, y0, x1, y1 = line
+    w, h = int(round(np.hypot(x1 - x0, y1 - y0))), int(st["band"] + 6)
+    canvas = np.zeros((h + 2 * w, 2 * w, 4))  # rotate about the left end of the line
+    canvas[w:w + h, w:] = render(text, st, w, h, log)
+    t = Image.fromarray(np.clip(canvas, 0, 255).astype(np.uint8), "RGBA").rotate(
+        np.degrees(np.arctan2(y0 - y1, x1 - x0)), Image.BICUBIC, center=(w, w + h / 2))
+    full = Image.new("RGBA", (im.shape[1], im.shape[0]))
+    full.paste(t, (x0 - w, int(round(y0 - w - h / 2))))
+    new = np.asarray(full).astype(float)
+    al = new[..., 3:] / 255
+    im[..., :3] = np.clip(np.rint(im[..., :3] * (1 - al) + new[..., :3]), 0, 255).astype(np.uint8)
+
+
 def put(im, rects, style, text, log):
     st = STYLES[style]
+    if "band" in st:
+        return put_slanted(im, rects[0], st, text, log)
     w, h = sum(r[2] - r[0] for r in rects), rects[0][3] - rects[0][1]
     pic = render(text, st, w, h, log) if text != "-" else np.zeros((h, w, 4))
     x = 0
@@ -297,6 +349,9 @@ def draw_picture(job):
     name, data, rows, png, encode = job
     im = np.asarray(bclim.bclim_to_image(data)[0].convert("RGBA")).copy()
     notes = []
+    slanted = [slant_zone(im, r[0], STYLES[s]) for r, s, _ in rows if "band" in STYLES[s]]
+    if slanted:
+        wipe(im, np.any(slanted, axis=0))
     for rects, style, text in rows:
         log = []
         put(im, rects, style, text, log)

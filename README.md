@@ -23,7 +23,7 @@ This repository holds tools, notes and our English text only. **It contains no g
 - **Menus:** buttons, headings, picture labels, menu text and code.bin strings translated; the picture labels have not been seen in-game yet.
 - **Phone mails (113), challenge texts (76) and their 215 titles:** translated and reviewed; not seen in-game yet.
 - **Staff credits:** roles, companies, characters, songs and names with a known spelling are done (192 of 267 entries). About 60 staff names are still in Japanese because their reading is not verified.
-- **Not finished:** those staff names, lyrics, song title art, the handwritten letter, tutorial screenshots.
+- **Not finished:** those staff names, lyrics, song title art and the handwritten letter (style choices waiting for the user).
 - See `notes/plan.md` and the end of `notes/decisions.md`.
 
 ## Tools

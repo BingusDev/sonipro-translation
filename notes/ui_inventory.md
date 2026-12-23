@@ -41,14 +41,16 @@ All in `ui_menu/panel/*.arc`, teal tile with an icon and a label. About 70 have 
 
 ### Songs
 - `layout_songselect`: `free_songlist00`-`02` (all titles) plus disc art; `lyt_livegame`: title art for each song and an "arranged version" tag.
-- Several titles already use English art. Song title art is a style choice: options go to the user first.
+- The song list is in English (official titles). Song title art is a style choice: options go to the user first.
 
 ### Full pictures
 - `layout_logodata/copyright`: the anti-piracy notice at boot.
 - `lyt_eventcg/evcg07_u`: Sonico's handwritten thank-you letter. Style choice.
 - `ui_menu/tuto_capture`, `layout_tutorial_icon`: about 27 tutorial screenshots with Japanese menus in them. They have to be redone after the menus are final.
 - The game logo already says "SUPER SONICO IN PRODUCTION".
-- `lyt_staffcg` (74 textures) and the 58 `2dbg` archives were left out of the contact sheets. Still to check.
+- `lyt_staffcg` (74 textures): the six concert tickets are in English (`build_labels.py`); the letter waits for its style.
+- `2dbg` backgrounds: checked at small size. Only signs that are part of the scenery (festival stalls, izakaya, museum) are Japanese; left as they are. "MUSE SHOP Direct" is done.
+- `script/param.cat` holds script keywords, not shown text: must stay Japanese.
 
 ## 2. `code.bin` strings
 About 2,190 entries in the dump, including some that are not real text and need filtering. They cover:
