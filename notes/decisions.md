@@ -106,3 +106,7 @@ Newest at the bottom. Each entry is dated and notes who decided.
   - Sonico's mail typos are mirrored: an English typo where the Japanese has one, none elsewhere. Kaomoji are copied from the original.
   - Reply choices are at most 22 characters, so a few are shortened ("P protects Sonico-chan").
 - **Staff credits (mine, open for the user):** real people's names are only romanised where the spelling is established or the name is written in kana. A guessed kanji reading would credit the wrong name.
+- **2026-12-23, user (song title art):** option A, each title redrawn in English in its own style, with the official romanised titles. Done in `tools/build_titles.py`. The small Japanese repeat under the Jyonetsu Rocket logo is removed.
+- **2026-12-23, user (handwritten letter):** option C, round and bold lettering (Comic Sans). The letter says "Dear Producer", following the "never Producer-san" rule.
+- **2026-12-23, user (staff names):** option A, the roughly 60 names with an unconfirmed reading stay in Japanese.
+- Lyrics: style still open.

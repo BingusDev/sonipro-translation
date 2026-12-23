@@ -12,6 +12,7 @@ Seen so far (build 37cddce): title, load, main menu, Options, Free Mode, Library
 - [ ] Challenges: one part per route; long rows of dots in 99challengeP091; the last part (Grandma)
 - [ ] Phone mails: rows break where we put them (needs the program patch), scrolling, picture symbols, the three reply buttons, titles in the list
 - [ ] Challenge screen: text fits 7 rows, names, tasks and places not cut
+- [ ] Song title art in live shows (all songs, "Arrange ver" tag), the Kichijoji title on the tutorial picture, the handwritten letter
 - [ ] Song list (25 lines) and the six concert tickets in the ending pictures
 - [ ] Staff credits scroll without clipping
 - [ ] Install the finished build in the real Azahar (backup first), then compare the folders
