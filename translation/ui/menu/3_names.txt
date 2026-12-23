@@ -603,8 +603,8 @@
 0x24add3 | President
 0x24b042 | You got "Poster 1"!
 # @about
-0x24b05b | A pop item that seems ready to shine in seven colors
-0x24b07e | A pop item that makes you want to jump
+0x24b05b | A pop item that looks ready to shine in rainbow colors
+0x24b07e | A pop item that looks ready to take flight
 0x24b0a1 | A lively pop item, a must for any live
 0x24b122 | Simple, old-style ramen
 # @item
@@ -614,7 +614,7 @@
 0x24b188 | Colorful Points: Black UP (L)
 # @about
 0x24b1a0 | Gives a girl's fingertips a delicate, gorgeous look
-0x24b317 | A guitar pendant top that decorates your neck in pop style
+0x24b317 | A guitar pendant that decorates your neck in pop style
 # --- weekdays (shown after the date)
 # @free
 0x2446d4 | Sun
