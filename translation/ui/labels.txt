@@ -54,10 +54,10 @@
 72,96,184,112 | bluesmall | Live Points
 0,112,72,128 | whitesmall | Powerful
 72,112,144,128 | whitesmall | Sexy
-152,66,256,96 | bluebig | RESULTS
+152,66,256,96 | bluebig | Action Results
 @cui_gravure_menu01
 0,0,88,24 | theme | Theme:
-88,0,176,24 | theme | Location:
+88,0,176,24 | theme | Place:
 176,0,256,24 | theme | Sexy
 0,24,72,48 | theme | Wild
 72,24,168,48 | theme | Gorgeous
@@ -169,16 +169,16 @@
 0,0,174,39 | glowsky | Colorful Event
 0,39,174,78 | glowblack | Colorful Event
 0,78,174,117 | glowpink | Colorful Event
-0,117,135,156 | glowsky | White Appears
-141,117,256,156 | glowpink | Pink Appears
-0,156,135,195 | glowblack | Black Appears
+0,117,135,156 | glowsky | White Event!
+141,117,256,156 | glowpink | Pink Event!
+0,156,135,195 | glowblack | Black Event!
 @free_live02
-0,4,128,28 | live | *Change Camera*
+0,4,128,28 | live | *Camera Change*
 0,36,128,60 | live | *Lights ON*
 0,68,128,92 | live | *Lights OFF*
 0,100,128,124 | live | *Effects ON*
 0,132,128,156 | live | *Effects OFF*
-128,4,256,28 | livegrey | *Change Camera*
+128,4,256,28 | livegrey | *Camera Change*
 128,36,256,60 | livegrey | *Lights ON*
 128,68,256,92 | livegrey | *Lights OFF*
 128,100,256,124 | livegrey | *Effects ON*
@@ -186,9 +186,9 @@
 @dlc_00
 2,58,62,72 | bought | PURCHASED
 @shop00:88289e
-4,64,47,79 | shop | TICKETS
-55,46,98,61 | shop | FOOD
-4,106,47,121 | shop | ACCESSORY
+6,64,45,79 | shop | TICKET
+57,46,96,61 | shop | FOOD
+6,106,45,121 | shop | ACCESSORY
 @shop01
 0,64,128,96 | direct | DIRECT
 @dress_up00
@@ -198,7 +198,7 @@
 104,72,128,96 | tiny | Shoes
 128,72,152,96 | tiny | Legs
 32,97,64,120 | tiny | Outfit
-202,36,232,63 | part | Legs
+201,36,232,63 | part | Legs
 226,68,256,95 | part | Shoes
 172,92,200,119 | part | Hands
 69,188,96,215 | part | Head
@@ -211,7 +211,7 @@
 @mail_phone00_u
 312,216,424,240 | call | Incoming call...
 @mail_sender02
-12,36,53,53 | sender | OTHER
+14,38,52,50 | sender | OTHER
 @icon_poster00
 4,62,80,80 | poster | POSTER
 @icon_poster01
@@ -250,12 +250,12 @@
 60,64,90,72 | caplit | NORMAL
 113,63,137,71 | capbtn | HARD
 @t12p3
-70,3,130,14 | capcam | *Change Camera*
+70,3,130,14 | capcam | *Camera Change*
 @t20p3
 20,0,76,11 | caphead | Advice
 92,4,180,12 | caphelp | Change Sonico-chan's pose
 26,40,60,66 | captilt | Change/Pose
-67,40,95,66 | captilt | Change/Face
+65,40,97,66 | captilt | Change/Face
 105,40,133,66 | captilt | Focus
 143,40,170,66 | captilt | Back
 29,93,164,103 | capbar | Theme: Wild & Powerful

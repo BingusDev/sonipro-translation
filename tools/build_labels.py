@@ -75,7 +75,7 @@ STYLES = {
     "part": dict(font="ariblk.ttf", cap=10, fill=(W, W), lines=[(1, (60, 150, 170))], narrow=0.6),
     "mail": dict(font="ariblk.ttf", cap=10.5, fill=(W, W), lines=[(1.4, (20, 125, 140))], align="l"),
     "call": dict(font="trebucbd.ttf", cap=8, fill=(W, W), lines=[(0.8, (20, 125, 140))], align="l"),
-    "sender": dict(font="ariblk.ttf", cap=8, fill=(W, W), lines=[(1.2, (45, 45, 45))]),
+    "sender": dict(font="ariblk.ttf", cap=8, fill=(W, W), lines=[(1.2, (45, 45, 45))], bg=(48, 64, 66)),
     "legal": dict(font="segoeui.ttf", cap=7.6, fill=((60, 60, 60),) * 2, bg="flat"),
     "legalred": dict(font="segoeuib.ttf", cap=10, fill=((235, 0, 0),) * 2, bg="flat"),
     "legalhead": dict(font="ariblk.ttf", cap=9, fill=((255, 200, 0),) * 2, lines=[(1, (20, 20, 20))], bg="flat"),
