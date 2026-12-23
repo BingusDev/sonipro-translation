@@ -1,0 +1,58 @@
+@file sub/99challengeN042
+# Challenge: the ninja film, part 3. The action scene, in a costume that slips open.
+0000 | Now, we're filming the period drama again today.
+0001 | Yes! Are we shooting on location at night today?
+0002 | I'd say the filming itself is nearly half done by now. You're getting more and more scenes, too.
+0003 | Yes! I'll work even harder, to gain the "＜３＞Heart of Bravery＜３＞"!
+0004 | Today, it's finally the action scene!
+0005 | ...Is what I'd like to say, but... I might cause trouble for everyone again...
+0006 | Uuu~... I'm worried whether I can act out the action well...
+0007 | I hope that I can act properly, so that people see me as a kunoichi...
+0008 | Producer, could you give me some kind of advice...?
+0009 | Recall the live
+0010 | Use a stuntman?
+0011 | Wawa, my moves... from the live shows?
+0012 | It's true, dancing at a live show and acting in a movie are both for an audience to watch!
+0013 | Somehow... if I remember my usual practice, I feel like even I can do it...!
+0014 | Producer, my "＜３＞courage＜３＞" is welling up!
+0015 | A stuntman-san?
+0016 | Wawa, so when you can't do it well, a specialist can take your place~.
+0017 | Oh...
+0018 | When you say that, I feel like I'm somehow a little less nervous!
+0019 | Producer, thank you so very much!!
+0020 | It looks like it's almost my turn...
+0021 | ...Oh, yes! Got it! I'll get ready right away!
+0022 | Did you call, de gozaru desu, my lord--
+0023 | Oh? You'd like me to carry out an assassination, de gozaru desu.
+0024 | Understood, de gozaru desu. If it is my lord's order, I shall make it a success, de gozaru desu.
+0025 | You are Purasu Nitorou, are you not, de gozaru?
+0025 ! 冨羅須弐登郎: a "samurai" name that hides Nitroplus (nitoro + purasu), the company that created Sonico.
+0026 | I bear you no grudge, de gozaru desu, but by my lord's order, I shall take your life, de gozaru desu!
+0027 | Seryaaah!
+0028 | ...Awawawa!
+0029 | Seiyaaah!
+0030 | Hyauuuuu...!
+0031 | I-I'm sorry! Th-this costume comes open when I move...!
+0032 | Wh-what should I do...!
+0033 | Bravely finish!
+0034 | Take it off!
+0035 | Th-that's right, isn't it! I can't stop the shoot at a point like this...!
+0036 | ...S-seyaaaaah!!
+0037 | Hyaaaah~!? I-it really is about to come off...!
+0038 | Huh? Wah! C-cut! I-I-I'm so very sorry!
+0039 | ...Whaaat!? Th-that take just now... was okay?
+0040 | ...Huh?
+0041 | My acting was really good, so true to life because I was embarrassed...?
+0042 | Mmmmm... Maybe it was good that I had the courage to keep on acting...?
+0043 | Huh? ...... ......
+0044 | WHAAAAAAAT!? Th-that's...
+0045 | Awawawa, I-I'm sorry, but, um... that's a little... a-auu...
+0046 | B-besides, this is, um, a really serious scene...
+0047 | So if I... well, t-took off my clothes here, the f-flow of the story would get strange...
+0048 | Well, even if it's you who says so, Producer, something like that is... um...!
+0049 | ...Wait, huh? Oh, c-cut...? ...Wawa! B-because of me!
+0050 | I'm s-so very sorry...!
+0051 | The costume was so baggy that I couldn't stop worrying about it... The action was so, so hard...
+0052 | I'm sorry... I didn't check it well enough beforehand, and I troubled everyone yet again...
+0053 | Oh, b-but they said that they'd have it fixed by next time!
+0054 | Next time for sure, I hope that I can do my best and shine as a kunoichi!

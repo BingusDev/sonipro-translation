@@ -1,0 +1,66 @@
+@file sub/99challengeN041
+# Challenge: the ninja film, part 2. Too many lines, and the lord wants the "come now, what's the harm" game.
+0000 | Now, Sonico-chan! Let's go at it with all our energy again today!
+0001 | Aim to be a great star of the silver screen!
+0002 | Yes! ...Oh, h-huh?
+0003 | P-Producer... Um, I feel like the goal has changed...?
+0004 | Huh...? Oh, that's right!
+0005 | The goal this time is purely to gain the "＜３＞Heart of Bravery＜３＞."
+0006 | You're still not used to these surroundings, but take on the challenge without losing your nerve!
+0007 | Y-yes!
+0008 | Wah...! I have so many lines today...!
+0009 | Th-this is terrible! I have to memorize them right away...!
+0010 | Memorize, memorize, mmm... mmmmm...! Uuu~, uuuu~, uuuuu~!
+0011 | Fweh!? I-it's already time for the take?
+0012 | Y-yes! I've memorized my lines!
+0013 | I should have... memorized them, but... S-somehow, I have no confidence...
+0014 | U-um! Producer!
+0015 | Could I please read the script just one more time before the take!
+0016 | Trust yourself
+0017 | Reread it
+0018 | Oh, y-yes!
+0019 | Don't be bound by the script... I just have to act out the feelings that I read in it...
+0020 | I s-see! Just what I'd expect from you, Producer!
+0021 | Got it! I'll have "＜３＞courage＜３＞" and give it a try!
+0022 | Th-thank you very much!
+0023 | Ummm, my line is... um, not here... Maybe a little further on...?
+0024 | H-huh? Uuuu...! Wh-what do I do...
+0025 | I'm panicking... and I just can't find my own lines...!
+0026 | Hyah, i-it's already my turn!
+0027 | G-got it! I'll try to m-manage somehow...
+0028 | Yes, did you call, de gozaru desu?
+0029 | "Play 'come now, what's the harm,'" de gozaru desu? Um, what in the world is that...
+0029 ! よいではないか: "Come now, what's the harm?", the stock line of lecherous lords in period dramas.
+0030 | Huh, I-I'm sorry, de gozaru desu! I'm still only a fledgling kunoichi, de gozaru.
+0030 ! くのいち: a female ninja.
+0031 | A k-k-kind of seduction technique?
+0032 | B-but something like that wasn't in the script...
+0033 | ...Oh! Is this an ad-lib, too...!
+0034 | Wh-what should I do, Producer!?
+0035 | Try to seduce!
+0036 | Skip the ad-lib
+0037 | A ch-challenge!?
+0038 | U-uuu~... S-seduce... Even if you tell me to seduce... uuu~...
+0039 | B-but! This is to gain the "＜３＞Heart of Bravery＜３＞," too!
+0040 | Huh? Oh... Yes! ...Yes. Huh? Um, is that really all right...?
+0041 | Yes... Yes! G-got it... I'll give it a try!
+0042 | M-my lord, I'm sorry to have kept you waiting, de gozaru desu!
+0043 | I'll p-perform the seduction technique, so could you come over here, de gozaru desu?
+0044 | W-well then... Ex-excuse me, de gozaru desu!
+0045 | Yo! Hah! Ho! Hiyaaah!
+0046 | H-how was that, de gozaru?
+0047 | W-was that all right...? All I did was try jumping with a lot of force, but...
+0048 | Ah, "Carry on as you see fit," de gozaru desu? I-I'm eternally grateful~! De gozaru desu!
+0048 ! よきにはからえ: a lord's lofty approval in period dramas.
+0049 | Ummm... Um, would that really be all right...?
+0050 | Oh, but I'm not a real actor...
+0051 | That's right... It's better if I don't push myself forward too much... isn't it...
+0052 | I'm s-sorry... de gozaru desu! I couldn't think of anything, de gozaru...
+0053 | I'm s-sorry for the trouble, de gozaru desu. I'll practice the seduction technique for next time!
+0054 | Huh? Th-the angle at which I bow my head to apologize is a seduction technique all by itself...?
+0055 | Uuu... The path of ninjutsu is a hard one, de gozaru desu...!
+0056 | Auu... Somehow, today's filming is over, too...
+0057 | I troubled everyone with that seduction technique...
+0058 | But even at times like that, professional actors play along and handle it perfectly...
+0059 | I-I was so moved!
+0060 | Yes! At the next shoot, I hope that I can act much more boldly!

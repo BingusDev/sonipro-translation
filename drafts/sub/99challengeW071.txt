@@ -1,0 +1,142 @@
+@file sub/99challengeW071
+# White version of 99challengeP071.
+0000 | Good morning, Producer.
+0001 | Good morning, Sonico-chan. Your last report seems to have been a hit, so it's reporter work again today.
+0002 | Yes~. But last time left us with a mystery inside the museum~, so we have to take a proper peek~.
+0003 | Well, about that... It seems the curator still won't give permission, so we're filming at this entrance again.
+0004 | Ara ara~? If they're hiding it, then it must be something that suspicious~, mustn't it~?
+0005 | Myako-san, um, curiosity does terrible things to poor kitties...
+0006 | That's right, it takes bravery to stop here, too! I'm sure that the entrance is enough to make a show.
+0007 | Let's do our best with a "＜３＞Heart of Bravery＜３＞" again today!
+0008 | Y-yes!
+0009 | Hello, everyone!
+0010 | It's time for the "Worn-Out Car-Camping Trip" you've been waiting for!
+0011 | Today, just like last time, we're coming to you from this museum!
+0012 | Well then, let's go right to the curator-san and ask...
+0013 | ...Huh? ...Whaaat!?
+0014 | I-is that person over there... the curator-san?
+0015 | He's as b-big as a bear-san! And are those the marks of many battles, on his face...?
+0016 | A-and he has such, such a stern look...
+0017 | P-Producer!
+0018 | Somehow, the curator-san seems to be angry...
+0019 | Um, in a c-case like this, how should I go about making friends with him!
+0020 | Bravely ask him
+0021 | Watch his moves
+0022 | Lure with honey
+0023 | T-talk to him... you say?
+0024 | That's... right, isn't it...
+0025 | I mustn't judge people by how they look! My manager said so, too!
+0026 | A-a-all riiight...!
+0027 | U-uuu~... B-but he really is a l-little bit scary...
+0028 | E-even so, with a "＜３＞Heart of Bravery＜３＞"...!
+0029 | U-um, excuse me! Are you... the curator-san of this museum...?
+0030 | ...Huh? M-my hand...? I should hold out my hand?
+0031 | Y-yes...!
+0032 | G-got it! Then for now, I'll watch him from afar...
+0033 | ......
+0034 | ......?
+0035 | ......Mmm.
+0036 | U-um, just how long should I watch...
+0037 | Wait, w-wah! He's c-coming this way!
+0038 | Um, wh-what should I do! P-Producer?
+0039 | R-run away? B-but if I move, I'll be out of the camera-san's view!
+0040 | B-brace myself? O-oh, nooo~!
+0041 | Oh! I, I'm, I'm, oh, um, well! Super... um, um-um-um...!
+0042 | Super... No, I don't t-taste good...! G-GYAAAAAAAAAAAH~!
+0043 | ......!
+0044 | ......Huh?
+0045 | U-um, um, well... huh? My hand...? I should hold out... my hand...?
+0046 | Oh... y-yes...
+0047 | H-honey... you say?
+0048 | Mmm... G-got it...
+0049 | B-but just because he's as big as a bear-san, he likes the same food as a bear-san...?
+0050 | U... uuun... I believe in you, Producer!
+0051 | If he's that big, he must like sweet things, too...
+0052 | Oh, by the way, um, where am I supposed to get the honey...?
+0053 | Mmm, mmmm...
+0054 | A-at this rate, it'll turn into a journey in search of hon-- hyaaaah~!
+0055 | C-curator-san!? Wh-when did you come s-so close!
+0056 | Huh? My h-hand? I should hold out... my hand...?
+0057 | G...
+0058 | Got it...
+0059 | Is th-this... chinsukou?
+0060 | ...Oh. Are you giving this to me?
+0061 | ...Is that really all right?
+0062 | Y-yes, thank you very much! Well then... thanks for the food!
+0063 | Nom, nom, nom... Mm!
+0064 | Mmm~! It's d-delicious!
+0065 | This chinsukou is so, so delicious♪
+0066 | ...Huh? S-say it one more time?
+0067 | ...Y-yes, um...
+0068 | This chinsukou is so, so delicious♪
+0069 | Oh... He's gone.
+0070 | ...He looked a little angry, but I'm relieved that he's a kind person.
+0071 | But why chinsukou, all of a sudden...?
+0072 | ......
+0073 | Huh? Come to think of it, I feel like I'm forgetting something...
+0074 | Th-that's right, the report...!
+0075 | Waah! C-curator-san!? U-ummm...!
+0076 | E-everyone! A box, 20 centimeters on each side, has just now appeared before my eyes!
+0077 | I can't see inside, but at the top there's a hole just big enough to put my hand in!
+0078 | It seems that this museum's curator-san has brought it, but...
+0079 | C-curator-san? Um, what in the world is this...?
+0080 | A q-quiz? I put my hand in here, and guess what's inside... I see!
+0081 | O-oh my! If I get it right, you'll let us film the museum...?
+0082 | Uuu... Th-this is a big responsibility...
+0083 | B-but if I run away here, the show's over...!
+0084 | ...G-got it! I'll take on the quiz!
+0085 | Uuu... A box that you c-can't see into... makes my heart pound...
+0086 | Phew...
+0087 | A-all riiight! Ready, set!
+0088 | H-hiyaaaaah!!
+0089 | ...Nn!
+0090 | Nn? ...Nnn... nn? Wh-what in the world is this...?
+0091 | It's hard... and shaped like a rod... and the tip catches a little... Uuun, what could it be...?
+0092 | You'll give me a h-hint?
+0093 | I s-see, you put this tip into the body, and take it out again... right?
+0094 | And that feels really, really nice...
+0095 | You can use it on yourself, but it feels even better when someone else does it for you...?
+0096 | Ummm... mmm, mmmmmm...!
+0097 | Mm? Oh? Ah! Aaaaaaah~!
+0098 | Oh, I s-see~...!
+0099 | Could it be, could it possibly be... that! It's that, isn't it?
+0100 | ...Yeah, that's it! It can't be anything else!
+0101 | Producer! May I give my answer?
+0102 | Bravely say it!
+0103 | Be more careful
+0104 | Don't say it...
+0105 | Y-yes! Well then... I'll have courage and answer!
+0106 | What's in this box is... precisely!
+0107 | An "ear pick," isn't it!
+0108 | C... correct?
+0109 | I d-did it! E-everyone, we did iiit~!
+0110 | Th-that's right, isn't it...
+0111 | Whether the show can go on or not depends on my answer right now...
+0112 | U-uuuuuu~! When I think of that, suddenly my confidence is...!
+0113 | Here, I really should be careful, careful...!
+0114 | Mmm, mmmmmm...
+0115 | Huh? T-time's up? O-oh, no!
+0116 | Wh-what's the answer...?
+0117 | Aaah~! It really w-was an "ear pick"...
+0118 | Uuu... If only I'd had the courage to answer back then...
+0119 | I-I'm sorry...
+0120 | Huh? I mustn't say it... I mustn't answer?
+0121 | Oh, g-got it! So my answer was wrong!
+0122 | Just what I'd expect from you, Producer! Thank you very much!
+0123 | But then... the right answer is... Mmm, mmmmmm...
+0124 | Huh? T-time's up? O-oh, no!
+0125 | The right answer is... aah~! It was an "ear pick" after all~!
+0126 | ...Huh? Oh, no, no, not at all! You don't have to apologize!
+0127 | If anything, I'm the one at fault for not telling you properly... I'm sorry!
+0128 | ...Oh, but Producer?
+0129 | What did you think that my answer was going to be, back then!
+0130 | Producer? ...Producer?
+0131 | H-huh? The radio's not connecting...! Please answer me! Producer!
+0132 | Producerrr! Producerrrrr!
+0133 | Ufu, ufufufu! S-Sonico-san, not there~. It's very delicate, you know~. It tickles~.
+0134 | Yes, Myako-san, your ears are all clean now~.
+0135 | Mmm~, having my ears cleaned by a cute girl feels so very nice~.
+0136 | When you call me c-cute, it's embarrassing, but... I'm happy that you enjoyed it!
+0137 | Oh, but... I was a bit scared I'd hurt your ears. With a "＜３＞Heart of Bravery＜３＞," I was able to do it!
+0138 | Yeah, yeah, that's right... In any case...
+0139 | I'm glad today's recording ended safely...

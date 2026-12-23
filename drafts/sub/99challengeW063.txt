@@ -1,0 +1,70 @@
+@file sub/99challengeW063
+# White version of 99challengeP063.
+0000 | Myako-san... um... How are the kitties doing?
+0001 | Yes~. Thanks to you, it looks like they'll be able to come back soon~.
+0002 | Yeah, so today you'll perfectly master the "＜３＞Heart of Comfort＜３＞," I hope?
+0003 | Y-yes! Mastering the "＜３＞Heart of Comfort＜３＞"... I'll take on the challenge!
+0004 | W-welcome, meow~! A lady, all by yourself, meow?
+0005 | Please take your time and be comforted today, meow!
+0006 | Y-yes! I'm playing the part of the kitty here... meow.
+0007 | Huh? If I'm a kitty... then I should get up on your lap?
+0008 | P-Producer! U-um... what should I do...!
+0009 | Should I get up on that customer's lap, like a kitty would...?
+0010 | Just your head
+0011 | Curl up on it
+0012 | Dive right in!
+0013 | Th-that's right, isn't it! It really would be terrible if I got on!
+0014 | Got it! So that I'm no burden to the customer, gently, geeently... right!
+0015 | Th... that's right! A kitty can even curl up on someone's lap...
+0016 | A-all riiight! Just for today, I'm a kitty!
+0017 | I curl up like this... Curl, curl, curl...!
+0018 | Curl, curl... crrrrrrk...?
+0019 | Crk... ...ah! Ow, ow, ow... ...I-it's no good, Producer!
+0020 | J-just as I thought... I'm too big to curl up small enough for a lap...
+0021 | Th-then! At l-least just my head...
+0022 | Whaaat! B-but I can't become a kitty in size, too...!
+0023 | Besides, the customer is an ordinary lady...
+0024 | If I dove right in with all my might, wouldn't something terrible happen!
+0025 | Um... I might bump into her, and she might even get hurt...
+0026 | So, u-um, I'm so sorry, but... Producer...?
+0027 | F-for example, could I please do it with just my head...?
+0028 | Nn... nnn... The customer's lap... It feels kind of nice... meow.
+0029 | Fwah!? Oh, wh-when you... pet my head like that, it... nnn! It f-feels so, so... nice... meow.
+0030 | Hyauu! D-dear customer! Wait, that... tickles... ufufu, ah! Ahahaha! Wait, n-no, please!
+0031 | P-Producer, wawa, wh-what should I... hyaah!?
+0032 | Let it happen
+0033 | Tickle her back
+0034 | Admit it's fake
+0035 | L-let it happen? B-but...! Ufufufu, ahah, a-at this rate...!
+0036 | I-it's true, the customer is e-enjoying it, too...! U-u-uuu!
+0037 | F-for me, too, as a m-massage, it f-feels... nice, but...!
+0038 | Ehehehehe... G-got, it... I-if you say so... I'll en-endure it, ufufu, fufufufu... fgh!
+0039 | A-an eye for an eye... ukuku, right! Th-then, right a-away... ufufufu! R-ready... set!
+0040 | Himeooo... hahahahaha!
+0041 | O-oh, no, it's no good! The customer's a-attack is... ehehehe!
+0042 | It's t-too powerful! Hyah! Shtop! Hahaha! Hee!
+0043 | P-please make it shtooop~~! Hahahahahahaha......
+0044 | G-got, it, it, it, at this rate, I c-can't even... ehehehe, p-play the kitty!
+0045 | D-dear customer, w-wait, please wait! Dear customer! Dear cus... haah... haah... haah... haaah~...
+0046 | Um, you see... A-actually... I'm not a kitty, hyah... S-stop, gyah, kuku, kukuku! It tickles!
+0047 | N-no, s-stop, I s-s-said I'm not a kitty... huh? You kn-knew that... I'm not a kitty...!?
+0048 | A-and yet, you t-tickle... ahahaha! Hyaaah!? Hahahahaha! Hah, hah, s-stop, no, can't, breathe!
+0049 | D-don't be, so mean, please! No, no more, I said, fwah!?
+0050 | P-please shtop alreadyyy, hahahahaha...!
+0051 | Fwaah~... Wh-what an amazing customer...
+0052 | From what she told me, she seems to be a really famous pressure point massage master...
+0053 | So she was a professional at comforting...
+0054 | I wonder if I really managed to satisfy someone like that...
+0055 | Yes~. If you can do it this well, I'd like to scout you as our ace, Sonico-san~.
+0056 | How about it~?
+0057 | H-hold on, Myako-san! Sonico-chan has her work as an idol!
+0058 | But... thank you very much! Myako-san!
+0059 | Besides, I think that you've understood the "＜３＞Heart of Comfort＜３＞" by now, too, Sonico-chan.
+0060 | Um... Producer...
+0061 | Hm?
+0062 | Did my "＜３＞Heart of Comfort＜３＞" reach the real kitties, too...?
+0063 | Yeah... I'm sure that it did.
+0064 | ...I believe that the kitties will come back, happy and healthy, as soon as can be!
+0065 | Yeah, that kind feeling is so like you, Sonico-chan. I think it's great.
+0066 | ...Good work, Sonico-chan.
+0067 | Yes! Thank you very much, everyone, for staying with me this far!

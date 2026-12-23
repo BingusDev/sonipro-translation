@@ -1,0 +1,70 @@
+@file sub/99challengeN040
+# Challenge: a ninja film, part 1 (Heart of Bravery). Sonico plays a kunoichi and says "de gozaru desu"; the star ad-libs.
+0000 | Now, starting today, I'd like you to gain more confidence, Sonico-chan.
+0001 | Confidence... right!
+0002 | Oh... but... I wonder if I can live up to your expectations, Producer...
+0003 | It looks like you've lost your confidence already, Sonico-chan.
+0004 | Huh! Oh, th-that's right! Confidence, confidence, I have to gain confidence!
+0005 | Yeah, that's the spirit. So today, I want you to train your "＜３＞Heart of Bravery＜３＞."
+0006 | The "＜３＞Heart of Bravery＜３＞"...!
+0007 | Can you tell what exactly I'm going to have you do?
+0008 | Mmmmm...
+0009 | Uuu... I-I'm sorry... I couldn't imagine it...
+0010 | What in the world do I get to challenge myself with this time?
+0011 | Heh heh heh. What you'll be taking on today, Sonico-chan, is...!
+0012 | I n-never dreamed that I'd suddenly get to appear in a ＜２＞movie＜２＞...
+0013 | Producer, thank you very much!
+0014 | Oh... um, it's just that...
+0015 | This costume... I think that it's a ninja-san's, but, how should I put it, well...
+0016 | It's so, so cool, but... I f-feel like it really shows off the lines of my body...
+0017 | Is this what a ninja-san's costume is like...?
+0018 | Well, this is... In front of so many people, it's, um, a little hard for me...
+0019 | It suits you
+0020 | No one'll look!
+0021 | Wah, r-really...?
+0022 | It's so, so embarrassing, but...
+0023 | If you say so, Producer, then I'll d-do my best!
+0024 | Besides... I have to do my best at acting, too, so I can't just keep on being embarrassed!
+0025 | I hope that I can do it with confidence in front of the camera-san!
+0026 | B-because no one's looking...?
+0027 | B-but if they do look after all... it'll be embarrassing... won't it...
+0028 | N-no! That's n-no good!
+0029 | I'm about to appear in a movie, so I can't just keep on being embarrassed!
+0030 | This is to train my "＜３＞Heart of Bravery＜３＞," too! I'll give it my best!
+0031 | Oh, it looks like it's my turn.
+0032 | Well then, I'm off... de gozaru desu!
+0032 ! でござる: the stock sentence ending of movie samurai and ninja. Sonico politely adds です to it every time.
+0033 | M-my lord. Did you call, de gozaru desu? Nin-nin!
+0033 ! にんにん: the stock "ninja sound", from the manga Ninja Hattori-kun.
+0034 | Huh? Y-you'd like me to sit beside you and pour your sake... de gozaru desu?
+0035 | ...So a ninja-san's job wasn't only throwing shuriken and things like that...
+0036 | Oh, n-no! Then... excuse me, de gozaru desu!
+0037 | Ummm, heave-ho... heave-ho...
+0038 | I-is this all right, de gozaru desu?
+0039 | Huh, I should come closer, de gozaru?
+0040 | Th... this part isn't in the script...
+0041 | It's an a-ad-lib by the great star! Um, I don't want to be rude to him, but...
+0042 | Producer, what should I do here...?
+0043 | Go with it
+0044 | Stick to script
+0045 | Just go with it... Y-yes! Got it!
+0046 | I don't know if I can do it well, but I'll have courage and go along with his ad-lib!
+0047 | I'm s-so sorry to have kept you waiting, de gozaru desu! Let me pour your sake, de gozaru desu!
+0048 | Ummm, ummm... Like this, de gozaru?
+0049 | Y-yes! I'll pour! Gently, gently...
+0050 | Wah... u... uwawawawa!
+0051 | Hyaah!? I-I-I'm sorry, I s-spilled it...!
+0052 | Aah, awawawawa... I've d-done something terrible...!
+0053 | I'm sorry, I'm really so sorry! I'll get a towel right away...!
+0054 | Th-that's right, isn't it! I have to keep to the script properly...
+0055 | If it's different from what the director imagined, it'd affect how well the film turns out, too...
+0056 | I'm so sorry to the great star, but so that I don't hold up the shoot, I'll stick to my own role!
+0057 | I'm s-sorry to have kept you waiting, de goza... hyowah!?
+0058 | W-wait, u-um...! W-we have to do it like the script...
+0059 | Wah! I-if you come so close, I g-get nervous... Gyaah!
+0060 | Wah, wawawawa!
+0061 | I-I'm sorry, I s-spilled it...!
+0062 | I'm sorry, I'm really so sorry! I... I...
+0063 | I've... I've done something terrible...
+0064 | Both the director and the great star told me that it made for a good ad-lib, but... auu...
+0065 | B-but! So that it doesn't turn out like this next time, I'll have courage and do my best!

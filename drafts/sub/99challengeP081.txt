@@ -1,0 +1,150 @@
+@file sub/99challengeP081
+# Maid cafe, part 2, her first day of serving: "special milk coffee", omelet rice art and a spilled coffee.
+0000 | I'm here at "Little Pixie"-san again today, to learn the "＜３＞Heart of Comfort＜３＞"!
+0001 | Yeah. From today, you'll be serving real customers, so try not to have any accidents.
+0001 ! 粗相: a blunder, but also wetting oneself; "accident" covers both, for the Black version.
+0002 | That's RIGHT, Sonico-san! Work CALMLY! And never, EVER trip over nothing at a-a-a-a-a-a-ALL!!
+0003 | Waah, K-Komatsuri-san!
+0004 | A-are you all right? You've already tripped over nothing at all...
+0005 | A BAD EXAMPLE! IS BORN! Now, step over my dead body and GO ON!
+0006 | K-Komatsuri-san... You did that for me...
+0007 | I'll never forget it! What you've taught me, Komatsuri-san...!
+0008 | All riiight, I'll do my best as a maid-san~!
+0009 | Auu... I'm so n-nervous...
+0010 | B-but I can do the greeting, and I know the menu... The register... is hard, but I'll be all right...!
+0011 | Oh, s-someone's here...!
+0012 | W-welcome home, Master!
+0013 | Yes! Your order! What would you like?
+0014 | Huh! The s-special milk coffee, you say?
+0015 | Special milk coffee... Special milk coffee...? Huuuh...? Mmmmmm...!
+0016 | That order r-really isn't on the menu...!
+0017 | Producer, wh-what should I do!
+0018 | Ask what it is
+0019 | Coldly refuse
+0020 | Say it sold out
+0021 | Th-that's right, isn't it... It might be a secret menu item for the regulars!
+0022 | When I don't know something, I have to say so honestly and make sure!
+0023 | I'm s-sorry to have kept you waiting! Um, actually, today is my first day, so, um, if you don't mind...
+0024 | C-could you please tell me about the special milk coffee!
+0025 | ...Oh, th-thank you very much!
+0026 | Yes... The special one is squeezed really tight... freshly squeezed... mm-hm, milk~...
+0027 | Huh! F-freshly squeezed milk!? Wawawa! F-freshly squeezed... oh, a c-cow-san!
+0028 | It's... just as you say, if there were a cow-san here, I could go, squeeze! And milk her... but...
+0029 | Th-there are no cow-sans nearby~!
+0030 | B-but normally, they must have freshly squeezed milk ready... uuu, h-how do they do it...?
+0031 | Oh... um, I'm sorry, just a mo... huh? You're c-canceling... wah, u-um, I, um...!
+0032 | ...I'm so sorry that I couldn't get you what you ordered...!
+0033 | ......Oh, h-huh?
+0034 | ...Producer!
+0035 | The customer's embarrassed, but somehow looks a little happy, too... I wonder why...?
+0036 | R-refuse... coldly... you say...!
+0037 | U-um, if I'm going to refuse, I'd like to refuse in a normal way, if I can...
+0038 | G... got it...
+0039 | M... M-Master...
+0040 | Um, we have... no special milk coffee!
+0041 | ...Yes! We d-don't have any!
+0042 | ...I d-d-don't know!
+0043 | ...Uuu...
+0044 | ...U-um, Master!
+0045 | Um, about the special milk coffee, it wasn't on today's menu... I'm terribly sorry...
+0046 | Oh... You'll order again later...? Yes... I'm really so sorry...
+0047 | Huh, why are you the one who's a-apologizing, M-Master...?
+0048 | W-wawa, um, not at all! I'm the one who should be apologizing!
+0049 | Oh... th-that's right...
+0050 | Maybe it's really sold out, and that's why it's not on the menu...
+0051 | Then I'll tell them so!
+0052 | Um, M-Master!
+0053 | Actually, um, the special milk coffee is sold out at the moment...
+0054 | ...Huh? Then another maid-san's special milk...?
+0055 | ...??? ...Aah, y-yes! Well then... um...
+0056 | Huh? You're c-canceling after all...? Oh... yes... I'm terribly sorry.
+0057 | Next time, I look forward to taking your order again!
+0058 | Fwaah~... It looks like the customer understood somehow...
+0059 | Nnn~... But...
+0060 | Does the special milk coffee... really exist...?
+0061 | I'm sorry to have kept you waiting~. Here's your "Bright Red Omelet Rice of Love"!
+0062 | U-ummm... And with this dish, we follow your wishes, Master...
+0063 | I get to draw a picture or write something for you in ketchup!
+0064 | Is there anything that you'd like!
+0065 | Huh, y-you leave it up to me...! Wawa, wh-what do I do...
+0066 | Mmm, mmmmmm~...
+0067 | P-Producer? What should I draw at a time like this...?
+0068 | I-I'm sorry... I don't know what I can draw that would make them happy...
+0069 | Draw a cat!
+0070 | Write "ramen"!
+0071 | "Up to me"!
+0072 | A kitty!
+0073 | I think that's a good idea! Kitties are so cute, and just looking at them is so, so comforting...
+0074 | All riiight, right away!
+0075 | Yes, certainly! Um, well then, if you'll excuse me...
+0076 | ...Kit... kit... kitty-cat, ...kit... kit... kitty~♪ ...There...
+0077 | Ehehe... Here you are, Master! Your cute kitty is finished!
+0078 | Oh... thank you very much! I'm happy, too, that you like it!
+0079 | Oooh~! Ramen! I love ramen, too!
+0080 | And I don't think there are many people who don't like ramen!
+0081 | Yeah, yeah! Ummm...
+0082 | I'm sorry to have kept you waiting! Well then, excuse me!
+0083 | Here I go~! Slurpy, slurpy, slurpy, sluuurp...!
+0084 | Here you are, your delicious ramen is finished!
+0085 | ...Huh? H-huh? D-did I do something strange...?
+0086 | Oh, b-but it's true... "Ramen" written on omelet rice... may be a little odd...
+0087 | Auu... I got it wrong...
+0088 | Oh, it's a riddle!
+0088 ! とんち: Ikkyuu-style wit, taking a request literally: "omakase" (I leave it to you) is what they asked for.
+0089 | Wah! I-I'm sorry...! I s-see~... So when I can't think of anything, that's how I should answer!
+0090 | Thank you very much, Producer!
+0091 | M-Master, I'm sorry to have kept you waiting~! Well then... excuse me!
+0092 | Up, to, me~...! There! ...Here you are, how do you like it!
+0093 | .........
+0094 | .........Oh, h-huh?
+0095 | Um... well...
+0096 | W-was that... no good?
+0097 | I'm s-sorry to have kept you waiting!
+0098 | Here's your after-dinner iced coff-- wah, wawawa!!
+0099 | Hyah... I-I'm sorry! I'm sorry! Awa, wawawa... O-on your trousers...!
+0100 | A w-wet towel... I have to wipe it... I h-have to hurry, or it'll stain...!
+0101 | P-Producer, how should I...!
+0102 | Wipe gently!
+0103 | Wipe quickly!
+0104 | Wipe firmly!
+0105 | Oh...
+0106 | Yes, gently... right!
+0107 | Master, please excuse me!
+0108 | Wipe... wipe, wipe... wipe... Wipe... wipe, wipe... wipe...
+0109 | Gently... like I'm stroking it... Gently... pinching it...
+0110 | ...All right... Did it come out, I wonder...
+0111 | U-um, because of my carelessness, your clothes are... I'm really so very sorry...!
+0112 | I'll bring you another coffee right away, so... huh?
+0113 | When I bring it... again...? You w-want me to spill it!? Huh, that's... whaaat...!?
+0114 | Y-you can't~! Oh! Um, that's... a little hard for me...
+0115 | Uuu... Wh-why, though...?
+0116 | Yes, quickly!
+0117 | Master, before it stains! Excuse me!
+0118 | Wiiipe, wipe-wipe-wipe wipe-wipe-wipe-wiiipe!
+0119 | Heave-ho, heave-ho, heave-ho, heave-ho~!
+0120 | Nn~, nn-nn-nn-nn-nn-nn-nn-nnn~!
+0121 | Haah... haah...
+0122 | Huh? ...Wah! M-Master!? Wh-where are you going?
+0123 | Huh, oh, the restroom... You'll wipe it off yourself...
+0124 | Auu... I'm terribly sorry...
+0125 | Yes, firmly!
+0126 | Master, excuse me!
+0127 | ...Please bear with it for a little while, okay? Well then!
+0128 | Wipe! Wipe! Wiiiiipe!
+0129 | Heave-ho~! Heave-ho~! Heave-hooo~!
+0130 | Nn! Nn! Nnnnnnn~~!
+0131 | ...And last, a firm pinch...
+0132 | Hi... yaaaaah~!
+0133 | Wah?! Oh! I-I'm sorry! Th-that's right! I shouldn't do it too hard...!
+0134 | Huh? Even if you hold it in, your voice slips out... wawawa!
+0135 | Uuu... I'm s-so sorry to have put you... in such an e-embarrassing position...
+0136 | Uuu... Komatsuri-san threw her own body into warning me not to trip...
+0137 | And yet, I...
+0138 | Sonico-san! I'm just a CUSTOMER! But a maid SHINES when she trips! There's MEANING in being CLUMSY!
+0139 | C... clumsy...?
+0140 | Fu, fu, fu... When a maid-san falls, she never gets up EMPTY-HANDED!
+0141 | O... oooh~! Maid-sans are so tough!
+0142 | But... I'm not all that clumsy...
+0143 | Don't be ASHAMED of being clumsy!! No, be PROUD of it!
+0144 | H-huuuh...!? Y-yes!
+0145 | Well, going by the customers' reactions, it did turn out all right. Maybe Komatsuri-san has a point...

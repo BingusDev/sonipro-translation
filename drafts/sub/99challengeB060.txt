@@ -1,0 +1,88 @@
+@file sub/99challengeB060
+# Black version of 99challengeP060; Kurumi instead of Hibiki.
+0000 | Now... starting today, it's a ＜３＞new challenge＜３＞, Sonico-chan.
+0001 | A new challenge... you say?
+0002 | The challenges until now were prepared for the Sonico-chan you were until now, after all.
+0003 | Now that we've changed how I produce you, it's a fresh start for you, too, Sonico-chan.
+0004 | Let's take on something new.
+0005 | Y-yes!
+0006 | And so, Sonico-chan, let's start by training your "＜３＞Heart of Comfort＜３＞."
+0007 | I see~! So that's why we're at Nyan Q!
+0008 | Oh, c-could it be that I get to be with the kitties the whole time I'm working...!
+0009 | Wawa, then I'm the one who'll be comforted...
+0010 | Ahh? Quit talkin' like a wimp.
+0011 | K-Kamijou-san...!?
+0012 | ...This one here told me to come. To look after ya.
+0013 | Oh... Th-thank you very much!
+0014 | Listen, Sonico. Don't go sayin' you'll comfort folks with some half-baked feelin'.
+0015 | It ain't like lickin' a wound. It ain't lick, lick, got it? Not lick, lick.
+0016 | Y-yes... wawa, g-got it!
+0017 | I-is this really going to be all right?
+0018 | It'll be fine~. I'm sure that Sonico-san can lick, lick properly~.
+0019 | Oh, hello, Myako-san!
+0020 | Yeees~. Well then, please take care of the place~.
+0021 | Huh! T-take care of it, you say...?
+0022 | Our little ones have caught colds today~, so I'm off to take them to the doctor~.
+0023 | So I'd like you to stand in for them, Sonico-san~...
+0024 | Huh! Whaat!? N-not mind the place, but... stand in for the kitties?
+0025 | Yes~. Please "＜３＞comfort＜３＞" everyone in place of the kitties~.
+0026 | M-me, standing in for the kitties? That's a little too har...
+0027 | Ahh? You scared? You gonna chicken out? Can't do it? Ahh?
+0028 | Huh? Oh, um, no! Th-that's not what I...!
+0029 | Um... Y-yes! I'll do it with all my might!
+0030 | Yes~. Well then, I'm counting on you~.
+0031 | Uuu... Suddenly I've been given such a big role...
+0032 | Yeah, don't you worry.
+0033 | Oh... y-yes...
+0034 | ...If it was standin' in for a dog, I'd do it myself.
+0035 | I feel like I'd kind of like to see that, too...
+0036 | Uuu, I kn-know I've got my instructions, but I'm r-really nervous after all...
+0037 | Producer? U-um... Can I r-really see this through to the end...?
+0038 | Relax, relax
+0039 | Do cats talk?
+0040 | Become a tiger!
+0041 | Oh... th-that's right. It's no good to be nervous when I'm learning the "＜３＞Heart of Comfort＜３＞"...
+0042 | First of all, it's important that I relax... Got it!
+0043 | Huh? Oh, ummm...
+0044 | Purrr, meow~? Meow! ...Meooow, mrrreow! Naaah~... meoow~, meow, meooow!
+0045 | Meow... me-HOW! Uuu~, I can't serve the customers in cat language!
+0046 | U-um, I'm sorry... May I please speak human language...?
+0047 | Huh? Oh, ummm... A t-tiger? Is it...? Tiger, tiger, tiger... mmmmm...!
+0048 | R... r...
+0049 | Roar~! Roar~! Roaaar~!
+0050 | Ro... ...Oh, h-huh? But aren't there supposed to be kitties here...?
+0051 | Wawawa, while we were talking, a customer has come in!
+0052 | Without the kitties, this is nothing but an ordinary coffee shop...
+0053 | Right now, the kitties aren't here...! Right now, I'm standing in for them...!
+0054 | Nnn, mmm~... G-got it! If it's come to this...!
+0055 | ...U-u-u-um!
+0056 | W-welcome, meow~.
+0057 | What can I do for you today, meow~?
+0058 | M-meow should I put it...! M-my fellow kitties have all caught colds...!
+0059 | So I'm here to stand in for them, meow!
+0060 | ...Uuu~! P-Producer!
+0061 | I r-really do feel like I look like a slightly suspicious person!
+0062 | I-is it all right to keep going like this...?
+0063 | It's comforting
+0064 | Bluff in cat!
+0065 | Scare as tiger!
+0066 | O-oh my! So that's how it was...
+0067 | Got it...! I'll believe in you, Producer, and keep going... just like this!
+0068 | ...U-um, t-today, I'd like to play lots of games together with you, meow~.
+0069 | What will you play with me, meow~?
+0070 | U-ummm... G... got it! I'll do my best that way, so that they don't think I'm suspicious!
+0071 | ...Meoow, m-meow! Meoooow, meow-meow, mrrreow~! Purr-purr-purrr...
+0072 | M-meow, meow... naaa~o! Meow... meow-meoow-meow... mrreooow~!
+0073 | Mrow!? M-meow, meow-meow-meow~, meow~!
+0074 | Oh... auu... Th-the customer has gone home...
+0075 | H-huh? A t-tiger... you say?
+0076 | G... got it! I'll try to scare them somehow!
+0077 | R... roaaar! Roaaar! Roaaaaar!
+0078 | Roaaar! Roar-roar-roar-roaaar! RRRRRRROAR!!
+0079 | They're n-not scared... at all... They l-laughed at me...
+0080 | Wah! P-Producer, even you...? Uuu~...
+0081 | Yeah, nice work.
+0082 | Well, not bad for somethin' you ain't used to. Ya had guts this time. Guts.
+0083 | Well, guts are fine, but... it looks like gaining the "＜３＞Heart of Comfort＜３＞" itself will take a while yet?
+0084 | Y-yes... I hope that I can comfort everyone's feelings like the kitties do, as soon as possible...
+0085 | Next time, I'll do my best with much, much more of a kitty's feelings!

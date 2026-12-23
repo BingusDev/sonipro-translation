@@ -1,0 +1,45 @@
+@file sub/99challengeN054
+# Challenge: the diner, part 5, the last day. The secret of encouragement: it goes both ways.
+0000 | You've done this quite a few times now. Have you gained the "＜３＞Heart of Encouragement＜３＞"?
+0001 | Yes! Thanks to everyone, I feel like I'm so close to grasping something!
+0002 | All right! Then today, let's perfectly grasp its innermost secret!
+0003 | Its innermost secret... perfectly...!
+0004 | I'll d-do my best with everything I've got!
+0005 | Fwaah~! This place is packed again today!
+0006 | When it's this lively, it's like I'm the one who's getting energy from them... Oh!
+0007 | Come to think of it, I feel like I've felt this somewhere before...
+0008 | At live shows?
+0009 | Imagining it?
+0010 | Wawa, that's right!
+0011 | At live shows and in this place, it's us and everyone. We give each other energy...
+0012 | And with that energy, it goes "waaah~," and it gets so, so fun~!
+0013 | I-is that so...?
+0014 | Auu... My imagination... Mmmmm~...?
+0015 | Oh, I'm sorry... I got all excited, all by myself...
+0016 | Oh! That customer over there is calling me!
+0017 | Well then, I'm off!
+0018 | Y-yes, thanks. The bill, right?
+0019 | Here's your change, please. D-don't forget your stuff, okay!
+0020 | Huh? Thanks to me... you had a fun day...?
+0021 | Wh-when you say that...! I'm so, so happy, too!
+0022 | W-well then, take care on your way!
+0023 | Producer! I'm so glad that I've been doing this job!
+0024 | Somehow, um, I got so m-moved...!
+0025 | Go thank them
+0026 | You got cheered
+0027 | Y... yes!!
+0028 | Excuse me! U-um!
+0029 | I, um, I received so much... so much powerrr from you!
+0030 | So I'd like you to do your best tomorrow, too, full of energy!
+0031 | Oh... Yes!
+0032 | Thank you so very much for coming here today!
+0033 | Th-that may be how it turned out...
+0034 | But I'm kind of satisfied with that, too... Somehow, my heart's all toasty warm!
+0035 | So the challenge of the "＜３＞Heart of Encouragement＜３＞"... ends here...
+0036 | What it means to encourage someone...
+0037 | Grasping its innermost secret, perfectly... was too hard for me, but...
+0038 | Compared to when I'd just started, I'm surrounded by so many people, the staff and the customers...
+0039 | And I'm the one who received so much powerrr from everyone!
+0040 | In other words, maybe that's the innermost secret of the "＜３＞Heart of Encouragement＜３＞"...
+0041 | I feel like I might have come to understand it, just a little!
+0042 | Producer, thank you so very much for helping me with so many things!

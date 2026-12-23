@@ -1,7 +1,7 @@
 @file sub/10osubW032
 # Nyan Q: Miyako uses Sonico as a taster, because she herself has put on weight.
 0000 | All right, shall we go to Nyan Q?
-0001 | Yes, Myako-san's café!
+0001 | Yes, Myako-san's cafe!
 0002 | Today, there's something I'd really like your help with, Sonico-san~.
 0003 | Y... yes! If it's something that I can help with, I'll do anything!
 0004 | Yes~. You said "anything" just now, didn't you~?

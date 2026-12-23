@@ -1,0 +1,94 @@
+@file sub/99challengeP062
+# Nyan Q, part 3. How to keep a customer interested, and how to prove she's a cat.
+0000 | I wonder if the kitties... still aren't better. Uuu... I'm worried...
+0001 | Yeah, Sonico-chan. I'm sure that your "＜３＞Heart of Comfort＜３＞" will reach them.
+0002 | THAT'S RIGHT! Illness starts in the mind! So first, it's important to put your heart in order!
+0003 | Now, Sonico-san! A customer has come!
+0004 | Feel like a cat, and LET'S SERVE!!
+0005 | Y-yes! I look forward to working with you!
+0006 | W-w-w... welcome, meow!
+0007 | Wh-what can I do for meow today, meow...?
+0008 | Huh, th-there are no kitties here...? Th-that's not true, meow!
+0009 | The kitties are, the kitties are... Um... well...!
+0010 | There's one right in front of you, meow...!
+0011 | U-um, wh-wh-what should I do? The customer thinks that this is strange, and, um...!
+0012 | ...At this rate, the customer's going to go home!
+0013 | H-how can I get them interested!
+0014 | Sit and wait
+0015 | Pounce on them!
+0016 | Run from them!
+0017 | I s-see... I stay still, and gaze at the customer with a "＜３＞Heart of Comfort＜３＞"...
+0018 | ...Got it, I'll give it a try!
+0019 | U-ummm, u-um...! Wait... please, wait... meow.
+0020 | Are...
+0021 | Are you going home, meow...?
+0022 | ......
+0023 | ......
+0024 | ......Naaah.
+0025 | Oh... oh, th-thank you very much, meow!
+0026 | Please let the kitty comfort you lots and lots, meow!
+0027 | Huh? I s-should attack them? That's less getting them interested than...
+0028 | B-but if I don't do anything, the customer will...
+0029 | Oh... p-play... I see... I should be playful and pounce on them so they don't go home...?
+0030 | U-uuu... G-got it... I'll believe in what you say, Producer...!
+0031 | Well then... ready, set!
+0032 | HIMEOOOOW!
+0033 | W-wait, please, meow! Playtime has only just begun... meow-meow?
+0034 | I-I'm sorry. While I was hesitating, the customer went home...
+0035 | U-ummm... Why in the world would I do that...?
+0036 | Huh...? It uses the human instinct to chase whatever runs away... you say?
+0037 | G-got it. Well then, I'll run away with all my might!
+0038 | Suuuuu, haaaaah...
+0039 | Meow-meow-meow-meow-meooow!
+0040 | Mew-mew-mew-mew-meeeew!
+0041 | Mreow-mreow, mreoooow!
+0042 | Meow-meow... ...Huh? Customer? Where's the customer...?
+0043 | They got... scared, and disappeared...
+0044 | Wawa, another customer has come in right after!
+0045 | W-welcome, meow! What can I do for you today, meow?
+0046 | Huh...? Oh, th-that's wrong, meow! This isn't a kitty event at a maid cafe-san...
+0047 | Huh? Huh, um, th-that's wrong... Um, um...! Th-this is...!
+0048 | A meow cafe with kitties, meow!
+0049 | ...Huh? Whaaat!
+0050 | If I'm a r-real kitty, then I should do something kitty-like...?
+0051 | P-Producer...! H-how should I answer them...!
+0052 | Take a catnap!
+0053 | Cat punch!
+0054 | Panther pose!
+0055 | A c-cat... nap...?
+0055 ! ネコだけに寝込む: a pun on neko (cat) and nekomu (to take to one's bed).
+0056 | It's just as you say, Producer! There's even a theory that "neko" comes from "sleeping child"... huh?
+0056 ! 寝る子 (neru ko, "sleeping child"): a folk etymology of neko.
+0057 | Oh, g-got it...! Anyway, I should imitate a kitty, who loves to sleep, right?
+0058 | D-dear customer! I'm a kitty, meow...
+0059 | So... a cat... so... um... I'm getting... getting... so sleepy...
+0060 | A c-cat... takes a... catnap... meow...
+0061 | ......
+0062 | ...Huh? ...D-dear customer?
+0063 | You're l-laughing so loudly... Um... oh, h-huh? ...???
+0064 | I d-don't really know why, but...
+0065 | But if it made the customer happy... it all turned out all right in the end... meow?
+0066 | A kitty punch... you say...?
+0067 | Ummm... Violence is no good, but...
+0068 | If it's a kitty's punch, I'm sure that I can communicate smoothly with the customer, too...!
+0069 | D-dear customer!
+0070 | Now I'll show you the proof that I'm a kitty! I curl my palms like this...
+0071 | Meow! Meow! Meow-meow!
+0072 | Meow! Meow! Meow-meow!
+0073 | Meow-meo... D-dear customer? Wh-where are you... Oh, p-please wait!
+0074 | Dear customer! Meow-meow...!
+0075 | ...Th-they've gone home.
+0076 | ...A p-panther...?
+0076 ! 女豹のポーズ: the "female leopard pose", a sexy crawl from pin-up photos. In Japanese she doesn't recognize the word めひょう.
+0077 | What in the world is a panther... pan-ther? Pants... er? Pan, thirr... Panther, panther... mmm...
+0078 | ...Huh? Oh! The animal-san! W-wah, I-I'm sorry...!
+0079 | H-huh? But, um, you said I'm a kitty, yet a panther-san... Panther-sans belong to the cat family, so...
+0080 | Panther-sans are friends of the kitties~! So it's not "yet," it's the kitties' friend panther-san's po...
+0081 | Oh... huh?
+0082 | Th-the customer... disappeared before I knew it...
+0083 | Today, I somehow managed to stand in for the kitties to the very end, but...
+0084 | There are still so many things that don't go well.
+0085 | It's all right! Your hard work must be comforting the sick cat-sans, too, BY THE BUCKETFUL, Sonico-san!
+0086 | Now, keep it up and LET'S! COMFORT!
+0087 | Y-yes!
+0088 | When Komatsuri-san says it, somehow it sounds tiring instead...

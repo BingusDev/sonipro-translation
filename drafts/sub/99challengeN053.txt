@@ -1,0 +1,65 @@
+@file sub/99challengeN053
+# Challenge: the diner, part 4. Tasting a new dish that isn't good; an encore.
+0000 | All right, to foster your "＜３＞Heart of Encouragement＜３＞," let's work hard as a waitress again today!
+0001 | Yes! Not using polite speech still makes me nervous, but...
+0002 | But that side of you is pretty refreshing, Sonico-chan. It's like discovering a new charm.
+0003 | Wh-when you say that...
+0004 | But I can't just always be encouraged by you, Producer!
+0005 | This time, I have to be the one who does the encouraging!
+0006 | Oh, yes! Huh? You'd like me to taste a new dish?
+0007 | ...Yes! Thank you very much! Then, thanks for the food!
+0008 | Nom, nom... munch, munch... Mmm, mmmmm...!
+0009 | Munch, munch...
+0010 | Munch, munch, P-Producer! Um, this is so hard to say, but...
+0011 | The dish... it's very original...
+0012 | But, well... I guess you could say that it doesn't suit my taste...
+0013 | Uuuuu~! How in the world should I tell them...?
+0014 | Say what's good
+0015 | Say what's bad
+0016 | Th-that's right! What matters is the "＜３＞Heart of Encouragement＜３＞"!
+0017 | All riiight!
+0018 | Um, about my impression of the dish that you gave me!
+0019 | C-compared to the other dishes that I always enjoy here, well...
+0020 | For my taste, it's not quite... Oh, ummm, I-I'm so sorry...!
+0021 | No, um, but it was so colorful, and I think it was full of nutrition, too!
+0022 | If you'd just make the seasoning, well, a little stronger...
+0023 | Yes... Yes! I think it'd be perfect!
+0024 | Th-that's right. They're asking me to taste it so that they can learn its weak points!
+0025 | H-here, I'll have to turn my heart into an ogre-san's... Hiyah!
+0025 ! 心を鬼にする: "turn one's heart into a demon's", to be harsh for someone's own good.
+0026 | U-um! It's about the dish that you gave me just now!
+0027 | U-ummm, um, well, you see...!
+0028 | It was so colorful, and it was full of nutrition, too, but, um, well...!
+0029 | Th-the seasoning was...!
+0030 | ...so very delicious...
+0031 | Uuu, I-I'm sorry... I couldn't turn my heart into an ogre-san's...
+0032 | ...Oh, while we were talking, it looks like it's gotten to be time for my shift.
+0033 | Wawa, there are so many customers again today... Mmmmm... It looks like it's going to be busy!
+0034 | H-hi there! Y-yes, you called... huh?
+0035 | What do you... want to order?
+0036 | Huh? Not the menu... but showtime?
+0037 | G-got it! Yes, ummm, if a cappella is all right...
+0038 | W-well then, um, let me sing for you!
+0039 | ...E-everyone, thank you so very muuuch!
+0040 | Huh, an... encore!? An e-encore is...
+0041 | C-could you please wait a moment!
+0042 | Um, they're asking me for an encore... Is that... all right?
+0043 | If I do nothing but sing, I feel like I'll neglect my real job of serving customers...
+0044 | Cheer with song
+0045 | Stick to my job
+0046 | Oh... What I'm learning is the "＜３＞Heart of Encouragement＜３＞."
+0047 | The best way that I can encourage everyone's hearts... is...
+0048 | It's singing, isn't it!
+0049 | Now that that's settled!
+0050 | Everyooone! Thank you very much for your cheers!
+0051 | I'm sorry to have kept you waiting!
+0052 | Well then, let me sing you an encore!
+0053 | That's... right, isn't it...
+0054 | I'd be a bother to all the other staff, who are working!
+0055 | I feel so sorry toward everyone who cheered, but... I'll go and turn down the encore!
+0056 | Um, I'm so sorry, but I can't answer your call for an encore...
+0057 | Um... Please go on enjoying yourselves, with our delicious food and drinks!
+0058 | ...When I sing in front of everyone...
+0059 | Somehow, it feels like I'm the one who's being encouraged instead...
+0060 | It makes me feel like I have to try harder, and even harder!
+0061 | All riiight! I'm gonna do my beeest! Fightooo!

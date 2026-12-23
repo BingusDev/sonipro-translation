@@ -1,0 +1,14 @@
+# To check in the game
+Holden (2026-12-22) wants translating finished before more testing. This is the running list; tick items off when seen on screen.
+
+Seen so far (build 37cddce): title, load, main menu, Options, Free Mode, Library, Status, Profile, outfit names and descriptions, StreetPass phrases, Yes/No popup, start of the story.
+
+- [ ] The 225 picture labels (built, never installed): readable size, no clipping, right colors
+- [ ] Menus not reached: shop, mail, calendar, place names, live show, gravure, AR, DLC
+- [ ] Tutorial pages
+- [ ] Choices of 14-15 characters fit their buttons
+- [ ] Side stories, chapters 1-11: one job and one outing per route
+- [ ] The 983 late main story boxes, e.g. the run-up to the Bellstar live and its results
+- [ ] Challenges: one part per route; long rows of dots in 99challengeP091; the last part (Grandma)
+- [ ] Staff credits scroll without clipping
+- [ ] Install the finished build in the real Azahar (backup first), then compare the folders

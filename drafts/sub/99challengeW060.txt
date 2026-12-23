@@ -1,0 +1,75 @@
+@file sub/99challengeW060
+# White version of 99challengeP060; Miyako instead of Hibiki.
+0000 | Now... starting today, it's a ＜３＞new challenge＜３＞, Sonico-chan.
+0001 | A new challenge... you say?
+0002 | The challenges until now were prepared for the Sonico-chan you were until now, after all.
+0003 | Now that we've changed how I produce you, it's a fresh start for you, too, Sonico-chan.
+0004 | Let's take on something new.
+0005 | Y-yes!
+0006 | And so, Sonico-chan, let's start by training your "＜３＞Heart of Comfort＜３＞."
+0007 | I see~! So that's why we're at Nyan Q!
+0008 | Good morning~, Sonico-san~.
+0009 | Good morning, Myako-san!
+0010 | To think that I get to see the kitties at work! I'm just so, so happy!
+0011 | Do I get to work with the kitties lots and lots today!?
+0012 | I'd love nothing more than to let you~, but...
+0013 | ...Oh, somehow, the kitties don't look very lively...?
+0014 | Yes~, our little ones have caught colds today~, so now I'm off to take them to the doctor~.
+0015 | So I'd like you to stand in for them, Sonico-san~...
+0016 | Huh! Whaat!? N-not mind the place, but... stand in for the kitties?
+0017 | Yes~. Please "＜３＞comfort＜３＞" everyone in place of the kitties~.
+0018 | M-me, standing in for the kitties? That seems a little too hard for me...
+0019 | It'll be fine~. You're every bit as cute as those little ones are, Sonico-san~.
+0020 | Wah, I'm h-happy that you say so, but I don't think that's the problem here...
+0021 | Well then, I'm counting on you~.
+0022 | ...Mmmm, huh? Whaaaaat~!?
+0023 | Uuu, I kn-know I've got my instructions, but I'm r-really nervous after all...
+0024 | Producer? U-um... Can I r-really see this through to the end...?
+0025 | Relax, relax
+0026 | Do cats talk?
+0027 | Become a tiger!
+0028 | Oh... th-that's right. It's no good to be nervous when I'm learning the "＜３＞Heart of Comfort＜３＞"...
+0029 | First of all, it's important that I relax... Got it!
+0030 | Huh? Oh, ummm...
+0031 | Purrr, meow~? Meow! ...Meooow, mrrreow! Naaah~... meoow~, meow, meooow!
+0032 | Meow... me-HOW! Uuu~, I can't serve the customers in cat language!
+0033 | U-um, I'm sorry... May I please speak human language...?
+0034 | Huh? Oh, ummm... A t-tiger? Is it...? Tiger, tiger, tiger... mmmmm...!
+0035 | R... r...
+0036 | Roar~! Roar~! Roaaar~!
+0037 | Ro... ...Oh, h-huh? But aren't there supposed to be kitties here...?
+0038 | Wawawa, while we were talking, a customer has come in!
+0039 | Without the kitties, this is nothing but an ordinary coffee shop...
+0040 | Right now, the kitties aren't here...! Right now, I'm standing in for them...!
+0041 | Nnn, mmm~... G-got it! If it's come to this...!
+0042 | ...U-u-u-um!
+0043 | W-welcome, meow~.
+0044 | What can I do for you today, meow~?
+0045 | M-meow should I put it...! M-my fellow kitties have all caught colds...!
+0046 | So I'm here to stand in for them, meow!
+0047 | ...Uuu~! P-Producer!
+0048 | I r-really do feel like I look like a slightly suspicious person!
+0049 | I-is it all right to keep going like this...?
+0050 | It's comforting
+0051 | Bluff in cat!
+0052 | Scare as tiger!
+0053 | O-oh my! So that's how it was...
+0054 | Got it...! I'll believe in you, Producer, and keep going... just like this!
+0055 | ...U-um, t-today, I'd like to play lots of games together with you, meow~.
+0056 | What will you play with me, meow~?
+0057 | U-ummm... G... got it! I'll do my best that way, so that they don't think I'm suspicious!
+0058 | ...Meoow, m-meow! Meoooow, meow-meow, mrrreow~! Purr-purr-purrr...
+0059 | M-meow, meow... naaa~o! Meow... meow-meoow-meow... mrreooow~!
+0060 | Mrow!? M-meow, meow-meow-meow~, meow~!
+0061 | Oh... auu... Th-the customer has gone home...
+0062 | H-huh? A t-tiger... you say?
+0063 | G... got it! I'll try to scare them somehow!
+0064 | R... roaaar! Roaaar! Roaaaaar!
+0065 | Roaaar! Roar-roar-roar-roaaar! RRRRRRROAR!!
+0066 | They're n-not scared... at all... They l-laughed at me...
+0067 | Wah! P-Producer, even you...? Uuu~...
+0068 | Good work today~.
+0069 | The customers seemed satisfied, too. You were properly cute~.
+0070 | Well, cute is fine, but... it looks like gaining the "＜３＞Heart of Comfort＜３＞" itself will take a while yet?
+0071 | Y-yes... I hope that I can comfort everyone's feelings like the kitties do, as soon as possible...
+0072 | Next time, I'll do my best with much, much more of a kitty's feelings!

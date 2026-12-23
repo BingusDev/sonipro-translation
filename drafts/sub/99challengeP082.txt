@@ -1,0 +1,156 @@
+@file sub/99challengeP082
+# Maid cafe, part 3, the last day. Magic gum, the point card prize, the farewell greeting; she welcomes the Producer.
+0000 | Now, the "＜３＞Heart of Comfort＜３＞" must be starting to become a part of you by now, right?
+0001 | Um, thanks to your help, too, Producer, I feel like I've somehow managed to learn it!
+0002 | And when I talk with everyone, somehow my heart gets comforted, too~♪
+0003 | ...It really is... so, so sad that today is my last day at this job!
+0004 | I know how you feel, but... you're an idol, Sonico-chan. You have to put your energy into your real job.
+0005 | That's RIGHT! Rice cakes belong at the rice cake SHOP! Maid-sans belong at the maid CAFE!
+0006 | And idols... idols...
+0007 | At the IDOL SHOP-SAN!?
+0008 | WH-what kind of shop IS that!? Can you BUY idol-sans there! Oh my! What a BARGAIN!!
+0009 | An idol shop-san! Th-there's a shop like that!
+0010 | There isn't. And it'd be plain wrong.
+0011 | Hmm... It really doesn't look like you'll learn comforting service from Komatsuri-san...
+0012 | ...Now, Sonico-chan, I'll give you advice on your last day, too. Do your best with a "＜３＞Heart of Comfort＜３＞"!
+0013 | Yes! I look forward to working with you!
+0014 | Thank you for waiting~! Your bill comes to 1,800 yen!
+0015 | ...Oh, that's right...
+0016 | M-Master, before you go out, how about some... m-magic gum?
+0017 | It's something special that we made, with a wish that you'll come home safely again someday!
+0018 | There are lots of kinds, too... huh? Ummm... Wh-which flavor I recommend...
+0019 | I recommend, I recommend... Mmm~...
+0020 | P-Producer! Which flavor should I recommend here...?
+0021 | Dental gum
+0022 | Wake-up gum
+0023 | Bubble gum
+0024 | Oooh~! "Gum that protects your teeth"!
+0025 | It's true, it's nice to get that after a meal! Well then...
+0026 | ...I've decided! What I recommend is...
+0027 | ...this magic gum, which is kind to your teeth and leaves your mouth feeling fresh!
+0028 | Yes, that's right! Oh... but you still have to brush your teeth properly, all right?
+0029 | Huh...? Wah, b-brush your t-teeth for you, M-Master...? W-we don't do that here~!
+0030 | I see~... It's after a meal, so "wake-up gum" may be just right...
+0031 | ...Got it!
+0032 | Thank you for waiting! Um, what I recommend is...
+0033 | Um... this magic wake-up gum!
+0034 | It'll blow away the sleepiness that comes after a meal... huh?
+0035 | ...You'd like to stay... inside the dream a little longer...?
+0036 | Auu... I-I'm sorry...
+0037 | Bubble gum! That sounds fun!
+0038 | ...Yes, this maid cafe-san has lively events every week, so its regulars should have fun to the very end!
+0039 | W-well then, you see...
+0040 | Ta... ta-daaa! What I r-recommend is this!
+0041 | Bubble guuum~!
+0042 | It's delicious, fun, wonderful magic gum! Please blow a biiig bubble with it... huh?
+0043 | You can't blow bubbles, so you'd like me to... d-demonstrate how!?
+0044 | Wawawawa... Auu... um, ummm...!
+0045 | Y-you hoo ih like hish! You puh your hongue ouh! Hen you wrahh your hongue...
+0046 | Huh? It's h-hard to understand...? Uuu, I-I'm sorry...
+0047 | Ummm, well then, your bill comes to... 2,000 yen exactly! And I'll give you four stamps, too!
+0048 | Wawa, congratulations! With these stamps, your point card is all filled up!
+0049 | Huh... um, when it's filled up...
+0050 | Y-you get a prize! Please choose any one course that you like from these!
+0051 | M-Master, which one would you like!
+0052 | ...Huh? The course that I r-recommend...? You want to hear my opinion... you say?
+0053 | ...Mmm.
+0054 | ......Oh...
+0055 | ...P-Producer... which one would you, um, want me to do?
+0056 | Shoulder taps!
+0057 | Souvenir photo!
+0058 | A slap!
+0059 | ...That's right, isn't it. Everyone works hard at all sorts of things every day, so they're tired...
+0060 | Tapping their shoulders... mm-hm...
+0061 | Yeah! All riiight, I'll tap their shoulders and give them plenty of comfort~!
+0062 | ...You must be tired, too, Producer. Next time, I'll tap your shoulders... okay!
+0063 | Um, M-Master! I recommend the "shoulder tapping service"!
+0063 ! 肩たたき: drumming on someone's stiff shoulders with the fists, a classic favor for parents and grandparents.
+0064 | Um... I'd be the one tapping your shoulders... How does that sound...?
+0065 | Oh, yes! Thank you very much! Well then, please excuse me!
+0066 | ...Ready, set! Tap-tap, tap-tap, tap-tap-tap... Tap-tap-tap-tap, tap-tap-tap...
+0067 | Oh, it's all stiff here... Uuun, nn! You must be... tired...
+0068 | It's all right! I'll loosen it up for you properly~... Heave-ho~!
+0069 | Oh... it might be nice to have a memory that you can hold on to!
+0070 | I'm a little embarrassed about photos, but...
+0071 | Mm... but... I see~...
+0072 | In that case, Producer!
+0073 | At the next gravure shoot, let's take a photo together, you and me, Producer!
+0074 | Um, M-Master! I recommend the "souvenir photo service"!
+0075 | Yes! It's a service where you have a photo taken with me, to remember today by...
+0076 | ...? You'd r-rather not?
+0077 | Huh... ...oh! I-I'm sorry...!
+0078 | Uuu... The customer doesn't want to be in a photo...
+0079 | Huh? You know how that feels... P-Produceeer!
+0080 | A slap...
+0081 | A slap, you mean... huh!? Whaaaaat~!?
+0082 | I-is that... a service? Isn't that just violence...?
+0083 | There are people who like violence!?
+0084 | B-but... Mmm, mmmmmm~...!
+0085 | G-got it! I'm only going to ask, all right...?
+0086 | ...I'm sure that the answer will be no, though...
+0087 | U-um... M-Master... What I recommend... is...
+0088 | A sl... sl... How about the "slap service"!
+0089 | U-um, I'm really not joking around or anything like that, you see...! Fweh...?
+0090 | Huh! Th-that's the one you want!?
+0091 | Oh... I see~...
+0092 | Um, but... huh? ...W-wawawa! E-even if you close your eyes all of a sudden...
+0093 | Oh... um... oh, uuummm...! R-really...?
+0094 | ......
+0095 | But...
+0096 | Uuuuuuu~...
+0097 | ......I r-really can't do it...!
+0098 | And I'm the one who recommended it, too... I'm s-so sorry...!
+0099 | ...Uuu... So it was to get fired up...
+0099 ! 気合いを入れるビンタ: a slap to give someone fighting spirit, as wrestler Antonio Inoki famously did for fans.
+0100 | ...Oh, h-huh? Producer, what's the matter? You're looking away...
+0101 | Thank you for waiting! Here's your point card back!
+0102 | ...Please take care when you go out!
+0103 | W-well then... thank you very mu-- ... ...that's not it... um...
+0104 | ......
+0105 | Wh... what was the greeting for customers who are leaving, again...?
+0106 | Have a good day
+0107 | Come again, pal!
+0108 | You can't leave
+0109 | Aah~! That's the one! They taught it to me in the training, but I suddenly forgot...
+0110 | Producer, thank you very much!
+0111 | Well then, once again!
+0112 | Have a good day, Master! I look forward to your return home, from the bottom of my heart!
+0113 | ...Yeah, I managed to see them off properly!
+0114 | P-pal...? Um... was that... how it went...?
+0115 | Mmm... Somehow, it doesn't feel quite right...
+0116 | Oh, wawawa! Th-the customer's leaving already!
+0117 | Ummm, well... c-c-come...!
+0118 | Come again, pal! Master! ...If you please!
+0119 | ......
+0120 | ...S-somehow, the customer looked puzzled, too...
+0121 | Wawa, I d-don't let them escape?
+0122 | B-but... aren't those the opposite of the words for seeing someone off...?
+0123 | Oh... it'll make their heart skip a beat, and they'll come again...?
+0124 | ...G-got it, if you say so, Producer!
+0125 | U-um...! Master!
+0126 | You... won't... es... ...cape... so eas...
+0127 | ...Uuu~!
+0128 | You won't escape... so easily...
+0129 | ...Huh? "Understood"... wait, huh? ...Whaaaaaat~!?
+0130 | You're not going home... I mean, you're not going out?
+0131 | U-um, don't you have work after this... huh...!? You're canceling your plans!?
+0132 | R-reality is too hard, so you'll live in this world... Wait, th-that's no good, you can't do that~~!!
+0133 | Wawawawa, wh-what do I do... I feel like I've s-said something outrageous...
+0134 | Good work, Sonico-chan. So do you have the "＜３＞Heart of Comfort＜３＞" down pat now?
+0135 | Mmm~... I was being careful, but partway through, my body just moved... I hardly remember... ehehe...
+0136 | Ahahaha. That's just like you, Sonico-chan. ...But with this, it's finally time for you to graduate.
+0137 | GRADUATION! And off to a new STAGE! It's GROWTH that makes people shine even brighter!
+0138 | Now, Sonico-san! Let's climb another step on the stairway to being an IDOL!
+0139 | Y... yes, Komatsuri-san! I want to step up, one step at a time!
+0140 | A-and, you see... ...Um, P-Producer?
+0141 | Hm? What is it, Sonico-chan?
+0142 | Thank you very much for all of your advice! I learned so, so much!
+0143 | So, um... as thanks for that, too, at the very end... I'd like to comfort... y-you, Producer...!
+0144 | ......Oh.
+0145 | WOOOOOOH! You LUCKY! LUCKY! So-and-SOOOOOOO!!
+0146 | Oh, of course, I'll welcome you, too, Komatsuri-san, later on!
+0147 | HOORAAAAAAAY!!!
+0148 | ...Um... well then!
+0149 | ......Oh.
+0150 | Welcome home! Master!
+0151 | With thanks for everything that you always do, I'll show you to a special seat!

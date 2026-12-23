@@ -1,0 +1,85 @@
+@file sub/99challengeB090
+# Black version of 99challengeP090; Kurumi thinks it's a TV mystery ("Murder in the Steam").
+0000 | Sonico-chan, what you'll be training at this ＜２＞hot spring＜２＞ today is the "＜３＞Heart of Endurance＜３＞"!
+0001 | Waah~... What a big and pleasant-looking hot spring! I'd love to have a good, slow soak~...
+0002 | Sonico-chan, we're here to film a commercial. Use your "＜３＞Heart of Endurance＜３＞" and bear with it.
+0003 | Yeah. Any way ya look at it, Sonico's the sexy one. It's murder, in the steam, for sure.
+0003 ! 湯煙殺人事件: "murder in the hot-spring steam", the stock title of two-hour TV mysteries. The sexy guest is the first victim.
+0004 | Am I g-going to die!
+0005 | Hey, is this okay, Producer? This show's pretty... risque. Want me to bust it up right now?
+0006 | B-but... um, I'm wearing a proper swimsuit under my bath towel...
+0007 | Hmm, well... if you're fine with it, Sonico, then whatever.
+0008 | It's only a commercial shoot...
+0009 | Oh, just in case, let's check with the director that it's okay to film in a swimsuit.
+0010 | G-got it!
+0011 | Everyone, I look forward to working with you today!
+0012 | Oh, yes! I've learned the script properly, so I think I'll be all right!
+0013 | Only, um, there's something I'd like to ask about. Under the bath towel, my swimsuit... oh, director-san?
+0014 | Um, excuse m...
+0015 | ...U-ummm... oh, auu...
+0016 | P-Producer, the director-san went off to another meeting...!
+0017 | Wait quietly
+0018 | Try to cut in
+0019 | Don't bother
+0020 | Y-yes! It's the "＜３＞Heart of Endurance＜３＞"!
+0021 | Until the meeting's over and it feels like I can talk, I'll bear with it, bear with it...
+0022 | Yes, got it!
+0023 | If we have to rush around later, it'll only cause trouble for everyone!
+0024 | U-um, excuse me! Excuse me, um, could I talk to you for just a moment...
+0025 | Oh... You're busy now... so later...? O-of course!
+0026 | I'm sorry to have bothered you...! Could I please ask you about it again later!
+0027 | H-huh!? Um... is it all right if I don't check...?
+0028 | It's t-true, I feel like they won't say no, but... I don't have that much experience with jobs like this...
+0029 | U-ummm... mmmmm~...
+0030 | I-I'm sorry, Producer!
+0031 | It really does bother me! Um, I'll check later, just in case!
+0032 | Oh! It looks like the meeting's over!
+0033 | ...All right!
+0034 | Director-san, excuse me! Do you have a moment? Um, there's something I'd like to ask you...!
+0035 | Th-thank you very much!
+0036 | Um, for the shoot, is it all right if I have a swimsuit under the towel... huh, wah, director-san!?
+0037 | Y-you're going off to another meeting again?
+0038 | Producer, I still haven't been able to check. Is it all right to just let them go like this...?
+0039 | Endure and wait
+0040 | Cut in somehow
+0041 | Be stern!
+0042 | G-got it. It's to cultivate my "＜３＞Heart of Endurance＜３＞," too...!
+0043 | Endure... endure... uuuu...
+0044 | Y-yes... There isn't much time until the shoot, either... so it can't be helped... right!
+0045 | U-um, excuse me! Um, I'd like to talk to...
+0046 | W-wawa, y-yes! I-I'm sorry... I'm in the way right now... aren't I...
+0047 | Yes, I'll wait over here!
+0048 | Huh, s-sternly... you say?
+0049 | Wawa, u-um... I understand how you feel, Producer, but...
+0050 | The director-san is working with all their might, too, so...
+0051 | Auu... uuu...
+0052 | ...Um, could we please wait just a little longer after all...?
+0053 | Talk to the director-san... Next time, I absolutely will, talk... talk~...
+0054 | Oh, director-san, thank you for your work! Um, could you spare me just a moment now?
+0055 | Um, to tell the truth... Huh! Never mind that, you say...?
+0056 | You want me to take off... my bath towel, r-right now!?
+0057 | O-oh, no... T-taking it off is, well... I mean, in front of everyone like this...!
+0058 | Producer! Um, wh-what should I do...?
+0059 | Bear the shame
+0060 | Bluff your way
+0061 | Flatly refuse
+0062 | U-uuu, e-even if you tell me to, if I take off my b-bath towel, I'll be...!
+0063 | ...Huh? Nnn...?
+0064 | Th-that's right! I was so caught up in trying to talk that I completely forgot I'm wearing a swimsuit!
+0065 | B-bluff... you say? Uuu... I'm not confident that I can do it well, but if you say so, Producer!
+0066 | U-um, director-san! Um, taking off my bath towel is a l-little hard, you see...?
+0067 | Um, so if I take this off, um... in front of everyone, I'll...!
+0068 | ...Huh? ......Oh! Th-that's right! I'm wearing a swimsuit under my bath towel!
+0069 | I was so caught up in trying to talk that I completely forgot...
+0070 | Yes... Even if it's work, being naked in front of everyone really is... really is strange...
+0071 | Um, director-san... U-ummm... Why do I need to take off my bath towel...?
+0072 | ...Huh? ...Oh, th-that's right! I'm wearing a swimsuit...!
+0073 | O-of course! If you don't know the color of the swimsuit, it's hard when you check the video...
+0074 | U-um... I'm... w-wearing a swimsuit like this...
+0075 | Auuu...
+0076 | E-even in a swimsuit, it r-really is a little embarrassing...
+0077 | Good thing ya didn't get murdered in the steam. But who knows about next time.
+0078 | Get even a bit too sexy... and you're dead.
+0079 | I-is that so?
+0080 | It's not, so you don't have to worry.
+0081 | But well, didn't this train your "＜３＞Heart of Endurance＜３＞" at least a little?

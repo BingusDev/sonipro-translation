@@ -7,7 +7,7 @@
 0004 | Yes! You'll witness the harshness of cat society, and observe how they manage to survive!
 0005 | There must be a hint sleeping there that Sonico-san needs to live in the world of idols!
 0006 | S-somehow, that's a very bleak story...
-0007 | Sonico-san, by communicating with the cats, you'll figure out who the boss of the café is!
+0007 | Sonico-san, by communicating with the cats, you'll figure out who the boss of the cafe is!
 0008 | G-got it! I'll take on the challenge!
 0009 | Oh my, Sonico-san. Welcome~.
 0010 | H-hello, Myako-san!
@@ -22,7 +22,7 @@
 0019 | Yes! He gives customers one good squeeze, to judge if they're worth the cats' attention!
 0020 | I-is that so...?
 0021 | Oh, c-come on, Regulus, you're so naughty... Wait, huh? Myako-san! Who are these kitties?
-0022 | Yes, that's Kaia, Olteca, and Masho~. They're newcomers who arrived at the café the other day~.
+0022 | Yes, that's Kaia, Olteca, and Masho~. They're newcomers who arrived at the cafe the other day~.
 0022 ! カイア、オルテカ、マッショ: after Gaia, Ortega and Mash, the Black Tri-Stars of "Mobile Suit Gundam".
 0023 | Mew!
 0024 | Me~ow?
@@ -38,7 +38,7 @@
 0033 | It's t-true, with a cat there, you do want to go inside...
 0034 | Wawa, wh-what's the matter...? Are you hungry?
 0035 | The one who's circling Sonico-san's feet over there is the "negotiator"! His job is to procure food!
-0036 | Then the scary-looking one in the cage at the back of the café...?
+0036 | Then the scary-looking one in the cage at the back of the cafe...?
 0037 | The "bodyguard"! He's there as a deterrent!
 0038 | Why are there so many of them gathered around there?
 0039 | Those are probably... the hangers-on! Which means the inner citadel is right above their heads!
@@ -48,7 +48,7 @@
 0043 | Ehehehe... Is playing with the ball fun~?
 0044 | Sonico-chan doesn't look like she's observing at all. Can she really figure it out...?
 0045 | Now, Sonico-san! Were you able to figure out the cats' boss by communicating with them!?
-0046 | Yes, of course! The boss of this café is...!
+0046 | Yes, of course! The boss of this cafe is...!
 0047 | Myako-san!
 0048 | ......
 0049 | ......

@@ -1,0 +1,89 @@
+@file sub/99challengeW062
+# White version of 99challengeP062.
+0000 | I wonder if the kitties... still aren't better. Uuu... I'm worried...
+0001 | Yeah, Sonico-chan. I'm sure that your "＜３＞Heart of Comfort＜３＞" will reach them.
+0002 | Yes~. Our little ones are getting better by the minute, too~.
+0003 | Could you help us out for just one more push~?
+0004 | Y-yes! Please, please let me help!
+0005 | W-w-w... welcome, meow!
+0006 | Wh-what can I do for meow today, meow...?
+0007 | Huh, th-there are no kitties here...? Th-that's not true, meow!
+0008 | The kitties are, the kitties are... Um... well...!
+0009 | There's one right in front of you, meow...!
+0010 | U-um, wh-wh-what should I do? The customer thinks that this is strange, and, um...!
+0011 | ...At this rate, the customer's going to go home!
+0012 | H-how can I get them interested!
+0013 | Sit and wait
+0014 | Pounce on them!
+0015 | Run from them!
+0016 | I s-see... I stay still, and gaze at the customer with a "＜３＞Heart of Comfort＜３＞"...
+0017 | ...Got it, I'll give it a try!
+0018 | U-ummm, u-um...! Wait... please, wait... meow.
+0019 | Are...
+0020 | Are you going home, meow...?
+0021 | ......
+0022 | ......
+0023 | ......Naaah.
+0024 | Oh... oh, th-thank you very much, meow!
+0025 | Please let the kitty comfort you lots and lots, meow!
+0026 | Huh? I s-should attack them? That's less getting them interested than...
+0027 | B-but if I don't do anything, the customer will...
+0028 | Oh... p-play... I see... I should be playful and pounce on them so they don't go home...?
+0029 | U-uuu... G-got it... I'll believe in what you say, Producer...!
+0030 | Well then... ready, set!
+0031 | HIMEOOOOW!
+0032 | W-wait, please, meow! Playtime has only just begun... meow-meow?
+0033 | I-I'm sorry. While I was hesitating, the customer went home...
+0034 | U-ummm... Why in the world would I do that...?
+0035 | Huh...? It uses the human instinct to chase whatever runs away... you say?
+0036 | G-got it. Well then, I'll run away with all my might!
+0037 | Suuuuu, haaaaah...
+0038 | Meow-meow-meow-meow-meooow!
+0039 | Mew-mew-mew-mew-meeeew!
+0040 | Mreow-mreow, mreoooow!
+0041 | Meow-meow... ...Huh? Customer? Where's the customer...?
+0042 | They got... scared, and disappeared...
+0043 | Wawa, another customer has come in right after!
+0044 | W-welcome, meow! What can I do for you today, meow?
+0045 | Huh...? Oh, th-that's wrong, meow! This isn't a kitty event at a maid cafe-san...
+0046 | Huh? Huh, um, th-that's wrong... Um, um...! Th-this is...!
+0047 | A meow cafe with kitties, meow!
+0048 | ...Huh? Whaaat!
+0049 | If I'm a r-real kitty, then I should do something kitty-like...?
+0050 | P-Producer...! H-how should I answer them...!
+0051 | Take a catnap!
+0052 | Cat punch!
+0053 | Panther pose!
+0054 | A c-cat... nap...?
+0055 | It's just as you say, Producer! There's even a theory that "neko" comes from "sleeping child"... huh?
+0056 | Oh, g-got it...! Anyway, I should imitate a kitty, who loves to sleep, right?
+0057 | D-dear customer! I'm a kitty, meow...
+0058 | So... a cat... so... um... I'm getting... getting... so sleepy...
+0059 | A c-cat... takes a... catnap... meow...
+0060 | ......
+0061 | ...Huh? ...D-dear customer?
+0062 | You're l-laughing so loudly... Um... oh, h-huh? ...???
+0063 | I d-don't really know why, but...
+0064 | But if it made the customer happy... it all turned out all right in the end... meow?
+0065 | A kitty punch... you say...?
+0066 | Ummm... Violence is no good, but...
+0067 | If it's a kitty's punch, I'm sure that I can communicate smoothly with the customer, too...!
+0068 | D-dear customer!
+0069 | Now I'll show you the proof that I'm a kitty! I curl my palms like this...
+0070 | Meow! Meow! Meow-meow!
+0071 | Meow! Meow! Meow-meow!
+0072 | Meow-meo... D-dear customer? Wh-where are you... Oh, p-please wait!
+0073 | Dear customer! Meow-meow...!
+0074 | ...Th-they've gone home.
+0075 | ...A p-panther...?
+0076 | What in the world is a panther... pan-ther? Pants... er? Pan, thirr... Panther, panther... mmm...
+0077 | ...Huh? Oh! The animal-san! W-wah, I-I'm sorry...!
+0078 | H-huh? But, um, you said I'm a kitty, yet a panther-san... Panther-sans belong to the cat family, so...
+0079 | Panther-sans are friends of the kitties~! So it's not "yet," it's the kitties' friend panther-san's po...
+0080 | Oh... huh?
+0081 | Th-the customer... disappeared before I knew it...
+0082 | Today, I somehow managed to stand in for the kitties to the very end, but...
+0083 | There are still so many things that don't go well.
+0084 | That's not true at all~. Look, I'll give you a reward for doing your best~. There, there...
+0085 | Fwaah... Myako-san... Th-thank you very much~...
+0086 | You look as happy as a cat when you're having your head petted, Sonico-chan...

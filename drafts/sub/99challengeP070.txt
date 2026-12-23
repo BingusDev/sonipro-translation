@@ -1,0 +1,101 @@
+@file sub/99challengeP070
+# Challenge: substitute reporter for local cable TV, part 1 (Heart of Bravery), at the "Chinkou Museum".
+# The show: "Worn-Out Car-Camping Trip" (げっそり車中泊の旅, a parody of the TV travel show ぶらり途中下車の旅).
+# The museum is an adult museum; Sonico never notices, and the innocent double meanings are the joke.
+0000 | G-good morning, Producer!
+0001 | Sonico-chan, sorry it's so sudden today, but you'll be filling in as a local cable TV reporter.
+0002 | Oh, yes, I've been told about that.
+0003 | ...Um, but...
+0004 | What's the matter?
+0005 | I haven't really done much work as a reporter...
+0006 | I'm sorry, when they went and asked for me, but I'm worried whether I can do it properly...
+0007 | NO PROBLEM! What matters for a reporter is to speak the honest feelings of the viewers!
+0008 | K-Komatsuri-san...
+0009 | I'm sure that you can do it, Sonico-san!
+0010 | Wah! D-do you think so...!
+0011 | It's just like Komatsuri-san says. The theme this time is the "＜３＞Heart of Bravery＜３＞." Don't be afraid, try it!
+0012 | ...Yes, got it! The "＜３＞Heart of Bravery＜３＞"... I'll do my best!
+0013 | Um, good morning! My name is Super Sonico!
+0014 | It's my f-first time doing this kind of work, but I look forward to working with you, everyone!
+0015 | Huh? Oh! Y-yes, it's the real thing already!
+0016 | Um, is this the right place for me to stand?
+0017 | Yes... Oh.
+0018 | U-ummm...! Is it r-really here...?
+0019 | ...B-but the figure-san behind me is so, so impressive somehow... I feel like people will look at that instead...
+0020 | Uuu... E-everyone looks so busy... It's hard to talk to anybody in this atmosphere...
+0021 | Producer, what should I do...?
+0022 | Speak your mind
+0023 | Bear with it
+0024 | You worry a lot
+0025 | ...G-got it. It's the "＜３＞Heart of Bravery＜３＞"... right!
+0026 | Uuu~... I'm so n-nervous...
+0027 | ...Oh... um.
+0028 | ......Uuu.
+0029 | Oh... ummm! I-I'm sorry!
+0030 | I-I don't mean to be forward, but... if I stand here, that distinctive figure-san will be in the shot!
+0031 | If it has to do with the report, I think that it's all right, but... it wasn't written anywhere, so...
+0032 | Then everyone watching TV might wonder about the figure-san and not be able to focus on what I say...!
+0033 | Oh... y-yes!
+0034 | We'll move... Yes, thank you very much!
+0035 | ...Th-that's right, isn't it!
+0036 | I'm sure that everyone here has their own way of working, and their own rules, too!
+0037 | And it's my first time... Yeah!
+0038 | First, I'll start by getting used to things here... by getting to know everyone!
+0039 | Thank you very much, Producer!
+0040 | Huh? Oh, yes, the filming, g-got it!
+0041 | I'm ready whenever you are! I look forward to working wi...
+0042 | ...Huh? You're wondering about the figure-san behind me...?
+0043 | ...G-got it! Then I'll move over!
+0044 | I-is that so...?
+0045 | B-but it's true! You leave the rice cakes to the rice cake maker-san, don't you!
+0045 ! もちはもちや: "for rice cakes, go to the rice cake shop", leave things to the experts.
+0046 | If the job stopped going smoothly because of my opinion, that'd put the cart before the horse!
+0047 | Oh, yes, the filming!
+0048 | Well then, I look forward to working wi... huh?
+0049 | Whaaat!? You're wondering about the figure-san behind me...?
+0050 | Yes... G-got it!
+0051 | Oh, yes, I think that there's no problem over here.
+0052 | Yes... The report's starting! Well then, please, please treat me kindly!
+0053 | ......
+0054 | Yes! Hello, everyone~! It's the "Worn-Out Car-Camping Trip," and today, this... ummm... um, mmm...
+0055 | P-Producer, I'm sorry! I forgot to ask you while we were at it!
+0056 | How do you read this part of the script...?
+0057 | Chinkou Museum!
+0057 ! 鎮江博物館: 鎮江 read "chinkou" sounds like chinko, "penis".
+0058 | Say "museum"
+0059 | Fudge the name
+0060 | Oooh~! So that's how you read it... Just what I'd expect from you, Producer!
+0061 | Thank you very much for telling me!
+0062 | ...Yes! And so, the "Worn-Out Car-Camping Trip"...
+0063 | ...has come to the ＜２＞Chinkou Museum＜２＞ today!
+0064 | I d-don't have to read it out...?
+0065 | ...Th-then the report has no meaning...
+0066 | ...Huh? Oh, I s-see~! You'll add it in later, for effect!
+0067 | Then I can talk from a point of view that's close to everyone who's watching!
+0068 | Oh... but this challenge was supposed to be...
+0069 | ...Oh, yes! I'm sorry!
+0070 | Um, well then! On the "Worn-Out Car-Camping Trip" today, we've come to this ＜２＞museum＜２＞~!
+0071 | O-oh my, you want me to fudge it!
+0072 | Ummm... b-but... Is that really all right...?
+0073 | If I make it too strange, it'll cause trouble for the museum-san, too...
+0074 | ...Oh, yes! P-please wait just a moment!
+0075 | Uuu... I t-took too long... At this rate, I'll be causing trouble for all of the staff first...
+0076 | I-I'm sorry, I'll try to manage somehow!
+0077 | ...Yes, and so, it's the "Worn-Out Car-Camping Trip"!
+0078 | Today, we've come to the ＜２＞So-and-So Museum＜２＞~!
+0079 | Just what kind of worn-out experience awaits us?
+0080 | I'm excited already!
+0081 | Well then, I'd like to go in right away and... huh?
+0082 | They refuse to be filmed... Whaaat!?
+0083 | Wh-what's the matter? So suddenly... Wah, d-did I do something rude...!
+0084 | Huh...?
+0085 | The curator-san says that he can't show us any more of the inside, no matter what...?
+0086 | Th-then we shouldn't ask too much of him... Oh, is this all for today!
+0087 | I'm sure that surprises like this are the real pleasure of the "Worn-Out Car-Camping Trip," too!
+0088 | MMMMMM! Just when I was fired up! What a SHAME! There must be treasures from all over the world...!
+0089 | Are there!
+0090 | I don't think that there's anything that special in there, though...
+0091 | Oh... but the show's director-san really, really wants to film here another day, too!
+0092 | I see. Sometimes, taking a step back is bravery, too.
+0093 | Oooh~! It's true, it is!
+0094 | The "＜３＞Heart of Bravery＜３＞"... goes so deep!

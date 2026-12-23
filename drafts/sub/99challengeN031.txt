@@ -1,0 +1,34 @@
+@file sub/99challengeN031
+# Challenge: race queen, part 2. A photo with the car, without a parasol: sunscreen or the manager?
+0000 | Sonico-chan. I know it's hard, but let's train your "＜３＞Heart of Endurance＜３＞."
+0001 | Y-yes! I look forward to working with you!
+0002 | I'm a little bad at being pressed up close, but... um, I want to train it!
+0003 | All right, that's the spirit. I'll be cheering you on from the shadows.
+0004 | Wawa... The sun is strong today! I have to keep drinking water...!
+0005 | Oh, it looks like they're calling me, so I'm off!
+0006 | I'm s-sorry to have kept you waiting. What can I do for you?
+0007 | Y-yes! You'd like to take a photo!
+0008 | I learned how last time, so it's a-all right!
+0009 | Huh? ...This time, it's together with the car...?
+0010 | The parasol's in the way of the shot, so I can't have it...? But the sun is...
+0011 | U-um, my manager told me very strictly not to get sunburned...
+0012 | U... um... I-I'm sorry! Um, could you wait just a moment, please!
+0013 | P-Producer! They say that the parasol is in the way. What should I do...?
+0014 | Trust sunscreen
+0015 | Kitamura-san!!
+0016 | Th-that's right!
+0017 | Sunscreen-san is doing its best to protect me, too... I can't let myself be beaten!
+0018 | I have to do my best, too!
+0019 | I'm s-sorry to have kept you waiting! About the photo, I'm all right without the parasol!
+0020 | No, no! A race queen is there to answer everyone's requests!
+0021 | Well then, I look forward to working with you!
+0022 | ...Huh?
+0023 | Wawa! M-Manager-san! When did you...
+0024 | Oh, Manager-san... You're negotiating in my place...
+0025 | ......
+0026 | Oooh... It looks like they've come to an agreement!
+0027 | ...Wait, no violenceee!!
+0028 | Fwaah... It was so hot...
+0029 | Oh, thank you for today! A lot happened, but somehow the shoot ended safely!
+0030 | I feel like I'm starting to understand the "＜３＞Heart of Endurance＜３＞," even if it's just a little!
+0031 | Producer, please keep on training me, more and more!

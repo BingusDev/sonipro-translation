@@ -1,0 +1,49 @@
+@file sub/99challengeN022
+# Challenge: the festival, part 3. A ramen stall owner is depressed because nobody comes.
+0000 | Let's do our best to liven up the festival again today, Sonico-chan.
+0001 | Y-yes! I hope that I can let loose with all my might at the festival, too!
+0002 | But you know what you have to learn most of all, right?
+0003 | Yes! It's the "＜３＞Heart of Encouragement＜３＞"!
+0004 | That's right. Well then, don't forget that all day today, either.
+0005 | Yes!
+0006 | The festival stalls have so many delicious-looking things...
+0007 | Cotton candy-san, castella ball-san, butter potato-san, takoyaki-san... They look delicious...
+0007 ! 鈴カステラ: small round sponge cakes sold at festivals.
+0008 | Oh, b-but, but, I'm at work, so patience, patience...
+0009 | Wait, wawa, there's even a ramen stall!
+0010 | Auu... I'm getting hungrier and hungrier...
+0011 | H-huh...? But now that I look closely, there's nobody lined up at the ramen stall...
+0012 | It smells so, so delicious... Why in the world could that be?
+0013 | Ummm... G-got it. I'll go and ask!
+0014 | U-um... Ex-excuse me... Wawa, M-Mr. Owner!?
+0015 | Y-you look so down... What's the matter?
+0016 | Huh...? You're down... because no customers are coming?
+0017 | I s-see... So that's how it is...
+0018 | Producer. The ramen stall owner says that he's down because no customers are coming...
+0019 | Ummm, maybe... I mean, probably...
+0020 | He looks so down that the customers avoid the stall, and that makes him even more down...
+0021 | Couldn't it be that it's turned into a really vicious circle?
+0022 | B-but even if that's how it is... Is there something that I can do...?
+0023 | Be poster girl
+0024 | Point out frown
+0025 | M-me, the poster girl...?
+0026 | ...Uuu~, g-got it! I'll be the poster girl!
+0027 | ...Ummm. ...All right!
+0028 | W-welcome~! How about some ramen~!
+0029 | It's so delicious that one bite will knock your socks off!
+0030 | It's delicious, delicious ramen that puts a great big smile on your face~!
+0031 | Isn't that right, Mr. Owner♪
+0032 | Mention the look on his face...? G-got it...
+0033 | U-um...
+0034 | Ummm... I-I'm sorry, Mr. Owner! I'm so very sorry to have to tell you something like this, but...
+0035 | The reason why no customers come to this stall...
+0036 | Wawa... M-Mr. Owner? You... know? You're moody, and it shows right on your face...?
+0037 | But... you can't fix it, and it troubles you... G-got it!
+0038 | Um, the masks at that stall... If you put one on, Mr. Owner, I'm sure that'll solve the problem!
+0039 | Could you wait just a moment, please!
+0040 | It looks like customers are starting to come to that ramen stall, little by little.
+0041 | I hope that the owner cheers up, even if it's just a little...
+0042 | Huh? Wah, as a reward, you'll treat me to some ramen, Producer?
+0043 | Huh, um, is it really all right...?
+0044 | Oh, yes, thank you very much!
+0045 | Ramen really is most delicious when you eat it with a smile!

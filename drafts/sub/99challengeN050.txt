@@ -1,0 +1,63 @@
+@file sub/99challengeN050
+# Challenge: waitress at the American diner, part 1 (Heart of Encouragement). Rule: no polite speech with customers.
+# Sonico always speaks politely; in English her attempts at casual speech stumble between "please/sir" and slang.
+0000 | U-um... today's job is... not a gravure shoot, is it...?
+0001 | That's right.
+0002 | Then, ummm, why am I in a swimsuit...?
+0003 | That's because a swimsuit is the formal dress of this restaurant, the ＜２＞American diner＜２＞.
+0004 | It's a place that serves its customers a meal and energy, after all.
+0005 | E-energy for everyone... That's... mmmmm, g-got it!
+0006 | Yes, and what I'd like you to learn this time, Sonico-chan, is the "＜３＞Heart of Encouragement＜３＞."
+0007 | The "＜３＞Heart of Encouragement＜３＞"... Does that mean that I encourage everyone?
+0008 | Right. But for encouraging customers, the way you talk is a bit too formal, Sonico-chan.
+0009 | To encourage the customers, you have to talk to them more on their own level!
+0010 | On the same level... as the customers?
+0011 | Yes, and as the first step... from now on, "no polite speech" while you're serving!
+0011 ! 敬語禁止: Sonico uses polite Japanese (です/ます) with everyone, even friends.
+0012 | Whaaat!? I m-mustn't use polite speech...? Um, th-that's...
+0013 | How should I put it, uuu, well... I'm not... very... confident...
+0014 | ...Oh, b-but. If I can encourage everyone's hearts that way...
+0015 | ...I'll do my best! I'll take on the challenge!
+0016 | But, but, I really... don't have much confidence that it'll go well...
+0017 | If I may have the honor of serving every... N-no, I mean, I serve everyone...
+0018 | Mmmmm...!
+0019 | U-um, Producer!
+0020 | Is there some kind of knack to talking without using polite speech?
+0021 | Be their friend
+0022 | Be their parent
+0023 | Like friends~! I see~! It's true, that way, polite speech is... mm, h-huh?
+0024 | I... I feel like I use polite speech when I talk to my friends, too...
+0025 | A parent... Like a mother! I see~!
+0026 | It's true, I don't think there are many mothers who use polite speech with their children!
+0027 | Then I'll get right into being a mother... Wait, wawa, that's right...!
+0028 | Being a mother in this costume is, well, a little hard... Auu...
+0029 | Wawa, it's getting more and more crowded in here!
+0030 | Well then, I'll get ready, too--
+0031 | Y-yes! D-did you call for me, please?
+0032 | Oh! Th-that's wrong... Did you call for... You called...
+0033 | You done called?
+0034 | That's not it, either, uuu... I-I'm sorry, no, I'm terribly sor... My... bad?
+0035 | Auu... J-just a moment, plea...
+0036 | W-wait a sec... okay...?
+0037 | P-Producer...! I-I'm sorry!
+0038 | This really is too hard for me... What in the world should I do...!
+0039 | Feel with them
+0040 | Mind your words
+0041 | Their feelings... Oh! G-got it!
+0042 | What matters isn't the words, but matching my own feelings to theirs...!
+0043 | S-sorry to keep... ya waitin'!
+0044 | Oh, your o... order... y'all...?
+0045 | Um, a hamburger and french fries. And ya don't want nothing else.
+0046 | I'll b-bring it right over, so w-wait for me, pal?
+0047 | A c-customer was kind enough to compliment me on working hard!
+0048 | ...No, I mean, th-they said I did good, yo.
+0049 | E-ehehe. I'm so, so happy... man.
+0050 | Th-that's right. As long as I just mind my words...
+0051 | YOU WAITED. I ASK YOUR BUSINESS.
+0051 ! In the Japanese she sounds like a robot (odd katakana, stiff plain forms).
+0052 | HAMBURGER AND FRENCH FRIES. NOTHING ELSE IS NECESSARY.
+0053 | ORDER CONFIRMED. I AM GRATEFUL.
+0054 | YOU DEMAND... A DIFFERENT WAITRESS!?
+0055 | Wawa! ...S-so this really was no good after all...?
+0056 | Auu... Not using polite speech is so hard...
+0057 | Uuu~! I have to practice this at home, little by little!

@@ -1,0 +1,61 @@
+@file sub/99challengeN043
+# Challenge: the ninja film, part 4. Captured by Nitorou; forgotten lines and more ad-libs.
+0000 | Now, the filming is finally reaching its climax.
+0001 | Yes! The story's getting exciting, and my heart is pounding, too!
+0002 | The next scene is one that I got completely absorbed in, wondering what would happen next!
+0003 | Oh, but... I had another good read of the script, and I thought...
+0004 | Is it really all right for someone like me to play such an important scene and role...?
+0005 | Sonico-chan! It's the "＜３＞Heart of Bravery＜３＞"!
+0006 | Besides, if you can empathize with it that much, I'm sure that you'll act it well.
+0007 | ...Oh... g-got it! If it's about how much it means to me, I'm confident!
+0008 | Well then, I'll do it with all my might!
+0009 | Kuh! For me, of all people, it's the blunder of a lifetime, de gozaru desu!!
+0010 | I failed at the assassination, and worse, got caught... I can't face my lord, de gozaru desu.
+0011 | Now that it has come to this, I shall take my own life, here and now...!
+0012 | Take my own life...?
+0013 | Oh, b-but if I take my own life, the story will...!
+0014 | Wah! I e-empathized so much that I f-forgot the script...!
+0015 | Be the ninja
+0016 | Get help
+0017 | G-got it...!
+0018 | Now that it has come to this, now that it has come to this...!
+0019 | I'll take my own life, de gozaru desu! Yaah!
+0020 | Wawa! Nitorou-san!? Don't get in my way, de gozaru desu! It's not your turn yet, de gozaru desu!
+0021 | G-got it!
+0022 | Get help from someone... Help from someone...
+0023 | Wawa! There aren't any other actor-sans in this scene!
+0024 | Wh-what do I do... Uuu...
+0025 | Wawa! Nitorou-san? I-it's not your turn yet, de gozaru desuuu!
+0026 | Fwaah~... Thanks to Nitorou-san's ad-lib, I got by without taking my own life...
+0027 | I have to thank him later!
+0028 | I'll go over the script once more, too, so that this time, I don't forget my lines!
+0029 | Y... you are Purasu Nitorou!!
+0030 | Wh-why have you called me to a place like this, and what do you mean to do, de gozaru desu?
+0031 | Hyaah!?
+0032 | Wah, ...wh-what are you going to do...? ...Huh! M-m-my chest!?
+0033 | I'm n-n-not hiding anything in the front of my robe, de gozaru desu!
+0034 | I don't have anything d-dangerous, de gozaru desu! Huh, wah! What, a baggage inspection...!?
+0035 | Th-this line wasn't in the script! Producer, wh-what should I do...?
+0036 | Ad-lib back!
+0037 | Get help!
+0038 | A-ad-lib! G-got it! I'll try somehow!
+0039 | F-fu, fu, fu. You did well to notice, de gozaru. In truth, inside this chest is...
+0040 | I-inside this chest is... Inside this chest is...
+0041 | Ummm... ummm...!
+0042 | D-dreams!
+0043 | People often tell me that it's full of dreams, but what in the world does that mean?
+0043 ! "Full of dreams": a common joke about large breasts.
+0044 | Huh? H-huh? Whaaat! Nitorou-san!? Why are you in tears...?
+0045 | T-tears of emotion...? Is that what they are...?
+0046 | Y-yes! Got it! I'll c-call for help!
+0047 | Lord Nitorou, you've been too rash all on your own, de gozaru.
+0048 | But even if you begin some strange business, your comrades won't stand by in silence, de gozaru.
+0049 | Wait, h-huh? Everyone... what's the matter...?
+0050 | C-could it be... that your comrades, too...
+0051 | ...are trying to search the front of my robe, together with you...?
+0052 | Wawa! Wawawawawawa! P-Producerrr!
+0053 | Auu... The director got angry with me and told me not to egg them on with ad-libs...
+0054 | I d-didn't mean to do anything like that... I'm s-so sorry...
+0055 | ...I've gotten to do it so many times now, but... ad-libs are so hard...
+0056 | But we'll wrap up the filming soon... All riiight!
+0057 | There's not much time left, but I'll do my best with everything I've got!

@@ -1,0 +1,84 @@
+@file sub/99challengeW061
+# White version of 99challengeP061.
+0000 | Sonico-chan, let's run Nyan Q in place of the cats again today.
+0001 | ......
+0002 | Um, Myako-san.
+0003 | Yes~?
+0004 | If I'm helping out again today, that means that the kitties are still...
+0005 | That's right~. They're just not getting better~.
+0006 | So, Sonico-san~, I'm counting on you again today~.
+0007 | Y-yes! I hope that the kitties get plenty of rest and get well, too...
+0008 | Sonico-chan... That feeling is really important for comforting people.
+0009 | The "＜３＞Heart of Comfort＜３＞"... Aren't you starting to understand it?
+0010 | Is... that so...? I don't really feel it, but...
+0011 | Yes~. You're starting to get it~. So today, too, please become a cat to your heart's content~.
+0012 | Last time... a customer came in so suddenly that I was startled, but...
+0013 | Today, before anyone comes, I'll quietly practice!
+0014 | The kitties' comforting powerrr! Its secret... its secret is... secret...
+0015 | Mmmmm...!
+0016 | There are...!
+0017 | There are so many!
+0018 | Producer!
+0019 | The secret of the kitties' comforting powerrr... Where do you think it is, Producer?
+0020 | Paw pads...?
+0021 | Handy claws?
+0022 | Glowing eyes!
+0023 | Waah! That's true, too, isn't it~!
+0024 | Um, when they let me touch those squishy, squishy paw pads...
+0025 | Somehow, my heart gets all squishy, too... Squishy, squishy~, it's so comforting!
+0026 | Can't I recreate that feeling somehow!
+0027 | My squishy, squishy... squishy, squishy...
+0028 | That's true, too, isn't it!
+0029 | They go in and out with the mood. Kitties' claws hurt a bit, but they are charming!
+0030 | If I sharpen my nails cutely, too, like a kitty...! Uoooooh~!
+0031 | That's true, too, isn't it!
+0032 | They adjust their pupils to see things in the dark... And kitties' eyes are so, so expressive, too~!
+0033 | I'll follow the kitties' example, too, and make my eyes this big... mmmmm!
+0034 | Wait, I can't! I'm h-human, so my body isn't made like a kitty's...!
+0035 | U-um, isn't there something, well, in the way that kitties act, that I could copy a little more easily...?
+0036 | Sleeping a lot
+0037 | Surviving falls
+0038 | Catching mice
+0039 | I see~! The kitties' daily habits!
+0040 | It's true, kitties love their naps, and I feel like that's something that I can copy, too!
+0041 | Oh... b-but, is it all right? To take a nap... while I'm at work...
+0042 | Huh? Oh, y-yes... This is proper work, too... mmm.
+0043 | G-got it! Then I'm much obliged, and I'll take a rest right here!
+0044 | Well then, excuse me!
+0045 | ...Nnsho.
+0046 | ...Well then, Producer. Good night...
+0047 | ......
+0048 | ......Zzz...
+0049 | I s-see! The kitties' reflexes!
+0050 | It's true, even if a kitty falls from a high place, it nimbly twists its body and lands so gracefully!
+0051 | Then I'll take my cue from the way that kitties move, too~!
+0052 | ...Hup.
+0053 | ...Maybe it's a little... high.
+0054 | All riiight! I'm all set! W-well then, here I go...
+0055 | 3, 2, 1...
+0056 | HIYAAAAAAH!
+0057 | I s-see! The kitties' wild side!
+0058 | It's true, the raging wildness of kitties is a very charming side of theirs!
+0059 | When they chase a toy mouse-san, their faces sparkle so much! They're so cute, aren't they~!
+0060 | So... to copy kitties like that...
+0061 | I have to return to the wild, too! All riiight!
+0062 | Uuuuuu~!
+0063 | ...Ah! That thing over there is...! A mouse-san!
+0064 | ...Hah!
+0065 | ...Yah!
+0066 | H-HIYAAAAAH!!
+0067 | ...Uu... uuun...
+0068 | Yeees, it's just about time to wake up~.
+0069 | Fweh...? Nn...! Fwaaaah... What in the world... was I...
+0070 | ...Wawa... Before I knew it, it's gotten dark outside...
+0071 | Myako-san... Producer...
+0072 | U-uuun...? ...Wawa, um... I-I'm sorry, both of you...
+0073 | It looks like I s-slept too long...
+0074 | Hmm, well, no customers came, either, so I guess it's all right once in a while.
+0075 | And we got plenty of comfort from your sleeping face, Sonico-chan.
+0076 | Uuu... O-oh, no...! It's so em-embarrassing... nnn...
+0077 | A defenseless face is the best~! I took plenty and plenty of photos of your cute sleeping face~.
+0078 | Loook~!
+0079 | Hyah!? Th-that's...! Myako-san, a f-face like that is so e-embarrassing~!
+0080 | Nooooo!
+0081 | Ufufufufu~...

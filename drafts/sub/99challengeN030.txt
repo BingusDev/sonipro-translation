@@ -1,0 +1,43 @@
+@file sub/99challengeN030
+# Challenge: race queen at the circuit, part 1 (Heart of Endurance). A photographer wants a photo pressed up against the racer.
+0000 | Auu...
+0001 | U-um, Producer...
+0002 | Th-this swimsuit is...?
+0003 | Are you embarrassed? But that's exactly the aim this time.
+0004 | A top idol sometimes needs the "＜３＞Heart of Endurance＜３＞" to accept unreasonable demands!
+0005 | The "＜３＞Heart of Endurance＜３＞"...!
+0006 | Well, ideas like the President's aside, race queen is a fine job that brightens up the ＜２＞circuit＜２＞.
+0007 | As a flower of the battlefield, comforting racers who push their limits, you're needed, Sonico-chan!
+0008 | To comfort the racer-sans...
+0009 | Y-yes! If I'm needed, I'll d-do my very best!
+0010 | Wawa... Wearing a swimsuit in front of so many people... really is kind of embarrassing...
+0011 | But is this the "＜３＞Heart of Endurance＜３＞"! Uuu~! I h-have to do my best...!
+0012 | Hyauu!?
+0013 | I-I'm sorry, I raised my voice... Oh, c-can I help you with something?
+0014 | Huh, you'd like to take a photo of me side by side with the racer...?
+0015 | Y-yes! If it's a photo...
+0016 | Whaaat!? A photo pressed right up against the racer!?
+0017 | Um, could you wait just a moment, please!
+0018 | P-Producer, what should I do...? The photographer asked me to take a photo with the racer, but...
+0019 | Well, you see... They want a photo of us p-pressed right up against each other...!
+0020 | Just endure it
+0021 | Kitamura-san!
+0022 | Ah! Th... that's right!
+0023 | This is a Challenge to gain the "＜３＞Heart of Endurance＜３＞"...!
+0024 | I-I'll press right up against them with all my might!
+0025 | I'm sorry to have kept you waiting! You can take the photo now, i-it's all right!
+0026 | No... I'm the one who should say it. I look forward to working with you!
+0027 | R-racer-san, too... I look forward to working with you!
+0028 | Ummm... I-is it all right if I come about this close?
+0029 | Huh, m-more!?
+0030 | G... got it! Well then, ex-excuse me...
+0031 | Wawa... Th-this is... embarrassing...
+0032 | Huh, my manager is here?
+0033 | Wah! M-Manager-san! ...He's gone off.
+0034 | ...Oh, it looks like he's negotiating for me.
+0035 | H-huh? Somehow, the mood's turned ominous... I-is it going to be all right...?
+0036 | Wawa! There's something pitch-black swirling around my manager...!
+0037 | Oh, n-no! You can't do that! ...Manager-saaan!
+0038 | Th-thank you for today~...
+0039 | S... somehow I'm exhausted... So this is the path of endurance...
+0040 | Uuu~... I'm sorry... I need more training...

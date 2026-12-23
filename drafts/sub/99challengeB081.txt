@@ -1,0 +1,149 @@
+@file sub/99challengeB081
+# Black version of 99challengeP081. Running joke: 粗相 = a blunder, but Kurumi (dog-like) means wetting oneself from joy.
+0000 | Again today, at "Little Pixie"-san, it's the "＜３＞Heart of Comfort＜３＞"... right!
+0001 | Yeah. From today, you'll be serving real customers, so try not to have any accidents.
+0002 | Yeah, the only time ya can have an accident is when you're truly happy! Watch it, Sonico.
+0003 | Yes! ...Um... When I'm h-happy, I have an accident...?
+0004 | That's right.
+0005 | ...Y-yes, got it, Kamijou-san! I'll do my best and give it a try!
+0006 | The "accident" that Kamijou-san just meant... wasn't that a different kind...?
+0007 | Auu... I'm so n-nervous...
+0008 | B-but I can do the greeting, and I know the menu... The register... is hard, but I'll be all right...!
+0009 | Oh, s-someone's here...!
+0010 | W-welcome home, Master!
+0011 | ...Yes! Your order! What would you like?
+0012 | Huh! The s-special milk coffee, you say?
+0013 | Special milk coffee... Special milk coffee...? Huuuh...? Mmmmmm...!
+0014 | That order r-really isn't on the menu...!
+0015 | Producer, wh-what should I do!
+0016 | Ask what it is
+0017 | Coldly refuse
+0018 | Say it sold out
+0019 | Th-that's right, isn't it... It might be a secret menu item for the regulars!
+0020 | When I don't know something, I have to say so honestly and make sure!
+0021 | I'm s-sorry to have kept you waiting! Um, actually, today is my first day, so, um, if you don't mind...
+0022 | C-could you please tell me about the special milk coffee!
+0023 | ...Oh, th-thank you very much!
+0024 | Yes... The special one is squeezed really tight... freshly squeezed... mm-hm, milk~...
+0025 | Huh! F-freshly squeezed milk!? Wawawa! F-freshly squeezed... oh, a c-cow-san!
+0026 | It's... just as you say, if there were a cow-san here, I could go, squeeze! And milk her... but...
+0027 | Th-there are no cow-sans nearby~!
+0028 | B-but normally, they must have freshly squeezed milk ready... uuu, h-how do they do it...?
+0029 | Oh... um, I'm sorry, just a mo... huh? You're c-canceling... wah, u-um, I, um...!
+0030 | ...I'm so sorry that I couldn't get you what you ordered...!
+0031 | ......Oh, h-huh?
+0032 | ...Producer!
+0033 | The customer's embarrassed, but somehow looks a little happy, too... I wonder why...?
+0034 | R-refuse... coldly... you say...!
+0035 | U-um, if I'm going to refuse, I'd like to refuse in a normal way, if I can...
+0036 | G... got it...
+0037 | M... M-Master...
+0038 | Um, we have... no special milk coffee!
+0039 | ...Yes! We d-don't have any!
+0040 | ...I d-d-don't know!
+0041 | ...Uuu...
+0042 | ...U-um, Master!
+0043 | Um, about the special milk coffee, it wasn't on today's menu... I'm terribly sorry...
+0044 | Oh... You'll order again later...? Yes... I'm really so sorry...
+0045 | Huh, why are you the one who's a-apologizing, M-Master...?
+0046 | W-wawa, um, not at all! I'm the one who should be apologizing!
+0047 | Oh... th-that's right...
+0048 | Maybe it's really sold out, and that's why it's not on the menu...
+0049 | Then I'll tell them so!
+0050 | Um, M-Master!
+0051 | Actually, um, the special milk coffee is sold out at the moment...
+0052 | ...Huh? Then another maid-san's special milk...?
+0053 | ...??? ...Aah, y-yes! Well then... um...
+0054 | Huh? You're c-canceling after all...? Oh... yes... I'm terribly sorry.
+0055 | Next time, I look forward to taking your order again!
+0056 | Fwaah~... It looks like the customer understood somehow...
+0057 | Nnn~... But...
+0058 | Does the special milk coffee... really exist...?
+0059 | I'm sorry to have kept you waiting~. Here's your "Bright Red Omelet Rice of Love"!
+0060 | U-ummm... And with this dish, we follow your wishes, Master...
+0061 | I get to draw a picture or write something for you in ketchup!
+0062 | Is there anything that you'd like!
+0063 | Huh, y-you leave it up to me...! Wawa, wh-what do I do...
+0064 | Mmm, mmmmmm~...
+0065 | P-Producer? What should I draw at a time like this...?
+0066 | I-I'm sorry... I don't know what I can draw that would make them happy...
+0067 | Draw a cat!
+0068 | Write "ramen"!
+0069 | "Up to me"!
+0070 | A kitty!
+0071 | I think that's a good idea! Kitties are so cute, and just looking at them is so, so comforting...
+0072 | All riiight, right away!
+0073 | Yes, certainly! Um, well then, if you'll excuse me...
+0074 | ...Kit... kit... kitty-cat, ...kit... kit... kitty~♪ ...There...
+0075 | Ehehe... Here you are, Master! Your cute kitty is finished!
+0076 | Oh... thank you very much! I'm happy, too, that you like it!
+0077 | Oooh~! Ramen! I love ramen, too!
+0078 | And I don't think there are many people who don't like ramen!
+0079 | Yeah, yeah! Ummm...
+0080 | I'm sorry to have kept you waiting! Well then, excuse me!
+0081 | Here I go~! Slurpy, slurpy, slurpy, sluuurp...!
+0082 | Here you are, your delicious ramen is finished!
+0083 | ...Huh? H-huh? D-did I do something strange...?
+0084 | Oh, b-but it's true... "Ramen" written on omelet rice... may be a little odd...
+0085 | Auu... I got it wrong...
+0086 | Oh, it's a riddle!
+0087 | Wah! I-I'm sorry...! I s-see~... So when I can't think of anything, that's how I should answer!
+0088 | Thank you very much, Producer!
+0089 | M-Master, I'm sorry to have kept you waiting~! Well then... excuse me!
+0090 | Up, to, me~...! There! ...Here you are, how do you like it!
+0091 | .........
+0092 | .........Oh, h-huh?
+0093 | Um... well...
+0094 | W-was that... no good?
+0095 | I'm s-sorry to have kept you waiting!
+0096 | Here's your after-dinner iced coff-- wah, wawawa!!
+0097 | Hyah... I-I'm sorry! I'm sorry! Awa, wawawa... O-on your trousers...!
+0098 | A w-wet towel... I have to wipe it... I h-have to hurry, or it'll stain...!
+0099 | P-Producer, how should I...!
+0100 | Wipe gently!
+0101 | Wipe quickly!
+0102 | Wipe firmly!
+0103 | Oh...
+0104 | Yes, gently... right!
+0105 | Master, please excuse me!
+0106 | Wipe... wipe, wipe... wipe... Wipe... wipe, wipe... wipe...
+0107 | Gently... like I'm stroking it... Gently... pinching it...
+0108 | ...All right... Did it come out, I wonder...
+0109 | U-um, because of my carelessness, your clothes are... I'm really so very sorry...!
+0110 | I'll bring you another coffee right away, so... huh?
+0111 | When I bring it... again...? You w-want me to spill it!? Huh, that's... whaaat...!?
+0112 | Y-you can't~! Oh! Um, that's... a little hard for me...
+0113 | Uuu... Wh-why, though...?
+0114 | Yes, quickly!
+0115 | Master, before it stains! Excuse me!
+0116 | Wiiipe, wipe-wipe-wipe wipe-wipe-wipe-wiiipe!
+0117 | Heave-ho, heave-ho, heave-ho, heave-ho~!
+0118 | Nn~, nn-nn-nn-nn-nn-nn-nn-nnn~!
+0119 | Haah... haah...
+0120 | Huh? ...Wah! M-Master!? Wh-where are you going?
+0121 | Huh, oh, the restroom... You'll wipe it off yourself...
+0122 | Auu... I'm terribly sorry...
+0123 | Yes, firmly!
+0124 | Master, excuse me!
+0125 | ...Please bear with it for a little while, okay? Well then!
+0126 | Wipe! Wipe! Wiiiiipe!
+0127 | Heave-ho~! Heave-ho~! Heave-hooo~!
+0128 | Nn! Nn! Nnnnnnn~~!
+0129 | ...And last, a firm pinch...
+0130 | Hi... yaaaaah~!
+0131 | Wah?! Oh! I-I'm sorry! Th-that's right! I shouldn't do it too hard...!
+0132 | Huh? Even if you hold it in, your voice slips out... wawawa!
+0133 | Uuu... I'm s-so sorry to have put you... in such an e-embarrassing position...
+0134 | Auu~... To trip over nothing at all~...
+0135 | ...Hey, Sonico.
+0136 | Oh, K-Kamijou-san...!
+0137 | I'm sorry! And after you'd warned me so much, too...
+0138 | Um, ...well, just before, I had... an accident...
+0139 | Huh? S-Sonico!? You... had an accident?
+0140 | Yes...
+0141 | Wh-what happened to ya! ...Sniff, sniff, sniff-sniff-sniff...
+0142 | Well... just before, I went and spilled coffee on a customer's trousers...
+0143 | ...Sniff... ...Oh. R-right... That kinda accident.
+0144 | That kind...?
+0145 | ...It's nothin', so don't worry about it.
+0146 | So Kamijou-san really was... thinking of something else...

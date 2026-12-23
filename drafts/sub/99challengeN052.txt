@@ -1,0 +1,49 @@
+@file sub/99challengeN052
+# Challenge: the diner, part 3. "Frank" service; a customer knows her and asks for a song.
+0000 | It's your third time, so are you getting used to it? Let's train the "＜３＞Heart of Encouragement＜３＞" again.
+0001 | I'll do my best so that everyone can start tomorrow full of energy, too!
+0002 | Yeah, yeah. Keep that up. Go at it with a frank attitude!
+0003 | Yes!
+0004 | Mmm, mmmmm... Once again, I got carried away and answered, but...
+0005 | U-um, Producer? It's a little late to ask, but may I ask you a question?
+0006 | When you say "frank," what does that mean, exactly?
+0007 | Open and candid
+0008 | Thicker ones
+0008 ! フランク is also short for a frankfurter sausage.
+0009 | I see~... Open and candid, right!
+0010 | It's true, if I'm too distant, I feel like my words of encouragement won't get through!
+0011 | I'll do my best, as if I'd become their friend!
+0012 | Oh, you mean frankfurter-sans!
+0013 | They're a bit thick, and when you put one in your mouth, the juices come gushing out!
+0014 | Mmm~... But what in the world... does that have to do with this job...?
+0015 | P-Producer? Somehow, you look so, so sad...
+0016 | A-are you all right...?
+0017 | Oh, i-it's almost time for my shift, so I'm off!
+0018 | Wawa, someone's waving me over already...
+0019 | C-coming, right nooow!
+0020 | S-sorry for the wait. What can I do for you, huh?
+0021 | Huh, y-you know about me!
+0022 | You've seen one of my live shows~! Th-thank you very much!
+0023 | Huh...? ...Wawawa! Y-you want me to sing on that stage over there!?
+0024 | U-ummm, um... well...
+0025 | C-could you wait for me just a little?
+0026 | Um, P-Producer!
+0027 | A customer has put in an order for me to sing on the stage...
+0028 | Sing for them
+0029 | Ask the office
+0030 | Got it!
+0031 | Yeah... that's right, isn't it!
+0032 | Today's weariness is soothed away, and it gives them energy for tomorrow...
+0033 | If I can help with that!
+0034 | S-sorry for the wait! It looks like it's all right, so I'll sing!
+0035 | W-wah! What an amazing cheer...!
+0036 | W-well then...
+0037 | I, Super Sonico, am going to sing for you! Hiyaaah!
+0038 | Oh, that's right... I'm sorry...
+0039 | I'm glad that I didn't say I'd sing right away...
+0040 | S-sorry, but I can't sing without permission! My bad!
+0041 | By the next time you come... I'll ask my agency about it.
+0042 | ...But.
+0043 | I was really happy that you asked! Have fun here today, okay!
+0044 | I n-never thought that there'd be a customer who knows about me...
+0045 | But... was I able to encourage everyone, even if only a little...?

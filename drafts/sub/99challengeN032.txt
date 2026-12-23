@@ -1,0 +1,54 @@
+@file sub/99challengeN032
+# Challenge: race queen, part 3. An old man stares at her; he turns out to be the racing team's sponsor.
+0000 | All right, a heart of steel is almost within your reach.
+0001 | A heart of steel!
+0002 | Train your "＜３＞Heart of Endurance＜３＞," and you'll ride out the rough seas of the industry with ease!
+0003 | The rough seas of the industry...?
+0004 | But if you soak it in salt water, won't even steel rust...?
+0005 | Don't worry about the details! Let's go, Sonico-chan!
+0006 | Oh, y-yes!
+0007 | So this is what a circuit is like! I feel like I've gotten used to this outfit, too!
+0008 | Could it be that my "＜３＞Heart of Endurance＜３＞" is getting stronger day by day!
+0009 | ...Oh, h-huh?
+0010 | Mmmmm... This is...
+0011 | H-hello, Producer?
+0012 | Um... It might just be my imagination, but...
+0013 | F-for a while now, I've been feeling somebody's strong gaze...
+0014 | Ummm... Oh, it seems to be... an old gentleman.
+0015 | He's staring at me so hard...
+0016 | B-being looked at so closely like that, it's like I can feel the power in his eyes...
+0017 | It's kind of embarrassing, and kind of ticklish...
+0018 | Oh, but I'm wearing this as a race queen right now, so I guess being looked at is my job...
+0019 | Uuuu~...
+0020 | Wh-what should I do in a case like this?
+0021 | Clear your mind
+0022 | Talk to him
+0023 | G-got it! This is to train my "＜３＞Heart of Endurance＜３＞," too... right!
+0024 | ...All right!
+0025 | Clear my mind, clear my mind. Clear my mind, clear my mind.
+0025 ! 心頭滅却: "clear your mind of all thoughts (and even fire feels cool)", a Zen saying.
+0026 | Mmmmmm...
+0027 | Fwaaah~...! I-it's no good, it's so embarrassing...
+0028 | Uuu...! But I can't give up here...! O-once more!
+0029 | Clear my mind! Clear my mind!
+0030 | Suuu~, haaah~...!
+0031 | Clear my miiind!
+0032 | Macarons...!!
+0033 | ......
+0034 | Oh, huh? The old gentleman nodded like he was satisfied, and he's gone home!
+0035 | Wait, whaaat! H-he's fast! He's s-so fast on his feet... What speed!
+0036 | And that person over there is...
+0037 | T-talk to him...?
+0038 | Th-that's... But it's true, at this rate, I can't concentrate...
+0039 | ...G-got it, I'll try talking to him!
+0040 | U-um, excuse me... sir! Can I help you with something?
+0041 | Ah! S-sir!?
+0042 | Wawa! H-how in the world is he so fast on his feet...!? What amazing speed!
+0043 | Oh... H-he's gone...
+0044 | But, ummm... That person over there is...
+0045 | Producer!
+0046 | They say that the old gentleman from before is the racing team's sponsor!
+0047 | Wh-what! He was a big shot at the sponsor!
+0048 | No wonder there was power in that gaze...!
+0049 | No wonder he was so fast on his feet~!
+0050 | That has nothing to do with it!

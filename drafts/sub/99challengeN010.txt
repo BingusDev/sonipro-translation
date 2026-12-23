@@ -1,0 +1,101 @@
+@file sub/99challengeN010
+# Challenge: JET RECORDS clerk, part 1. Hibiki teaches the Heart of Devotion; the Producer supports Sonico by headset.
+0000 | It seems that Komatsuri-san is going to do the teaching from here on.
+0001 | I'll stand by and listen to find out what it's about.
+0002 | Now then, we're all set.
+0003 | Well then, Sonico-san, from now on you'll be working as a shop clerk.
+0004 | Do you know what's important for that?
+0005 | Yes, ummm--
+0006 | Treating the merchandise with care? NO! That matters too, but that alone won't do!
+0007 | Then being considerate to the customers? NO! That alone won't do, of course!
+0008 | Then what in the world is it!?
+0009 | Y-yes!
+0010 | It is...
+0011 | I-it is...?
+0012 | STAY TUNED FOR THE NEXT EPISODE!!
+0013 | Oh, um, is that my homework! G-got it!
+0014 | Please tell her now. And you should ask her properly, too, Sonico-chan.
+0015 | Oh, I-I'm sorry, I just...
+0016 | Oh, THAT'S RIGHT! There'd be no point if I didn't tell you now. That was a careless slip!
+0017 | I don't think that's on the level of a careless slip...
+0018 | Let me see, what matters is, in a word, the "＜３＞Heart of Devotion＜３＞"!
+0018 ! 奉仕の心: the five Challenge virtues are Devotion, Comfort, Endurance, Bravery and Encouragement (glossary).
+0019 | Th-the "＜３＞Heart of Devotion＜３＞"...
+0020 | It means giving your all to the merchandise and the customers, with no thought of gain!
+0021 | G-got it!
+0022 | Whatever outrageous demand they make of you, you must answer it with a smile!
+0023 | However much you HATE it! When it HURTS! When you're SAD! When it's HARD! When you want to CRY!!
+0024 | You must answer it...!!
+0025 | Y-yes!
+0026 | It seems that you've got it down perfectly, Sonico-san. That's a relief!
+0027 | Well then, I'll play the customer once, so please give it your best!
+0028 | Yes! I l-look forward to working with you!
+0029 | Whirrr, jingle-jangle...
+0030 | W-welcome...
+0031 | Oh, excuse me! I'd like to ask you something!
+0032 | Y-yes!
+0033 | What do you call that catchy genre that's rock, but with traditional folk instruments?
+0034 | Oh, ummm... Um...
+0035 | WRONG!
+0036 | Hyaah!? I-I'm sorry...
+0037 | You say, "Aah, you mean Irish punk! In that case, it's in that section over there!"
+0038 | "Oh, but if you mean folk metal, it's over there! And Viking metal is that way, too!"
+0039 | Y... yes...
+0040 | I th-think that a question that hardcore is asking a bit much of her...
+0041 | MM!
+0042 | It's true, you're right! That was another careless slip!
+0043 | But even though you didn't understand, you kept on smiling, Sonico-san, so I'll call it a pass!
+0044 | Th-thank you very much!
+0045 | Well, as long as you're considerate, you'll be fine, so do your best!
+0046 | Yes! I'll do my best!
+0047 | And, Producer, if Sonico-san is in trouble, please help her out!
+0048 | Y-yes.
+0049 | But being right next to her the whole time is creepy, so that's not allowed!
+0050 | ...Then how am I supposed to help her?
+0051 | Please back her up with THIS!
+0052 | Is this a headset?
+0053 | That's right! With this, please watch over Sonico-san and back her up!
+0054 | Huh, oh, okay...
+0055 | I went along with her momentum and nodded before I knew it.
+0056 | ＜３＞Challenge＜３＞ yourself with all kinds of jobs, huh... At times like this, a producer's job is to watch over her.
+0057 | But I can't just stand around. I have to support her from the shadows...
+0058 | I think the manual has some advice on that, too. I should give it a good read.
+0059 | Well then, I look forward to working with you today! Let's do our best, with energy and a smile!
+0060 | Yes! I look forward to working with you!
+0061 | Do your best, Sonico-chan.
+0062 | Ah! W-welcobf!
+0063 | Nnn~~!
+0064 | Uuu, I bit my tongue right at the start...
+0065 | ...U-um, welcome! Are you looking for something?
+0066 | Huh, a CD I'd recommend...? A recommendation... a CD I'd recommend...
+0067 | Um, well... Could you wait just a moment, please!
+0068 | I-I'm sorry, Producer. A customer says they'd like me to recommend a CD...
+0069 | Is it all right if I tell them what I like myself?
+0070 | Sonico-chan is in trouble. I have to back her up properly. What does the manual say for this...
+0071 | If they ask, OK
+0072 | Not on your own
+0073 | G-got it!
+0074 | Thank you very much, Producer!
+0075 | I'm s-so sorry to have kept you waiting!
+0076 | Um, about a CD that I'd recommend...
+0077 | They're a band from overseas. How would you like this one?
+0078 | A-and also... ummm...
+0079 | I-I'm sorry, I don't know very much about singers from Japan...
+0080 | ...U-um, this one, for example...
+0081 | Huh? Wh-what they're like... you say?
+0082 | ......
+0083 | Um, they both ROCK so, so much!
+0084 | Y-yes! The songs are really good, so please do!
+0085 | Huh, you'll buy them?
+0086 | Huh, oh, a CD by First Astronomical Velocity...? Th... thank you very much!
+0086 ! 第一宇宙速度: Sonico's own band, "First Astronomical Velocity".
+0087 | Th-then let me ring that up for you!
+0088 | ...Oh, y-yes!
+0089 | Th-that's right, I can't just recommend things without the manager's permission!
+0090 | I'm glad that I asked. Thank you very much!
+0091 | I-I'm sorry. I'm so sorry to have kept you waiting!
+0092 | About a personal recommendation, well, I can't just make one as I please...
+0093 | Y-yes... ...Yes. I'm so sorry that I can't live up to your expectations...
+0094 | Um, I'll make sure to ask about it by the next time you come to the store!
+0095 | Th-thank you very much!
+0096 | ...Being a shop clerk really is a hard job!

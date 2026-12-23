@@ -1,0 +1,60 @@
+@file sub/99challengeN044
+# Challenge: the ninja film, part 5, the last day. Escape from prison by seducing the guard.
+0000 | It's finally the last day of filming.
+0001 | Yes! You've let me experience all sorts of things, and I've learned so much!
+0002 | And have you gained the "＜３＞Heart of Bravery＜３＞"?
+0003 | Ummm, to tell the truth, I still don't have much confidence...
+0004 | But I feel like I'm acting more boldly than I did at the start.
+0005 | Yeah, I think so, too. Isn't that all your hard work so far paying off?
+0006 | Wawa... Yes! Thank you very much!
+0007 | So this is the end of the filming...
+0008 | When I think of that, I end up nervous to the very last...!
+0009 | If I do something terrible here, all of the staff's hard work will come to nothing...!
+0010 | You can do it!
+0011 | Rely on others
+0012 | I can...?
+0013 | I can... do it...!
+0014 | Ehehe... When you say that, Producer, I feel like I can believe in my own acting.
+0015 | All riiight, I'll do my beeest! Hiyaaah!!
+0016 | Oh... that's right!
+0017 | I'm not doing this shoot all by myself...
+0018 | It's with everyone's help that I somehow made it this far!
+0019 | At the very end, I'll do it with everything I've got, so that I can repay their kindness!
+0020 | At last, my final scene has come...
+0021 | Producer... I'm off!
+0022 | This is no longer the time to be choosy about how I escape, de gozaru desu.
+0023 | Now, how do I get out of here, de gozaru desu...
+0024 | H-hmmmmm... Th-that's it, de gozaru desu!
+0025 | If it's come to this, it's Operation Seduction, de gozaru desu! I have no ch-choice, de gozaru!
+0026 | Y-you there, prison guard, ummm...
+0027 | Um... well...!
+0028 | Auu...
+0029 | Bravely seduce!
+0030 | No one told me!
+0031 | Have "courage"...!
+0032 | That's right...
+0033 | This is the last important scene of this movie!
+0034 | L-like this... I bare my shoulder...
+0035 | U-ufuuun...
+0036 | H-huh? Today, the costume fits so tightly that the shoulder is... nn!
+0037 | ...I-it won't budge...!
+0038 | Nn...! M-my shoulder...! My shoulder...! Nnn...!
+0039 | ...Awawa! If I pull any harder, the clothes will tear...!
+0040 | Ah, the prison guard was so surprised that he dropped the key! E-escape successful!
+0041 | Huh, Producer...? B-but that's what the script says...
+0042 | ...Y-yes...
+0043 | ...O-of course it's e-embarrassing, but...
+0044 | B-but... this is the last important scene...
+0045 | ...Huh, you're going to have it out with him yourself, Producer!?
+0046 | Wawawa! Mr. Director! Is that... a cut? I-I'm sorry...!
+0047 | Oh, well, ummm, actually, you see...
+0048 | It seems that my producer has something to discuss about this script...
+0049 | Thank you for all your work!
+0050 | Sonico-chan, good work!
+0051 | Yes! Thank you very much, too, Producer!
+0052 | This filming was... my first time, and honestly, it was full of things that I wasn't used to.
+0053 | Even so, I made it this far thanks to your cheering me on, Producer!
+0054 | A lot happened, but it was so much fun, and it was a wonderful challenge.
+0055 | It's a feeling of fulfillment, or a feeling of achievement... Right now, my heart is so full!
+0056 | And I thought that maybe I can be just a little bit braver now, too! Ehehe...♪
+0057 | Producer, thank you so very much!

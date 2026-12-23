@@ -1,0 +1,81 @@
+@file sub/99challengeP061
+# Nyan Q, part 2. What is the secret of a cat's comforting power? She falls asleep.
+0000 | Sonico-chan, let's run Nyan Q in place of the cats again today.
+0001 | ......
+0002 | Wh-what's the matter, Sonico-san! Could it be that you've lost your NERVE?
+0003 | Oh, no, that's not it.
+0004 | If I'm helping out again today, that means that the kitties are still...
+0005 | Yes~. They're just not getting better~. So I'm counting on you again today~.
+0006 | Y-yes! I hope that the kitties get plenty of rest and get well, too...
+0007 | Sonico-chan... That feeling is really important for comforting people.
+0008 | The "＜３＞Heart of Comfort＜３＞"... Aren't you starting to understand it?
+0009 | Is... that so...? I don't really feel it, but...
+0010 | OKAAAY! You're looking perfectly good! Now, keep it up and FIGHT! YEAH!
+0011 | Last time... a customer came in so suddenly that I was startled, but...
+0012 | Today, before anyone comes, I'll quietly practice!
+0013 | The kitties' comforting powerrr! Its secret... its secret is... secret...
+0014 | Mmmmm...!
+0015 | There are...!
+0016 | There are so many!
+0017 | Producer!
+0018 | The secret of the kitties' comforting powerrr... Where do you think it is, Producer?
+0019 | Paw pads...?
+0020 | Handy claws?
+0021 | Glowing eyes!
+0022 | Waah! That's true, too, isn't it~!
+0023 | Um, when they let me touch those squishy, squishy paw pads...
+0024 | Somehow, my heart gets all squishy, too... Squishy, squishy~, it's so comforting!
+0025 | Can't I recreate that feeling somehow!
+0026 | My squishy, squishy... squishy, squishy...
+0027 | That's true, too, isn't it!
+0028 | They go in and out with the mood. Kitties' claws hurt a bit, but they are charming!
+0029 | If I sharpen my nails cutely, too, like a kitty...! Uoooooh~!
+0030 | That's true, too, isn't it!
+0031 | They adjust their pupils to see things in the dark... And kitties' eyes are so, so expressive, too~!
+0032 | I'll follow the kitties' example, too, and make my eyes this big... mmmmm!
+0033 | Wait, I can't! I'm h-human, so my body isn't made like a kitty's...!
+0034 | U-um, isn't there something, well, in the way that kitties act, that I could copy a little more easily...?
+0035 | Sleeping a lot
+0036 | Surviving falls
+0037 | Catching mice
+0038 | I see~! The kitties' daily habits!
+0039 | It's true, kitties love their naps, and I feel like that's something that I can copy, too!
+0040 | Oh... b-but, is it all right? To take a nap... while I'm at work...
+0041 | Huh? Oh, y-yes... This is proper work, too... mmm.
+0042 | G-got it! Then I'm much obliged, and I'll take a rest right here!
+0043 | Well then, excuse me!
+0044 | ...Nnsho.
+0045 | ...Well then, Producer. Good night...
+0046 | ......
+0047 | ......Zzz...
+0048 | I s-see! The kitties' reflexes!
+0049 | It's true, even if a kitty falls from a high place, it nimbly twists its body and lands so gracefully!
+0050 | Then I'll take my cue from the way that kitties move, too~!
+0051 | ...Hup.
+0052 | ...Maybe it's a little... high.
+0053 | All riiight! I'm all set! W-well then, here I go...
+0054 | 3, 2, 1...
+0055 | HIYAAAAAAH!
+0056 | I s-see! The kitties' wild side!
+0057 | It's true, the raging wildness of kitties is a very charming side of theirs!
+0058 | When they chase a toy mouse-san, their faces sparkle so much! They're so cute, aren't they~!
+0059 | So... to copy kitties like that...
+0060 | I have to return to the wild, too! All riiight!
+0061 | Uuuuuu~!
+0062 | ...Ah! That thing over there is...! A mouse-san!
+0063 | ...Hah!
+0064 | ...Yah!
+0065 | H-HIYAAAAAH!!
+0066 | ...Uu... uuun...
+0067 | Sonico-san! How long are you going to SLEEP!
+0068 | Fweh...? Nn...! Fwaaaah... What in the world... was I...
+0069 | ...Wawa... Before I knew it, it's gotten dark outside...
+0070 | Komatsuri-san... Producer...
+0071 | U-uuun...? ...Wawa, um... I-I'm sorry, both of you...
+0072 | It looks like I s-slept too long...
+0073 | Hmm, well, no customers came, either, so I guess it's all right once in a while.
+0074 | And we got plenty of comfort from your sleeping face, Sonico-chan.
+0075 | Uuu... O-oh, no...! It's so em-embarrassing... nnn...
+0076 | No, wait! Depending on how you look at it, that might WORK!
+0077 | A NEW SENSATION! A cafe where you gaze at the sleeping face of the idol Super Sonico-san!
+0078 | Wah! Y-you can't do that~~!

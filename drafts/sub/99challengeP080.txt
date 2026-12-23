@@ -1,0 +1,147 @@
+@file sub/99challengeP080
+# Challenge: maid cafe "Little Pixie", part 1 (Heart of Comfort). A training day.
+0000 | Wawa, it's so, so cute! Is this... a coffee shop-san!
+0001 | That's right. The place we've come to today is "＜２＞Little Pixie＜２＞." It's what they call a maid cafe.
+0002 | A maid cafe-san!
+0003 | Today, you'll work part-time as a maid here, and learn plenty about the "＜３＞Heart of Comfort＜３＞."
+0004 | The "＜３＞Heart of Comfort＜３＞"... Yes! I look forward to working with you!
+0005 | ...Wait, huh? Where's Komatsuri-san...?
+0006 | Well, about that...
+0007 | MOE-MOE ROCK-PAPER-SCISSOOORS!
+0008 | OH NOOOOOOOOO!! I LOOOST!!
+0009 | Do I STRIP! Are socks okay to START with? Or straight to the BOTTOMS? You KINKY thing!
+0010 | Huh? Those aren't the RULES? Oh no! I've jumped to conclusions AGAIN...!
+0011 | It l-looks like she's enjoying herself, as a customer!
+0012 | Y-yeah. Then let's get on with our own work.
+0013 | Y-yes!
+0014 | I'll do my very best at the training, so that I can soon be a full-fledged maid-san and help everyone!
+0015 | Manager-san, I look forward to working with you today!
+0016 | Huh? You're n-not the manager-san...? ...The head maid-san... G-got it!
+0017 | Head maid-san, I look forward to working with you today!
+0018 | Um... I've never worked at a place like this before, but...
+0019 | My grandma runs an izakaya-san, and I help out there sometimes.
+0020 | Yes... yes! ...... Oh, my s-selling points? My selling points...
+0021 | Um... P-Producer, how should I answer...?
+0022 | I'm comforting
+0023 | I'm encouraging
+0024 | I have courage
+0025 | Th-that's right... I'm working here so that I can learn the "＜３＞Heart of Comfort＜３＞," after all!
+0026 | I have to really speak up for myself...!
+0027 | M-my selling point is, um, if I had to say, a c...
+0028 | A "comforting character"... I guess is what I'd say I am...
+0029 | Oh... yes! Thank you very much!
+0030 | I'll do my very best to live up to this place's concept!
+0031 | Oooh, giving powerrr to people who feel down!
+0032 | Yes, if I could give them powerrr, that'd be so, so wonderful~!
+0033 | I feel like that could be a selling point even for me!
+0034 | Got it! Well then...
+0035 | Ummm, my selling point is, I think, that "I'm good at cheering people up"!
+0036 | ...Huh? The customers who come here worn out need gentle comfort more than cheering up... you say?
+0037 | Wawa! G-got it! I'll be sure to keep in mind that I'm here to comfort the customers!
+0038 | C-courage... you say...!?
+0039 | U-ummm... I d-don't really think of myself as having all that much courage...!
+0040 | Oh... b-but are you saying that it's better for a maid-san to have that as her selling point?
+0041 | I-if that's how it is... G... got it, I'll give it a try!
+0042 | U-ummm, my selling point is that "I have courage"!
+0043 | ...Huh? ...Courage doesn't have much to do with serving customers here...?
+0044 | Uuu... S-so that's how it is... I'm sorry...
+0045 | Oh... n-next is practice for when a customer comes in!
+0046 | ...Y-yes, let me give it a try!
+0047 | Ummm, first... I go pitter-patter to the entrance to greet them... and then...
+0048 | Welcome~!
+0049 | ...Huh? Th-that's wrong...? I-I'm sorry!
+0050 | ...Um, ummm...
+0051 | P-Producer! The greeting that we use at my grandma's restaurant didn't work here...
+0052 | What should I say to greet them at a place like this...?
+0053 | Welcome, Master
+0054 | Hey there, pal!
+0055 | Shoo! Go away!
+0056 | Aah~! C-come to think of it! I've heard about that greeting from Suzu-chan!
+0057 | Oh, r-right... of course! That's how maid-sans welcome their customers!
+0058 | Thank you very much, Producer!
+0059 | U-um, head maid-san! Could I please... try that one more time!
+0060 | ...Yes! ......W-well then!
+0061 | Welcome home, Master!
+0062 | ......
+0063 | ......U-um...
+0064 | I p-pass...? Wah... oh, th-thank you very much!
+0065 | I s-see~!
+0066 | ...So my greeting before was missing that kind of friendliness and energy...
+0067 | ...All riiight!
+0068 | U-um, head maid-san, could I please try that one more time?
+0069 | Oh... yes, thank you very much!
+0070 | Well then, ready, set...
+0071 | Hey there, pal! Good to see you!
+0071 ! へいらっしゃい！まいど！: the hearty greeting of sushi and ramen shops.
+0072 | ......
+0073 | ...Oh, h-huh?
+0074 | Huh? An event like that would be nice, too, but let's go with the orthodox way this time...?
+0075 | ...Wah, I-I'm sorry...
+0076 | Sh...? Huh? Whaaaaat!?
+0077 | U-ummm... mmm...? Uuuu...?
+0078 | D-do you mean that my greeting before... was missing some harshness...?
+0079 | ......"Believe in me."
+0080 | I b-believe in you, Producer!
+0081 | U-um, head maid-san, could I please try that one more time?
+0082 | Oh... yes, please!
+0083 | U-ummm... Shoo, shoo... C-could you please not come over here...?
+0084 | ...Huh? Th-that's wonderful in its own way...? Th-thank you very much!
+0085 | Oh, but only certain people want that... It's a special case... I s-see...
+0086 | Are you... one of those special people, Producer...?
+0087 | It's f-finally the last part of the training...! The next task is...
+0088 | Whaaat!
+0089 | How to handle it when someone s-suddenly confesses their love... to me!?
+0090 | H-handle it... mmm...
+0091 | Um... Answering them as if, well, it were just part of the job, is, um...
+0092 | Producer... How should I answer them?
+0093 | From the heart
+0094 | Reality check
+0095 | Act tsundere
+0096 | From my heart...! That's right!
+0097 | It's a job to comfort hearts, so it's best to put my own heart into it... and tell them my honest feelings!
+0098 | Oh, head maid-san... huh? You'll confess to me, to test how I answer... G-got it...!
+0099 | W-well then... please go ahead!
+0100 | ...... ......!
+0101 | W-wawa...! Wawawa!
+0102 | H-huh? Wah, wh-what do I do, oh... Um... huh, what was it again...
+0103 | Um, oh, uuuu... B-but, oh... I'm h-happy! Thank you very much!
+0104 | Oh... but I, auuu... I d-don't really, um, know you very well, head maid-san...!
+0105 | U-um... I'm r-really... um, terribly sorry!
+0106 | ......
+0107 | S-so, um... i... if it's all right with you... w-w-would you be my friend!
+0108 | Hyaaah!?
+0109 | H-head maid-san...?! You s-suddenly hugged me, what in the world...?
+0110 | Huh...? You're a b-bad person for trying to teach me such a thing...? N-no, not at all!
+0111 | When I'm in a pinch...? Wawa! You'll protect me, head maid-san!?
+0112 | Um... well... Th-thank you very much...
+0113 | R-reality... What in the world do you mean by that...?
+0114 | Oh, I see, what I really am! It's true, it'd be terrible if they misunderstood and got hurt!
+0115 | Got it! I'll try telling them about reality!
+0116 | Oh, head maid-san, is now a good time!
+0117 | I-if someone were to confess their love to me...
+0118 | I think I'd tell them that I'm only working part-time, and that I'm not a real maid-san...
+0119 | I'm sure that the customer is misunderstanding something, you see!
+0120 | Um... I'm so sorry that I'm not the real thing and that I'm causing trouble for everyone here, but...
+0121 | ...Huh? Th-that's not it? ...Oh, they know that I'm not the real thing... I see...
+0122 | Th-then, actually, I'm not even a part-time maid-san, I'm really working as an idol...!
+0123 | ...Huh? Oh, that's enough... you say? Oh, yes... I'm sorry...
+0124 | Tsundere... you say...? Tsundere...
+0124 ! ツンデレ: a character who acts cold (tsun) but is secretly sweet (dere).
+0125 | Um, well, I'm sorry... What exactly should I do...?
+0126 | ...Oh, I just have to say the lines that you gave me, Producer... Got it!
+0127 | ...Huh, ......oh, .........wah. ...I'll t-try to manage somehow...
+0128 | U-ummm, h-head maid-san!
+0129 | If someone were to confess their love to me, I'd like to answer them as follows!
+0130 | I don't like you or anything, not at all! So... ummm...
+0131 | So! You don't have to come here anymore... if you please!
+0132 | ...Um, well...! I-I'm sorry!
+0133 | Uuu... I couldn't say it very well...
+0134 | ...Huh? That would have the opposite effect? ...Oh, h-huh?
+0135 | My, I got my SHOTS! I've secured about a YEAR'S supply of maid-san photos!
+0136 | Did it look like you could become a SPLENDID maid-san, Sonico-san?
+0137 | I s-still have such a long way to go!
+0138 | To become a splendid maid-san, I still have to study the "＜３＞Heart of Comfort＜３＞" a lot more!
+0139 | The path of a maid-san is a steep one!
+0140 | OHHHHHH! Sonico-san! What a fine ATTITUDE! That's the SPIRIT!
+0141 | Yes! I'll do my best!
+0142 | Yeah, I'm sure that all your effort will pay off.

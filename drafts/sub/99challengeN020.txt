@@ -1,0 +1,39 @@
+@file sub/99challengeN020
+# Challenge: the festival, part 1 (Heart of Encouragement). A lost little girl looks for her mother.
+0000 | Sonico-chan, let's go and learn the "＜３＞Heart of Encouragement＜３＞" today.
+0001 | The "＜３＞Heart of Encouragement＜３＞"... you say?
+0002 | That's right. You cheer on people who are tired, and help them get their motivation back.
+0003 | Even among people who come to a ＜２＞festival＜２＞, I'm sure some are feeling down or in trouble.
+0004 | Y-yes! Got it! I'll do my best to cheer everyone up!
+0005 | Wawawawa! It's s-so lively~!
+0006 | Somehow, it makes me want to jump up and down, too!
+0007 | All riiight, I'll do my best to learn the "＜３＞Heart of Encouragement＜３＞," hiyaaah!
+0008 | Wait, huh...? That little girl over there... She's alone... and somehow, she looks like she's crying...
+0009 | ...Yeah, all right!
+0010 | Hello. My name is Super Sonico. Could you tell me your name?
+0011 | ...Mm.
+0012 | Yeah, you said that so well! So, did you come here with someone today?
+0013 | I see, with your mommy... Yeah, yeah, and then you got separated...
+0014 | But it's all right now! I'll make sure that you see your mommy again right away!
+0015 | Yes! So can you hang in there just a little longer?
+0016 | ...Yeah, good girl, good girl!
+0017 | I'm sorry, Producer!
+0018 | What in the world should I do to find this little one's mother?
+0019 | Search together
+0020 | Tell the staff
+0021 | ...Got it!
+0022 | Well then, let's look for your mommy together, okay?
+0023 | Mm? It's all right! I'm sure that your mommy's looking for you somewhere, too.
+0024 | Mmm, come on, there, there. It's all right, you don't have to cry anymore~♪
+0025 | Yeah, yeah, you were scared. But look. When you cry on my chest, the scary goes away, bit by bit~.
+0026 | Because today is a festival. It's a day for everyone to have fun together...
+0027 | ...Got it!
+0028 | Well then, let's wait for your mommy together at that tent over there, okay?
+0029 | Your mommy must be looking, too, so if we make an announcement, I'm sure she'll come right away!
+0030 | Huh? Are you scared of the staff people?
+0031 | It's all right! They're all our friends, enjoying the festival together with us... Wait, wawa!
+0032 | Hey! No! You mustn't run away~!
+0033 | After that, the staff helped out, and somehow we managed to find her mother safe and sound...
+0034 | Thanks to you, Producer, she got to see her mother again!
+0035 | It turns out that she was looking for her, after all... I'm glad that I could help!
+0036 | If the festival had ended with sad feelings, it would have been so lonely!

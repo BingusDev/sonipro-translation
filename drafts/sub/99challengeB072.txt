@@ -1,0 +1,123 @@
+@file sub/99challengeB072
+# Black version of 99challengeP072.
+0000 | Good morning, Producer!
+0001 | Good morning, Sonico-chan. Today, let's push the Chinkou Museum to the limit with a "＜３＞Heart of Bravery＜３＞"!
+0002 | Same here. It reeks of treasure back there. It's like, "Dig here, woof, woof."
+0002 ! ここほれワンワン: what the dog says in the folk tale Hanasaka Jiisan when it finds buried gold.
+0003 | Woof, woof...?
+0004 | Ah?
+0005 | N-nothing!
+0006 | W-well then, I'll do my best to dig deeper into the subject!
+0007 | Hello, everyone~!
+0008 | Here it is, the "Worn-Out Car-Camping Trip"!
+0009 | Just like last time, they're letting us film at this museum, but~...
+0010 | And guess what! Today, at last, we're going to close in on this museum's secrets!
+0011 | Curator-san, I look forward to working with you!
+0012 | ...But before that, you see...
+0013 | Um, there's something that I've been wondering about for the looongest time... May I ask you one question?
+0014 | Th-thank you very much!
+0015 | Um... It's about the big, impressive figure-san back there...
+0016 | What in the world is that...?
+0017 | Oooh~... An Iron Maiden-san! I've heard the name a few times, in music and so on...
+0018 | But it's my first time seeing a real one! So this is what they look like... mmm...
+0019 | Huh? I should try going inside...? Whaaat!? B-but the inside is all spiky...!
+0020 | Uuu... This is a little, um... I d-don't think I'd come out in one piece...
+0021 | It's been m-modified, so it's all right to go in... you say?
+0022 | P... Producer! Is it really all right for me to go in?
+0023 | Bravely go in
+0024 | Better not to
+0025 | Send him in
+0026 | Auu...
+0027 | U-um, inside that scary statue... Uuuu~!
+0028 | B-but... that's right, isn't it... I'm the reporter of this show...! I have to have courage here...!
+0029 | G-got iiit!
+0030 | If it's all right with you, I'd like to pay a visit to the inside of Iron Maiden-san...!
+0031 | W-well then, excuse me!
+0032 | ...Uuu...
+0033 | Yes, I'm all r-right!
+0034 | Awawa! Th-the lid's closing...! ...Uu? These needles are soft... hyaah!?
+0035 | Ahah! They're sh-shaking! Tickle, tickle! My tummy, and...! They're tickling me!
+0036 | Ahah, no! Don't, please, nooo~!
+0037 | Y-yes... um...
+0038 | Even if it's been modified, the spikes really are dangerous...
+0039 | And going into a tight space makes me so, so uneasy... mmm... but if it's me...!
+0040 | ...Huh? If by any chance something h-happens, they'll blame you, Producer...?
+0041 | Th-that's right, isn't it... I'm sorry to have worried you... I was only thinking of myself...
+0042 | Got it! Then I'll turn it down... all right?
+0043 | U-um... I'm terribly sorry! This is, um...
+0044 | I'll h-have to decline... I'm really very sorry...
+0045 | Huh? I d-don't have to be so scared... you say?
+0046 | The spikes are... rubber? Rubber needles that shake and tickle whoever's inside... I s-see~!
+0047 | Th-then I feel like maybe I should have gone in...
+0048 | H-huh!? Th-that's... Is that really all right...?
+0049 | Oh, it's too dangerous for me... But if nothing happens at all, everyone at home will be disappointed...?
+0050 | It's t-true, I'm sure that the curator-san is used to it, but...
+0051 | ...G-got it! I'll try asking him, then?
+0052 | ...U-um, curator-san! I-if it's all right with you, um...
+0053 | Couldn't you go inside for us, curator-san...?
+0054 | Wawa, th-thank you very much!
+0055 | Oh, um, so in return, once you're inside, I close the lid and press this button... Got it!
+0056 | Well then, are you ready! Here I go! Switch, on!
+0057 | ...W-wawawawa, the curator-san is s-screaming inside! I have to s-stop it...!
+0058 | H-huh? B-but somehow...
+0059 | ...Oh! There's an explanation on the wall!
+0060 | "Tickle torture device with shaking rubber needles"...
+0061 | Somehow... it looks like so much fun...
+0062 | Uuu... I n-never noticed that it was that kind of machine...
+0063 | H-huh? On to the n-next one, right away!
+0064 | Oh, p-please wait!
+0065 | S-somehow, the curator-san is so, so sparkly...
+0066 | C... could it be that I've lit a fire in the curator-san's heart...?
+0067 | Wawa...! Yeees! I'm coming right now~!
+0068 | Is th-this... a wooden horsey-san...?
+0069 | It's s-so simple, and it looks so cute, too~!
+0070 | Auu... You want me to get on after all...?
+0071 | Mmm... That triangular part looks like it hurts, and it seems to have some trick to it again...
+0072 | Um, Producer, what should I do in a case like this?
+0073 | Bravely ride!
+0074 | Fishy, so don't!
+0075 | Let him ride
+0076 | Have... courage... That's right!
+0077 | It's to gain the "＜３＞Heart of Bravery＜３＞," after all...!
+0078 | I'll take the plunge and get on!
+0079 | W-well then, excuse me... Heave-ho!
+0080 | W-wah, wawa! I-it's amazing! The h-horsey-san went clip-clop and st-started moving!
+0081 | Is th-this, um, what they call... a r-riding machine? Whoa, whoa!
+0082 | B-but it's wood, so it hurts too much to sit!
+0083 | Oh, so that's, how it, works! Because I, can't sit, it's, good exercise! Hyaah!
+0084 | It's, perfect, for a diet, too!
+0085 | But it's, so wild, it feels, less like, a riding machine, and more like, a rodeo machine...!
+0086 | Look out! It's a wild horse~! Ehehe~♪
+0087 | Th-that's right... The horse-san part is fine, but... that base doesn't look like an ordinary horse-san's...
+0088 | G-got it!
+0089 | I'm sorry for the curator-san, but... I'll turn it down this time, all right?
+0090 | Ummm... I-I'm sorry!
+0091 | I'm so happy that you asked me, but, um, I'm told that it's dangerous...
+0092 | And after you went and asked me, too, I'm r-really very sorry!
+0093 | ...Huh? A r-riding machine?
+0094 | Oh! So it was a riding machine~!
+0095 | I see~... So that's why there's such a big mechanism underneath... Oooh~, it's amazing!
+0096 | The c-curator-san!? Mmm... But really, I should be the one to...
+0097 | Huh, it's too dangerous for m-me... But if nothing happens, everyone at home will be disappointed...?
+0098 | The curator-san is sure to be all right...? Mmm...? O-of course, he must be used to it, but... mmm~...
+0099 | Oh... th-that's right!
+0100 | If by any chance there was a problem, the one I'd cause the most trouble for is you, Producer...!
+0101 | I'm sorry... for being so selfish...
+0102 | I won't push myself here, and I'll try asking the curator-san, all right?
+0103 | ...Um, curator-san! I'm so happy about your kindness, but...
+0104 | Couldn't you ride this one for us, curator-san...?
+0105 | Wawa, is that all right! Thank you very much!
+0106 | Oh, um, in return, once you're on, I press this button... Got it!
+0107 | Well then, are you ready! Here I go! Switch, on!
+0108 | ...O-oooh~! The horse-san started moving so wildly!
+0109 | I s-see... So this was a riding machine for dieting!
+0110 | It's amazing! You're so cool, curator-san!
+0111 | Y-yeah. It ain't like, I wanted to, ride it or nothin', but now, that I'm on, it ain't, bad.
+0112 | Hahaha... You seemed to like it quite a bit, though, Kamijou-san.
+0113 | In any case, I'm glad that today ended safely, too.
+0114 | Yes! It's little by little, but I feel like I'm getting the knack of reporting, too!
+0115 | But, Sonico. This place, still, reeks of, secrets, whoa.
+0116 | Uuu... Maybe it's just like you say, Kamijou-san...
+0117 | Then I guess that's the task for next time.
+0118 | Got it! I hope that I can live up to everyone's expectations!
+0119 | Next time for sure, it's the "＜３＞Heart of Bravery＜３＞" at full power~!

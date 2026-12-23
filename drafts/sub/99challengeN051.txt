@@ -1,0 +1,50 @@
+@file sub/99challengeN051
+# Challenge: the diner, part 2. A customer wants to know about Sonico instead of ordering.
+0000 | All right, let's take on the "＜３＞Heart of Encouragement＜３＞" again today.
+0001 | Yes! No polite speech, right!
+0002 | Huh? Somehow, you seem pretty confident.
+0003 | Actually, I practiced at home!
+0004 | I hope very, very much to be able to show you the results!
+0005 | Uuu~... B-but when I actually have to stand in front of people like this...
+0006 | I still get nervous...
+0007 | Practice and the real thing are different... Will it really go well...?
+0008 | You'll do great
+0009 | See how it goes
+0010 | Th-that's right, isn't it!
+0011 | Ehehe... I'm supposed to do the encouraging, but you ended up encouraging me, Producer!
+0012 | Now I want to pass this feeling on to everyone!
+0013 | Th-that's right... My head knows that it's no use worrying about it, but...
+0014 | Uuu~... I'm still uneasy about some things, but... I'll try it with everything I've got!
+0015 | Oh, they're calling me already! Well then, I'm off!
+0016 | H-hi there. Thanks for coming to our place.
+0017 | Wh-what are you having today... huh?
+0018 | ...Whaaat!? Not an order, but a q-question?
+0019 | ...Huh?
+0020 | Y-you'd like to know about me...?
+0021 | U-um, e-even if you ask me something like that so suddenly, if I may say so...!
+0022 | Wait, that's wrong! E-even if you, you a-ask me that!
+0023 | Ah~, auu, uuu...! Hold on for j-just a moment, would thou!
+0024 | U-um! P-Producer!
+0025 | They suddenly asked me a question about m-myself...!
+0026 | I never practiced for a situation like this at all...
+0027 | All I have to do is take orders, and yet... I'm so confused...!
+0028 | I'm sorry... What in the world should I do!?
+0029 | Asking is brave
+0030 | You're charming
+0031 | It t-takes courage to talk to someone, too...
+0032 | It's t-true, it does...
+0033 | Just like I'm uneasy, maybe the customer's feeling uneasy right now, too...!
+0034 | Got it!
+0035 | I can't improvise, and, um, I don't know if I can talk well, but...!
+0036 | I'd like to answer them!
+0037 | I'll do my best and go and talk to them!
+0038 | I'm... ch-charming... you say...!?
+0039 | U-uuu... When you say something like that... somehow, I get more and more nervous...
+0040 | Huh, ummm... So, oh... polite speech! N-no, that's wrong... The question first...!
+0041 | U-uuuuuu~??
+0042 | Oh, huh? ...This time, you'll order from someone else...?
+0043 | I'm s-so sorry...!
+0044 | I help out at my grandma's restaurant, too, so I thought that I'd be relatively good at this, but...
+0045 | ...With no polite speech, and then something unexpected... I'm sorry... I got so confused...
+0046 | All sorts of people come to this place... so I need to be able to adapt, not just practice!
+0047 | I learned so much today! Thank you very much!
