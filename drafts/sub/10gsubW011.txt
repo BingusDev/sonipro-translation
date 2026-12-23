@@ -1,0 +1,14 @@
+@file sub/10gsubW011
+# After the shoot, great result. The client hears the clock strike twelve and flees.
+0000 | Waah... It's done~! Thank you for today~!
+0001 | G-good work today! Aah, wh-what a beautiful woman... Ah! Wh-what is this sound...?
+0002 | A s-sound~...? U-um... I don't hear anything...
+0003 | The b-bell... is striking 12!?
+0004 | Th-this is terrible! Cinderella's spell will be broken!
+0005 | I'm t-terribly sorry! But I'll have to excuse myself in the pumpkin carriage!
+0006 | Huh? Wah, um, th-thank you for today~!
+0007 | Ufufufu... You were so charming, Sonico-san, that he seems to have fallen under your spell~.
+0008 | M-my spell...? I-I'm happy about that, but... still...
+0009 | It's all right~. I'm sure the charm of those photos will reach the readers, too~.
+0010 | No, u-um... that's not what I mean... Will the client... make it home safely...?
+0011 | Yeah... He has an article to write, so he went home properly... I'm sure...

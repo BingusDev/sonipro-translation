@@ -1,0 +1,60 @@
+@file sub/10osubW023
+# Chaotic Rush: a T-shirt design for Sonico's merchandise. Kurumi draws a cute wolf, Miyako a mad cat, Sonico her own face.
+0000 | Let's go to Kamijou-san's club today.
+0001 | Chaotic Rush!
+0002 | Aah, that reminds me, there's something that I've been wanting to talk to Kamijou-san about~.
+0003 | Something you want to talk about?
+0004 | Oh, it's you, Sonico.
+0005 | Hello, Kamijou-san!
+0006 | Hello~. Kamijou-san, um~, I'd like to ask your advice today~.
+0007 | Advice? That's rare.
+0008 | Yes~. Actually, I was thinking that we might sell T-shirts at Sonico-san's live shows~...
+0009 | Yeah, sounds good.
+0010 | I-I'm all for it, too!
+0011 | So I'd like to hear from you what kinds of designs are popular~.
+0012 | Skulls.
+0013 | S-skulls!?
+0014 | And wolves.
+0015 | Um... She's an idol, so wouldn't something a little cuter be better?
+0016 | Ahh? Ya sayin' wolves ain't cute?
+0017 | N-no... not that, but...
+0018 | Um, then how about kitties!?
+0019 | Ahh? Wolves are better, no question.
+0020 | I wonder~? I do think that both of them are cute, though~.
+0021 | Like I said, who cares about cute? What matters is the wildness.
+0022 | But didn't you say just now that wolves are cute, too~?
+0023 | Ahh? The cuteness and the wildness live side by side, a hair's breadth apart, okay?
+0024 | N-now, now, everyone, calm down. For now, why don't we all draw what kind of design would be good?
+0025 | I-I see! I think that's a good idea!
+0026 | Ufufu, that sounds fun~.
+0027 | Guess there's no helpin' it. If ya insist that much, I'll do it.
+0028 | Yeah, then everyone, go ahead and draw your design on this paper.
+0029 | Now, is everyone about done?
+0030 | Yeah, all done. Here.
+0031 | Th-th-this drawing is...!
+0032 | Ara ara~? What a cute little doggy~!
+0033 | Wha!? I-it ain't a doggy. It's a wolf, a WOLF.
+0034 | But it really is cute!
+0035 | It's true, it's more lovely than wild.
+0036 | ...! Wh-what about yours, then?
+0037 | Yes~, I drew a cute kitty~.
+0038 | Wawawawa!
+0039 | Th-this is...!
+0040 | ...So cool!
+0041 | Y-ya got some talent. How do I put it, this madness burstin' off the paper? It's overwhelmin'. It's crazy.
+0042 | Ufufufu, isn't it cute~?
+0043 | I'm s-starting to get a little worried about your eyes, Myako-san, if that looks cute to you...
+0044 | Then, last of all, Sonico-chan?
+0045 | Y... yes, um, a-actually, I didn't know what I should draw...
+0046 | So I just did the ＜１＞doodle of my own face＜１＞ that I always draw... Ehehe...
+0047 | O... oh.
+0048 | Ara ara~.
+0049 | That settles it.
+0050 | It does~.
+0051 | O-oh, no! But the drawings that you two made are...
+0052 | They don't even compare.
+0053 | The drawing that you made is much, much better, Sonico-san~.
+0054 | Agreed. Come to think of it, a drawing by the idol's own hand is worth the most.
+0055 | I-is that so...?
+0056 | Next time, let's sell this T-shirt with the merchandise.
+0057 | Oh... yes, thank you very much!

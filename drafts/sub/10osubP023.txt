@@ -1,0 +1,39 @@
+@file sub/10osubP023
+# Chaotic Rush: grab Kurumi's "tail" to build courage. It wags too fast and whips Sonico's hand; Kurumi notices nothing.
+0000 | Let's go to Kamijou-san's club today.
+0001 | Y-yes, Chaotic Rush!
+0002 | At last! Sonico-san, today you'll finally grab that ever-intriguing tail of Kamijou-san's!
+0003 | Her t-tail... Could it be that you mean, um, her bangs...?
+0004 | ...Well, it can't be anything else. But why would she do that?
+0005 | To build up her courage!
+0006 | ...I-I see.
+0007 | Oh, it's you, Sonico.
+0008 | H-h-h-hel, hello, Kamijou-san!
+0009 | H-huh? You're already in a good mood today, aren't you?
+0010 | Hm...? Oh, ya can tell? Actually, I got new monitor speakers today.
+0011 | Did the old ones break!?
+0012 | Yeah. Some idiot in the audience went wild and dumped booze all over 'em.
+0013 | I beat 'em up on the spot, though.
+0014 | S-so that's how it was... But new equipment does get you excited, doesn't it?
+0015 | Yeah, I got a bunch of other new gear while I was at it, too.
+0016 | ...K-Komatsuri-san, wh-what should I do! Kamijou-san's so happy that her tail's wagging so fast...!
+0017 | I don't think I can grab it! Komatsuri-san, wh-what in the world should I do...?
+0018 | A pinch! Is! A chance!
+0019 | Sonico-san! Our goal is a "test of courage"! So a hand in that wagging tail is just what we want!
+0020 | I-is that... so?
+0021 | Hey, what're ya talkin' about over there? Lemme hear it, too.
+0022 | Wah! U-um... well... uh...
+0023 | Sonico-chan... Will you really put your hand in the wildly wagging tail of a happy Kamijou-san...?
+0024 | Th-this is to build up my courage, too... Courage... Courage...!
+0025 | Sonico-san! Now!
+0026 | Y-yes! There!
+0027 | Ouch! Ow, ow, ow, ow, ow, ouch, ow!
+0028 | A-are you all right, Sonico-chan!?
+0029 | Hm? Somethin' happen?
+0030 | What! Kamijou-san isn't aware of her own tail!?
+0031 | Komatsuri-san... I couldn't grab the tail... I'm so sorry...
+0032 | No! Our goal was to build up your courage, so you've more than achieved it! A-OK!
+0033 | Sonico-chan, is your hand all right?
+0034 | Y... yes, at first I thought that it hurt, but really, I was just so surprised that I...
+0035 | But it looked like it'd be warm to hold~! If I get the chance, I'd really like to try again!
+0036 | Sonico-chan... You really do have courage...

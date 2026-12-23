@@ -1,0 +1,13 @@
+@file sub/10gsubW013
+# After the shoot, decent result.
+0000 | Thank you for today~!
+0001 | Good work today! My, we got a wonderful photo! It's as if you were the real Cinderella...!
+0002 | Waah, o-oh, no, me, Cinderella-san...!
+0003 | I believe that the spell won't be broken, even when the clock strikes 12!
+0004 | Well then, please look forward to the article!
+0005 | Oh, yes! I humbly look forward to it!
+0006 | Yes, yes~, you were beautiful, Sonico-san~. The prince will fall at once, and you'll marry into money~.
+0007 | M-marry into money...?
+0008 | ...Never mind that, Sonico-chan.
+0009 | But it really did come out beautiful, so I can't wait to see the finished article.
+0010 | Y-yes, thank you very much! I'm looking forward to it, too!

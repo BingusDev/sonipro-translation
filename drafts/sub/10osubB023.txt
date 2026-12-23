@@ -1,0 +1,28 @@
+@file sub/10osubB023
+# Chaotic Rush: a non-alcoholic cocktail; Sonico gets drunk on the mood alone and does what she really wants.
+0000 | Shall we go to Chaotic Rush today?
+0001 | Yes! Kamijou-san, I look forward to working with you!
+0002 | Yeah. Today, I'm gonna get ya sharp for real. Sharp.
+0003 | Y-yes!
+0004 | Hello!
+0005 | Okay, first off, ya just got here, so down a glass.
+0005 ! 駆けつけ一杯: the custom that a latecomer drinks a glass right away.
+0006 | Yes, thanks for the drink!
+0007 | Wait, Kamijou-san!? Don't tell me that's...
+0008 | Yeah. A non-alcoholic cocktail.
+0009 | Fweeh? D-did you shay shomething~? Ah, it'sh Produsher~...
+0010 | Wawa, S-Sonico-chan, did you get drunk on just the mood again...?
+0011 | All right, let's get right to it.
+0012 | G-get to what?
+0013 | Her reason's outta the way and she's wide open, so I'll have her do stuff she can't usually do.
+0014 | Fufufufu... Shomething... different from ushual...?
+0015 | Yeah, that's right. No formalities today, so you can do anything ya wanna do, Sonico!
+0016 | What I wanna dooo! G-got it! I'll do it... with all my mighsht!
+0017 | Firsht... with Produsher~... Macaronsh! Letsh eat macaronsh together~!
+0018 | Zzz... zzz... zzz... zzz...
+0019 | Sonico-chan fell asleep.
+0020 | Haah... After that, she stuffed herself with macarons, and sang all the songs she likes...
+0021 | Well, 'course she'd get sleepy.
+0022 | But, well, it ain't bad that we found out ＜１＞what she really wants to do＜１＞.
+0023 | That's right, and it's thanks to you, too, Kamijou-san. Thank you very much.
+0024 | W-well, just make sure ya put it to good use.

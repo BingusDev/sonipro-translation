@@ -1,0 +1,12 @@
+@file sub/10lsubP013
+# After the live show, decent result.
+0000 | Thank you for today~!
+0001 | Yes, good work today. It was a wonderful live show that had the staff grooving, too.
+0002 | Yes... Thank you very much!
+0003 | I hope that we can work together again someday. Thank you very much for today.
+0004 | I'm the one who should be thanking you!
+0005 | Mmm, that was wonderful, Sonico-san! A stage that swept up not only the audience, but even the staff!
+0006 | Ehehe... Thank you very much...
+0007 | I sang with all my heart, picturing everyone's faces!
+0008 | Yeah, your voice really carried your feelings. Let's work on expressing even more emotion by Bay Fest.
+0009 | Yes, I look forward to working with you!

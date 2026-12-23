@@ -1,0 +1,16 @@
+@file sub/11gsubW015
+# After the shoot, poor result.
+0000 | Th-thank you for today...
+0001 | Yes, good work today. Mmm, well, it's not bad.
+0002 | It's at the readers' eye level, I'd say. It doesn't look down on them, and it isn't pretentious.
+0003 | B-but, I...! I really wasn't at all...!
+0004 | It's fine. Dressing up girls like this is our job.
+0005 | You can leave the rest to us.
+0006 | Y... yes, I look forward to working with you...
+0007 | I-I'm sorry, Producer, Myako-san...
+0008 | Mmm, you were cute, Sonico-san~. But they didn't quite understand what's good about you~.
+0009 | U-um, was I not fresh enough...!
+0010 | No, no~, anyone who can't see your qualities is a silly fool, Sonico-san~.
+0011 | Y-you'd go that far!?
+0012 | But I think you still came across as yourself, Sonico-chan. We got a good photo.
+0013 | Th-thank you very much...

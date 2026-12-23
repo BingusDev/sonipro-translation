@@ -1,0 +1,15 @@
+@file sub/11gsubB013
+# After the shoot, decent result.
+0000 | Fufu, that was a delicious photo shoot~!
+0001 | It seems you weren't just some idol who popped up out of nowhere. I think better of you now.
+0002 | With this, we should get a cover we needn't be ashamed of, even next to our past issues.
+0003 | Mmm~... I'm still only 80 percent full...?
+0003 ! 腹八分目: the saying that you should stop eating when you're 80 percent full.
+0004 | Well then, if there's another chance, I look forward to working with you.
+0005 | Ah, yes, please do~!
+0006 | Hmph, I can't stand her, but she's got an eye for what's good about Sonico.
+0007 | ...... ......... Uu...
+0008 | ...Sonico-chan? Sonico-chan!
+0009 | Hyai!
+0010 | Th-thanks to you, Kamijou-san, I could have my photo taken without being afraid!
+0011 | ...Still a little way to go, I guess? But we got a photo that'll lead to the next one!

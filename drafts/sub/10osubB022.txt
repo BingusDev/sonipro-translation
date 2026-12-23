@@ -1,0 +1,41 @@
+@file sub/10osubB022
+# Chaotic Rush: training in hierarchy. Sonico has to teach a "junior" (a plant) some manners, and shouts him unconscious.
+0000 | Let's go to Kamijou-san's club today.
+0001 | Yeah, sure. I'll teach ya plenty, on my home turf.
+0002 | Yes, I look forward to working with you!
+0003 | Your trainin' today is "gettin' sensitive to who's above who."
+0004 | Who's above who...?
+0005 | Yeah. Idols are like an animal pack. Know your rank in it, and how to act toward each one.
+0006 | Yes! I think that respecting your seniors is important, too!
+0007 | Not just respect. You ain't green anymore, either. You've got juniors now. Tighten 'em up proper.
+0007 ! シメる: slang for putting someone in their place; literally "to tighten" or "to close".
+0008 | T-tighten? Has something come loose?
+0009 | Not that. I'm tellin' ya to teach 'em the right attitude for a junior.
+0010 | G-got it! I'll give it a try!
+0011 | I wonder if Sonico-chan will be all right...
+0012 | Don't worry, she'll be fine. Well, just watch.
+0013 | Ah, you're the newcomer, aren't you! Good morning! I look forward to working with you today!
+0014 | U-um... Good morning! C-can you hear me...?
+0015 | Um... Hello...?
+0016 | Ah! I can't see it behind the hair, but maybe there are earphones, with music playing...?
+0017 | B-but... then we can't go over the work... Uuu, wh-what should I do?
+0018 | Mmm, mmmmm...
+0019 | N-now I have to speak up properly as the senior, just like Kamijou-san advised me!
+0020 | W-well then, ummm, close to the ear... Excuse me...
+0021 | Ready, aaand!
+0022 | HIYAAAAAAAAAAAAH!! CAN YOU HEAR MEEEEEE!?
+0023 | Huh? Wawa! Y-you've collapsed! W-was my voice... maybe too loud...?
+0024 | I'm s-sorry...! Um, hello... Helloooo!
+0025 | Sonico, nice work. Knockin' out a junior with one good shout.
+0026 | Uuu, I did something really terrible...
+0027 | Aah, relax. That one's a plant.
+0027 ! サクラ: a planted accomplice; Sonico hears "cherry blossom".
+0028 | A... plant...? That was a plant...?
+0029 | To get ya to act like a proper senior, Sonico, I had 'em cop an attitude on purpose.
+0030 | S-so that's what it was... Thank goodness...
+0031 | Didn't expect 'em to pass out from shock, though.
+0032 | I'm r-really so sorry...
+0033 | What're ya scared for? You cleared your own trainin' fair and square. Be proud of it.
+0034 | I-is that so...?
+0035 | It is. Your voice has gotten louder, too... It's just as Kamijou-san says, you can have confidence.
+0036 | Wh-when you say that... thank you very much!

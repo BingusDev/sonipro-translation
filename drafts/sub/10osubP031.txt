@@ -1,0 +1,49 @@
+@file sub/10osubP031
+# Nyan Q: special training in sleeping, taught by cats. Really it is Hibiki's way of making Sonico rest.
+0000 | Let's go to Nyan Q today.
+0001 | Then we can play lots and lots with the kitties again!
+0002 | Too bad! That's not how it's going to be!
+0003 | Today at Nyan Q, there's some special training that I really want you to master, Sonico-san!
+0004 | S... special training...?
+0005 | Komatsuri-san, Producer, hello.
+0006 | HELLOOOOO!!
+0007 | And Sonico-san, too... Ara ara~? Are you feeling a little low~?
+0008 | Y... yes, actually... We came all this way, but...
+0009 | Komatsuri-san told me... that I can't play with the kitties...
+0010 | Mmm, Komatsuri-san, why would you be so mean?
+0011 | I'm not being mean. It's all for the sake of Sonico-san's future!
+0012 | Her future?
+0013 | Yes! From here on, Sonico-san's days are going to be even busier than they've been.
+0014 | What matters then is to get proper sleep, no matter how much pressure you're under!
+0015 | Sleep...?
+0016 | Luckily, we have sleep professionals right here: the cats!
+0017 | If you follow their example and sleep soundly, you'll recover your strength in any situation!
+0018 | Th... that's true, Komatsuri-san might be right...
+0019 | Now, Sonico-san! Right in the middle of the cats, sleep like a log with all your might!
+0020 | G-got it, I'll give it a try!
+0021 | I said so, but... I can't get sleepy... I keep thinking I have to sleep, and I get so anxious...
+0022 | And when I think that I'm surrounded by cute kitties...
+0023 | Sonico-san~, there's no need to be nervous~. Look~, just feel as if you were one of them, too.
+0024 | One... of them...?
+0025 | Yes~, look, Torosuke at your feet has already fallen asleep~. Sleeping is a cat's job, after all~.
+0026 | So~, you, too, Sonico-san, together with them~...
+0027 | Me, too... together...?
+0028 | Yes~. The world of dreams~ is already right there~. Maybe~, this already is the world of dreams~...
+0029 | Sonico-san~... Good night~...
+0030 | Good... night...
+0031 | ...Sonico-chan, are you asleep?
+0032 | It looks like it! The plan was a success!
+0033 | The plan?
+0034 | Yes! It's no lie that this is sleep training... but this time, there's a more important goal!
+0035 | A goal? What did you do this for?
+0036 | A child who sleeps well grows well!!
+0037 | So they've said since ancient times! Sonico-san's already well grown, and if she grows even more...!
+0038 | She'll be an ogre with an iron club!!
+0038 ! 鬼に金棒: "giving an ogre an iron club", making someone strong unbeatable.
+0039 | I see~, so that's what it was~.
+0040 | Besides, Sonico-san has been trying a little too hard lately! So I thought she needed a rest like this, too!
+0041 | I agree with that. Komatsuri-san, thank you for this good opportunity.
+0042 | No, no, you're welcome!
+0043 | Still...
+0044 | Zzz... zzz... zzz... zzz...
+0045 | What a cute sleeping face.

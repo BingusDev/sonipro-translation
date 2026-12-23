@@ -1,0 +1,42 @@
+@file sub/10osubW012
+# JET RECORDS: practicing snap comments for TV on a terrible cover song. Hibiki gives the model answer.
+0000 | Let's go to JET RECORDS today.
+0001 | Yes, that's a lovely idea~. There's something I'd like Sonico-san to try at the listening corner~.
+0002 | Something to try at the listening corner...?
+0003 | Welcome, Sonico-san!
+0004 | Hello, Komatsuri-san!
+0005 | May we borrow the listening corner for a little while today~?
+0006 | The listening corner? What in the world are you going to do!?
+0007 | Well~, Sonico-san may be on variety shows someday, so she should be able to make snap comments~.
+0008 | S-snap comments...?
+0009 | Yes~. When something tastes delicious, "It's a kaleidoscope of flavors~!" That thing~.
+0010 | I see! Food would be hard right away, so first, it's the field that Sonico-chan is good at...
+0011 | Ufufufu. Well then, let's get started right away~.
+0012 | Yes!
+0013 | I'll do my best!
+0014 | Wait, you, too, Komatsuri-san!?
+0015 | What are you saying~? You're doing it together with us, Producer~.
+0016 | Huh? I-I am...?
+0017 | Yes~. Music, start~!
+0018 | ......
+0019 | ......
+0020 | ......
+0021 | U-um... this is... well...
+0022 | This is... awful.
+0023 | To give that famous song such an awful cover... Couldn't you call it a desecration of the original...?
+0024 | Yes, you fail~!
+0025 | Huh?
+0026 | Listen~, this is a test of how you convey your impressions to everyone in front of the TV~.
+0027 | Please never say anything that could offend~. So, Komatsuri-san, the model answer~.
+0028 | In a word! I feel its spirit!
+0029 | Its spirit?
+0030 | Yes! The original is so famous! So great! And so beautifully perfect! An ordinary cover can't match it!
+0031 | So what did the artist and staff think of? To polish their originality! Their weapons! Their fangs!
+0032 | Did the attempt succeed!? That's up to each listener! Some may well call the challenge a failure!
+0033 | But! Either way, from the bottom of my heart, I applaud them for taking on this reckless battle!
+0034 | Yes, well done~. Clap, clap, clap~.
+0035 | I see... It's all in how you put it, huh.
+0036 | Th-that's amazing, Komatsuri-san! You put that hazy feeling into words so clearly!
+0037 | Serving customers is my life! Leave the recommendations to me!
+0038 | Let's do our best, Sonico-san, so that you can comment like Komatsuri-san, too~.
+0039 | Yes!

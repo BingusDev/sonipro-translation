@@ -1,0 +1,41 @@
+@file sub/10osubW033
+# Nyan Q: Miyako's kiwi macarons. Kiwis are related to catnip, and the cats get drunk and show their other side.
+0000 | Let's go to Myako-san's place.
+0001 | Oooh~! That means we can play with the kitties!
+0002 | Yes~. Take your time playing with the little ones and relax today~.
+0003 | Hello, kitties!
+0004 | Meow, meow, meow!
+0005 | Ara ara, ufufufufu~. These little ones seem to be very happy that you've come, too, Sonico-san~.
+0006 | Thank you very much! I'm very happy, too!
+0007 | It's true. You rarely get to see Sonico-chan's smile this relaxed anywhere else.
+0008 | Then today, let's make everyone relax even mooore with my special macarons~.
+0009 | Whaaat!? Your special macarons, Myako-san!?
+0010 | Yes~. They have a special flavoring, so that both people and these little ones can eat them~.
+0011 | O-oh my... So I can enjoy them together with the kitties...! I-it's like a dream...!
+0012 | Oh... M-may I have some, too?
+0013 | Of course you may~. Now then, everyone, help yourselves~.
+0014 | Yes, thanks for the food! Munch, munch... munch, munch... Mmmmm!!
+0015 | Th-they're delicious... So delicious. Aren't they, Producer?
+0016 | Yeah. There's a little tartness in the sweetness. It's a nice accent. Is it kiwi?
+0017 | Yes~, that's right~. By the way, Producer, do you know which plant family the kiwi belongs to~?
+0018 | Huh...? Even if you ask me that out of the blue... Sonico-chan, do you know?
+0019 | Mmm, I'm sorry... I've never heard...
+0020 | Actually~, the kiwi belongs to the same family as silver vine~.
+0020 ! マタタビ (silver vine): a plant that acts on cats like catnip, only more strongly.
+0021 | Silver vine?
+0022 | Um... the one that kitties love...?
+0023 | Wawa! S-Sonico-chan! At your feet!
+0024 | Fwaah! The kitties that ate the k-kiwi macarons... are rolling on the floor as if they were drunk!
+0025 | Th-this is the same reaction as when kitties eat silver vine...!
+0026 | You really are something, Sonico-san~.
+0027 | Wawa! They've started a fight over there!
+0028 | Ufufufufu. Today, I'll show you plenty of the hidden face of these little ones who are always so cute~.
+0029 | The kitties of Nyan Q always get along... T-to think that they have such a fierce side...
+0030 | I-I was surprised...
+0031 | Do you dislike them now~?
+0032 | N-no! I got to see a new side of them, so I've come to love them even more!
+0033 | I see. It's the same with you, Sonico-chan.
+0034 | Huh... The same with me?
+0035 | By showing a new side of yourself, you can grab your fans' hearts even more.
+0036 | So don't be afraid, and let's put your new self forward.
+0037 | Y... yes, I'll give it a try!

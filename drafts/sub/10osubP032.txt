@@ -1,0 +1,31 @@
+@file sub/10osubP032
+# Nyan Q: Hibiki challenges Miyako to Hyakunin Isshu cards, a game of speed, and is shut out.
+0000 | All right, shall we go to Nyan Q?
+0001 | Yes, Myako-san's place!
+0002 | And so, it's a showdown!
+0003 | A sh-showdown...?
+0004 | Hold on, Komatsuri-san? You're going so fast that I can't follow!
+0005 | I simply can't stand it! That powa-powa, slow-motion time of Myako-san's!
+0006 | And so, now is the time to settle it! I will challenge Myako-san directly!
+0007 | A challenge? How do you mean to decide the winner?
+0008 | Fufufu, that's...!
+0009 | We'll compete at Hyakunin Isshu!
+0009 ! 百人一首: one hundred classical poems on cards. When a poem is read out, the fastest hand takes its card.
+0010 | Ara ara~, how nice~. I feel like playing it from time to time, too~.
+0011 | Have you played it before, Myako-san?
+0012 | Yes~, my mother was fond of it~.
+0013 | Fufufu! Then I don't need to hold back! I'll show you my super speed!
+0014 | Now, Sonico-san! Read them out!
+0015 | Y-yes! Th-then, here I go!
+0016 | "At Naniwa Bay, the flowers bloom, hidden all winter"...
+0016 ! 難波津の歌: the poem traditionally read before a match begins.
+0017 | There~. And that was the last one~.
+0018 | A sh-shutout... I've been shut out!?
+0019 | Ufufufufu~.
+0020 | Uuu, wh-why... did it come to this...?
+0021 | U-um, could it be... a helicopter!
+0022 | A helicopter?
+0023 | Yes... A helicopter's blades spin very fast, but they look slooow... Maybe Myako-san is like that, too...
+0024 | I-I see! At first glance, Myako-san seems slow, but in truth she was moving at ultra-high speed!
+0025 | That must be it!
+0026 | I th-think that's jumping to conclusions, too...

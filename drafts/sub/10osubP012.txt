@@ -1,0 +1,30 @@
+@file sub/10osubP012
+# JET RECORDS: stage talk starts with a greeting. Sonico learns to greet customers in every language.
+0000 | I'm thinking of going to Komatsuri-san's store today.
+0001 | Thank you very much for visiting JET RECORDS! We look forward to seeing you again!
+0002 | That's too early! We haven't even left the office yet, let alone finished shopping.
+0003 | And besides, we're not going there to buy CDs in the first place.
+0004 | Huh? We aren't?
+0005 | You'll improve your stage talk skills by talking with the customers. That's our goal this time.
+0006 | Yes! Communicating with the customer is the first step in serving them!
+0007 | G-got it! Komatsuri-san, please teach me!
+0008 | Then, Sonico-san! It may be presumptuous of me, but I'll teach you the right attitude!
+0009 | Serving customers starts with a greeting!
+0010 | Serving customers... starts with a greeting...?
+0011 | That's right! The first step in connecting hearts is words! And the first step in words is a greeting!
+0012 | I-I see...
+0013 | Now then, try actually greeting that customer over there! Let's go, Sonico-san!
+0014 | Y-yes, u-um, well...
+0015 | Welcome!
+0016 | ......
+0017 | K-Komatsuri-san... They didn't greet me back...
+0018 | Look closely, Sonico-san! That's not a Japanese person!
+0019 | Oh! Th-that's true... The music they're holding is from India, too!
+0020 | Which means... NAMASTE!
+0021 | Oh, they properly greeted her back! Just what I'd expect from Komatsuri-san!
+0022 | Now, let's keep this up, on and on!!
+0023 | Ciao! Bonjour! Guten Tag! Zdravstvuyte! Jambo!
+0024 | Sonico-chan... You can greet people in all sorts of languages now.
+0025 | Yes! Now it's all right, whatever country the people who come to my live shows are from!
+0026 | Then! Aim for a world tour!
+0027 | I-I'll do my best!

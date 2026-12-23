@@ -1,0 +1,5 @@
+# sub/10* (side stories, chapter 10, Pink, White and Black routes)
+- **10 jobs:** a music magazine shoot with the editor who speaks in bursts (Pink: "laid bare"; Black: the "preemptive strike" / "teacher strike" pun) and the solo live show planned by the event producer.
+- **10 outings:** JET RECORDS (Pink: serving customers, a surprise graduation; White: Hibiki's handshake event; Black: a scooter "stolen" in a rebellious phase, the magic trick with big ears, the wish for a song), Chaotic Rush (Black: the staged fight, the "junior" who faints, the non-alcoholic cocktail), Nyan Q (Black: Miyako tames Kurumi, the tearful animal video, the grudge match with Butcher).
+- **10 day off (10sub?010):** the Producer dreams of three Sonicos, she insists he rest, and they go to the sea. Pink: stretching, beach volleyball, yakisoba. White: Himeji Castle in sand, shaved ice, a starfish. Black: seaweed, watermelon splitting, a horsefly. The opening and the sunset are the same in all three.
+- **Puns kept with notes:** seaweed / "saw weeds" (Black day off), "lick" (Kurumi and Miyako), "tighten 'em up".

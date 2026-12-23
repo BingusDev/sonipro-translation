@@ -1,0 +1,13 @@
+@file sub/10gsubP015
+# After the shoot, poor result.
+0000 | Thank you for today!
+0001 | Good work today! Mmm, Super Sonico-chan is still mysterious! I'd love to expose her secret someday!
+0002 | Oh... so I wasn't really laid bare...!?
+0003 | Yes! But that's charming in its own way! Why not start out by showing her as mysterious?
+0004 | But next time! I'll get much, much closer to your true face, Sonico-san!
+0005 | N-next time...! I look forward to working with you!
+0006 | THAT'S! TEASING! PLAY!
+0007 | Auu... O-oh, no... I w-wasn't doing anything like that...
+0008 | But it turned out all right in the end...
+0009 | Next time, I'd like us to be able to show a more natural Sonico-chan.
+0010 | Oh... yes! I'll do my best, too, to be able to show my natural face much, much more...!

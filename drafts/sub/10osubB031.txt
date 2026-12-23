@@ -1,0 +1,36 @@
+@file sub/10osubB031
+# Nyan Q: Miyako tames Kurumi. "Paw." "Yeah."
+0000 | Let's go to Nyan Q today.
+0001 | Yes! I can't wait to see the kitties!
+0002 | Ugh... But Myako's gonna be there again.
+0003 | Well, of course she... U-um, Kamijou-san, you look so, so grim. Is something the matter...?
+0004 | Ahh? What? You sayin' I'm scared?
+0005 | Huh!? N-no, that's not what I...
+0006 | All right, then let's go to Myako-san's place.
+0007 | Y-yeah. I'll do it, all right.
+0008 | Oh my~, Sonico-san~. Welcome~.
+0009 | Hello, Myako-san!
+0010 | Hello to you, too, Kamijou-san~.
+0011 | Y-y-yeah! Y-y-you think ya can lick me!?
+0011 ! 舐めてんのか: "are you looking down on me?"; literally "are you licking me?", which Miyako takes at its word.
+0012 | Ara ara~. Kamijou-san, do you want to give me a lick, lick~?
+0013 | Huh? Wh-wh-wh-whaaaaaat?
+0014 | You're like a little doggy, as cute as ever~.
+0015 | Q-quit messin' with me! What part of me's a dog...
+0016 | Paw.
+0017 | Yeah.
+0018 | O-oh my! Kamijou-san has...! She put her hand on Myako-san's!
+0019 | However you look at it, that's a dog giving its paw...
+0020 | ......!!
+0021 | Ara ara, you've turned bright red. How cute~.
+0022 | L-l-like I said, quit doin' that...!
+0023 | Yes, there, there~.
+0024 | Fweeeeh...
+0025 | O-oh my! The moment she was petted, Kamijou-san's face suddenly looked so blissful...
+0026 | And her tail's wagging so hard... To do that to Kamijou-san, of all people... Myako-san is terrifying!
+0027 | U-um, Kamijou-san? Are you... all right?
+0028 | Y... yeah!
+0029 | I'm a lone wolf. This kinda place don't suit me.
+0030 | More like a dog than a wolf...
+0031 | Ahh?
+0032 | I-I'm sorry...

@@ -1,0 +1,30 @@
+@file sub/10osubB013
+# JET RECORDS: "the customer is God", so Sonico offers to grant Hibiki a wish. She asks for a song.
+0000 | Let's go to JET RECORDS.
+0001 | Komatsuri-san's place, right?
+0002 | All right, Sonico. Today's trainin' is lookin' down on Komatsuri!
+0003 | Uuu, I-I'm not very good at that sort of thing...
+0004 | Listen, Sonico. "The customer is God." Just stand tall, and you're good.
+0005 | The customer... is God...?
+0006 | Well, it just means that it's okay to have that kind of attitude. Not that you can do as you please, okay?
+0007 | Y-yes, ummm... Anyway, I'll give it a try!
+0008 | Welcome! Sonico-san!!
+0009 | Komatsuri-san, do you have a wish?
+0010 | A w-wish... you say?
+0011 | Yes... I was told that I'm God, so I thought that God should grant everyone's wishes...!
+0012 | Please turn my one wish into A HUNDRED!
+0013 | ...A h-hundred... of them?
+0014 | YES! Is that cheating? OF COURSE IT IS! I'm sorry! But I just had to say it once in my life!
+0015 | Y-yes...
+0016 | PLEASE MAKE MY CHEST BIGGER!!
+0017 | Whaaat!?
+0018 | I did think of asking for that eternal wish of women! BUT! If it's you, Sonico-san, it has to be THIS!
+0019 | PLEASE SING A SONG!
+0020 | S... sing... A song is all right...?
+0021 | Yes! Please, by all means, let everyone in the store hear your voice, Sonico-san!
+0022 | It turned into a surprise in-store live show.
+0023 | Yes! Everyone seemed to enjoy it, so I'm glad!
+0024 | Well, it ain't what I had in mind, but if ya count stealin' the customers' hearts, you did great.
+0025 | Oh... Th-thank you very much! This is thanks to your guidance, too, Kamijou-san!
+0026 | I-I didn't do nothin'.
+0027 | Yeah, it looks like Kamijou-san is happy, too. I'm glad.

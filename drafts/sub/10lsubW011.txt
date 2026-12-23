@@ -1,0 +1,17 @@
+@file sub/10lsubW011
+# After the live show, great result. Even the event producer is smitten.
+0000 | Ehehe~! Everyooone! We'll meet again, won't we~? Bye-bye~!
+0001 | Wawawa! Thank you for today~!
+0002 | My, that was a wonderful stage...! The whole audience is Sonico-chan's captive now.
+0003 | And I must say, I am, too... Excuse me! Could I have your autograph!?
+0004 | Huh... oh, y-yes~! Of course you can~! Scribble, scribble~... there!
+0005 | Aah, thank you very much! By all means, let me plan another event! I look forward to working with you!
+0006 | No, no~! Please, I look forward to working with you again, too~!
+0007 | Ufufufu... Even the client is head over heels for Sonico-san's heart~.
+0008 | Auu... Um, h-head over heels...?
+0009 | Mmm!
+0010 | But you know, Sonico-chan! The one who's most head over heels for you is me!
+0011 | Oh... y... yes! Thank you very much...!
+0012 | I'm head over heels for you, too, Producer!
+0013 | Huh? Whaaat!?
+0014 | Ehehe~... I'll keep doing my best, so that I can answer your feelings, Producer!

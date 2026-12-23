@@ -1,0 +1,32 @@
+@file sub/10osubP022
+# Chaotic Rush: homework, make Kurumi's heart pound. She says it will, when Sonico sings at Bay Fest.
+0000 | Let's go to Chaotic Rush today.
+0001 | Ooh! Kamijou-san's place! Sonico-san! I'd like to give you some homework!
+0002 | H-homework...?
+0003 | Yes! And the task is, in a word! "Make Kamijou-san's heart pound"!
+0004 | Kamijou-san is always calm and contrary! Somehow, make her heart pound with excitement!
+0005 | If you can do that, Sonico-san, you'll make your fans' hearts go thump-thump at any venue!
+0006 | Oh... yes, if I could get Kamijou-san excited, I feel like any live show would go well!
+0007 | But... will you really be able to make Kamijou-san's heart pound?
+0008 | Hey, Sonico.
+0009 | H-hello, hello, Kamijou-san!
+0010 | What's up? You're kinda stiff as a board.
+0011 | U-um! W-well! Uuu, it's n-no good, what should I do...?
+0012 | Sonico-san! FIGHT!
+0013 | It looks more like Sonico-chan's the one whose heart is pounding from nerves...
+0014 | Oh, um, well... May I ask you one question?
+0015 | Yeah, what is it?
+0016 | U-um... Kamijou-san, does your heart ever pound?
+0017 | ...What's this, all of a sudden?
+0018 | N-no, there's no particular reason, but...
+0019 | Well, whatever. Lemme see. My heart pounds sometimes, too.
+0020 | ...Not that I get scared or anything.
+0021 | I-I know! You're not someone who would flinch at anything, Kamijou-san...!
+0022 | It's more like when someone I'm rootin' for is in a pinch. That gets my heart poundin'.
+0023 | Someone you're rooting for...?
+0024 | Like, for example... Sonico.
+0025 | When you get into Bay Fest and sing your song in front of a full house... I guess.
+0026 | When I...!
+0027 | G-got it! I'll do my best to sing with all my might at Bay Fest and make your heart pound, Kamijou-san!
+0028 | Mmmm... So making it pound right now will have to wait...
+0029 | Well, that's all right. Make her heart pound at the real show, and then let her breathe a sigh of relief.

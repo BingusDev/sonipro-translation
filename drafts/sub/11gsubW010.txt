@@ -1,0 +1,19 @@
+@file sub/11gsubW010
+# Gravure job: the cover of a fashion magazine, with a "fresh" Sonico.
+0000 | Thank you very much for the job today! I humbly look forward to working with you!
+0001 | Yes, likewise.
+0002 | Today is the cover of a fashion magazine. Our magazine's sales depend on your photo.
+0003 | Don't do a half-hearted job just because you're an idol.
+0004 | Hyauu...
+0005 | Yes, of course~.
+0006 | Sonico-san will catch the readers' hearts with her fresh fashion sense~.
+0007 | Y-yes~, I'll do my very best to be fresh! Um, please...
+0008 | Yes, that's the spirit. Show me something new, as befits a newcomer.
+0009 | The theme is the pursuit of "＜３＞Pop＜３＞."
+0010 | The theme is the pursuit of "＜３＞Gorgeous＜３＞."
+0011 | The theme is the pursuit of "＜３＞Wild＜３＞."
+0012 | Understood, ma'am!
+0013 | But with "＜３＞（課題２）＜３＞" on top of that, your charm might stand out even more, Sonico-chan.
+0014 | Yes... Thank you very much for always supporting me...!
+0015 | Uuu, I hope that I can catch the readers' hearts with the cover...
+0016 | Please...! Will you watch over the fresh me to the end...!

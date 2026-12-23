@@ -1,0 +1,36 @@
+@file sub/10osubW021
+# Chaotic Rush: Miyako's homemade beef jerky, and Kurumi made to "wait" like a dog.
+0000 | Shall we go to Chaotic Rush today?
+0001 | Yes, Kamijou-san's club~!
+0002 | Actually, I've prepared a snack that's perfect for Kamijou-san today~.
+0003 | A perfect... snack?
+0004 | Hello, Kamijou-san!
+0005 | Hey, Sonico. And...
+0006 | Hello~.
+0007 | ...Myako, huh. What're ya here for?
+0008 | Well, actually, I made a snack, and I thought that we could all have some~.
+0009 | A snack? Not really interested.
+0010 | You never know until you try! Kamijou-san...!
+0011 | I hate sweet stuff. No way a snack from a sweet thing like you is gonna suit my taste.
+0012 | Ufufufu~. Snacks aren't always sweet, you know~.
+0013 | Huh? Th-that's...! Beef jerky!?
+0014 | Yes~. I was given some good meat, so I tried making it myself~. Would you like some, Kamijou-san?
+0015 | H-h-h-huuuh? D-d-do I look like I w-wanna eat beef jerky or somethin'?
+0016 | V... very much so...
+0017 | And your tail's wagging like crazy.
+0018 | Now then, let's all have some~. Here you are.
+0019 | Waah~! What delicious-looking beef jerky~!
+0020 | G-guess there's no helpin' it. If ya insist that much... I-I'll eat it for ya.
+0021 | Th-thanks for the f...
+0022 | Wait!
+0023 | Ah!
+0024 | ........................................\n........................................\n........................................
+0025 | ........................................\n........................................\n........................................
+0026 | ........................................\n........................................\n..............................Wait.
+0027 | ........................................\n........................................\n........................................
+0028 | ........................................\n........................................\n..............................Okay.
+0029 | Woof!
+0030 | Huh?
+0031 | Huh?
+0032 | Ah.
+0033 | Ufufufufufu~...

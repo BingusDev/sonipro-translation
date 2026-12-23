@@ -1,0 +1,15 @@
+@file sub/11gsubW013
+# After the shoot, decent result.
+0000 | There... Thank you for today...!
+0001 | Yes, good work today. Mm, not bad.
+0002 | We've got a photo that properly captures the trends of the times, one that everyone will look up to.
+0003 | Waah... Oh... thank you very much!
+0004 | I should be thanking you. Yes, my magazine-making skills are itching to get to work.
+0005 | I'll be calling on you again. I look forward to working with you then.
+0006 | Y-yes, please, I look forward to working with you from now on, too...
+0007 | Mmm, Sonico-san, they took an extra cute photo of you~.
+0008 | I'm sure that everyone will look up to you~.
+0009 | U-um... when you praise me that much... well, it's a little embarrassing...
+0010 | There's nothing to be embarrassed about! You're an idol, Sonico-chan.
+0011 | Stick your chest out, BAM!
+0012 | Uuu... That's somehow... auu...

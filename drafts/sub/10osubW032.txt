@@ -1,0 +1,36 @@
+@file sub/10osubW032
+# Nyan Q: Miyako uses Sonico as a taster, because she herself has put on weight.
+0000 | All right, shall we go to Nyan Q?
+0001 | Yes, Myako-san's café!
+0002 | Today, there's something I'd really like your help with, Sonico-san~.
+0003 | Y... yes! If it's something that I can help with, I'll do anything!
+0004 | Yes~. You said "anything" just now, didn't you~?
+0005 | Huh? Th-that's... I did say it...
+0006 | M-Myako-san? If you do anything too cruel, I'll stop you with all my might, okay?
+0007 | I won't do anything cruel~.
+0008 | I'll only do something delicious~.
+0009 | Something... delicious...?
+0010 | Munch, munch, munch... Mmmmm! It's delicious~!
+0011 | Yes~. The strawberry torte passes, too~.
+0012 | Um... Miyako-san? What in the world is this...?
+0013 | Just like idols can't rely on cuteness alone, but need singing, dancing, and talk, too~.
+0014 | Nyan Q needs more than these little ones' cuteness, too~. Our coffee and sweets must be weapons~.
+0015 | I see, that's why...
+0016 | Munch, munch, mmmmm! This peach and kiwi roll cake is so, so delicious, too~!
+0017 | Yes, then how about this one~?
+0018 | Wawa, shaved ice with brown sugar syrup and soybean flour! Mmm~, it's perfect for the hot season~!
+0019 | But why go out of your way to ask Sonico-chan?
+0020 | U-um~, actually~...
+0021 | Actually...?
+0022 | I ate so many sweet things~ that my weight... went up~.
+0023 | ...Sonico-chan!?
+0024 | Y... yesh? Gulp. Want some, Producer~? Triple cream puffs! I could eat any number of them~!
+0025 | N-no, stop! Even if it's work, if you eat any more than that, your weight!
+0026 | My... weight?
+0027 | Awawawawa~! I-I've done it now! I did ＜１＞s-something terrible＜１＞...!
+0028 | Ara ara, you've noticed~.
+0029 | Myako-san!
+0030 | Well then, to burn off those calories, we'll have to start dance lessons~.
+0031 | Y... yes! I'll do my best to burn off the fat!
+0032 | Ufufufu~. You'll practice with all your might, so it all turned out all right in the end~.
+0033 | H-hmm... Somehow, I feel like we were used...

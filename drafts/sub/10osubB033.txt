@@ -1,0 +1,41 @@
+@file sub/10osubB033
+# Nyan Q: Kurumi's grudge match with the cat Butcher, fated rivals. Sonico hopes to be friends with Bellstar one day.
+0000 | Let's go to Myako-san's place.
+0001 | Oooh~! Nyan Q! That means that I'll see the kitties again...!
+0002 | No. You got it wrong.
+0003 | K-Kamijou-san...?
+0004 | This is a fight to the death. ...Right, Producer?
+0005 | I... it is?
+0006 | Oh my, Sonico-san. Welcome~.
+0007 | H-hello, Myako-san...!
+0008 | Yo, bring 'im out.
+0009 | Oh my~? What's the matter~, breathing so hard like that~?
+0010 | A one-on-one.
+0011 | O-one-on-one...?
+0012 | A grudge match. There's someone I gotta beat, no matter what.
+0013 | Well, there's no helping it, then~. Come ooon, Butcher, come on out~.
+0014 | Meow, meow, meow-meow-meow!
+0015 | Wawawawa! The cage over there is opening...!
+0016 | B-Butcher? That's less a cat than a tiger... I-it's just like... a wild beast!
+0017 | B-but why do the two of them have to fight...!
+0018 | What reason... could there possibly be...?
+0019 | I noticed it the moment I first set foot in this place.
+0020 | He's my fated rival... Him and me, we're like cats and dogs.
+0020 ! 犬猿の仲: "like dogs and monkeys", sworn enemies.
+0021 | Butcher says that he feels the same~.
+0022 | But, a fight is just...
+0023 | Don't stop me, Sonico. There're times when ya gotta do it, no matter what.
+0024 | Here I come, Butcher!
+0025 | K-Kamijou-saaan...!!
+0026 | Hey, come on, quit it, I said quit it.
+0027 | She says that, but... the tail on her head's wagging so hard.
+0028 | And they were fighting so much until just now...
+0029 | Now it looks like they're happily playing together...!
+0030 | Ara ara ara~. Isn't it nice that you've made a friend~? Butcher?
+0031 | Even if you fight, even as fated rivals, go at it with all you've got, and maybe you can be friends later.
+0032 | U-ummm... In that case... um...
+0033 | Will I be able to be friends with Bellstar-san, too, someday...?
+0034 | ...Yeah.
+0035 | Someday, I'm sure that you'll be able to get along just like that, don't you think?
+0036 | But for that, you'll have to hit Bellstar with every last bit of strength you have.
+0037 | Y... yes! When that time comes, I'll go at it with all my might!

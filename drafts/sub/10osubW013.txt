@@ -1,0 +1,24 @@
+@file sub/10osubW013
+# JET RECORDS: watching a senior idol's handshake event.
+0000 | Let's go to JET RECORDS.
+0001 | Komatsuri-san's place! I'm so looking forward to hearing new music again today!
+0002 | No... Today, we're not going there as customers.
+0003 | Huh? Not as customers?
+0004 | Yes~. Today, there's a handshake event~.
+0005 | A h-handshake event? D-did we have that on the schedule...?
+0006 | You've never done a handshake event before, Sonico-chan, so of course you're surprised.
+0007 | But it's all right. You're not the one shaking hands, Sonico-chan. We're going to watch a senior idol's event.
+0008 | I'm sure that there are many things to learn from it~.
+0009 | Yes! Everyone, would you please line up in the order of your numbered tickets!
+0010 | Oooh... So this is a handshake event...
+0011 | Komatsuri-san looks so full of life, doesn't she?
+0012 | Y-yes, Komatsuri-san is so fired up... but I can feel the customers are even more nervous...!
+0013 | Yes~. After all, they get to really touch the idol they adore, just for a moment~.
+0014 | They must feel like they're staking everything on this moment~!
+0015 | Uuu... I m-may have been underestimating handshake events...
+0016 | Look, Sonico-san. It seems the handshake event has started~.
+0017 | Look them firmly in the face... Ufufufu. Shake hands as if to carve a lifelong memory in that moment~.
+0018 | Amazing... It's a serious match, not only for the fans, but for the idol, too!
+0019 | True... It's one time per person, so you must face them more seriously than at any other event.
+0020 | I want to face each and every person seriously like that, too!
+0021 | Ufufufu. Let's not forget that feeling from here on, either, Sonico-san~.

@@ -1,0 +1,17 @@
+@file sub/10gsubB013
+# After the shoot, decent result.
+0000 | Ummm, how did I do?
+0001 | G-good work today! My, that's wonderful! We got a photo that packs a real punch!
+0002 | P-punch... I-it's all ri... ...Yes, didn't you~!
+0003 | Yes! I hope that we can get this impact across to everyone!
+0004 | I'm looking forward to Bay Fest, too!
+0005 | Leave it to me! Next time will be waaay more exciting and more shocking!
+0006 | Yeah, that was pretty good. Packed a punch.
+0007 | ...Uuu... ah... um... Was that... really all right...?
+0008 | Huh? What's wrong, Sonico-chan? Your face has been red this whole time...
+0009 | U-um, you see...? Well... could it be that my... ...got captured in the photo...!
+0010 | ...Sonico-chan, you've got the wrong idea.
+0011 | "Packs a punch" doesn't mean that your panties showed for a second, you know?
+0011 ! パンチ (punch) sounds like パンツ (panties).
+0012 | I... is that so!?
+0013 | Th-thank goodness~...

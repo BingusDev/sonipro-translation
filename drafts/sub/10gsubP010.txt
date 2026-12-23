@@ -1,0 +1,19 @@
+@file sub/10gsubP010
+# Gravure job: a music magazine wants to lay bare the true face of the "Cinderella girl" who made it into Bay Fest.
+0000 | I look forward to working with you today!
+0001 | Yes! I look forward to working with you!
+0002 | Congratulations! On making it into Bay Fest! I'm an editor! At a music magazine!
+0003 | Today! I'd like to photograph the true face! Of the Cinderella girl who slid in and grabbed her ticket!
+0004 | IT'S HERE, IT'S HERE, IT'S HEEEERE!!
+0005 | A feature in a music magazine at last, Sonico-san! Let's lay your true face bare! BAM! KABOOM!
+0006 | B-bare... If that will make everyone happy, I'll do my best!
+0007 | You write it "red"! "Naked"! And then "naked" again! And you read it "bare"!
+0007 ! 赤裸々: "candid, laid bare", written with the characters for "red" and "naked" (doubled).
+0008 | ...I'll do my best!
+0009 | That's right! If I could capture you laid bare on camera, Sonico-san!
+0010 | This time! I'd like to emphasize your "＜３＞Pop!＜３＞" side, Sonico-san!
+0011 | This time! I'd like to emphasize your "＜３＞Gorgeous!＜３＞" side, Sonico-san!
+0012 | This time! I'd like to emphasize your "＜３＞Wild!＜３＞" side, Sonico-san!
+0013 | Yeah, and if a "＜３＞（課題２）＜３＞" feeling comes across on top of that, it'll be perfect.
+0014 | I see... Got it!
+0015 | It's a little embarrassing, but... Bare! I'll do it!

@@ -1,0 +1,17 @@
+@file sub/11gsubP015
+# After the shoot, poor result.
+0000 | Th... thank you for today...!
+0001 | Mmm, well. I suppose this will have to do.
+0002 | Well, the feature inside will make up for it somehow.
+0003 | U... um, I did the very best I could, but... I'm so sorry!
+0004 | Oh, don't worry about it. I'm used to this kind of thing. In the bookshop, a pro's work will surprise you.
+0005 | Well then, if you'll excuse me.
+0006 | Y-yes... I'm counting on you!
+0007 | ...U-um...
+0008 | Don-don-don't mind! Sonico-san, there's nothing to feel bad about!
+0008 ! ドンマイ ("don't mind"): Japanese English for "never mind!".
+0009 | Sales aren't everything for a magazine! What matters is how much it touched the readers' hearts!
+0010 | K-Komatsuri-san...
+0011 | It's all right. I'm sure it'll convey your charm to those who can see it, Sonico-chan.
+0012 | You, too, Producer... Thank you very much!
+0013 | Uuu, all right, I'll cheer up and do my best~! Hiyaaah~!

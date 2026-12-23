@@ -1,0 +1,201 @@
+@file sub/10subP010
+# Day off: the Producer dreams of three Sonicos and is worn out; Sonico makes HIM rest, at the sea. Stretching (＜３＞back＜３＞),
+# beach volleyball (＜３＞right hand＜３＞), yakisoba (＜３＞nose＜３＞), and at sunset she sees through him.
+0000 | Fufu... Produceeer?
+0001 | Ehehe, Produceeer♪
+0002 | Ehehe~... Produceeer...
+0003 | U-uuuuu~...
+0004 | Oh, come on~... Please choose me!
+0005 | Um, how about me!
+0006 | Uuu... Won't you make it me...?
+0007 | Th-three Sonico-chans... Uwaaaaaaaaaaaah!
+0008 | That's the dream I had.
+0009 | P-Producer... It's because I'm always causing you so much trouble... that's why...!
+0010 | I-I'm sorry...! I'm really, u-um...!
+0011 | Oh, no, no, that's not it! How do I put it... I meant that I saw many possibilities in you, Sonico-chan.
+0012 | Possibilities...?
+0013 | Yeah, possibilities. Those three... some closer, some further away, but they were all you, Sonico-chan.
+0014 | They were probably the latent possibilities sleeping inside you, Sonico-chan, taken to the extreme.
+0015 | But at the same time, from each of them, I felt a potential greater than Bellstar's.
+0016 | Th-then if I practice those, will I be able to catch up with Bellstar-san!
+0017 | Hmm... That won't work. If you practice them all... you just end up as the usual Sonico-chan.
+0018 | Huh! I-is that so? But I don't talk like that...
+0019 | Well, you see, the usual Sonico-chan is all of those mixed in perfect balance... You're a blended coffee.
+0020 | Wawa! I was a blended coffee!
+0021 | Yes. Now, from that blend of personalities, we've picked one and stretched it into your weapon.
+0022 | So rather than your personality changing, it's more accurate to say... that we drew it out.
+0023 | I-I see... Oh, b-but in that case, the reason that they showed up in your dream is...
+0024 | ...Well, yeah... I can't come to a conclusion... about how to stand up to Bellstar...
+0025 | And as I was thinking about all the possibilities that could be your weapon, Sonico-chan... well.
+0026 | ...Auu... Producer, you've been worrying until late at night these days... You must be so, so tired...
+0027 | That's why you had a dream like that...
+0028 | Ahaha, I'd be lying if I said I wasn't tired, but that's my job, after all.
+0029 | ......
+0030 | U-um, Producer, today, well... w-won't you take the day off?
+0031 | S-Sonico-chan...? But this is an important time...
+0032 | P-Producer...!
+0033 | You're pushing yourself too hard, Producer!
+0034 | What will you do if you collapse because of it?
+0035 | ...If you collapsed, Producer... what would I do until Bay Fest...?
+0036 | ...You're right. I'm sorry, Sonico-chan.
+0037 | ......Huh?
+0038 | Let's take today off.
+0039 | R-really?
+0040 | Yeah, a day off. No work all day today.
+0041 | Oh... Th-thank goodness...
+0042 | ...I had been thinking that it was about time to give Sonico-chan a day off.
+0043 | But I never thought that it would end up being my own day off.
+0044 | Hmm, but now we suddenly have a whole day free... What should we do, Sonico-chan?
+0045 | L-let me see... Mmm, it's summer... so how about something summery!
+0046 | Something summery, huh...
+0047 | Sonico-chan... When I say summer, you say?
+0048 | S-summer...? U-um... Mmmm... Summer... summer...
+0049 | S-summer oranges!
+0049 ! 夏みかん (natsumikan): a Japanese citrus fruit whose name starts with "summer".
+0050 | Wrong! Summer means! Bon dancing!
+0051 | Haah, yoisho! Boom, boom, BOOM! Boom-badoom, BOOM!!
+0052 | It's t-true that that's summery, too, but... Let's make it something a little different today.
+0053 | All right... Sonico-chan, summer has to mean the sea! Let's go swimming at the beach today!
+0054 | The sea...! Oh... so that means that I may swim...?
+0055 | Of course! You have to blow off all your everyday stress!
+0056 | What will you do, Komatsuri-san?
+0057 | Um, won't you come and have fun with us!
+0058 | I can't!
+0059 | Wawa, I-is that so...
+0060 | I can't swim! When I do the crawl, I get so hasty that I take a breath underwater!!
+0061 | That's... life-threatening.
+0062 | Uuu... It's too bad that you can't be with us, Komatsuri-san...
+0063 | Listen, Sonico-san! At the sea, while you play, please learn something that's useful for your stage!
+0064 | Oh... y-yes, got it! I'll look for it with all my might!
+0065 | Waah~! The smell of the sea... That alone gets me so excited!
+0066 | Hahaha, you're looking forward to the sea that much?
+0067 | Yes! Well then, right away, into the seaaa...
+0068 | Sonico-chan! Do your warm-ups properly first!
+0069 | Hyaah! Th-that's right! It'd be terrible if I got a cramp in my leg!
+0070 | ...Did you catch Komatsuri-san's hastiness?
+0071 | Wawa... I-is that what it is...?
+0072 | Ahaha, well, it's good that you're full of energy. Okay, let's stretch.
+0073 | Yes, got it!
+0074 | Ooone... twooo... three... four! Twooo... two... threee... four!
+0075 | Sonico-chan? You can bend further than that, can't you?
+0076 | U... um...
+0077 | Nnnnnn! Nngkuuuuu...!
+0078 | Haaah~... Uuu... Th-this is my limit...
+0079 | Don't whine like that. A flexible body is necessary for gravure, too.
+0080 | Y-yes~... I'll d-do my beeest~...! Mmm~...! Kuuu~...! Nfuuu~...!
+0081 | To push Sonico-chan's body from behind, I reached out my hands to her "＜３＞back＜３＞"...
+0082 | Back
+0083 | Naughty spot
+0084 | Elsewhere
+0085 | Uuuuuuuuuuuuuu! Nngh............ Hyaaah~...!
+0086 | Yeah, that's it. Looking good. One more time.
+0087 | Ukuuuuuuuuuuuuu! Hiu............ Haaah~...!
+0088 | Uuu... It h-hurts a little, but... Thank you very much, Producer!
+0089 | ...Uuuuuu... nhaah! P-Producer...!?
+0090 | Uuu~... When you touch a p-place like that, it tickles, and I c-can't put any strength into it...
+0091 | Oh... You seemed a little stiff, so I thought that this might loosen you up...
+0092 | Th-that won't make me flexible~...
+0093 | ...Uuuuuu... mm...? H-huh... That feels good...?
+0094 | Wah, P-Producer? Where are you pushing...?
+0095 | Well, I thought that you might need a full-body massage, too.
+0096 | Oh... s-so that's what it was~! Thank you very much!
+0097 | Stretching complete!
+0098 | Well then, right away, into the seaaa... Hiyaaaaaah!!
+0099 | Wah! Pwah! Ehehe... That feels good...!
+0100 | Produceeer! Over here, over heeere!
+0101 | Won't you swim with me~!?
+0102 | Mm... All right. Then, just for today... I'll play with you with all my might, too!
+0103 | Here I gooo!! Hup!
+0104 | Mmm, it's been so long since I had a good, long swim.
+0105 | Yes! The pool is fun, too, but swimming in the sea gets me so excited!
+0106 | To think that I'm swimming in the same sea as the whales...
+0107 | But swimming isn't the only thing you can do at the sea. For example... this.
+0108 | A beach ball?
+0109 | Yeah, there's a beach volleyball court over there. Have you ever played, Sonico-chan?
+0110 | No... I've played volleyball in P.E. at school, but...
+0111 | Then won't you give it a try with me? It looks like there are plenty of teams to play, too.
+0112 | Oh... Y-yes... If it's w-with you, Producer...
+0113 | Sonico-chan, here you gooo!
+0114 | Attaaaaaaack!!
+0115 | I did it! It went in!
+0116 | S-Sonico-chan, that was amazing! You're pretty athletic...! And that... special move!
+0117 | N-no, it's nothing special...
+0118 | No, it really is! When you attack, Sonico-chan, they can't take their eyes off you, and they freeze!
+0119 | What a terrifying special move...
+0120 | Huh...? I-is that so...?
+0121 | Yeah, it is. Thanks for a good game, Sonico-chan.
+0122 | With that, I held out my "＜３＞right hand＜３＞" to Sonico-chan for a handshake...
+0123 | Right hand
+0124 | Naughty spot
+0125 | Elsewhere
+0126 | Thank you very much!
+0127 | We're the best partners!
+0128 | Yes! The best partners... Ehehe...
+0129 | Nhyaah, P-Producer... Wh-why would you do that...?
+0130 | Skinship beats a handshake!
+0131 | Uuu, I-is that so...?
+0132 | H-huh... Producer? Um, wasn't it... a handshake?
+0133 | We're the best partners!
+0134 | Th-that's right...! Auu...
+0135 | But all that exercise has made me hungry.
+0136 | Oh, yes! Actually... I'm hungry, too...
+0137 | Now, when I say a meal at the sea, you say?
+0138 | Mmmmmm~...?
+0139 | Oh, could it be... a beach shack!
+0139 ! 海の家: a seasonal hut on the beach that serves simple food.
+0140 | Correct! Let's eat until we're full.
+0141 | Yes! Producer!
+0142 | Uuu~! ...That was delicious...!
+0143 | Hmm, beach shacks really are great! They've got atmosphere.
+0144 | Yes, I think that might be the most delicious yakisoba I've ever had!
+0145 | Yeah, yeah, it tastes 50 percent better here. ...Wait, huh? Sonico-chan, look at me.
+0146 | Huh...? Y-yes.
+0147 | ...Um.
+0148 | On her lips, I could understand, but... how had she gotten seaweed flakes on the tip of her nose?
+0149 | Had she sucked in the noodles with too much force?
+0150 | In any case, I couldn't leave it like that. I reached for Sonico-chan's "＜３＞nose＜３＞" to take off the seaweed...
+0151 | Nose
+0152 | Naughty spot
+0153 | Elsewhere
+0154 | Oh... u-um... Producer? J-just now, what was...?
+0155 | There was seaweed on your nose.
+0156 | Hyauu! Wah, um, huh...?
+0157 | Well, there was seaweed on you. Look, there's some on your nose, too.
+0158 | Huh...? P-Producer, why did you touch me in a place like that...?
+0159 | Well, there was seaweed on you. Look, there's some on your nose, too.
+0160 | M-my nose...! Oh, I-I'm sorry, um, that you had to take it off for me...!
+0161 | Auu... B-but why was there seaweed in a place like that...?
+0162 | I th-think you might have eaten with too much force...
+0163 | H-how embarrassing...
+0164 | Phew... What a beautiful sunset.
+0165 | ......
+0166 | ...Um, Producer.
+0167 | Hm? What is it, Sonico-chan?
+0168 | U... um, well... you see...
+0169 | Thank you very much... for spending the whole day with me today.
+0170 | No, no, thank you. It was a good break. After all, today was my day off...
+0171 | You're wrong! Oh, no, at first, that is what I meant it to be, but...
+0172 | Producer, weren't you thinking of making it my day off from the very beginning...!
+0173 | ...Why?
+0174 | You were well prepared for the sea, too...
+0175 | And in the end... everything you did was so that I could have fun...
+0176 | ...That alone doesn't...
+0177 | Mmm~! Producer! You can't lie to me!
+0178 | Haah... All right, you've got me. At first, that was what I had in mind.
+0179 | Ehehe~♪ Do you give up?
+0180 | I surrender, I surrender!
+0181 | Fufufu...
+0182 | ...But... really, thank you very much.
+0183 | ...Did you get to refresh yourself?
+0184 | ...Yes.
+0185 | Yeah. So the power of the sea really is great... I guess?
+0186 | Oh... yes... ......U-um...
+0187 | Hm? Sonico-chan?
+0188 | I did receive the power of the sea...!
+0189 | And besides...
+0190 | I got to spend time together with you, Producer...
+0191 | I think that... that might be what was so good...
+0192 | ...Yeah, thank you.
+0193 | I'm fully charged, too, thanks to refreshing myself with you, Sonico-chan.
+0194 | All right! From here to Bay Fest, let's run with all our might!
+0195 | Yes! Producer! I look forward to going together with you, all the way to Bay Fest!

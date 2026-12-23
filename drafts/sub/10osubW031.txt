@@ -1,0 +1,28 @@
+@file sub/10osubW031
+# Nyan Q: isn't this cheating on Sonico's own cats?
+0000 | Let's go to Nyan Q today.
+0001 | Yes! We can meet the kitties again!
+0002 | Ufufufu~, they're all waiting for you, Sonico-san~.
+0003 | O-oh my! We can't let the kitties feel lonely!
+0004 | Kitties, hello~!
+0005 | Wawa, e-everyone! Not all at once! It's all right, it's all right, I won't suddenly disappear!
+0006 | Ufufufu~. So many kitties... I'm so happy...
+0007 | You look happy, Sonico-san~.
+0008 | Yes~. I'm so, so happy~.
+0009 | It would be nice if you could give your fans a taste of that feeling, too~.
+0010 | Yes~. I'll do my best to share this happiness with them~.
+0011 | Sonico-chan... You can't stop grinning!
+0012 | But... huh? Don't you have cats at home, too, Sonico-chan?
+0013 | Then why are you so hooked on Nyan Q?
+0014 | Huh? The reason... I'm hooked?
+0015 | Well, from your own cats' point of view... isn't it cheating?
+0016 | I d-don't mean it like that...
+0017 | Then how do you mean it?
+0018 | That's... um... well...
+0019 | Um, all kitties are cute, so I have to love all of them, or how should I put it...
+0020 | Uuu... I don't know how to explain it...
+0021 | Producer, you mustn't trouble Sonico-san for nothing~.
+0022 | Huh... but, look, I was honestly just wondering.
+0023 | Then do you mean, Producer, that a married man mustn't go to a place with lovely ladies~?
+0024 | ......I-I see. Somehow, that really convinced me.
+0025 | Huh? Th-that's what convinces you...?

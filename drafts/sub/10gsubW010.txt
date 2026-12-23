@@ -1,0 +1,16 @@
+@file sub/10gsubW010
+# Gravure job for a music magazine: Sonico as Cinderella, with Miyako as the fairy godmother.
+0000 | I look forward to working with you today.
+0001 | Yes! I look forward to working with you!
+0002 | Congratulations! On making it into Bay Fest! I'm an editor! At a music magazine!
+0003 | Today! I'd like to photograph the true face! Of the Cinderella girl who slid in and grabbed her ticket!
+0004 | My, my~, then before the clock strikes 12~, she must be united with her prince~.
+0005 | Mmmm, a prince! Is that... all of the readers!
+0006 | Yes~. Let's cast a spell on the readers~, so that they can see your pumpkin carriage~.
+0007 | That's right! I want to capture that Cinderella girl, Sonico-san, in my frame!
+0008 | This time! I'd like to emphasize your "＜３＞Pop!＜３＞" side, Sonico-san!
+0009 | This time! I'd like to emphasize your "＜３＞Gorgeous!＜３＞" side, Sonico-san!
+0010 | This time! I'd like to emphasize your "＜３＞Wild!＜３＞" side, Sonico-san!
+0011 | Yeah, and if a "＜３＞（課題２）＜３＞" feeling comes across on top of that, it'll be perfect.
+0012 | So this is the recipe for the magic!
+0013 | Mmm~... I'll do my best, so that I can reach a happy ending together with everyone!

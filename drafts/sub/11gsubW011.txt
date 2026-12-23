@@ -1,0 +1,16 @@
+@file sub/11gsubW011
+# After the shoot, great result.
+0000 | Ehehe... Thank you for today!
+0001 | It's here, it's here, it's heeere!!
+0002 | Hawawa!
+0003 | It hit me like lightning! A new wind of fashion! Super Sonico, you're wonderful!
+0004 | Auu, o-oh, no, that's, um, too good for me... Um... thank you very much...
+0005 | I'm the one who should be thanking you! All right, I'm going to edit this in one go!
+0006 | Look forward to the cover!
+0007 | Y-yes! By all means, I look forward to working with you!
+0008 | Fwaah~... Um, Myako-san, were the photos all right...?
+0009 | Ufufufu... Your fashion sense was sparkling, Sonico-san~. You'll be a fashion leader before long~.
+0010 | N-not an idol, but a fashion leader...?
+0011 | Yeah, yeah, that's one form of idol, too, after all. I can't wait...
+0012 | Oh, th-then, please look forward to it...!
+0013 | Yeah, do your best, Sonico-chan!

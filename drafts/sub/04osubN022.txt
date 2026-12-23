@@ -31,3 +31,16 @@
 0028 | ...Aah, it's no good! Producer!
 0029 | Y-yes!
 0030 | I get what you're after, but runnin' her down on purpose? I can't do it.
+0031 | Sorry.
+0032 | Oh, no... I'm the one who should be sorry, for asking the impossible!
+0033 | Huh... Whaaat!?
+0034 | Th-that's, u-um! Huh? Wh-what do you mean by that...?
+0035 | I-I see...
+0036 | Live shows aren't always a home game. Often, you have to perform as if you were at an away game...
+0037 | So you asked Kamijou-san to be mean to me, so that I could act as usual even then... is that it?
+0038 | Sadly, the plan fell through, though.
+0039 | Kamijou-san said that she couldn't bring herself to hurl abuse at you, Sonico-chan.
+0040 | Just by being there, you seem to make everyone's feelings positive and bright.
+0041 | I-is that so...?
+0042 | It is. Isn't that the very quality that's perfect for an idol?
+0043 | Wh-when you say that... um, thank you very much!

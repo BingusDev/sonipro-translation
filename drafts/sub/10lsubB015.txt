@@ -1,0 +1,17 @@
+@file sub/10lsubB015
+# After the live show, poor result.
+0000 | Thank you for today...!
+0001 | Yes, good work today. It was a youthful, lovely live show.
+0002 | I think that if you study more, you'll be able to move even more people next time.
+0003 | Oh... Thank you very much... for the advice...
+0004 | Well then, if you'll excuse me.
+0005 | ...Uuu... I'm sorry...! It ended before I could show what I can do...
+0006 | You said it. Never mind makin' hearts tremble, that was a beaten dog's howl.
+0006 ! 負け犬の遠吠え: "the howl of a beaten dog", the empty bluster of a loser.
+0007 | Kamijou-san... That's not true! Even if Sonico-chan fails once, she doesn't give up.
+0008 | At the next live show, I'm sure that she'll get her revenge!
+0009 | ...Sonico, can ya do it?
+0010 | Y... yes! I'm not going to give up here! I can't!
+0011 | Hmph, now that's a good answer.
+0012 | But there ain't much time. Don't let your guard down.
+0013 | Yes! Kamijou-san, thank you very much!

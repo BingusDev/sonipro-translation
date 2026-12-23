@@ -1,0 +1,18 @@
+@file sub/10gsubB015
+# After the shoot, poor result.
+0000 | H-h-how was that!
+0001 | G-good work today!
+0002 | Well, this brings out how new you are, and I think it's not a bad photo!
+0003 | Y-yes~, th-th-that's right, isn't it~!
+0004 | At Bay Fest, I'll be taking a good, long look at how you've grown!
+0005 | T-take a good, close look, okay!
+0006 | ...Auu...
+0007 | Haah... Sonico, your preemptive strike failed.
+0008 | I'm... I'm sorry...! I didn't really understand what a "first impact" is...
+0009 | That's easy. Just hit 'em with your weapon, Sonico.
+0010 | My weapon... When you put it like that... uuu... M-my weapon... weapon...
+0011 | Remember this good. Your weapon ain't claws, and it ain't fangs.
+0012 | It's your body.
+0013 | M-m-my body...?
+0014 | T-true. To make an impact in a magazine, your body's your greatest weapon... Sonico-chan.
+0015 | G-got it! N-next time, I'll fight with my body as my weapon... auu... S-somehow that's so embarrassing...

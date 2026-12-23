@@ -1,0 +1,14 @@
+@file sub/10lsubP015
+# After the live show, poor result.
+0000 | Th-thank you for today...!
+0001 | Good work today. Yes, it's difficult to grab the staff's hearts at first, after all.
+0002 | What matters is to win their trust, little by little.
+0003 | I-I'm so sorry... Thank you very much for your advice!
+0004 | The next time we meet, I'd like to see a Sonico-san who's grown by a size or two.
+0005 | Y-yes! Next time for sure, I'll do my best to grab everyone's hearts!
+0006 | YES! Sonico-san's adventure has only just begun! Part 1: The End!
+0006 ! The stock closing lines of a manga that is cancelled early.
+0007 | Komatsuri-san, no! Then it'd be over!
+0008 | But it's good to have a goal. Sonico-chan, next time, let's sweep up the staff with your stage, too.
+0009 | Yes... I won't let this discourage me, and next time for sure, I want to earn everyone's trust...
+0010 | Uuu~! All riiight! Part 2 starts now~!

@@ -1,0 +1,14 @@
+@file sub/11gsubP013
+# After the shoot, decent result.
+0000 | Thank you for today!
+0001 | This is good.
+0002 | It's great, to put it mildly. I was worried, as you're new, but this cover could well clear the shelves.
+0003 | Um, was I able to live up to your expectations...?
+0004 | Yes, leave the rest to us. We'll finish it properly, into a magazine that sells.
+0005 | "Stay tuned for the release," as they say.
+0006 | Y-yes! Thank you very much! I'm looking forward to it!
+0007 | My! That's good! Sonico-san will be the face! Of next month's fashion magazine!
+0008 | Y... yes, thank you very much!
+0009 | I can't wait to see it lined up in the shops.
+0010 | Oh... b-but if I'm on the cover, it'll be so, so hard for me to buy it in a shop...! Wh-what should I do...!
+0011 | Hahaha, that's true...

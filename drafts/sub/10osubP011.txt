@@ -1,0 +1,24 @@
+@file sub/10osubP011
+# Outing to JET RECORDS: Sonico and Hibiki have both rushed ahead without the Producer.
+0000 | Let's go to JET RECORDS today.
+0001 | To get ahead of what customers need, working in a shop is the easiest way to learn.
+0002 | ......Huh?
+0003 | S-Sonico-chan? Where did you go?
+0004 | That's strange... She was here only a moment ago...
+0005 | Komatsuri-san, do you know where Sonico-chan went?
+0006 | Huh? E-even Komatsuri-san isn't here?
+0007 | Where in the world did they both go...?
+0008 | ...Wait, a message?
+0009 | Welcome, Producer!
+0010 | We've been waiting for you!
+0011 | Sonico-chan... Wh-why are you here?
+0012 | Yes! I grasped what you need, Producer!
+0013 | I-is that so...
+0014 | When I arrived at this store, Sonico-san had already begun serving the customers!
+0015 | Sonico-san, there's nothing left for me to teach you! Today is your graduation!
+0016 | Y-yes! I've already got both "Hotaru no Hikari" and "Wakare no Waltz" ready to play!
+0016 ! 螢の光 (to the tune of "Auld Lang Syne") is sung at graduations; 別れのワルツ, the same tune as a waltz, is what shops play at closing time.
+0017 | Aah, and before I knew it, there's even a handkerchief by my side to wipe my tears!
+0018 | Sonico-san... You're perfect!
+0019 | Yes!
+0020 | It's t-true... She's growing, and in a positive way...

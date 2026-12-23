@@ -1,0 +1,13 @@
+@file sub/10gsubB011
+# After the shoot, great result.
+0000 | Fufufu, how was my attack power~?
+0001 | A-amazing... What an amazing impact! It's like I was KO'd in a split second, the moment we met!
+0002 | Thank you very much! A music magazine, huh~? I can't wait~!
+0003 | Yes! I'll make it a wonderful article, no matter what! So please! Look forward to it!
+0004 | Well then! If you'll excuse me!
+0005 | Thank you for today~!
+0006 | Sonico... You really socked it to 'em. The preemptive strike was a big success!
+0007 | Fwaaaah~... Th-thank you very much...
+0008 | Th-this time, I did it with a feeling of "What's the meaning of forgetting your homework~!"
+0009 | Could it be that you mean... a "teacher strike"...?
+0009 ! 先生攻撃: sounds almost the same as 先制攻撃, "preemptive strike". A teachers' strike is a lucky English parallel.

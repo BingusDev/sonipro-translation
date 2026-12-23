@@ -20,3 +20,40 @@
 0016 ! 鳥頭: "bird head", from the saying that a chicken forgets everything after three steps.
 0017 | Now, let us be off to a yakiniku place! Let's! Grovel on the grill!
 0017 ! 焼き土下座: a grovelling apology on a hot iron plate, from the gambling manga "Kaiji".
+0018 | Uwaaah, n-no, you can't~! K-Komatsuri-saaan!
+0019 | Uuu... P-Producer, Myako-san, h-help me~!
+0020 | Good grief, I guess there's no--...
+0021 | Meow, there's no helping it.
+0021 ! しょうがないにゃあ: a well-known line from an online game, said by a cat girl who gives in.
+0022 | ......?
+0023 | Ooh, you two! When did you get here!?
+0024 | Ufufu~. I'm good at infiltration~.
+0025 | Infiltration!? Don't tell me this store's ironclad security has been breached!?
+0026 | Well, we came in like normal. You were just too absorbed in Sonico-chan to notice...
+0027 | WHAAAT! I jumped to conclusions yet again! I must a-apologize! I must p-pay for it with my body!
+0028 | What are you sayiiing!
+0029 | Guhah!
+0030 | ...Huh? ...K... Komatsuri-san!?
+0031 | J-just now, the cat (?) on Myako-san's apron... Corleonis... cat-punched Komatsuri-san, I think...!
+0032 | Komatsuri-san! A-are you all right! Komatsuri-saaan!
+0033 | She's all right~, her brain just shook up and down a little~. Her life isn't in danger, either~.
+0034 | Uuu... I-is this okay...? Isn't it a little too rough...?
+0035 | More importantly, Sonico-san~. You got the timing just now, didn't you~?
+0036 | Oh, yes... Th-the timing just now...!
+0037 | A first-rate idol needs talking skills, too~.
+0038 | Please practice being the fool and the straight man a lot with someone like Komatsuri-san~.
+0039 | G... got it! Myako-san!
+0040 | Th-though it doesn't seem to have gone well this time.
+0041 | Um, well... But right now, more than that...
+0042 | Hara-horo-hire-hare...
+0042 ! はらほろひれはれ: the nonsense words of someone seeing stars, a gag of the comic band The Crazy Cats.
+0043 | While Komatsuri-san is unconscious, I thought that I'd help out with the customers...
+0044 | ...Oh, she really is.
+0045 | Ara ara, ufufufufu~...
+0046 | Haah... In the end, we all minded the store until Komatsuri-san woke up.
+0047 | It's been a while since I last minded the store at JET RECORDS!
+0048 | You seemed to be in good form today, Sonico-chan.
+0049 | Oh, yes! If the talk is about music, I'm relatively good at it...
+0050 | Oh, o-or could it be! That my "talking skills" are improving, little by little...!
+0051 | Then next, you'll have to be able to talk so well that you can hold your own with Komatsuri-san.
+0052 | Auu... I'll d-do my best!

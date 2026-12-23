@@ -1,0 +1,20 @@
+@file sub/10lsubB010
+# Solo live show at a big venue, planned by the event producer. Kurumi: make their hearts tremble with your howl.
+0000 | Thank you for having us. We look forward to working with you today.
+0001 | I look forward to it! Mr. Client!
+0002 | Yes, likewise. I've planned a solo live show for Sonico-san, the newcomer of the idol world.
+0003 | Please give us a stage that won't put my selection to shame.
+0004 | B... but of course~!
+0005 | Don't get cold feet, Sonico. You grabbed the event producer's heart and won this show yourself.
+0006 | You're gonna make their hearts tremble with your howl.
+0007 | My... howl...
+0008 | That's right... At this event, I'm your number one fan, Sonico-san. Give me a show to tremble for.
+0009 | Y-yes! Without fail!
+0010 | Well then, if you'll excuse me.
+0011 | ......Uuu.
+0012 | P-Producer... Can I really give a performance... that lives up to the client's expectations...?
+0013 | It's all right. Whoever they are, as long as they're in front of the stage, they're your fans, Sonico-chan.
+0014 | You just have to stand tall and show them your stage as an idol.
+0015 | ......Yes.
+0016 | ...Got it! I won't be afraid...!
+0017 | A stage that makes everyone's hearts tremble...! I'm off, Producer!

@@ -1,0 +1,13 @@
+@file sub/10lsubP011
+# After the live show, great result. The staff cried, too.
+0000 | Everyooone! Thank youuu! Next time, let's meet at Bay Fest~!
+0001 | Yaaay♪ Thank you for today~!
+0002 | My, that was a wonderful stage. The whole venue was choked with tears... And that includes us staff.
+0003 | By all means, please let me plan another live show with you.
+0004 | Please, by all means, I look forward to working with you!
+0005 | Heh heh heh... Now I'm really looking forward to Bay Fest... Well then, if you'll excuse me.
+0006 | You did it, Sonico-san! To get the seal of approval even from staff who put on live shows every day!
+0007 | That's right. A show that moves even people with a trained eye... I got a little teary-eyed, too.
+0008 | Wh-when you say that... I s-somehow feel a little, too... uu... uuu... No! Not yet!
+0009 | I'm saving the big emotions for Bay Fest!
+0010 | Everyone, thank you so very much for helping me today!

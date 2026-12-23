@@ -36,3 +36,26 @@
 0033 | Come on, bring out my opponent.
 0034 | Well, there's no helping it, then~. Come ooon, Butcher, come on out~.
 0035 | Meow, meow, meow-meow-meow!
+0036 | Huh? Th-there's a cage in a place like that!?
+0037 | The cage is opening... Huh...? Wh-what's that...!? Wa, wawawawa!
+0038 | Gyaaah!?
+0039 | I-is that... a tiger? N-no, it can't be... But is that really, truly a cat?
+0040 | I-it's just like... a wild beast! And...
+0041 | Meow-meow, meow-meow-meow-meow!!
+0042 | Myako-san, who commands it, is the beast tamer! And Kamijou-san is...!
+0043 | Y... yeah. B-bring it on. Heheh, I'm i-itchin' for a fight...
+0044 | It's no good! Whatever she says, her tail's drooping! There's no way she can win...
+0045 | ...All right... whenever you're...!
+0046 | P-please wait!
+0047 | Sonico?
+0048 | Oh my~...?
+0049 | Um, fighting isn't good!
+0050 | Can't you settle this by talking it over...?
+0051 | Can't you get along! ...Kamijou-san! Myako-san!
+0052 | Uh... yeah, I get it... For Sonico's sake, I'll let ya off with this today.
+0053 | ...You're right~. Mmm, too bad. Butcher was so happy to have a real fight after so long, too~.
+0053 ! セメント ("cement"): pro wrestling slang for a match fought in earnest.
+0054 | No, no! Let's not. Peace is best! Right, Sonico-chan!
+0055 | Yes! Peace is best! It's love and peace!
+0056 | And ＜１＞the big kitty＜１＞ is so fluffy and looks like it'd feel so nice, too~♪
+0057 | ......Huh?

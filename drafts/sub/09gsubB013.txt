@@ -5,4 +5,9 @@
 0002 | I-I'm happy to hear you say that!
 0003 | I'm very happy, too. I look forward to working with you again.
 0004 | Y-yes, if there's anything else, I look forward to working with you!
+0005 | Not bad. Just lookin' at that photo makes ya wanna, like, sink your teeth into it.
 0006 | This is thanks to your guidance, too, Kamijou-san!
+0007 | H-huh? Does this photo have teeth marks on it?
+0008 | Ahh? Ya say somethin'?
+0009 | I'll bite ya.
+0010 | N-no! It's nothing, it's nothing! Good work today, Sonico-chan!

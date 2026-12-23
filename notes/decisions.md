@@ -98,3 +98,6 @@ Newest at the bottom. Each entry is dated and notes who decided.
 - **2026-12-22:** the 983 missing main story boxes drafted and independently reviewed (every box compared, 14 fixes). **Main story complete: 14,520/14,520**, now confirmed by the independent line count in `scripts.py check`. Not yet seen in-game.
   - 11mainP030/W030/B030 share 0004-0119 word for word; 11mainN040/N050 share everything from 0005/0004 on, except N040#0082 / N050#0081.
   - 10mainW030 confession practice: the すき/すぴーかー vowel joke became a first-letter joke ("I l-" / "Loudspeaker!!").
+- **2026-12-22:** side stories chapters 10-11 (all routes) and the 319 boxes skipped by the parser bug (chapters 4, 7, 9, 10, 11) drafted and independently reviewed; about 65 review fixes. **Side stories 1-11 complete: 7,357/7,357.** Checker: 0 problems.
+  - 夏と言えば？ = "When I say summer, you say?" (same in P/W/B). はっ (startled) = "Ah!". ですか？ after an echoed word = "... you say?", not "... is it?".
+  - Challenge virtues in dialogue: "＜３＞Heart of Devotion＜３＞" and likewise Comfort, Endurance, Bravery, Encouragement (mine, easy to change).

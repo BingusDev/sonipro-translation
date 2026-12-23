@@ -1,0 +1,23 @@
+@file sub/10osubP021
+# Chaotic Rush: a wotagei event, the dances and chants of idol fans.
+0000 | Shall we go to Chaotic Rush today?
+0001 | Yes, Kamijou-san's club!
+0002 | Sonico-san! Today is a good opportunity, so let's go and see a rather special culture!
+0003 | A special... culture?
+0004 | Yes! In idol culture, it's THAT thing that you need to have a proper grasp of!
+0005 | Oh... You had to come on a day like this, of all days?
+0006 | Wawawa, wh-what is this...?
+0007 | Everyone's swinging their arms wide to the music, dancing, and shouting chants...
+0008 | That happens at normal live shows, too, but this is much, much more intense...
+0009 | That's wotagei... I guess.
+0009 ! オタ芸: the synchronized dances and chants of idol fans (otaku).
+0010 | Yes! Exactly!
+0011 | It started at idol concerts! They're the unique dances and chants that the fans perform!
+0012 | Today is a wotagei event, so comrades have gathered from all over!
+0013 | The excitement in here is amazing... Everyone's making exactly the same moves!
+0014 | I hope that I can get this excited together with my fans, too...
+0015 | It ain't all good, though.
+0016 | Yes! With such big moves and voices, at some events it can be a bother to the other customers!
+0017 | To avoid trouble, it's important to follow the directions for use and dosage!
+0018 | I-is that so... I've learned something!
+0019 | Really. You have to see and learn much, much more, so that everyone can have a good time.

@@ -1,0 +1,15 @@
+@file sub/10lsubW013
+# After the live show, decent result.
+0000 | Thank you for today~!
+0001 | My, that was a good stage. The audience was glued to your every move, Sonico-san.
+0002 | It'll be harder and harder to take our eyes off you, Sonico-san.
+0003 | Waah~! Um, thank you very much!
+0004 | I'll be watching at Bay Fest, too... I look forward to seeing you a size bigger.
+0005 | Hyaah~... D-did I manage somehow...?
+0006 | Ufufufu... Yes, you did~.
+0007 | If you did get a size bigger, Sonico-san~, I'm sure your fans would be glued to you even more~.
+0008 | Huh... M-Myako-san...? S-s-somehow, your gaze is around my chest...
+0009 | I-it's all right! You're big enough as you are, Sonico-chan!
+0010 | P-Producer!?
+0011 | Let's keep this up and get more and more fans!
+0012 | Uuu~, oh, come on~!

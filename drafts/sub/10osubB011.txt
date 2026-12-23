@@ -1,0 +1,28 @@
+@file sub/10osubB011
+# JET RECORDS: Kurumi orders Sonico to stare Hibiki down without a word again. Hibiki takes it for a rebellious phase and hands over her scooter.
+0000 | Let's go to JET RECORDS today.
+0001 | Y-yes, Komatsuri-san's place, right...
+0002 | What're ya mopin' for, Sonico? Listen, today's the day you're gonna stare her down good.
+0003 | Huh, um, but...?
+0004 | Got. That?
+0005 | Y... yes, got it...
+0006 | WELCOME! SONICO-SAN!!
+0007 | ......
+0008 | Welcome! Sonico-san!!
+0009 | ......
+0010 | ?? S-Sonico-san? Heeey, HEEEY! SO, NI, CO, SAAAAAAAN!!
+0011 | ......
+0012 | Wh-what in the world is going on!? Ah! IT CAN'T BE! If you're THIS silent, that means...!
+0013 | A REBELLIOUS PHASE! The rebellious phase has come at last, even for Sonico-san!
+0014 | ......
+0015 | GOT IT! I can't have you go around breaking our windows, and stealing someone's motorbike is a CRIME!
+0015 ! Breaking windows and riding off on a stolen motorbike: from Yutaka Ozaki's 1980s youth anthems.
+0016 | I'll lend you my scooter, so go right ahead and steal it! GO ON!
+0017 | ......
+0018 | Sonico-san! Yes, don't hold back! GO AHEAD!
+0019 | And that's how I was given this...
+0020 | Ooh, not bad at all. Didn't think you'd come back with a moped.
+0021 | Huh, u-um... I only borrowed it, so...!
+0022 | Well, for you, that's a job well done. Real progress.
+0023 | Oh... Th-thank you very much!
+0024 | I d-don't really know if this is all right. But for now, it all turned out all right in the end... I guess?

@@ -1,0 +1,38 @@
+@file sub/10osubW022
+# Chaotic Rush: hardness and cuteness, Kurumi and Miyako. Their jam session is a fight to the death.
+0000 | Let's go to Chaotic Rush today.
+0001 | Yes, Kamijou-san's club!
+0002 | Yes~. That club is so very cute, I'm fond of it~.
+0003 | Huh? I th-think that club has a rather hard kind of atmosphere, though...
+0004 | Hardness and cuteness go together~.
+0005 | I-I see~, is that so!
+0006 | I-is that so...?
+0007 | Like hell they do.
+0008 | Put that stuff together and all ya get is a freak show.
+0009 | U-um, but... well... ...Myako-san, is that so?
+0010 | Sometimes, because they're opposites, they bring out each other's charm~.
+0011 | I'm tellin' ya, they don't.
+0012 | Hardness and cuteness are like cats and dogs. Like me and Myako here.
+0013 | Then they're a perfect match, aren't they~?
+0014 | Hah?
+0015 | I-is that so...!
+0016 | Yes. With you, Kamijou-san, I'm confident that I could do anything perfectly in sync~.
+0017 | Oh? Big words. So ya think ya can keep up with my wild guitar?
+0018 | Ufufufu. I've actually played the piano since I was little~. I'm rather confident on the keyboard~.
+0019 | All right, got it. Then we're havin' a session right now.
+0020 | Whaaat, th-the two of you, right now!?
+0021 | Isn't this a little too sudden?
+0022 | No worries. We're perfectly in sync, right?
+0023 | Yes~. And a perfect match, too~.
+0024 | Then get on standby.
+0025 | I look forward to playing with you~.
+0026 | Th-they really went...
+0027 | Do your best, both of you~!
+0028 | And so, the two of them began their session, but...
+0029 | A... amazing...! I've never heard... a performance like this...!
+0030 | Yeah... Their strong, uncompromising will, aimed at each other, turns into music and sweeps up the floor!
+0031 | This is no mere performance...! It's rivals staking their lives... a beast against a beast, for survival!
+0032 | Producer! W-will I, too...
+0033 | Will I, too, someday, together with Bellstar-san...?
+0034 | ...Yeah. Together with Bellstar, I'm sure you'll climb to even greater heights than this.
+0035 | ...Yes!!

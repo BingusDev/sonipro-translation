@@ -1,6 +1,6 @@
 @file sub/07osubW023
 # Outing to Chaotic Rush: Black Metal Night. Miyako has Sonico perform for the least suitable audience there is.
-0000 | Let's go to Kamijou-san's place today.
+0000 | Let's go to Kamijou-san's club today.
 0001 | Yes, to Chaotic Rush!
 0002 | Ufufu, that's convenient~. There just happens to be something I want to try today~.
 0003 | ......???

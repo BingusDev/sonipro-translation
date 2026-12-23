@@ -1,0 +1,12 @@
+@file sub/10gsubP013
+# After the shoot, decent result.
+0000 | Thank you for today! Sir!
+0001 | Good work today! My, that's good! It makes my heart pound! Your true face slipped right out!
+0002 | Did it slip out...! Did I make your heart pound!
+0003 | Yes! With this, our readers are sure to go wild, too! I have a feeling that it'll be a good article!
+0004 | Well then, I'll go and get to work on it right away... Excuse me!
+0005 | Yes! I'm counting on you!
+0006 | Hyaah~...
+0007 | Sonico-san! That was a good shoot! The kind that makes you go "Ooh!" and bend forward!
+0008 | ??? Why would you bend forward...?
+0009 | It means that you get that absorbed in it! Yeah, I think it was a very good shoot, too!

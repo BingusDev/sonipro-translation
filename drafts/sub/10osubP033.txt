@@ -1,0 +1,62 @@
+@file sub/10osubP033
+# Nyan Q: find the boss of the cats. The scout, the beckoner, the bodyguard... and Sonico's right answer: Miyako.
+0000 | Let's go to Myako-san's place.
+0001 | Nyan Q! That means we can play with the kitties!
+0002 | Yes! And in that play, you will learn!
+0003 | Learn...?
+0004 | Yes! You'll witness the harshness of cat society, and observe how they manage to survive!
+0005 | There must be a hint sleeping there that Sonico-san needs to live in the world of idols!
+0006 | S-somehow, that's a very bleak story...
+0007 | Sonico-san, by communicating with the cats, you'll figure out who the boss of the café is!
+0008 | G-got it! I'll take on the challenge!
+0009 | Oh my, Sonico-san. Welcome~.
+0010 | H-hello, Myako-san!
+0011 | Hello to you, too, kit... Wahyaaah!
+0012 | Meow!
+0013 | Now, now, Regulus~. You mustn't do that~.
+0014 | Mrow~... Purr, purr, purr...
+0015 | Hyauu, uuu, th-that tickles...!
+0016 | That cat's at Sonico-chan's chest again!
+0017 | That one is the vanguard!
+0018 | The vanguard?
+0019 | Yes! He gives customers one good squeeze, to judge if they're worth the cats' attention!
+0020 | I-is that so...?
+0021 | Oh, c-come on, Regulus, you're so naughty... Wait, huh? Myako-san! Who are these kitties?
+0022 | Yes, that's Kaia, Olteca, and Masho~. They're newcomers who arrived at the café the other day~.
+0022 ! カイア、オルテカ、マッショ: after Gaia, Ortega and Mash, the Black Tri-Stars of "Mobile Suit Gundam".
+0023 | Mew!
+0024 | Me~ow?
+0025 | Meeew.
+0026 | Waah~, they're still so tiny and cute~!
+0027 | Aah! Sly! How sly! To slip right into Sonico-san's heart after Regulus loosened her up!
+0028 | The young ones are forced to pay their dues like that!
+0029 | P-pay their dues...?
+0030 | Look over there!
+0031 | ...Next to the door, there's a cat looking outside?
+0032 | That's the so-called "beckoning cat"... His role is to call in customers from outside.
+0032 ! 招き猫: maneki-neko, the lucky cat figurine with a raised paw.
+0033 | It's t-true, with a cat there, you do want to go inside...
+0034 | Wawa, wh-what's the matter...? Are you hungry?
+0035 | The one who's circling Sonico-san's feet over there is the "negotiator"! His job is to procure food!
+0036 | Then the scary-looking one in the cage at the back of the café...?
+0037 | The "bodyguard"! He's there as a deterrent!
+0038 | Why are there so many of them gathered around there?
+0039 | Those are probably... the hangers-on! Which means the inner citadel is right above their heads!
+0040 | Oh! On the shelf, there's a fat cat...
+0041 | Yes! Judging by that figure, I believe that's the boss cat!
+0042 | It's t-true... He looks like he eats lots of good things... and above all, he has an aura.
+0043 | Ehehehe... Is playing with the ball fun~?
+0044 | Sonico-chan doesn't look like she's observing at all. Can she really figure it out...?
+0045 | Now, Sonico-san! Were you able to figure out the cats' boss by communicating with them!?
+0046 | Yes, of course! The boss of this café is...!
+0047 | Myako-san!
+0048 | ......
+0049 | ......
+0050 | W-was I wrong...?
+0051 | Sonico-san!
+0052 | Y-yes!
+0053 | You made the ＜１＞right call＜１＞! There's nothing left for us to teach you!
+0054 | I-is that so...?
+0055 | It's just as Komatsuri-san says. You've made us painfully aware of how poor our imagination is.
+0056 | You really are something, Sonico-chan.
+0057 | Th-thank you very much for the praise!

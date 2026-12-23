@@ -1,0 +1,17 @@
+@file sub/10lsubP010
+# Solo live show at a big venue, planned by the event producer. Sonico wants to sing for the staff, too.
+0000 | Thank you for having us. We look forward to working with you today.
+0001 | I look forward to working with you!
+0002 | Yes, likewise. I've planned a solo live show for Sonico-san, the newcomer of the idol world.
+0003 | Please give us a stage that won't put my selection to shame.
+0004 | Yes! It's an honor! And...
+0005 | I'm really, really looking forward to it!
+0006 | I'm deeply moved, too! I really am!
+0007 | Sonico-san's! Solo show! In such a big venue! Thank you! I'm moved! It's raining thanks!
+0008 | That's right. It must be thanks not only to the fans, but to the staff who supported Sonico-san, too.
+0009 | I look forward to a stage full of heart.
+0010 | Yes, I'll do my best!
+0011 | Producer...! It's really thanks to everyone that I can perform on a stage like this...
+0012 | So... not only for my fans, but for everyone who listens to this song... and also...!
+0013 | You, Producer, and Komatsuri-san! I want to sing for the two of you!
+0014 | ...Yeah, Sonico-chan! Take everyone's feelings with you, and sing with everything you've got!

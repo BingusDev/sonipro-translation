@@ -19,12 +19,9 @@ This repository holds tools, notes and our English text only. **It contains no g
 ## Status (2026-12-22)
 - **Main story:** 14,520/14,520 boxes translated and reviewed. The last 983 (in 10 scripts) were added late: `scripts.py` used to skip them (see `notes/findings.md`).
 - **System scripts:** 3,757/3,757 boxes translated and reviewed.
-- **Not started:**
-  - side stories (`script/sub`): chapters 1-9 done apart from boxes found late in 14 scripts; chapters 10-11 in progress
-  - mail and challenge text
-  - tables (costume names, staff credits, lyrics)
-  - code.bin strings
-  - textures
+- **Side stories (`script/sub`):** chapters 1-11 translated and reviewed (7,357 boxes); the challenge scripts (7,177 boxes) are in progress.
+- **Menus:** buttons, headings, picture labels, menu text and code.bin strings translated; the picture labels have not been seen in-game yet.
+- **Not finished:** staff credits, lyrics, song title art, the handwritten letter, tutorial screenshots.
 - See `notes/plan.md` and the end of `notes/decisions.md`.
 
 ## Tools

@@ -1,0 +1,16 @@
+@file sub/11gsubB011
+# After the shoot, great result.
+0000 | Mmm~! Thank you for the meal~! Fufufu... My tummy and my heart are both sooo full!
+0001 | Sonico-san... I bow my head to you.
+0002 | Mmm...?? Why are you bowing your head, ma'am~...?
+0003 | I can see it in the photos. You're a professional who never lets go once she's bitten into her goal.
+0004 | I'm sorry that I looked down on you as a newcomer.
+0005 | Ah~, not at aaall? If anything, it was exciting. It was the best!
+0006 | Now that we've received such professional work... we have to repay it in kind.
+0007 | Look forward to the cover.
+0008 | Yes! Please make it a cover overflowing with love, okay?
+0009 | ......
+0010 | ...Ah! W-wawa, I... Ah, ah, auuuuu~...!
+0011 | Sonico, you sure sank your teeth in good. To get the other side serious, we gotta go all out, too.
+0012 | I'm m-much obliged... I-I'm still not used to it after all...
+0013 | Yeah, yeah, but now I'm looking forward to seeing the finished cover.

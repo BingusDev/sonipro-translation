@@ -1,0 +1,16 @@
+@file sub/10lsubB011
+# After the live show, great result.
+0000 | See youuuu! It's a promise, okay~~?
+0001 | Ah, fufu~... Thank you for today~!
+0002 | My, what a wonderful stage. Your singing made my heart tremble for the first time in ages, Sonico-san.
+0003 | I forgot my own position and went, "L-O-V-E!! SO-NI-CO!!"
+0003 ! A fan chant.
+0004 | Wawa, th-thank you very much~!
+0005 | By the way, Producer-san, could you tell me the dates of your live shows later!
+0006 | By all means, I want to come as a simple fan! Well then! Hahaha...
+0007 | ......Fwaah...
+0008 | Man, you did great. That was the best kind of howl, the kind that grabs people's hearts.
+0009 | A h-howl... you say?
+0010 | You mean... a cry from the soul, right? In that case, I'm all for it, too.
+0011 | Sonico-chan, your stage was even better than in practice. Let's keep this up for Bay Fest, too.
+0012 | Y-yes! I'll do my best to firmly grab everyone's hearts in the real show at Bay Fest, too!

@@ -1,0 +1,40 @@
+@file sub/10osubB032
+# Nyan Q: Kurumi orders Sonico to make Miyako cry; a video of an animal birth does it.
+0000 | All right, shall we go to Nyan Q?
+0001 | Yes, Myako-san's place!
+0002 | That smiley grin of hers... I don't like it.
+0003 | Today's trainin' is makin' her cry. Got that, Sonico?
+0004 | G... got it! I'll give it a try!
+0005 | S-Sonico-chan's positive about making someone cry...!?
+0006 | Does that mean that she's getting used to this personality?
+0007 | Somehow I'm worried, though. Will it really be all right?
+0008 | Oh my, Sonico-san. Welcome~.
+0009 | Myako-san, um, I h-have a favor to ask you...
+0010 | Ara ara, what is it?
+0011 | A-actually, well, there's something that I'd like you to see...
+0012 | Ara ara~, what could it be~?
+0013 | Is that... a picture or something?
+0014 | Nope. It's a video.
+0015 | A video...?
+0016 | Uuu, uu, uuuuuu...
+0017 | Sh-she's crying!? Myako-san, of all people...!?
+0018 | U-uuuuu...! Thank goodness... Really, thank goodness... sniff... sniff.
+0019 | Even Sonico-chan!? What in the world is that...?
+0020 | It's an animal birth. The movin' kind.
+0021 | Figured a cat lover like Myako'd be weak to that stuff. Just like I thought.
+0022 | I s-see...
+0023 | Sonico, nice work! You made Myako cry uncle, all right. Good girl.
+0023 ! ギャフンと言わせる: to make someone admit defeat (literally, make them say "gyafun").
+0024 | Y-yes! Thank you very much! This is thanks to your advice, too, Kamijou-san!
+0025 | That's right. Though it made you cry, too, Sonico-chan.
+0026 | Ehehe... Well, it moved me, too...
+0027 | Well, she cried, so it's as good as a win.
+0028 | ...But afterward, Myako-san was smiling as she handed Sonico-chan a handkerchief.
+0029 | ...Huh?
+0030 | It looks like you didn't see it, Kamijou-san...
+0031 | Y-yes... She thanked me for something so nice, and wiped my tears with the handkerchief...
+0032 | So, could it be that she was... faking those tears?
+0033 | N-no way she was! There ain't nobody who doesn't cry at that!
+0034 | ...You, too, Kamijou-san?
+0035 | Ah? Ya wanna get bitten?
+0036 | I-I'm sorry...

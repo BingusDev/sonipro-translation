@@ -1,6 +1,6 @@
 @file sub/07osubP023
 # Outing to Chaotic Rush, a test of courage: touch Kurumi's "tail" by way of Look-That-Way. The scene stops before the game.
-0000 | Let's go to Kamijou-san's place today.
+0000 | Let's go to Kamijou-san's club today.
 0001 | Yes, Kamijou-san's place!
 0002 | I've been waiting for thiiis!!
 0003 | Wawa! K-Komatsuri-san...
@@ -59,3 +59,24 @@
 0053 | Yes! When she turns to look down, that is the decisive chance to grab her tail!
 0054 | And if she grabs that defenseless downturned tail, it's a mistake! Nothing but a mere accident!
 0055 | W-will it really go that well...?
+0056 | Th-then, here I go~!
+0057 | Ready, rock, paper...
+0058 | Scissors!
+0059 | Scissors!
+0060 | Wawa! I lost at rock-paper-scissors!
+0061 | All right! Look that...
+0062 | WAY!
+0063 | ...Huh? Oh... huh?
+0064 | That can't be!
+0065 | Not only with her finger... but a split second before it, she did Look-That-Way with her tail!?
+0066 | And then... Sonico-chan was lured by it... and fell right for it...
+0067 | I win.
+0068 | I l-lost...
+0069 | Mmm, too bad! You were just one step short!
+0070 | U-um... Komatsuri-san, I'm so sorry...! And you even taught me the secret plan...
+0071 | And on top of that, um, I told Kamijou-san about you, Komatsuri-san... I'm really...!
+0072 | No, no, don't worry about it! Just trying to touch Kamijou-san's tail takes quite some courage, I think!
+0073 | Yes! Exactly! You've shown me more than enough courage, Sonico-san!
+0074 | I-is that so...?
+0075 | Yeah. Just having the will to take on the challenge without losing your nerve is amazing.
+0076 | Th-thank you very much! ...Komatsuri-san, Producer!

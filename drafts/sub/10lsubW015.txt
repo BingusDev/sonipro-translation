@@ -1,0 +1,12 @@
+@file sub/10lsubW015
+# After the live show, poor result.
+0000 | Th-thank you for today~...
+0001 | Yes, good work today. You still have few fans, but their number is definitely growing.
+0002 | I look forward to seeing you leap even higher from here.
+0003 | Uuu~... I-I'm sorry~... I'll do my best...
+0004 | Well then, until next time.
+0005 | Auu... It didn't go well...
+0006 | Mmm, it looks like it'll take a little more time~ until the whole venue is glued to you~.
+0007 | Yes... I have to grab the hearts of many, many more people...!
+0008 | But you mustn't be hasty. You have to cherish your fans, one by one.
+0009 | Oh... y-yes, I'll be careful!

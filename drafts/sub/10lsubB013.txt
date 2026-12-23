@@ -1,0 +1,13 @@
+@file sub/10lsubB013
+# After the live show, decent result.
+0000 | Mmm~~! Thank you for today~!
+0001 | Mmm. That was a very good stage. If things go on like this, I can expect a lot from you in the future, too.
+0002 | At Bay Fest, I look forward to a performance from a Sonico-san who's a size bigger than now.
+0003 | Yes, thank you very much!
+0004 | Haah... K-Kamijou-san, how did I do!
+0005 | All right, I guess that'll do for today. I'd have liked ya to threaten 'em a bit more, though.
+0006 | Threaten... This isn't a fight, you know.
+0007 | B... but I did want to make the client, well, get a little more swallowed up by my stage...
+0008 | You're startin' to get it, Sonico.
+0009 | It's true, that aggressiveness is great! Keep it up, and sink your teeth in!
+0010 | Y-yes! I'll sink my teeth in!

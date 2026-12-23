@@ -1,0 +1,20 @@
+@file sub/10osubP013
+# JET RECORDS: scouting the competition. Idol groups versus one Sonico in many outfits.
+0000 | Let's go to JET RECORDS.
+0001 | Got iiit! Know the enemy and know yourself! And in 100 battles, you'll never be in danger!
+0001 ! From Sun Tzu's "The Art of War".
+0002 | Sonico-san! Let's go and scout out the enemy, boom-badoom!
+0003 | Y-yes, I look forward to working with you!
+0004 | Uuu... When I look at it like this, there are so many different idols...
+0005 | Yes! It's one of the genres with the most energy right now, you see!
+0006 | But... it looks like a lot of them work in groups...
+0007 | That's right! Many of the solo idols these days appear in movies and go on to become actresses!
+0008 | True. As for the groups, their strong point is that the odds are high that there's an idol to your liking.
+0009 | I-I see... Oh, b-but... then what in the world should I do...?
+0010 | I think that you should push what makes you you, Sonico-san!
+0011 | B-but...
+0012 | Hmm, let me see. Sonico-chan seems to have a lot of female fans, too...
+0013 | Look, it's not cosplay, but going before your fans in all sorts of outfits is your charm, Sonico-chan.
+0014 | You're ＜１＞all by yourself＜１＞, Sonico-chan, but why not use those outfits to appeal to your fans?
+0015 | In all sorts of outfits...
+0016 | Got it! Thank you very much for your advice!

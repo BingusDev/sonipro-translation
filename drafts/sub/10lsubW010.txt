@@ -1,0 +1,17 @@
+@file sub/10lsubW010
+# Solo live show: Sonico wants to make the audience her captives.
+0000 | Thank you for having us. We look forward to working with you today.
+0001 | Yes! I look forward to working with you~!
+0002 | Yes, likewise. I've planned a solo live show for Sonico-san, the newcomer of the idol world.
+0003 | Please give us a stage that won't put my selection to shame.
+0004 | Waah~! It's such an honor~! But... Myako-san, am I up to it...?
+0005 | It's all right~. The Sonico-san of today can surely give a lovely live show that grabs every heart here~.
+0006 | Let's make them all your captives~.
+0007 | My captives... G-got it! I'll catch their hearts with a lovely live show~!
+0008 | Yes, yes, I look forward to a stage that grabs the fans' feelings tight and won't let go.
+0009 | Well then, if you'll excuse me.
+0010 | ...P-Producer, will I...! Will I be able to make the audience my c-captives?
+0011 | Of course you will. My heart is already your captive, Sonico-chan.
+0012 | Wa, wawa... Y-yes... I-I'm happy...
+0013 | Now, go up on that stage with confidence!
+0014 | Yes! I look forward to working with you!

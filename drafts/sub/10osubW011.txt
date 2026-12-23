@@ -1,0 +1,45 @@
+@file sub/10osubW011
+# JET RECORDS: a comedy lesson with Hibiki as the straight man. A countdown becomes a rocket launch.
+0000 | Let's go to Komatsuri-san's place today.
+0001 | Yes, to JET RECORDS!
+0002 | Yes~. Then it's a chance to have Komatsuri-san stick it to you, to improve your talking skills~.
+0002 ! つっこむ: "to thrust in", and also the part of the straight man (tsukkomi) who corrects the fool (boke) in stand-up comedy.
+0003 | S-stick it to me...? Wh-what in the world would she stick in...?
+0004 | Ufufufu. What would you like her to stick in~?
+0005 | You're wrong, Myako-san! "Sticking it" means comedy, where the straight man sticks it to the fool...
+0006 | ...That's right, isn't it, Myako-san?
+0007 | Ufufufufu~...
+0008 | Miyako-san!?
+0009 | And so, u-um, I'm very sorry to ask, but when I play the fool, could you please stick it to me...?
+0010 | WHAT ARE YOU SAYING!
+0010 ! なんでやねん: the stock retort of the straight man in Osaka comedy.
+0011 | Auu!
+0012 | HOW'S THAT!
+0013 | I h-haven't played the fool yet, so I'd be happy if you could stick it to me after I do!
+0014 | I see! Then, Sonico-san! I'm all ready over here, so would you please play the fool now!?
+0015 | Huh... oh, yes, g-got it!
+0016 | U-um... well... ummm...
+0017 | SEVEN!
+0018 | S... six?
+0019 | FIVE!
+0020 | Four.
+0021 | THREE!
+0022 | Two!
+0023 | ONE!
+0024 | Zero!!
+0025 | LIFTOFF!!
+0026 | Huh? U-ummm...
+0027 | H-hiyaaaaaah!!
+0028 | S-Sonico-chan flew!?
+0029 | It's a rocket launch~.
+0030 | Yaaaaah~...?
+0031 | She fell!
+0032 | Sonico-san isn't a rocket, after all~.
+0033 | Hey, WHAT ARE YOU SAYING!!
+0034 | H-how did I do!?
+0035 | Mmm, I have my doubts that it quite worked~, but getting that far with Komatsuri-san is a pass~.
+0036 | It's true... A conversation with Komatsuri-san is rarely a proper game of catch.
+0037 | B... but I have so much fun when I talk with Komatsuri-san...
+0038 | Yeah. It's heartwarming to watch, too... I think we've achieved our goal well enough.
+0039 | Yes~. Well done, clap, clap, clap~.
+0040 | Th-thank you very much, Myako-san, Producer!

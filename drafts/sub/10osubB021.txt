@@ -1,0 +1,25 @@
+@file sub/10osubB021
+# Chaotic Rush: a day's work at the live house, with a staged fight to test her.
+0000 | Let's go to Chaotic Rush today.
+0001 | Yeah. We're gonna work ya hard at our place.
+0002 | Yes, I look forward to working with you!
+0003 | You'll be workin' a full day here again. Psych yourself up, so the roughnecks don't mess with ya.
+0004 | Yes! I'll do my very best!
+0005 | Yes, what would you like to order?
+0006 | Just a moment, please~!
+0007 | Yeah, Sonico-chan's doing a fine job.
+0008 | Yeah. So far. The question is, can she handle trouble when it comes?
+0009 | Trouble? Ah! There's a fight over there right now! Kamijou-san, we have to stop it!
+0010 | Nah, it's fine. That's staged. They're both staff.
+0011 | Now then, let's see how Sonico settles that ruckus...
+0012 | Y-you two! Please stop fighting!
+0013 | If you do that, you'll be a bother to the other customers, and besides, besides...!
+0014 | This fun live show will be ruined...!
+0015 | So please don't grab each other like tha... Gyaaaaaah~~~!
+0016 | Wah! S-Sonico-chan fell! And she slammed right into the two of them...!
+0017 | So that's how she plays it... Not bad, Sonico.
+0018 | Th-thank you for today...
+0019 | Yeah, nice work. Didn't think you'd throw your own body in to stop a fight.
+0020 | Th-that just happened by accident... uuu... It was so embarrassing...
+0021 | Luck is a skill, too. It was your spirit, wanting to stop the fight, that brought it about, Sonico-chan.
+0022 | Wh-when you say that... thank you very much!

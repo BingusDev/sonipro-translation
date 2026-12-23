@@ -1,0 +1,17 @@
+@file sub/10gsubB010
+# Gravure job: a music magazine wants the true face of the "Cinderella girl". Kurumi: first impact, preemptive strike. Sonico is in her Black act.
+0000 | I look forward to working with you today, okay?
+0001 | Yes! I look forward to working with you!
+0002 | Congratulations! On making it into Bay Fest! I'm an editor! At a music magazine!
+0003 | Today! I'd like to photograph the true face! Of the Cinderella girl who slid in and grabbed her ticket!
+0004 | Yeah? So even the industry folks've got their eye on you now, huh.
+0005 | Sonico, first impact's what counts. Go in with a preemptive strike.
+0005 ! 先制攻撃 (sensei kougeki); misheard as 先生攻撃, "teacher attack", in 10gsubB011.
+0006 | Yes! I'm going to attack you, bam, bam~!
+0007 | Yes! We're expecting great things, too!
+0008 | This time! I'd like to emphasize your "＜３＞Pop!＜３＞" side, Sonico-san!
+0009 | This time! I'd like to emphasize your "＜３＞Gorgeous!＜３＞" side, Sonico-san!
+0010 | This time! I'd like to emphasize your "＜３＞Wild!＜３＞" side, Sonico-san!
+0011 | Yeah, and if a "＜３＞（課題２）＜３＞" feeling comes across on top of that, it'll be perfect.
+0012 | Yes! But of course!
+0013 | Well then... Keep a good eye on me, okay!

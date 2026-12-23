@@ -1,0 +1,29 @@
+@file sub/10osubB012
+# JET RECORDS: Sonico scares Hibiki with a magic trick (big ears); Hibiki thinks of Little Red Riding Hood's wolf.
+0000 | Let's go and see Komatsuri-san today.
+0001 | Yeah, let's go give her a scare.
+0002 | We're doing it... again...?
+0003 | Yeah. Komatsuri's always jumpin' to conclusions, so she's perfect to practice on.
+0004 | Got it...!
+0005 | Actually, I thought that this might happen, so there's something that I prepared...!
+0006 | Huh? Sonico-chan, are you... getting a little used to this?
+0007 | Welcome! Sonico-san!!
+0008 | U-u-u-um, Komatsuri-san!
+0009 | Yes, what is it?
+0010 | Something terrible has happened to me...
+0011 | S-something TERRIBLE? Wh-what's the matter?
+0012 | A-actually, m-my ears...
+0013 | They've gotten so big!
+0014 | GYAAAAAAAAAAAAAH!!
+0015 | ...I did it!
+0016 | Sonico-san's ears! HER EARS! They've t-turned into an African elephant-san's!
+0017 | But WHY!? W-w-w-w-wait! It can't be...!
+0018 | "Sonico-san, why are your ears so big?"
+0019 | "The better to hear your voice with...!"
+0020 | Th-th-this is BAD! At this rate...! It's a death flag for being eaten by Sonico the wolf-san!
+0021 | Mr. Hunter, h-h-h-HEEEELP!!
+0022 | Huh? Hey, Komatsuri-san, please wait! It's a magic trick! That was just a ＜１＞magic trick＜１＞~!
+0023 | Yeah, that wasn't a bad scare.
+0024 | 'Specially the wolf part, that's good. Real good.
+0025 | Th-thank you very much! It's all thanks to your guidance, Kamijou-san!
+0026 | Yeah, that tail's about to burst... You did it, Sonico-chan!

@@ -1,0 +1,16 @@
+@file sub/10gsubW015
+# After the shoot, poor result.
+0000 | Auu... Th-thank you for today~...
+0001 | Good work today. Even Cinderella has to pay her dues. These photos will be a precious record!
+0002 | Oh... thank you very much.
+0003 | I'm sure that someday, a witch who casts a spell on you will appear! I believe that, too!
+0004 | I have high hopes for you, Sonico-san!
+0005 | Y... yes! I'll do my best to live up to your expectations!
+0006 | Mmm, too bad. It looks like Sonico-san can't use magic just yet~.
+0007 | ...I-I'm sorry.
+0008 | Um, Myako-san, I'll do my best to be able to use magic properly!
+0009 | A witch and her apprentice... huh...
+0010 | ...Huh?
+0011 | No, it's nothing.
+0012 | And it's all right. Your voice is magic, Sonico-chan. On stage, I'm sure you'll turn into a princess.
+0013 | P-Producer...! Yes!
