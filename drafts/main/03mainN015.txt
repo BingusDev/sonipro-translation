@@ -115,3 +115,33 @@
 0105 | You mean... photos for the flyer?
 0106 | Yeah. Just pick the ones you think would bring people in, Sonico-chan.
 0107 | ...O-okay, got it!
+0108 | After agonizing over it for about 30 minutes, Sonico-chan picked out three photos.
+0109 | I-I couldn't narrow it down any further than this...
+0110 | Yeah, these really are good photos.
+0111 | Y-yes... Um, which one do you think is best, Producer?
+0112 | Quiet and cute
+0113 | Lively and fun
+0114 | Sexy and bold
+0115 | This one, I guess. It came out cute, so I think it'd work well.
+0116 | Oh, d-do you think so!
+0117 | Yeah. It's a bit on the quiet side, but I think that works in its own way.
+0118 | Yes! Um, I was picturing something soft and fluffy, so I'm happy if it looks that way!
+0119 | Yeah, I think it has a nice feel to it.
+0120 | This one, I guess. Somehow, it feels the most like you, Sonico-chan.
+0121 | Ah, yes! I was hoping I could, um, get across a kind of fun feeling!
+0122 | Yeah, that feeling really comes across.
+0123 | Thank you very much!
+0124 | I'm thinking of going with this one here...
+0125 | It has a kind of powerful feel. I think that's good.
+0126 | Wawa! I think so too!
+0127 | And, how do I put it... it's good because it's sexy.
+0128 | Hauu! That's, ummm...
+0129 | Well, that's just what I think.
+0130 | Y-yes...
+0131 | And so, Sonico-chan and I talked it over and decided on the photo for the flyer.
+0132 | All right, the preparations for the live are coming along step by step.
+0133 | Yes! Uuu~... I have to practice more and do my best...
+0134 | Yeah, but try not to rush too much, okay?
+0135 | Okay!
+0136 | With that, the flyer was ready to go.
+0137 | From here on, she should be able to focus even more on practicing for the live.

@@ -185,3 +185,18 @@
 0169 | .........
 0170 | Well then... I'm off!
 0170 ! 行ってきます, as in 0009 ("I'm off!").
+0171 | So you're finally back.
+0172 | I'm sorry I'm late!
+0173 | It's all right. If we run, we'll make it.
+0174 | Yes!
+0175 | ...I'm glad. You've got a good look on your face again.
+0176 | Yes! Because I'm...
+0177 | Because I'm an idol!
+0178 | Heh, true enough. That's the face of an idol.
+0179 | ...But I won't lose, either.
+0180 | I-I won't lose, either!
+0181 | Yes, a good answer. Now, let's hurry. The fans are waiting for the two of us.
+0182 | Yes! There are people I want to make happy with this song... even more, and more!
+0183 | To bring powerrr to everyone! Let's run!
+0184 | Well then!
+0185 | Here I gooo!!

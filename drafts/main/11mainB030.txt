@@ -1,8 +1,164 @@
 @file main/11mainB030
-# Prefilled from 11mainP030 (reviewed reference route): 4 shared units. Do not change them.
-# TODO units to draft (0): 
-# shared
+# Rock Castle day. 0000-0119 are the same as 11mainP030. Black: Kurumi turns up just in time with her "self-improvement".
 0000 | So this is today's stage...
 0001 | Wow... it's way bigger than it looked in the pictures...
 0002 | It is... I heard the tickets sold out, so it should be packed.
 0003 | This whole venue, full of people...!
+0004 | D-don't be nervous, don't be nervous...! Uuu~...!
+0005 | H-huh? N-n-now that I'm thinking about it, I've gotten even more nervous...
+0006 | ...You'd better start getting used to it now.
+0007 | From here on, you may even stand on stages bigger than this one...
+0008 | .........
+0009 | Let's make sure we know where the restrooms and the merch booth are, too.
+0010 | The merch booth, too?
+0011 | Of course. I'm curious what they're selling.
+0012 | I-I see~!
+0013 | It's true, we have to know all about the merch!
+0014 | There's a lot that's only sold at the venue. If you can't buy it here, assume there's no next time.
+0015 | Some people can't buy their favorite artist's goods, and they get so down about it...
+0016 | And to keep that from happening...
+0017 | Yes! Advance preparation is everything!
+0018 | Yeah, that's right.
+0019 | .........
+0020 | .........
+0021 | ...Huh? Since when are we talking as if we were in the audience?
+0022 | Ummm... I think... it was when we started talking about the merch booth!
+0023 | ...Yeah, sorry. I must be so nervous that I started babbling.
+0024 | S-so that's what it was!
+0025 | It seemed the two of us were both far too nervous.
+0026 | But I wanted to ease Sonico-chan's nerves, at least.
+0027 | What in the world should I say to her?
+0028 | Something else
+0029 | About the live
+0030 | Come to think of it, you have cats, Sonico-chan, so you might know this, but...
+0031 | Y-yes!
+0032 | Is it true that cats wash their faces on rainy days?
+0033 | ...Ah, um, ah, yes!
+0034 | You mean the saying that when a kitty washes its face, it's going to rain... right?
+0035 | Right, right. I was wondering if that's really true.
+0036 | ...Of my kitties, some are good at forecasting the weather, and some aren't...
+0037 | First of all, it seems that kitties, basically, all don't like humidity.
+0038 | They hate it so much that they groom their whiskers extra carefully, or so I hear...
+0039 | And on rainy days, of course, the humidity is high!
+0040 | And that's how it ended up as "when a kitty washes its face~..." or so they say!
+0041 | In other words, a kitty who really, really can't stand humidity...
+0042 | Can predict the rain with amazing accuracy~!
+0043 | ...You really are something, Sonico-chan. You know so much about cats.
+0044 | Ehehe, yes! I love them so much, I just couldn't help looking it up!
+0045 | Sonico-chan looked happy as she talked. It seemed her nerves had eased a little.
+0046 | Come to think of it, we haven't seen Bellstar Hoshikage yet.
+0047 | Ah...... yes...
+0048 | ...Bellstar-san... I wonder what kind of stage she'll give us today...
+0049 | ...Don't think about her too much.
+0050 | For now, let's focus on your own stage.
+0051 | Y-yes...
+0052 | Bringing up Bellstar seemed to have made Sonico-chan even more nervous.
+0053 | Maybe I should've picked something more lighthearted to talk about.
+0054 | ...Now, it's finally time for the real thing.
+0055 | ...Yes!
+0056 | If you're in trouble, remember the training.
+0057 | The training... The training...!
+0058 | .........
+0059 | ...The sea was so, so beautiful, wasn't it...
+0060 | Sonico-chan? That's not the part you should remember.
+0061 | Ah... I-I'm sorry!
+0062 | U-um... The training... the training... Mmmmmm...
+0063 | I-is she going to be okay...?
+0064 | Oh, so you two are here already.
+0065 | Ah, President.
+0066 | Wah, President, goob work tobay!
+0066 ! おちゅかれさまでうっ: she trips over おつかれさまです.
+0067 | ...H-huh?
+0068 | Yep, looks like you're coming along nicely.
+0069 | I-I'm sorry...
+0070 | Good grief, it's no use getting nervous at this point.
+0071 | I'll teach you a good way to ease those nerves of yours, Sonico-chan!
+0072 | A way to ease my nerves...?
+0073 | Don't you want to know?
+0074 | I-I want to know! Please, please teach me!
+0075 | Only for you, Sonico-chan... It's special, okay?
+0076 | R-really~! Thank you very much!
+0077 | First, breathe ouuut.
+0078 | Y-yes!
+0079 | Fuuuuu...
+0080 | Next, breathe iiin, as deep as you can.
+0081 | Suuuuu...
+0082 | More, more.
+0083 | Suuuuu...
+0084 | One last push!
+0085 | Suuuuuu...!!
+0086 | Okay, hold iiit.
+0087 | ...Nn...
+0088 | Okay, now squeeze your boooobs.
+0089 | ......Uh?
+0090 | Guess there's no helping it. I'll squeeze 'em for you. There!
+0091 | Gyahaaaaaaah!?
+0092 | President!?
+0093 | Haa, auu, uwah, wh-what...!
+0094 | ...How is it?
+0095 | H-h-how, wh-what do you mean, how is it...?
+0096 | You're not all stiff anymore, right?
+0097 | ......Huh?
+0098 | Ah... y-yes... Now that... you mention it...
+0099 | And that's how it's done.
+0100 | I'd assumed the President just wanted to touch Sonico-chan's chest, but there was a point to it.
+0101 | I'd thought a lecture was in order, but it looked like there was no need.
+0102 | Well... it's a wild trick that I could never pull off.
+0103 | Th-that surprised me, but that's our President!
+0104 | I need you to give it everything you've got, after all.
+0105 | Though the impact when I touched 'em nearly made me cast my vote without hearing you sing.
+0106 | Huh?
+0107 | ...So she did just want to touch them?
+0108 | Well, I've got a meeting, so I'm off.
+0109 | I'm going to judge you properly, so you'd better be prepared.
+0110 | ...Yes! Thank you very much!
+0111 | With just that, the President headed off toward where a crowd had formed.
+0112 | Oh, they're calling us already.
+0113 | It looks... like it!
+0114 | All right, Sonico-chan, this is it. Let's show everyone what your training has done!
+0115 | Yes!
+0116 | Nnn...
+0117 | Concentrate, concentrate...
+0118 | Nnnnn...!!
+0119 | Sonico-chan?
+0120 | Auu... What was it that I did during the training...?
+0121 | Wh-what should I do... I can't get into the feeling of the stage...!
+0122 | ...Ah.
+0123 | That's right. For Sonico-chan to go up on stage, she needs Kamijou-san's "self-improvement"...
+0124 | This is bad...
+0125 | Would she make it in time if I called her now?
+0126 | Yo, good work.
+0127 | Huh, Kamijou-san!?
+0128 | Kamijou-san!
+0129 | What're ya yellin' for? Ya startled me.
+0130 | Well, I mean...
+0131 | I'd heard the live's today, y'know.
+0132 | And you came all the way here for that?
+0133 | I mean, it's no good without me, right?
+0134 | Yes... I'm sorry, it completely slipped my mind...
+0135 | Next time, call me like ya should, okay?
+0136 | All right, Sonico, c'mere a sec.
+0137 | Yes! What is it?
+0138 | Once again, Kamijou-san's tail... or rather, her bangs, swayed before Sonico-chan.
+0139 | And once again, in the same way, Sonico-chan's eyes slowly clouded over...
+0140 | Fufu... fufufu...
+0141 | It's come at last, this moment...
+0142 | I'm going to teach everyone what true love is~!
+0143 | Yeah, go show 'em plenty of that charm of yours.
+0144 | Do your best, Sonico-chan.
+0145 | But of course!
+0146 | I'll show off my charm, okay~?
+0147 | And then, with my stage... I'll make eeeveryone's heart pound!
+0148 | And then, Bellstar-san, too...
+0149 | ...I'll beat her fair and square, just you watch!
+0150 | Please enjoy yourself to the fullest~!
+0151 | Sonico-chan was overwhelmingly more confident than usual.
+0152 | And she was full of a certain charm, the kind that somehow draws you in.
+0153 | Well then, I'm off!
+0154 | With that, Sonico-chan headed for the meeting point at a leisurely pace.
+0155 | Judging by how she was now, she was calm. She'd surely be able to show her true ability on stage, too.
+0156 | Just what kind of stage would it be?
+0157 | For this live, my anticipation might be greater than my anxiety.
+0158 | Now, Sonico-chan. Show them what your training has done.
+0159 | --At last.
+0160 | With victory over Bellstar Hoshikage at stake, the fateful live begins.

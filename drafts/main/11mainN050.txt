@@ -4,7 +4,7 @@
 #   From 050 #0004 / 040 #0005 on, both files are word for word identical; keep them in sync.
 # Bellstar closes the show with her prologue ("This song is the price... of a Concordia never to be woven"). Sonico watches
 #   from the wings. The Producer senses Bellstar doesn't seem like herself, then realizes her moves and gestures are Sonico-chan's.
-# Last line: in the dressing room, Sonico greets him.
+# Then the result: Sonico wins "Top of Castle", Bellstar tells her she has lost something important, and the Producer takes responsibility.
 0000 | When Sonico-chan's live ended, I noticed I was letting out a big breath.
 0001 | I'd been so absorbed in watching that my breathing had gotten shallow.
 0002 | It was that wonderful, that good a live.
@@ -68,3 +68,159 @@
 0058 | They were the same as Sonico-chan's!
 0059 | Good work today, Producer!
 0059 ! The background is reused as the dressing room after the show; Sonico greets him with おつかれさまです.
+0060 | I'm sorry... I got caught up watching Bellstar-san's live...
+0061 | Yeah, I know how you feel.
+0062 | But your live was every bit as good, Sonico-chan.
+0063 | R-really!?
+0064 | The audience was so incredibly fired up, I was worried that they'd bring the building down.
+0065 | Though I think you know that best, Sonico-chan. You were the one on stage.
+0066 | N-no, no! I had my hands full just getting through the live properly...
+0067 | I don't really remember... how everyone was.
+0068 | Ah, but it's true, I did have the feeling that something was different from usual!
+0069 | ...Yeah, if you know that much, it's enough.
+0070 | But... um, if you look at it calmly, how was it...?
+0071 | Compared... to Bellstar-san...
+0072 | Was I able... to win...?
+0073 | She asked in a voice that seemed about to fade away.
+0074 | I'm Sonico-chan's producer.
+0075 | So I knew that I must never, ever say something like "Bellstar won."
+0076 | But even setting my bias aside, surely this live...
+0077 | Just then, an announcement for the performers rang out.
+0078 | They were asked to gather on stage.
+0079 | Go on, Sonico-chan.
+0080 | Um, b-but...
+0081 | It's all right. Your hard work has paid off.
+0082 | Y... yes!
+0083 | As if my words had given her a push, Sonico-chan strode resolutely to the stage.
+0084 | When I got around to the audience side, today's performers were already lined up on stage.
+0085 | Sonico-chan and Bellstar, the headliners, stood side by side in the center. Of course, they didn't speak.
+0086 | Even from this far away, I could clearly feel how aware they were of each other.
+0087 | Amid that tension, the judges' results were read out.
+0088 | As the prizes were announced, Bellstar's and Sonico-chan's names were read out several times.
+0089 | Each time, Sonico-chan bowed, overwhelmed, while Bellstar breezed through it. They were opposites.
+0090 | But this was no more than a preliminary skirmish.
+0091 | What mattered was the grand prize, announced at the very end...
+0092 | We will now announce the "Top of Castle," awarded for the most wonderful stage today.
+0093 | The audience fell silent.
+0094 | Unlike with the Summer Dream Fest, it wouldn't be the end of anything if we didn't win.
+0095 | But... we had to win.
+0096 | That was the one goal we'd been working toward.
+0097 | Before I knew it, I was clenching my fist tight.
+0098 | This time, the one chosen as "Top of Castle" is--
+0099 | ...Super Sonico-san!
+0100 | .........
+0101 | ...Yes.
+0102 | I'd murmured it before I knew it, to no one in particular.
+0103 | Not Bellstar Hoshikage's name, but Sonico-chan's. I'd heard it without a doubt.
+0104 | My clenched fist turned into a small fist pump.
+0105 | We won... Yes, we'd beaten Bellstar.
+0106 | Many of the judges said that the vote had been split with Bellstar, and that it was a hard decision.
+0107 | A narrow margin... But a win is a win.
+0108 | As I told myself that, the mic was passed to the President, who was serving as one of the judges.
+0109 | Um, well, basically, I'm of the same opinion as the other judges.
+0110 | Both of them gave wonderful performances. Honestly, neither one was better than the other.
+0111 | It's just... there's one thing I'd like to confirm.
+0112 | With Bellstar Hoshikage.
+0113 | At those words, a stir went through the venue.
+0114 | Normally, she'd speak to Sonico-chan, who had won the prize.
+0115 | A question for the loser, who had missed the prize by a single step, seemed almost cruel.
+0116 | The audience stirred... But Bellstar took the mic boldly, without flinching.
+0117 | Your question?
+0118 | Oh, it's nothing big. I just thought I'd ask.
+0119 | ...What might it be?
+0120 | In this live, why did you give a stage that was so conscious of another performer?
+0121 | .........
+0122 | Bellstar fell silent.
+0123 | So that odd feeling I'd had was right after all.
+0124 | And I don't want to hear that it's just my imagination.
+0125 | I've never known a live of yours to be influenced by something this blatantly.
+0126 | That's exactly why I want to know the reason.
+0127 | ...You say that I, the loser, have the right to speak of it?
+0128 | You don't consider yourself the loser, do you?
+0129 | In the eerily silent venue, the President asked her question, calm to the last.
+0130 | The only ones who could raise their voices here were the two of them up there.
+0131 | If there's something you want to say, then say it clearly.
+0132 | That's why I put the question to you.
+0133 | ...Very well.
+0134 | Then I shall speak honestly.
+0135 | She said it not as if giving up, but as if letting out something she'd been holding back.
+0136 | I had such high hopes, and I was overjoyed.
+0137 | That I had found a rival in the true sense, someone I could care for from my heart.
+0138 | And yet.
+0139 | Today, as I watched Sonico's stage... why did my heart not tremble? Why could I feel nothing?
+0140 | It was merely empty, as if I were watching an illusion.
+0141 | I wanted to compete with the real Sonico.
+0142 | And yet...
+0143 | What are you looking at now? Where are you looking?
+0144 | With all eyes suddenly on her, Sonico-chan just stood there, stunned.
+0145 | By rights, I would like to give you words of praise here, and even an embrace.
+0146 | But somehow, I am not in the least in the mood for that.
+0147 | It seems that you... in order to face me, have forgotten something important.
+0148 | ...It's all right, Sonico. I'm sure it isn't your fault. I know you did the very best you could.
+0149 | Then who is it that should bear the sin of making you like this?
+0150 | Surely, that is--
+0151 | Is it... me?
+0152 | ...Are you satisfied now?
+0153 | Yes. My doubts are cleared up.
+0154 | That is not all you were after, is it?
+0155 | ...Well, no matter. The loser shall leave the stage, as befits a loser.
+0156 | With those words, Bellstar vanished from the spotlight into the darkness.
+0157 | The last I saw of her was not the sorrowful back of a loser.
+0158 | The real loser was right here.
+0159 | The awards ceremony came to a close, following the program as if it had all been arranged beforehand.
+0160 | .........
+0161 | .........
+0162 | Sonico-chan and I had returned to the dressing room.
+0163 | Neither of us knew what to say to the other, and an awkward silence hung in the room.
+0164 | We should have achieved our great goal of beating Bellstar.
+0165 | And yet we couldn't be happy about it from the bottom of our hearts.
+0166 | .........
+0167 | .........
+0168 | Who is it that should bear the sin?
+0169 | The one who took away Sonico-chan's radiance is...
+0170 | ...It's my responsibility.
+0171 | Huh... Wh-what... is?
+0172 | What Bellstar was saying.
+0173 | U... um...
+0174 | Sonico-chan fell silent.
+0175 | She must have understood what I was trying to say.
+0176 | Um... but, well... Bellstar-san...
+0177 | ...She asked... where I was looking.
+0178 | I... wanted Bellstar-san and me to understand each other, and yet...
+0179 | All I could think about was winning...
+0180 | And I'm sure that, to Bellstar-san, that was...
+0181 | I was the one who told you to win.
+0182 | I turned your feelings toward victory alone, Sonico-chan.
+0183 | When what mattered was to create a stage for the audience...
+0184 | I was the one who twisted that.
+0185 | It was my mistake as a producer. All of it is my responsibility...
+0186 | I'm sorry, Sonico-chan...
+0187 | Producer! That's not right!
+0188 | Huh? S-Sonico-chan...?
+0189 | I'm not the one you should apologize to...
+0190 | If you, Producer... and I have to take responsibility...
+0191 | Then I think... surely... it has to be toward our fans!
+0192 | Toward... our fans...
+0193 | Yes! And besides... there's still Bay Fest.
+0194 | There should still be... a little time left.
+0195 | So... so...
+0196 | Producer. Please... take responsibility.
+0197 | I'm begging you...!
+0198 | Sonico-chan bowed her head.
+0199 | Sonico-chan, who had to be exhausted after the live.
+0200 | I'm... such a pathetic guy.
+0201 | I'm... such an unreliable guy.
+0202 | Even though I'm Sonico-chan's producer.
+0203 | Like this, I can't say I'm fulfilling that role at all.
+0204 | And so, I...
+0205 | I'll fulfill my responsibility.
+0206 | For Sonico-chan, who believed in me. For Bellstar, who believed in Sonico-chan.
+0207 | And more than anyone...
+0208 | For all the fans who are waiting for us.
+0209 | Producer!!
+0210 | Ah, ah... Thank you very much!
+0211 | One week left until Bay Fest.
+0212 | It was true that time was short, but I had a responsibility.
+0213 | And I had confidence, too, without a doubt.
+0214 | Before the fans who would fill the whole venue...
+0215 | We could surely present the singing voice of a shining idol... of Sonico-chan.

@@ -95,3 +95,6 @@ Newest at the bottom. Each entry is dated and notes who decided.
 - **2026-12-23, user (order):** menus before more side stories.
 - **Headings (2026-12-23, mine, easy to change):** screen headings use mixed case like the original "1st stage"; buttons use capitals. Labels follow the glossary (Day Off, Outfit, Viewer).
 - **2026-12-22 (correction):** the counts above are too low and "main story complete" was wrong. A parser bug skipped 1,302 boxes in 28 scripts; the main story lacks 983 boxes in 03mainN015, 03mainN020, 06mainN040, 10mainW030, 11mainB030, 11mainN040, 11mainN050, 11mainP030, 11mainW030 and 13mainN010. The total is 32,811 units.
+- **2026-12-22:** the 983 missing main story boxes drafted and independently reviewed (every box compared, 14 fixes). **Main story complete: 14,520/14,520**, now confirmed by the independent line count in `scripts.py check`. Not yet seen in-game.
+  - 11mainP030/W030/B030 share 0004-0119 word for word; 11mainN040/N050 share everything from 0005/0004 on, except N040#0082 / N050#0081.
+  - 10mainW030 confession practice: the すき/すぴーかー vowel joke became a first-letter joke ("I l-" / "Loudspeaker!!").

@@ -46,3 +46,5 @@
 0037 | Okay! I'll give it my all!
 0038 | Uuu~~~~...!!
 0039 | Hiyaaah!!
+0040 | We'd added a new song, and Sonico-chan was brimming with energy.
+0041 | At this rate, it was sure to be a good live.
