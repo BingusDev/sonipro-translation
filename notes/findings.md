@@ -204,7 +204,7 @@ The pilot covered 550 units (00mainN010, 00mainN020, 01mainN010).
   - Costume and accessory files (`textbin/*text.bin`): name field 32 bytes, description 88 bytes, with `\n` line breaks. The original descriptions use up to 81 bytes.
   - Staff credits (`textbin/staffname*.bin`, two copies): 267 entries each, 64-byte field.
   - Lyrics (`lyrics/cdNN_lyrics.bin`): 46-byte field. Arranged versions repeat the same lyrics.
-- **Not yet measured:** on-screen width for item descriptions and lyric lines. Only byte limits are enforced so far.
+- Lyric line (pane `kashi_text`, live shows): the layout cut it at 22 characters. `raise_menu_limits.py` raises it to 46 and narrows the letters to 0.86. Confirmed in-game with lines of 30 and more.
 
 ## In-game test, 2026-12-22 (Azahar 2126.2)
 **Scene jump:** `tools/make_scene_jump.py` swaps a scene into the first story slot (`flow.tbl` string pool), so any scene opens from save slot 6. Several scenes can be chained with `+`. Adding boxes works in a file that is new to `main/`, unlike in the originals. Remove its output before leaving a patch installed. If keys stop working, click the game window once.
@@ -237,3 +237,9 @@ The pilot covered 550 units (00mainN010, 00mainN020, 01mainN010).
 - A row is stored in 64 bytes and the 7 visible rows hold 255 characters; `raise_menu_limits.py` raises the text box to 255. A reply over 30 bytes is a "Mail Script Error".
 - Titles are strings in `script/flow.tbl`: a string pool at the end, with a u16 end offset per string before it. Seven strings are column names and stay Japanese.
 - Row widths are computed, not yet measured in-game.
+
+## In-game test of the full build (2026-12-22, test copy)
+- **The game cuts a tutorial page after about 255 characters**, although its box holds 420. `build_menu_text.py` refuses more than 250.
+- Thirteen texts sat inside the program code and were missed by the first inventory (mail sender name, card, StreetPass and SD messages). They are in `1_popups.txt` under `# @popup`.
+- The 25 CD pictures of Song Select (`layout_songselect`, `bgmNN.bclim`) carry titles too. `build_titles.py` redraws the 19 with Japanese on them; the picture under the lettering is filled in from its surroundings.
+- To test a late scene in the test copy: `make_scene_jump.py`, then keep only the first lines and the part to see. **Cutting inside a branch block gives "Script Error"**, so an error after a cut says nothing about the real scene; replay it whole.

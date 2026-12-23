@@ -5,7 +5,7 @@
 0x233ac0 | ★What are Colorful Points?\n\nThere are three types of Colorful Points: "Pink", "White" and "Black".\n\n"Pink" is passion and energy.\n"White" is comfort and kindness.\n"Black" is strength and will.
 0x233b4d | P.S.\n\nTo check the controls:\nL Button: Key help
 0x233b76 | ★What is a Producer?\n\nSo, you're a Producer at last. Whether the gem shines or shatters depends on how you polish it.\n\nProducing is management. The point is what work you give your talent, and which of her abilities you develop.
-0x233c3f | From tomorrow, you'll learn the work that management takes, one job at a time!\n\nFirst, you'll try "Gravure Lesson". Start by taking promotional photos.\n\nOnce you've tried every kind of work, you can use the "Management Menu". For now, learn on the job.
+0x233c3f | From tomorrow, you'll learn management work, one job at a time!\n\nFirst, you'll try "Gravure Lesson". Start by taking promotional photos.\n\nOnce you've tried every kind of work, you can use the "Management Menu". For now, learn on the job.
 0x233d24 | When that time comes, look at the manual again.\nKeep firmly in mind that Sonico-chan's future depends on her Producer's choices and actions.
 0x233daf | ★Producing an idol's talent\n\nDo you know about Colorful Points? They show people's feelings as colors.\n\nThey'll help you produce, so let me give you some advice.
 0x233e4c | As you earn Colorful Points, Sonico-chan will change into one of three color types.
@@ -21,7 +21,7 @@
 0x234453 | Understand her personality well before you choose.\n\nMake a choice that raises her Trust, and you'll get "Sonico Points".
 0x2344cc | ★Talk tips 2! Trust Talks\n\nThis, too, tests your skill as a Producer!\n\nWhat you'll face are the choices in a "Trust Talk".\n\nHow you react will affect Sonico-chan's Trust from now on.
 0x234594 | If you make a choice that lowers her Trust, your "Sonico Points" will go down.
-0x2345d8 | ★Talk tips 3! Produce Talks\n\nThese choices involve "Colorful Points". Your skill as a Producer is being tested!\n\n"Colorful Points" build up according to the direction you give her.\n\nThink carefully about what kind of charm you want Sonico-chan to grow into.
+0x2345d8 | ★Talk tips 3! Produce Talks\n\nThese choices involve "Colorful Points". They test your skill as a Producer!\n\n"Colorful Points" build up according to the direction you give her.\n\nThink about what kind of charm you want Sonico-chan to grow into.
 0x2346d8 | "Pink" is passion and energy.\n\nIt's for Producers who value that direction.\nThis earns you Pink Colorful Points.
 0x23473f | "White" is comfort and kindness.\n\nIt's for Producers who value that direction.\nThis earns you White Colorful Points.
 0x2347a8 | "Black" is strength and will.\n\nIt's for Producers who value that direction.\nThis earns you Black Colorful Points.
@@ -50,8 +50,8 @@
 0x2353a7 | And if you hit a rhythm marker with an effect ring at the HIT timing, you'll set off a "Camera Change" or an "Effect"!
 0x235431 | The better your timing, the higher your score.\n\n- High: COOL > GOOD > BAD\n- Fail: MISS
 0x2354aa | ★Live results\n\n- Sonico Points: Sonico's Trust\n-> The higher your RANK, the more it goes up\n- Muse Gold: for shopping\n-> Decided by SCORE and RANK\n\nIt goes up and down with your SCORE, so do your best.
-0x235582 | In a Live, you can earn Colorful Points through your "choice of work".\n\n- Live -> Black Colorful Points\n\nA "Live" polishes her singing and gives her more power to move people, so it's the "Black Points" of strength.\nThis is part of how you produce, so be sure to remember it.
-0x235676 | The difficulty is up to you, but the outfit and stage are fixed, so be careful.\n\nSometimes you can choose the song and sometimes you can't.\n\nEven when you can, the song chosen at first is the main one in the live's set list, so you should gain a lot by taking it on.
+0x235582 | In a Live, you earn Colorful Points through your "choice of work".\n\n- Live -> Black Colorful Points\n\nA "Live" polishes her singing and her power to move people, so it's the "Black Points" of strength.\nIt's part of producing, so remember it.
+0x235676 | The difficulty is up to you, but the outfit and stage are fixed, so be careful.\n\nSometimes you can choose the song and sometimes you can't.\n\nEven when you can, the first song shown is the live's main one, so you should gain a lot by taking it on.
 0x23577d | ★The real show\n\nNow, it's finally time for the real show!\n\nExcite the audience with song and dance, and earn a high rating!
 0x2357ef | Just like in practice, press the A, B, X and Y Buttons (or the +Control Pad) in time with the rhythm commands.\n\nIf the live goes too badly, you could be demoted from Producer!\n...That can happen, you know.\n\nDo your best to get the audience excited!
 0x2358e1 | Some accessories can't be worn with certain outfits.\n\nThey won't appear in the list, and if you change outfits, the accessories she's wearing may come off automatically, so be careful.
@@ -59,7 +59,7 @@
 0x2359ee | This shoot has a theme.\n\n- Outfit Genre: Pop\n- Gravure Pose: Pretty
 0x235a52 | ★Gravure Lesson\n\nTo become a popular idol, gravure photo shoots are a must.\n\nMake the most of Sonico-chan's charm, and show her off as much as you can!
 0x235ae9 | Before long, clients who want Sonico-chan for their ads may turn up.\n\nBe ready to take Sonico-chan's best shot at any time!
-0x235b86 | Let's start preparing right away. The first thing to decide is:\n\n- Outfit Select\n\nYou can freely choose from the outfits you have. This time the Outfit Genre is Pop, so read the descriptions carefully and pick Pop outfits and accessories. Coordinate with the genre in mind!
+0x235b86 | Let's start preparing. First, decide:\n\n- Outfit Select\n\nYou can freely choose from the outfits you have. This time the Outfit Genre is Pop, so read the descriptions carefully and pick Pop outfits and accessories. Keep the genre in mind!
 0x235c80 | When you change outfits, the outfit's description tells you its genre.\nThe more you coordinate within the same genre, the higher your rating.
 0x235d09 | "Outfit Genre" tests how well you coordinate outfits.\n\n- Wild\n- Gorgeous\n- Pop\n\nChoose one of the three outfit genres.
 0x235da3 | In "Gravure Pose", you need to decide the direction of her expression.\n\n- Powerful\n- Sexy\n- Pretty\n\nChoose one of the three gravure poses.
@@ -84,7 +84,7 @@
 0x2366a2 | [Timing marker]
 0x2366b9 | [Center focus]
 0x2366ca | [Shoot when they overlap]
-0x2366f3 | In Gravure, you can earn Colorful Points through your "choice of work".\n- Gravure -> White Colorful Points\n\n"Gravure" polishes her visuals and gives her more power to soothe people at a glance, so it's the "White Points" of comfort.\nThis is part of how you produce, so be sure to remember it.
+0x2366f3 | In Gravure, you earn Colorful Points through your "choice of work".\n- Gravure -> White Colorful Points\n\n"Gravure" polishes her visuals to soothe people at a glance, so it's the "White Points" of comfort.\nIt's part of producing, so remember it.
 0x2367ff | ★Gravure results\n\nThe higher your RANK, the more these go up:\n\n- Sonico Points\n- Muse Gold\n\n"Sonico Points" are Sonico-chan's Trust. "Muse Gold" can be used for shopping.
 0x2368c9 | Rating details\n\n1. Outfit Genre: coordination\nItems of the theme's genre add points, others lose points\n\n2. Gravure Pose: best-angle shots of each pose\n\n3. RANK: 1 and 2 combined
 0x236991 | ★Gravure Lesson\n\nIn a Gravure Lesson, you need to set these yourself:\n\n- Outfit Genre\n- Gravure Pose\n\nThey're important to your results, so be careful.
@@ -92,15 +92,15 @@
 0x236b05 | ★What is a Side Gravure Event?\n\nA Side Gravure Event is a job where a client has asked her to appear in a shoot.\n\nIt looks like choosing Gravure Event options with gravure in mind has paid off.\n\nGo and do your best!
 0x236bcb | ★Mail\n\nWhen you receive mail, you can read it with:\n\n- Check Mail\n\nPlease reply when you receive it. Once the date has passed, you can still read it, but you can't reply.
 0x236c93 | While reading a mail, press the A Button and choose from the three options shown to reply.\n\nAs with Trust Talks, your reply makes "Sonico Points" go up or down, so try to send something the other person will be happy to receive.
-0x236d81 | ★Getting profile information\n\nGet important information about Sonico-chan and fill in the blanks in her profile. Keep communicating, and learn more and more about who she is.\n\nYou can check it on the Profile screen, so when you have free time at the office or at home, drum it into your head!
+0x236d81 | ★Getting profile information\n\nGet important information about Sonico-chan and fill in her profile. Keep talking, and learn more about who she is.\n\nCheck it on the Profile screen when you're free at the office or at home, and drum it into your head!
 0x236e8f | ★Challenges\n\nHave Sonico-chan take on all kinds of work and learn all kinds of virtues!\n\nEach requested job has a "virtue" that Sonico-chan should learn.\nThe first request is from JET RECORDS.
 0x236f67 | ★Producing during a Challenge\n\nWhat you can do as Producer while Sonico-chan is working is choose:\n\n- Advice Talk\n\nIf she runs into trouble during a Challenge, advise her on the best action for learning the "virtue".
 0x237053 | If it fails,\n- BAD\nis shown.\n\nThink carefully about the goal when you give advice.
 0x2370a6 | Choose with the virtue set for each Challenge in mind.\nIf it goes well,\n- GOOD\nis shown.
-0x237111 | "Challenge" polishes her heart through all kinds of experiences, so her drive and energy go UP.\n\nThat's the "Pink Points" of energy.\n\nThis is part of how you produce, so be sure to remember it.
+0x237111 | "Challenge" polishes her heart through all kinds of experiences, so her drive and energy go UP.\n\nThat's the "Pink Points" of energy.\n\nIt's part of producing, so remember it.
 0x2371b5 | P.S.\n\nThe jobs she can try in the first half of producing can't be done once Sonico-chan has grown, so take care.\n\nThe jobs also change between odd and even playthroughs, so if you want to master Challenges, choose them first.
 0x237289 | ★Challenge results\n\n- Action results\n\nThe results of your Advice Talks are shown as O or X.\nThe more you get right, the more you gain.\n\n- Sonico Points: Sonico's Trust\n- Muse Gold: for shopping
-0x237367 | In a Challenge, you can earn Colorful Points through your "choice of work".\n\n- Challenge -> Pink Colorful Points
+0x237367 | In a Challenge, you earn Colorful Points through your "choice of work".\n\n- Challenge -> Pink Colorful Points
 0x2373d3 | ★Shopping\n\nYou can shop with Muse Gold, which you earn by making people happy.\n\nIf you give gifts to Sonico-san, they will surely have a good effect on your producing.
 0x23747b | - Tickets\nNew trials on a special stage?\n\n- Accessories\nCute items to wear.
 0x2374d8 | You and the shop have only just been connected, so for now you can only buy accessories.\n\nThe goods change regularly. I recommend that you come and check often.\n\nWithin your means, please give Sonico-san the things she needs now.

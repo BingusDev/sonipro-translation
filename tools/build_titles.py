@@ -1,4 +1,4 @@
-"""Redraw the song title art in English, each in its own style, and Sonico's handwritten letter.
+"""Redraw the song title art and the song CDs in English, each in its own style, and Sonico's handwritten letter.
 
   python build_titles.py ROMFS_SRC OUT_ROMFS [PREVIEW_DIR] [--draft]
 
@@ -248,6 +248,139 @@ def tutorial(im):
     return out
 
 
+def fill_in(a, hole):
+    """Replace the hole by colours that run in smoothly from around it."""
+    out, todo = a.astype(float), hole.copy()
+    known = ~hole & (a[..., 3] > 0)
+    first = out.copy()
+    while todo.any():  # grow inwards
+        w = np.zeros(a.shape[:2])
+        c = np.zeros(a.shape)
+        for dy in (-1, 0, 1):
+            for dx in (-1, 0, 1):
+                k = np.roll(known, (dy, dx), (0, 1))
+                w += k
+                c += np.roll(first, (dy, dx), (0, 1)) * k[..., None]
+        edge = todo & (w > 0)
+        if not edge.any():
+            break
+        first[edge] = c[edge] / w[edge][:, None]
+        known |= edge
+        todo &= ~edge
+    for _ in range(40):  # then smooth
+        m = sum(np.roll(first, d, x) for d, x in ((1, 0), (-1, 0), (1, 1), (-1, 1))) / 4
+        first[hole] = m[hole]
+    return np.rint(first).clip(0, 255).astype("u1")
+
+
+def boxes(*rects):
+    z = np.zeros((128, 128), bool)
+    for x0, y0, x1, y1 in rects:
+        z[y0:y1, x0:x1] = True
+    return z
+
+
+def disc(n, im):
+    """Song Select CD pictures: same titles, laid out above and below the hub."""
+    src = np.asarray(im.convert("RGBA")).copy()
+    yy, xx = np.mgrid[:128, :128]
+    r = np.hypot(xx - 63.5, yy - 63.5)
+    R, G, B = (src[..., i].astype(int) for i in range(3))
+    a = Art((128, 128))
+    m, one = a.mask, "bahnschrift"
+    grown = lambda k, size=3: np.asarray(Image.fromarray((k * 255).astype("u1")).filter(ImageFilter.MaxFilter(size))) > 0
+    hub = 13
+    if n in (1, 2):
+        hub = 17
+        flat = r < 50.5
+        if n == 1:
+            src[flat] = src[70, 100] if src[70, 100, 1] < 200 else (255, 148, 208, 255)
+        else:
+            src[grown((R > 60) & flat, 5) & flat] = (0, 0, 0, 255)
+        line = [(0.9, (255, 120, 185))] if n == 2 else []
+        a.paint(both(m("HAPPY", 58, 35, one, 25, 66), a.star(101, 37, 14)), W, line)
+        a.paint(m("LUCKY", 64, 87, one, 20, 74), W, line)
+        a.paint(m("STAR!", 64, 104, one, 15, 46), W, line)
+        a.paint(a.shape([(14, 62.5), (113, 62.5), (113, 64), (14, 64)]), W)
+    elif n in (3, 4):
+        z = boxes((38, 91, 94, 107))
+        if n == 3:  # the rays go on: same angle, further out
+            k = 47 / np.maximum(r, 1)
+            src[z] = src[np.rint(63.5 + (yy - 63.5) * k).astype(int), np.rint(63.5 + (xx - 63.5) * k).astype(int)][z]
+        else:
+            src[z] = (4, 53, 137, 255)
+    elif n == 5:
+        src = fill_in(src, grown((R - G > 85) & (r < 45) & (boxes((26, 28, 98, 57), (30, 70, 100, 95)))) & (r > hub))
+        a.paint(both(m("Love", 55, 37, "comicbd", 23, 48), m("&", 90, 38, "comicbd", 22)), (255, 100, 175), [(1, W)])
+        a.paint(both(m("Peace", 60, 88, "comicbd", 23, 58), m("+", 97, 82, "comicbd", 17)), (255, 100, 175), [(1, W)])
+    elif n in (6, 7):
+        z = boxes((26, 24, 102, 53), (14, 70, 112, 107)) & (r > hub) & (r < 52)
+        src = fill_in(src, grown(grown((B - R > 25) & (B > 150) & (G < 205) & z), 5) & z)
+        c, l = (60, 90, 205), [(1.1, W), (2, (255, 125, 190)), (2.6, W)]
+        a.paint(m("KICHIJOJI", 63.5, 38, "ariblk", 17, 82), c, l)
+        a.paint(m("SUPER", 52, 83, "ariblk", 17, 58, shear=0.25), c, l)
+        a.paint(m("SONIC", 73, 99, "ariblk", 17, 58, shear=0.25), c, l)
+    elif n == 8:
+        z = boxes((28, 32, 104, 104)) & (r < 40) & (r > hub)
+        base = np.asarray(Image.fromarray(src).filter(ImageFilter.MedianFilter(9)))
+        src = np.where((z & grown(abs(src.astype(int) - base).sum(2) > 14))[..., None], base, src)
+        a.paint(m("Hatsukoi", 63.5, 42, "segoeuib", 17, 62), W, [(0.8, (240, 120, 175))])
+        a.paint(m("Flashlight", 63.5, 86, "segoeuib", 17, 66), W, [(0.8, (240, 120, 175))])
+    elif n in (9, 25):
+        z = boxes((39, 33, 50, 48), (58, 33, 69, 48), (79, 33, 90, 48))
+        src = fill_in(src, grown(z & (R + G + B > 330), 5) & z)
+        a.paint(m("Namida", 64, 40, "Inkfree", 17, 42, stroke=0.3), W, [(0.5, (20, 110, 235))], (3, (20, 110, 235)))
+    elif n in (10, 11):
+        z = boxes((17, 79, 70, 96))
+        yellow = (R > B + 20) if n == 10 else (B > 110) & (R > 60)
+        src = fill_in(src, grown(yellow & z) & z)
+        a.paint(m("RUN\u00b7HIGH", 45, 88, "ariblk", 11, 46), (250, 225, 140) if n == 10 else (120, 170, 235), [(0.4, (60, 90, 160))] if n == 10 else [(0.4, (0, 0, 0))])
+    elif n in (12, 13):
+        u, v = xx - 63.5, yy - 63.5
+        for turn, along in ((45, u + v), (-45, u - v)):
+            side = (u - v) if turn == 45 else (u + v)
+            band = (abs(side) < 21) & (abs(along) > 24) & (r < 52)
+            src[band] = (78, 92, 128, 255) if n == 12 else (0, 0, 0, 255)
+        for x, y, t in ((38, 38, -45), (89, 38, 45), (38, 89, 45), (89, 89, -45)):
+            a.paint(m("THRILL", x, y, one, 14, 30, turn=t), W)
+    elif n == 16:
+        old = Image.new("L", im.size)
+        ImageDraw.Draw(old).polygon([(16, 38), (24, 30), (40, 30), (45, 42), (42, 49), (34, 53), (18, 55)], fill=255)
+        src = fill_in(src, np.asarray(old) > 0)
+        a.paint(m("Susume,", 33, 41, "segoeprb", 11, 32, turn=7, stroke=0.2), ((60, 150, 245), (170, 100, 215)), [(1.4, W)])
+    elif n in (19, 20):
+        rows = boxes((14, 27, 114, 58), (14, 68, 114, 104)) & (r < 53) & (r > (16 if n == 19 else hub))
+        ring = src[63, 25 if src[63, 25, 0] < 220 else 20].copy()
+        src[rows] = ring
+        c = (255, 120, 160) if n == 19 else (150, 110, 225)
+        for text, top in (("MUSIC", 30), ("FIGHTER", 79)):
+            rr = [PIXEL[t].split() for t in text]
+            x = (128 - 3 * (sum(len(q[0]) + 1 for q in rr) - 1)) / 2
+            cells = []
+            for q in rr:
+                cells += [(x + 3 * i, top + 3.4 * j) for j, l in enumerate(q) for i, b in enumerate(l) if b == "1"]
+                x += 3 * (len(q[0]) + 1)
+            box = lambda p, q, s, t: [(p, q), (p + s, q), (p + s, q + t), (p, q + t)]
+            a.paint(both(*[a.shape(box(p, q, 3, 3.4)) for p, q in cells]), W, [(1.3, c)])
+    elif n == 21:
+        z = boxes((30, 33, 102, 66)) & (r > hub)
+        src = fill_in(src, grown((B - R > 22) & z, 5) & z)
+        a.paint(m("DREAM", 40, 42, one, 17, 37), (10, 65, 205), [(0.9, W)])
+        a.paint(m("AGAIN", 87, 42, one, 17, 37), (10, 65, 205), [(0.9, W)])
+        a.paint(a.star(64, 42, 9, 8), (255, 220, 90), [(0.7, W)])
+    elif n == 22:
+        z = boxes((12, 22, 50, 88), (50, 22, 57, 46)) & (r > hub) & (r < 51)
+        src = fill_in(src, grown((((B - R > 95) & (G < 205)) | ((R > 200) & (B < 170))) & z, 5) & z)
+        a.paint(m("PARADISE", 38, 41, one, 13, 44), (0, 110, 215), [(0.9, W)])
+        a.paint(m("SUMMER", 34, 80, one, 13, 38), (0, 110, 215), [(0.9, W)])
+        a.paint(a.star(30, 60, 15, 10), (255, 215, 0), [(0.9, W)])
+    out = Image.fromarray(src, "RGBA")
+    out.alpha_composite(a.done())
+    keep = Image.fromarray(((r < hub) * 255).astype("u1"))
+    out.paste(im.convert("RGBA"), (0, 0), keep)
+    return out
+
+
 NEW = {1: happy, 5: love, 6: kichijoji, 8: hatsukoi, 9: namida, 10: runhigh, 12: thrill, 19: music, 21: dream, 22: paradise}
 NEW.update({2: happy, 7: kichijoji, 11: runhigh, 13: thrill, 20: music})
 ARRANGED = (2, 4, 7, 9, 11, 13, 15, 18, 20)
@@ -259,6 +392,8 @@ def draw(name, im):
     if name == "tuto_image_00":
         return tutorial(im)
     n = int(name[-2:])
+    if name.startswith("bgm"):
+        return disc(n, im)
     if n in NEW:
         a = Art()
         NEW[n](a)
@@ -280,7 +415,8 @@ def draw(name, im):
     return out
 
 
-NAMES = ["free_song_title%02d" % i for i in sorted(set(NEW) | set(ARRANGED) | {3, 16})] + ["evcg07_u", "tuto_image_00"]
+NAMES = ["free_song_title%02d" % i for i in sorted(set(NEW) | set(ARRANGED) | {3, 16})]
+NAMES += ["bgm%02d" % i for i in (*range(1, 14), 16, 19, 20, 21, 22, 25)] + ["evcg07_u", "tuto_image_00"]
 
 
 def job(args):

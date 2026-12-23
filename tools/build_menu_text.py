@@ -111,6 +111,8 @@ def main():
         if len(lines) > limit:
             problems.append("%s:%d %#x: %d lines of %d" % (f, n, o, len(lines), limit))
         txt = "\n".join(game_text(l) for l in lines)  # the plain comma draws blank
+        if len(txt) > 250:  # the game cuts pages after about 255 characters
+            problems.append("%s:%d %#x: %d characters of 250" % (f, n, o, len(txt)))
         raw = txt.encode("cp932")
         review.append((f, o, ja, txt, max(map(width, lines))))
         if o < RO:

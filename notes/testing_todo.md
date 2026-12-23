@@ -5,13 +5,13 @@ Seen so far (build 37cddce): title, load, main menu, Options, Free Mode, Library
 
 - [ ] The 225 picture labels (built, never installed): readable size, no clipping, right colors
 - [ ] Menus not reached: shop, mail, calendar, place names, live show, gravure, AR, DLC
-- [ ] Tutorial pages
+- [x] Tutorial pages (shop, live, office, challenge, photo shoot)
 - [ ] Choices of 14-15 characters fit their buttons
 - [ ] Side stories, chapters 1-11: one job and one outing per route
 - [ ] The 983 late main story boxes, e.g. the run-up to the Bellstar live and its results
 - [ ] Challenges: one part per route; long rows of dots in 99challengeP091; the last part (Grandma)
 - [ ] Phone mails: rows break where we put them (needs the program patch), scrolling, picture symbols, the three reply buttons, titles in the list
-- [ ] Challenge screen: text fits 7 rows, names, tasks and places not cut
+- [x] Challenge screen: text fits 7 rows, names, tasks and places not cut
 - [ ] Song title art in live shows (all songs, "Arrange ver" tag), the Kichijoji title on the tutorial picture, the handwritten letter
 - [ ] Romaji lyrics in live shows: line fits, timing, ☆ and ♪ show; listen for "123" in Jyonetsu Rocket, hoho/hoo in cd08 (Namida), yuku/iku in cd15 (SPACESHIP)
 - [ ] Song list (25 lines) and the six concert tickets in the ending pictures

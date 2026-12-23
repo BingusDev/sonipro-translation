@@ -121,3 +121,13 @@
 0x24aadd | Goal: %s
 0x24aae6 | Place: %s
 0x24aaef | Theme: %s
+# @popup
+0x64934 0x6d8a8 0x1027e4 0x11bd74 | Sonico
+0xb894 | The SD Card was removed.\nClosing image saving.
+0x1cc2c | Finish buying content?
+0x4e640 | None
+0x8ef24 | Finish the card front settings?
+0x8fcf4 | Change the card back?
+0x122868 | Redeemed
+0x1a2040 | First StreetPass!
+0x1a2308 0x1a275c | StreetPassed %d times.

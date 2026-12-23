@@ -4,8 +4,8 @@
 
 English needs about twice as many characters as Japanese in the same width, so each limit
 is doubled (the choice buttons get 30). The menus also draw letters about 1.4 times wider than
-the font's own size, so the letters are narrowed to NARROW of their width (same height). Dialogue windows, names, prices and lyrics are left
-alone. A layout already in OUT_ROMFS (for example the translated headings) is used as the
+the font's own size, so the letters are narrowed to NARROW of their width (same height). Dialogue windows, names and prices are left
+alone. The lyric line (22 characters) gets 45 and slightly narrower letters. A layout already in OUT_ROMFS (for example the translated headings) is used as the
 source, so run this after the other layout tools.
 """
 import glob, os, re, struct, sys
@@ -13,9 +13,10 @@ import glob, os, re, struct, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from text_limits import panes
 
-SKIP_ARC = re.compile(r"talkwindow|backlog|livegame|monolog|staffcg")
+SKIP_ARC = re.compile(r"talkwindow|backlog|monolog|staffcg")
 SKIP_PANE = re.compile(r"price|^name$")
 NARROW = 0.7
+LYRIC = 0.86  # longest romaji line, 36 characters: 274 of 285 px
 
 
 def main():
@@ -35,7 +36,7 @@ def main():
             if SKIP_PANE.search(name) or old < 6:
                 continue
             if sizes[(name, i)] > 11:
-                narrow = NARROW if sizes[(name, i)] > 13 else 0.8  # small profile labels
+                narrow = LYRIC if name == "kashi_text" else NARROW if sizes[(name, i)] > 13 else 0.8  # small profile labels
                 struct.pack_into("<f", data, o + 0x64, sizes[(name, i)] * narrow)
                 if struct.unpack_from("<f", orig, list(panes(orig))[i][0] + 0x6C)[0] == 2:
                     struct.pack_into("<f", data, o + 0x6C, 1)  # wide spacing of the message windows
